@@ -1,4 +1,4 @@
-# Pick review (cumulative, as of 2026-11-28)
+# Pick review (cumulative, as of 2026-11-29)
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
@@ -7,7 +7,7 @@ Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/pri
 - By model-vs-book gap: gap 5-15pts 34-21 (+4.78u); gap<5pts 78-49 (-2.96u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
 - By prop split sample: fuller splits 37-29 (-5.19u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=67266): model Brier 0.1703 vs book 0.1662 (lower is better).
+- Wider settled predictions (n=67690): model Brier 0.1708 vs book 0.1668 (lower is better).
 
 ## 2026-11-27
 
