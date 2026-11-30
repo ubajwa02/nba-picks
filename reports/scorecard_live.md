@@ -42,7 +42,7 @@ Brier: model 0.1711 vs market-implied 0.1671 (n=67926; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 115-71-0, +3.26u, pending 0.
+Record 115-71-0, +3.26u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -237,6 +237,10 @@ Record 115-71-0, +3.26u, pending 0.
 | 2026-11-27 | Saddiq Bey o4.5 reb | -120 | 6 | win | +0.83 |
 | 2026-11-27 | Yaxel Lendeborg u3.5 ast | -130 | 2 | win | +0.77 |
 | 2026-11-27 | Naji Marshall u3.5 ast | -161 | 5 | loss | -1.00 |
+| 2026-11-30 | Bennett Stirtz o6.5 pts | -125 | None | pending | +0.00 |
+| 2026-11-30 | Walker Kessler o9.5 reb | -125 | None | pending | +0.00 |
+| 2026-11-30 | Keegan Murray u1.5 fg3m | -125 | None | pending | +0.00 |
+| 2026-11-30 | Derrick White u2.5 fg3m | -167 | None | pending | +0.00 |
 
 ## Rows
 
