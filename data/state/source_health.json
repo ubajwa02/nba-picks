@@ -1,39 +1,39 @@
 {
  "espn_boxscore": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_detail": "",
-  "last_error": "2026-11-30T05:46:28Z",
-  "last_error_detail": "401910058: played without minutes for player 3442",
+  "last_error": "2026-12-01T08:06:02Z",
+  "last_error_detail": "401910067: played without minutes for player 4917149",
   "last_ok": "2026-12-01T04:31:30Z"
  },
  "espn_injuries": {
   "consecutive_failures": 0,
   "last_detail": "112 listed",
-  "last_ok": "2026-12-01T04:31:30Z"
+  "last_ok": "2026-12-01T08:06:02Z"
  },
  "espn_odds": {
   "consecutive_failures": 0,
   "last_detail": "",
-  "last_ok": "2026-12-01T04:31:30Z"
+  "last_ok": "2026-12-01T08:06:02Z"
  },
  "espn_props": {
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "last_detail": "",
-  "last_error": "2026-11-30T05:46:28Z",
-  "last_error_detail": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910067/competitions/401910067/odds/100/propBets?limit=1000: 404 Not Found",
-  "last_ok": "2026-12-01T00:33:41Z"
+  "last_error": "2026-12-01T08:06:02Z",
+  "last_error_detail": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910074/competitions/401910074/odds/100/propBets?limit=1000: 404 Not Found",
+  "last_ok": "2026-12-01T08:06:02Z"
  },
  "espn_scoreboard": {
   "consecutive_failures": 0,
   "last_detail": "",
   "last_error": "2026-11-29T05:05:23Z",
   "last_error_detail": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=100: None URLError(gaierror(8, 'nodename nor servname provided, or not known'))",
-  "last_ok": "2026-12-01T04:31:30Z"
+  "last_ok": "2026-12-01T08:06:02Z"
  },
  "moviodds": {
-  "consecutive_failures": 143,
+  "consecutive_failures": 144,
   "last_detail": "260 quotes; 0 unmapped",
-  "last_error": "2026-12-01T04:31:30Z",
+  "last_error": "2026-12-01T08:06:02Z",
   "last_error_detail": "https://moviodds.com/odds?sport=basketball: 401 Unauthorized",
   "last_ok": "2026-11-16T01:26:14Z"
  },

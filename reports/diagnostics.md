@@ -1,9 +1,9 @@
-# Live diagnostics (2026-12-01T04:31:30Z)
+# Live diagnostics (2026-12-01T08:06:02Z)
 
-- **ml**: 810 settled, calibration error 0.073, log loss 0.6082 (market 0.5899), Brier drift -0.0044
-- **spread**: 894 settled, calibration error 0.061, log loss 0.7002 (market 0.6930), Brier drift -0.0113
-- **total**: 894 settled, calibration error 0.080, log loss 0.7071 (market 0.6921), Brier drift +0.0148
-- **prop**: 92203 settled, calibration error 0.026, log loss 0.4816 (market 0.6750), Brier drift +0.0316
+- **ml**: 813 settled, calibration error 0.074, log loss 0.6083 (market 0.5900), Brier drift -0.0043
+- **spread**: 896 settled, calibration error 0.060, log loss 0.7002 (market 0.6929), Brier drift -0.0112
+- **total**: 897 settled, calibration error 0.082, log loss 0.7076 (market 0.6922), Brier drift +0.0151
+- **prop**: 92321 settled, calibration error 0.026, log loss 0.4819 (market 0.6750), Brier drift +0.0319
 
 ## Findings
 - overconfident (ml): live log loss is worse than the de-vigged market
@@ -16,6 +16,6 @@
 - slow_adapt (prop): Brier worsened by 0.032 between halves
 
 ## Probation
-- ml: calibration error 0.073
-- spread: calibration error 0.061
-- total: calibration error 0.080
+- ml: calibration error 0.074
+- spread: calibration error 0.060
+- total: calibration error 0.082
