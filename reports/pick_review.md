@@ -2,12 +2,20 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 115-71 on 186 graded posted picks, +3.26u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 109-68 (+1.13u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 34-21 (+4.78u); gap<5pts 78-49 (-2.96u); gap>=15pts 3-1 (+1.44u).
+- 118-71 on 189 graded posted picks, +5.46u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 112-68 (+3.33u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 37-21 (+6.98u); gap<5pts 78-49 (-2.96u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 37-29 (-5.19u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=67926): model Brier 0.1711 vs book 0.1671 (lower is better).
+- By prop split sample: fuller splits 40-29 (-2.99u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=68732): model Brier 0.1723 vs book 0.1682 (lower is better).
+
+## 2026-11-30
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Walker Kessler o9.5 reb | win | +0.80 | 0.623 | 0.556 | +0.12 |  | career 98/220, season 12/19, last10 9/10 |
+| Derrick White u2.5 fg3m | win | +0.60 | 0.681 | 0.625 | +0.09 |  | career 192/384, season 15/19, last10 8/10 |
+| Bennett Stirtz o6.5 pts | win | +0.80 | 0.637 | 0.556 | +0.15 |  | career 10/20, season 10/20, last10 3/10 |
 
 ## 2026-11-27
 
