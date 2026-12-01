@@ -1,353 +1,349 @@
 {
  "games": {
-  "401910062": [
+  "401910068": [
+   "player_rebounds"
+  ],
+  "401910069": [
+   "player_assists",
+   "player_rebounds"
+  ],
+  "401910070": [
    "player_assists",
    "player_threes"
   ],
-  "401910063": [
+  "401910071": [
    "player_assists",
-   "player_points",
+   "player_threes"
+  ],
+  "401910072": [
    "player_rebounds",
    "player_threes"
   ],
-  "401910064": [
-   "player_rebounds"
-  ],
-  "401910065": [
+  "401910073": [
    "player_assists",
+   "player_points"
+  ],
+  "401910074": [
    "player_threes"
   ],
-  "401910066": [
-   "player_threes"
-  ],
-  "401910067": [
+  "401910075": [
    "player_threes"
   ]
  },
  "prices": {
-  "aaron gordon|ast|over|2.5": 146,
-  "aaron gordon|ast|under|2.5": -188,
-  "aaron gordon|fg3m|over|1.5": 180,
-  "aaron gordon|fg3m|under|1.5": -235,
-  "ajay mitchell|ast|over|3.5": -140,
-  "ajay mitchell|ast|under|3.5": 110,
-  "ajay mitchell|fg3m|over|1.5": 168,
-  "ajay mitchell|fg3m|under|1.5": -220,
-  "ajay mitchell|pts|over|18.5": -120,
-  "ajay mitchell|pts|under|18.5": -106,
-  "ajay mitchell|reb|over|3.5": -148,
-  "ajay mitchell|reb|under|3.5": 116,
-  "alex caruso|ast|over|2.5": -170,
-  "alex caruso|ast|under|2.5": 132,
-  "alex caruso|fg3m|over|1.5": 114,
-  "alex caruso|fg3m|under|1.5": -146,
-  "alex caruso|pts|over|7.5": -115,
-  "alex caruso|pts|under|7.5": -111,
-  "alex caruso|reb|over|3.5": -102,
-  "alex caruso|reb|under|3.5": -125,
+  "aaron nesmith|reb|over|3.5": -113,
+  "aaron nesmith|reb|under|3.5": -113,
+  "aaron wiggins|fg3m|over|2.5": 112,
+  "aaron wiggins|fg3m|under|2.5": -142,
+  "ace bailey|fg3m|over|1.5": -154,
+  "ace bailey|fg3m|under|1.5": 116,
+  "allen graves|fg3m|over|1.5": 134,
+  "allen graves|fg3m|under|1.5": -172,
+  "allen graves|reb|over|4.5": 100,
+  "allen graves|reb|under|4.5": -128,
+  "alperen sengun|fg3m|over|0.5": -125,
+  "alperen sengun|fg3m|under|0.5": -102,
   "alperen sengun|reb|over|8.5": -120,
   "alperen sengun|reb|under|8.5": -106,
-  "amen thompson|reb|over|6.5": -102,
-  "amen thompson|reb|under|6.5": -125,
-  "ausar thompson|ast|over|5.5": -122,
-  "ausar thompson|ast|under|5.5": -104,
-  "austin reaves|reb|over|3.5": -113,
-  "austin reaves|reb|under|3.5": -113,
-  "bennett stirtz|fg3m|over|1.5": -115,
-  "bennett stirtz|fg3m|under|1.5": -111,
-  "bennett stirtz|pts|over|6.5": -128,
-  "bennett stirtz|pts|under|6.5": 100,
-  "cameron johnson|fg3m|over|1.5": -164,
-  "cameron johnson|fg3m|under|1.5": 128,
-  "christian braun|ast|over|2.5": 110,
-  "christian braun|ast|under|2.5": -140,
-  "christian braun|fg3m|over|1.5": 118,
-  "christian braun|fg3m|under|1.5": -150,
-  "cooper flagg|ast|over|6.5": -104,
-  "cooper flagg|ast|under|6.5": -122,
-  "cooper flagg|fg3m|over|1.5": 102,
-  "cooper flagg|fg3m|under|1.5": -130,
-  "daniss jenkins|ast|over|6.5": 116,
-  "daniss jenkins|ast|under|6.5": -148,
-  "daniss jenkins|fg3m|over|2.5": 164,
-  "daniss jenkins|fg3m|under|2.5": -215,
-  "danny wolf|pts|over|7.5": -122,
-  "danny wolf|pts|under|7.5": -104,
-  "danny wolf|reb|over|4.5": -115,
-  "danny wolf|reb|under|4.5": -111,
-  "darius acuff|fg3m|over|2.5": -180,
-  "darius acuff|fg3m|under|2.5": 134,
-  "dayron sharpe|ast|over|4.5": 136,
-  "dayron sharpe|ast|under|4.5": -174,
-  "dayron sharpe|pts|over|9.5": 100,
-  "dayron sharpe|pts|under|9.5": -128,
-  "dayron sharpe|reb|over|8.5": -111,
-  "dayron sharpe|reb|under|8.5": -115,
-  "deaaron fox|fg3m|over|1.5": 130,
-  "deaaron fox|fg3m|under|1.5": -166,
-  "deandre hunter|fg3m|over|1.5": -182,
-  "deandre hunter|fg3m|under|1.5": 136,
-  "derrick white|ast|over|4.5": -160,
-  "derrick white|ast|under|4.5": 124,
-  "derrick white|fg3m|over|2.5": 116,
-  "derrick white|fg3m|under|2.5": -148,
-  "devin vassell|fg3m|over|2.5": -102,
-  "devin vassell|fg3m|under|2.5": -125,
-  "egor demin|ast|over|2.5": -125,
-  "egor demin|ast|under|2.5": -102,
-  "egor demin|fg3m|over|2.5": 162,
-  "egor demin|fg3m|under|2.5": -210,
-  "egor demin|pts|over|10.5": -104,
-  "egor demin|pts|under|10.5": -122,
-  "egor demin|reb|over|2.5": 102,
-  "egor demin|reb|under|2.5": -130,
-  "emanuel sharp|fg3m|over|1.5": -128,
-  "emanuel sharp|fg3m|under|1.5": -104,
-  "fred vanvleet|reb|over|2.5": -113,
-  "fred vanvleet|reb|under|2.5": -113,
-  "isaiah hartenstein|ast|over|4.5": 134,
-  "isaiah hartenstein|ast|under|4.5": -172,
-  "isaiah hartenstein|pts|over|9.5": -125,
-  "isaiah hartenstein|pts|under|9.5": -102,
-  "isaiah hartenstein|reb|over|11.5": 102,
-  "isaiah hartenstein|reb|under|11.5": -130,
-  "isaiah joe|fg3m|over|3.5": 116,
-  "isaiah joe|fg3m|under|3.5": -148,
-  "jabari smith|reb|over|6.5": 118,
-  "jabari smith|reb|under|6.5": -150,
-  "jaime jaquez|fg3m|over|1.5": 158,
-  "jaime jaquez|fg3m|under|1.5": -205,
-  "jake laravia|reb|over|3.5": -120,
-  "jake laravia|reb|under|3.5": -106,
-  "jamal murray|ast|over|4.5": -142,
-  "jamal murray|ast|under|4.5": 112,
-  "jamal murray|fg3m|over|2.5": 126,
-  "jamal murray|fg3m|under|2.5": -162,
-  "jared mccain|fg3m|over|2.5": 130,
-  "jared mccain|fg3m|under|2.5": -166,
-  "jared mccain|pts|over|14.5": -113,
-  "jared mccain|pts|under|14.5": -113,
-  "jared mccain|reb|over|3.5": 114,
-  "jared mccain|reb|under|3.5": -146,
-  "javonte green|fg3m|over|1.5": 100,
-  "javonte green|fg3m|under|1.5": -128,
-  "jayson tatum|ast|over|6.5": -115,
-  "jayson tatum|ast|under|6.5": -111,
-  "jayson tatum|fg3m|over|3.5": 132,
-  "jayson tatum|fg3m|under|3.5": -170,
-  "jeremiah fears|fg3m|over|1.5": -104,
-  "jeremiah fears|fg3m|under|1.5": -128,
-  "john collins|fg3m|over|1.5": 158,
-  "john collins|fg3m|under|1.5": -205,
-  "julian champagnie|fg3m|over|3.5": 116,
-  "julian champagnie|fg3m|under|3.5": -148,
-  "julius randle|ast|over|4.5": -106,
-  "julius randle|ast|under|4.5": -120,
-  "julius randle|fg3m|over|1.5": 102,
-  "julius randle|fg3m|under|1.5": -130,
-  "julius randle|pts|over|20.5": 100,
-  "julius randle|pts|under|20.5": -128,
-  "julius randle|reb|over|5.5": -150,
-  "julius randle|reb|under|5.5": 118,
-  "keegan murray|fg3m|over|1.5": -112,
-  "keegan murray|fg3m|under|1.5": -118,
-  "kenrich williams|fg3m|over|1.5": 114,
-  "kenrich williams|fg3m|under|1.5": -146,
-  "kenrich williams|pts|over|9.5": -108,
-  "kenrich williams|pts|under|9.5": -118,
-  "kenrich williams|reb|over|4.5": -122,
-  "kenrich williams|reb|under|4.5": -104,
-  "kevin durant|reb|over|4.5": -148,
-  "kevin durant|reb|under|4.5": 116,
-  "kevin huerter|ast|over|3.5": -106,
-  "kevin huerter|ast|under|3.5": -120,
-  "kevin huerter|fg3m|over|1.5": -125,
-  "kevin huerter|fg3m|under|1.5": -102,
-  "kyle kuzma|fg3m|over|1.5": -108,
-  "kyle kuzma|fg3m|under|1.5": -118,
-  "kyrie irving|ast|over|4.5": 108,
-  "kyrie irving|ast|under|4.5": -138,
-  "kyrie irving|fg3m|over|2.5": -162,
-  "kyrie irving|fg3m|under|2.5": 126,
-  "luka doncic|reb|over|6.5": 126,
-  "luka doncic|reb|under|6.5": -162,
-  "malik monk|fg3m|over|1.5": 108,
-  "malik monk|fg3m|under|1.5": -144,
-  "michael porter|fg3m|over|2.5": -138,
-  "michael porter|fg3m|under|2.5": 108,
-  "michael porter|pts|over|18.5": -111,
-  "michael porter|pts|under|18.5": -115,
-  "michael porter|reb|over|6.5": 112,
-  "michael porter|reb|under|6.5": -142,
-  "mikel brown|ast|over|3.5": -128,
-  "mikel brown|ast|under|3.5": 100,
-  "mikel brown|fg3m|over|2.5": 134,
-  "mikel brown|fg3m|under|2.5": -172,
-  "mikel brown|pts|over|13.5": -104,
-  "mikel brown|pts|under|13.5": -122,
-  "mikel brown|reb|over|2.5": 124,
-  "mikel brown|reb|under|2.5": -160,
-  "naji marshall|ast|over|2.5": -148,
-  "naji marshall|ast|under|2.5": 116,
-  "nikola jokic|ast|over|8.5": -125,
-  "nikola jokic|ast|under|8.5": -102,
-  "nikola jokic|fg3m|over|1.5": 138,
-  "nikola jokic|fg3m|under|1.5": -180,
-  "noah clowney|pts|over|8.5": 100,
-  "noah clowney|pts|under|8.5": -128,
-  "paul reed|ast|over|2.5": 142,
-  "paul reed|ast|under|2.5": -184,
-  "payton pritchard|ast|over|4.5": -102,
-  "payton pritchard|ast|under|4.5": -125,
-  "payton pritchard|fg3m|over|2.5": -102,
-  "payton pritchard|fg3m|under|2.5": -125,
-  "pj washington|fg3m|over|1.5": -140,
-  "pj washington|fg3m|under|1.5": 110,
-  "quentin grimes|reb|over|2.5": 118,
-  "quentin grimes|reb|under|2.5": -150,
-  "ryan rollins|fg3m|over|1.5": -142,
-  "ryan rollins|fg3m|under|1.5": 112,
-  "saddiq bey|fg3m|over|2.5": 146,
-  "saddiq bey|fg3m|under|2.5": -198,
-  "sam hauser|fg3m|over|2.5": -104,
-  "sam hauser|fg3m|under|2.5": -122,
-  "shai gilgeous alexander|ast|over|5.5": -122,
-  "shai gilgeous alexander|ast|under|5.5": -104,
-  "shai gilgeous alexander|fg3m|over|2.5": 122,
-  "shai gilgeous alexander|fg3m|under|2.5": -156,
-  "shai gilgeous alexander|pts|over|30.5": -115,
-  "shai gilgeous alexander|pts|under|30.5": -111,
-  "shai gilgeous alexander|reb|over|4.5": 128,
-  "shai gilgeous alexander|reb|under|4.5": -164,
-  "stephon castle|fg3m|over|2.5": 110,
-  "stephon castle|fg3m|under|2.5": -140,
-  "tari eason|reb|over|4.5": -122,
-  "tari eason|reb|under|4.5": -104,
-  "tyler herro|fg3m|over|2.5": 104,
-  "tyler herro|fg3m|under|2.5": -132,
-  "walker kessler|reb|over|9.5": -125,
-  "walker kessler|reb|under|9.5": -102
+  "amen thompson|reb|over|7.5": 120,
+  "amen thompson|reb|under|7.5": -154,
+  "andrew nembhard|reb|over|2.5": 110,
+  "andrew nembhard|reb|under|2.5": -140,
+  "ayo dosunmu|fg3m|over|2.5": 112,
+  "ayo dosunmu|fg3m|under|2.5": -148,
+  "bam adebayo|ast|over|3.5": -122,
+  "bam adebayo|ast|under|3.5": -104,
+  "bam adebayo|fg3m|over|1.5": 200,
+  "bam adebayo|fg3m|under|1.5": -265,
+  "bones hyland|fg3m|over|2.5": 118,
+  "bones hyland|fg3m|under|2.5": -158,
+  "brandin podziemski|fg3m|over|2.5": -114,
+  "brandin podziemski|fg3m|under|2.5": -114,
+  "brandon ingram|ast|over|3.5": 122,
+  "brandon ingram|ast|under|3.5": -162,
+  "brandon ingram|pts|over|18.5": -106,
+  "brandon ingram|pts|under|18.5": -125,
+  "brice sensabaugh|fg3m|over|1.5": -158,
+  "brice sensabaugh|fg3m|under|1.5": 118,
+  "brook lopez|pts|over|11.5": -108,
+  "brook lopez|pts|under|11.5": -122,
+  "buddy hield|ast|over|2.5": -106,
+  "buddy hield|ast|under|2.5": -120,
+  "buddy hield|fg3m|over|2.5": -162,
+  "buddy hield|fg3m|under|2.5": 128,
+  "cam spencer|ast|over|4.5": -158,
+  "cam spencer|ast|under|4.5": 124,
+  "cam spencer|reb|over|2.5": -132,
+  "cam spencer|reb|under|2.5": 104,
+  "cedric coward|ast|over|3.5": 122,
+  "cedric coward|ast|under|3.5": -156,
+  "cedric coward|reb|over|7.5": -136,
+  "cedric coward|reb|under|7.5": 106,
+  "collin gillespie|ast|over|3.5": -114,
+  "collin gillespie|ast|under|3.5": -114,
+  "collin gillespie|pts|over|10.5": -102,
+  "collin gillespie|pts|under|10.5": -130,
+  "collin murray boyles|reb|over|5.5": -104,
+  "collin murray boyles|reb|under|5.5": -122,
+  "darius garland|ast|over|6.5": -122,
+  "darius garland|ast|under|6.5": -108,
+  "darius garland|pts|over|18.5": 102,
+  "darius garland|pts|under|18.5": -136,
+  "darryn peterson|fg3m|over|2.5": 152,
+  "darryn peterson|fg3m|under|2.5": -205,
+  "davion mitchell|ast|over|8.5": 110,
+  "davion mitchell|ast|under|8.5": -140,
+  "davion mitchell|fg3m|over|1.5": -138,
+  "davion mitchell|fg3m|under|1.5": 108,
+  "deanthony melton|fg3m|over|2.5": 138,
+  "deanthony melton|fg3m|under|2.5": -186,
+  "deni avdija|fg3m|over|1.5": -152,
+  "deni avdija|fg3m|under|1.5": 114,
+  "derrick jones|pts|over|8.5": -112,
+  "derrick jones|pts|under|8.5": -118,
+  "devin booker|ast|over|5.5": 100,
+  "devin booker|ast|under|5.5": -132,
+  "devin booker|pts|over|25.5": -110,
+  "devin booker|pts|under|25.5": -120,
+  "dillon brooks|ast|over|2.5": 142,
+  "dillon brooks|ast|under|2.5": -192,
+  "dillon brooks|pts|over|14.5": -108,
+  "dillon brooks|pts|under|14.5": -122,
+  "dominick barlow|reb|over|4.5": 126,
+  "dominick barlow|reb|under|4.5": -162,
+  "dyson daniels|ast|over|6.5": 114,
+  "dyson daniels|ast|under|6.5": -146,
+  "giannis antetokounmpo|ast|over|5.5": 102,
+  "giannis antetokounmpo|ast|under|5.5": -130,
+  "immanuel quickley|fg3m|over|2.5": -104,
+  "immanuel quickley|fg3m|under|2.5": -122,
+  "immanuel quickley|reb|over|3.5": -128,
+  "immanuel quickley|reb|under|3.5": 100,
+  "isaac okoro|fg3m|over|1.5": 132,
+  "isaac okoro|fg3m|under|1.5": -170,
+  "ivica zubac|reb|over|11.5": 108,
+  "ivica zubac|reb|under|11.5": -138,
+  "ja morant|fg3m|over|1.5": 122,
+  "ja morant|fg3m|under|1.5": -162,
+  "jabari smith|fg3m|over|1.5": -188,
+  "jabari smith|fg3m|under|1.5": 146,
+  "jabari smith|reb|over|6.5": 112,
+  "jabari smith|reb|under|6.5": -142,
+  "jaden mcdaniels|fg3m|over|1.5": 100,
+  "jaden mcdaniels|fg3m|under|1.5": -132,
+  "jakob poeltl|reb|over|8.5": 124,
+  "jakob poeltl|reb|under|8.5": -158,
+  "jakobe walter|fg3m|over|2.5": 114,
+  "jakobe walter|fg3m|under|2.5": -146,
+  "jakobe walter|reb|over|3.5": -128,
+  "jakobe walter|reb|under|3.5": 100,
+  "jalen brunson|ast|over|6.5": -130,
+  "jalen brunson|ast|under|6.5": 102,
+  "jalen brunson|fg3m|over|2.5": -113,
+  "jalen brunson|fg3m|under|2.5": -113,
+  "jalen green|ast|over|2.5": -162,
+  "jalen green|ast|under|2.5": 122,
+  "jalen green|pts|over|14.5": -120,
+  "jalen green|pts|under|14.5": -110,
+  "jalen johnson|ast|over|6.5": -125,
+  "jalen johnson|ast|under|6.5": -102,
+  "jalen johnson|fg3m|over|1.5": 126,
+  "jalen johnson|fg3m|under|1.5": -162,
+  "jalen smith|fg3m|over|1.5": -162,
+  "jalen smith|fg3m|under|1.5": 126,
+  "jaylen wells|reb|over|3.5": 126,
+  "jaylen wells|reb|under|3.5": -162,
+  "joel embiid|ast|over|4.5": 132,
+  "joel embiid|ast|under|4.5": -170,
+  "joel embiid|reb|over|8.5": -113,
+  "joel embiid|reb|under|8.5": -113,
+  "jonathan kuminga|fg3m|over|1.5": 130,
+  "jonathan kuminga|fg3m|under|1.5": -174,
+  "jordan goodwin|ast|over|2.5": 134,
+  "jordan goodwin|ast|under|2.5": -180,
+  "jordan goodwin|pts|over|8.5": -106,
+  "jordan goodwin|pts|under|8.5": -125,
+  "jose alvarado|ast|over|2.5": -125,
+  "jose alvarado|ast|under|2.5": -102,
+  "josh giddey|ast|over|8.5": 102,
+  "josh giddey|ast|under|8.5": -130,
+  "josh giddey|fg3m|over|1.5": 142,
+  "josh giddey|fg3m|under|1.5": -184,
+  "josh green|fg3m|over|1.5": 182,
+  "josh green|fg3m|under|1.5": -250,
+  "jrue holiday|fg3m|over|2.5": 106,
+  "jrue holiday|fg3m|under|2.5": -140,
+  "karl anthony towns|ast|over|4.5": 114,
+  "karl anthony towns|ast|under|4.5": -146,
+  "karl anthony towns|fg3m|over|1.5": -118,
+  "karl anthony towns|fg3m|under|1.5": -108,
+  "kelly oubre|reb|over|3.5": -125,
+  "kelly oubre|reb|under|3.5": -102,
+  "kevin durant|fg3m|over|1.5": -148,
+  "kevin durant|fg3m|under|1.5": 116,
+  "kevin durant|reb|over|5.5": 128,
+  "kevin durant|reb|under|5.5": -164,
+  "keyonte george|fg3m|over|2.5": -102,
+  "keyonte george|fg3m|under|2.5": -130,
+  "kingston flemings|ast|over|4.5": -125,
+  "kingston flemings|ast|under|4.5": -102,
+  "klay thompson|fg3m|over|3.5": 124,
+  "klay thompson|fg3m|under|3.5": -158,
+  "kris dunn|pts|over|4.5": -130,
+  "kris dunn|pts|under|4.5": -102,
+  "kris murray|reb|over|3.5": -122,
+  "kris murray|reb|under|3.5": -104,
+  "lebron james|ast|over|6.5": -132,
+  "lebron james|ast|under|6.5": 104,
+  "lebron james|reb|over|6.5": 100,
+  "lebron james|reb|under|6.5": -128,
+  "luguentz dort|fg3m|over|1.5": -138,
+  "luguentz dort|fg3m|under|1.5": 108,
+  "matas buzelis|fg3m|over|2.5": 122,
+  "matas buzelis|fg3m|under|2.5": -156,
+  "max strus|ast|over|2.5": 100,
+  "max strus|ast|under|2.5": -132,
+  "max strus|pts|over|7.5": -130,
+  "max strus|pts|under|7.5": -102,
+  "mikal bridges|ast|over|2.5": -125,
+  "mikal bridges|ast|under|2.5": -102,
+  "mikal bridges|fg3m|over|1.5": 110,
+  "mikal bridges|fg3m|under|1.5": -140,
+  "miles bridges|ast|over|2.5": -114,
+  "miles bridges|ast|under|2.5": -114,
+  "miles bridges|pts|over|13.5": -128,
+  "miles bridges|pts|under|13.5": -104,
+  "nickeil alexander walker|ast|over|2.5": -122,
+  "nickeil alexander walker|ast|under|2.5": -104,
+  "nickeil alexander walker|fg3m|over|3.5": 114,
+  "nickeil alexander walker|fg3m|under|3.5": -148,
+  "og anunoby|fg3m|over|1.5": -156,
+  "og anunoby|fg3m|under|1.5": 122,
+  "onyeka okongwu|ast|over|2.5": -102,
+  "onyeka okongwu|ast|under|2.5": -125,
+  "onyeka okongwu|fg3m|over|1.5": -170,
+  "onyeka okongwu|fg3m|under|1.5": 130,
+  "oso ighodaro|ast|over|2.5": -166,
+  "oso ighodaro|ast|under|2.5": 124,
+  "oso ighodaro|pts|over|7.5": 100,
+  "oso ighodaro|pts|under|7.5": -132,
+  "pascal siakam|reb|over|5.5": -136,
+  "pascal siakam|reb|under|5.5": 106,
+  "pelle larsson|ast|over|2.5": -158,
+  "pelle larsson|ast|under|2.5": 124,
+  "pelle larsson|fg3m|over|1.5": 164,
+  "pelle larsson|fg3m|under|1.5": -215,
+  "reed sheppard|fg3m|over|2.5": 102,
+  "reed sheppard|fg3m|under|2.5": -130,
+  "reed sheppard|reb|over|2.5": 138,
+  "reed sheppard|reb|under|2.5": -178,
+  "rui hachimura|pts|over|13.5": -132,
+  "rui hachimura|pts|under|13.5": 100,
+  "scottie barnes|reb|over|6.5": 104,
+  "scottie barnes|reb|under|6.5": -132,
+  "sidy cissoko|fg3m|over|1.5": 104,
+  "sidy cissoko|fg3m|under|1.5": -138,
+  "tari eason|fg3m|over|1.5": 140,
+  "tari eason|fg3m|under|1.5": -180,
+  "tari eason|reb|over|5.5": 124,
+  "tari eason|reb|under|5.5": -160,
+  "taylor hendricks|reb|over|3.5": -148,
+  "taylor hendricks|reb|under|3.5": 116,
+  "terrence shannon|fg3m|over|1.5": 104,
+  "terrence shannon|fg3m|under|1.5": -138,
+  "toumani camara|fg3m|over|2.5": 120,
+  "toumani camara|fg3m|under|2.5": -160,
+  "tre jones|ast|over|4.5": 116,
+  "tre jones|ast|under|4.5": -148,
+  "ty jerome|ast|over|5.5": 130,
+  "ty jerome|ast|under|5.5": -166,
+  "ty jerome|reb|over|3.5": 126,
+  "ty jerome|reb|under|3.5": -162,
+  "tyrese haliburton|reb|over|2.5": -122,
+  "tyrese haliburton|reb|under|2.5": -104,
+  "tyrese maxey|ast|over|5.5": 116,
+  "tyrese maxey|ast|under|5.5": -148,
+  "tyrese maxey|reb|over|3.5": 130,
+  "tyrese maxey|reb|under|3.5": -170,
+  "vj edgecombe|ast|over|4.5": 116,
+  "vj edgecombe|ast|under|4.5": -148,
+  "vj edgecombe|reb|over|5.5": -130,
+  "vj edgecombe|reb|under|5.5": 102,
+  "yaxel lendeborg|fg3m|over|1.5": -102,
+  "yaxel lendeborg|fg3m|under|1.5": -130
  },
  "props": [
   [
-   "aaron gordon",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "aaron gordon",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "aaron gordon",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "aaron gordon",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "ajay mitchell",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "ajay mitchell",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "ajay mitchell",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "ajay mitchell",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "ajay mitchell",
-   "pts",
-   "over",
-   18.5
-  ],
-  [
-   "ajay mitchell",
-   "pts",
-   "under",
-   18.5
-  ],
-  [
-   "ajay mitchell",
+   "aaron nesmith",
    "reb",
    "over",
    3.5
   ],
   [
-   "ajay mitchell",
+   "aaron nesmith",
    "reb",
    "under",
    3.5
   ],
   [
-   "alex caruso",
-   "ast",
+   "aaron wiggins",
+   "fg3m",
    "over",
    2.5
   ],
   [
-   "alex caruso",
-   "ast",
+   "aaron wiggins",
+   "fg3m",
    "under",
    2.5
   ],
   [
-   "alex caruso",
+   "ace bailey",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "alex caruso",
+   "ace bailey",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "alex caruso",
-   "pts",
+   "allen graves",
+   "fg3m",
    "over",
-   7.5
+   1.5
   ],
   [
-   "alex caruso",
-   "pts",
+   "allen graves",
+   "fg3m",
    "under",
-   7.5
+   1.5
   ],
   [
-   "alex caruso",
+   "allen graves",
    "reb",
    "over",
-   3.5
+   4.5
   ],
   [
-   "alex caruso",
+   "allen graves",
    "reb",
    "under",
-   3.5
+   4.5
+  ],
+  [
+   "alperen sengun",
+   "fg3m",
+   "over",
+   0.5
+  ],
+  [
+   "alperen sengun",
+   "fg3m",
+   "under",
+   0.5
   ],
   [
    "alperen sengun",
@@ -365,397 +361,493 @@
    "amen thompson",
    "reb",
    "over",
-   6.5
+   7.5
   ],
   [
    "amen thompson",
    "reb",
    "under",
-   6.5
+   7.5
   ],
   [
-   "ausar thompson",
-   "ast",
-   "over",
-   5.5
-  ],
-  [
-   "ausar thompson",
-   "ast",
-   "under",
-   5.5
-  ],
-  [
-   "austin reaves",
+   "andrew nembhard",
    "reb",
+   "over",
+   2.5
+  ],
+  [
+   "andrew nembhard",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "ayo dosunmu",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "ayo dosunmu",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "bam adebayo",
+   "ast",
    "over",
    3.5
   ],
   [
-   "austin reaves",
-   "reb",
+   "bam adebayo",
+   "ast",
    "under",
    3.5
   ],
   [
-   "bennett stirtz",
+   "bam adebayo",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "bennett stirtz",
+   "bam adebayo",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "bennett stirtz",
+   "bones hyland",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "bones hyland",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "brandin podziemski",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "brandin podziemski",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "brandon ingram",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "brandon ingram",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "brandon ingram",
    "pts",
    "over",
-   6.5
+   18.5
   ],
   [
-   "bennett stirtz",
+   "brandon ingram",
    "pts",
    "under",
-   6.5
+   18.5
   ],
   [
-   "cameron johnson",
+   "brice sensabaugh",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "cameron johnson",
+   "brice sensabaugh",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "christian braun",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "christian braun",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "christian braun",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "christian braun",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "cooper flagg",
-   "ast",
-   "over",
-   6.5
-  ],
-  [
-   "cooper flagg",
-   "ast",
-   "under",
-   6.5
-  ],
-  [
-   "cooper flagg",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "cooper flagg",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "daniss jenkins",
-   "ast",
-   "over",
-   6.5
-  ],
-  [
-   "daniss jenkins",
-   "ast",
-   "under",
-   6.5
-  ],
-  [
-   "daniss jenkins",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "daniss jenkins",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "danny wolf",
+   "brook lopez",
    "pts",
+   "over",
+   11.5
+  ],
+  [
+   "brook lopez",
+   "pts",
+   "under",
+   11.5
+  ],
+  [
+   "buddy hield",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "buddy hield",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "buddy hield",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "buddy hield",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "cam spencer",
+   "ast",
+   "over",
+   4.5
+  ],
+  [
+   "cam spencer",
+   "ast",
+   "under",
+   4.5
+  ],
+  [
+   "cam spencer",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "cam spencer",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "cedric coward",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "cedric coward",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "cedric coward",
+   "reb",
    "over",
    7.5
   ],
   [
-   "danny wolf",
-   "pts",
+   "cedric coward",
+   "reb",
    "under",
    7.5
   ],
   [
-   "danny wolf",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "danny wolf",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "darius acuff",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "darius acuff",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "dayron sharpe",
+   "collin gillespie",
    "ast",
    "over",
-   4.5
+   3.5
   ],
   [
-   "dayron sharpe",
+   "collin gillespie",
    "ast",
    "under",
-   4.5
+   3.5
   ],
   [
-   "dayron sharpe",
-   "pts",
-   "over",
-   9.5
-  ],
-  [
-   "dayron sharpe",
-   "pts",
-   "under",
-   9.5
-  ],
-  [
-   "dayron sharpe",
-   "reb",
-   "over",
-   8.5
-  ],
-  [
-   "dayron sharpe",
-   "reb",
-   "under",
-   8.5
-  ],
-  [
-   "deaaron fox",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "deaaron fox",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "deandre hunter",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "deandre hunter",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "derrick white",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "derrick white",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "derrick white",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "derrick white",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "devin vassell",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "devin vassell",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "egor demin",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "egor demin",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "egor demin",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "egor demin",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "egor demin",
+   "collin gillespie",
    "pts",
    "over",
    10.5
   ],
   [
-   "egor demin",
+   "collin gillespie",
    "pts",
    "under",
    10.5
   ],
   [
-   "egor demin",
+   "collin murray boyles",
    "reb",
+   "over",
+   5.5
+  ],
+  [
+   "collin murray boyles",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "darius garland",
+   "ast",
+   "over",
+   6.5
+  ],
+  [
+   "darius garland",
+   "ast",
+   "under",
+   6.5
+  ],
+  [
+   "darius garland",
+   "pts",
+   "over",
+   18.5
+  ],
+  [
+   "darius garland",
+   "pts",
+   "under",
+   18.5
+  ],
+  [
+   "darryn peterson",
+   "fg3m",
    "over",
    2.5
   ],
   [
-   "egor demin",
-   "reb",
+   "darryn peterson",
+   "fg3m",
    "under",
    2.5
   ],
   [
-   "emanuel sharp",
+   "davion mitchell",
+   "ast",
+   "over",
+   8.5
+  ],
+  [
+   "davion mitchell",
+   "ast",
+   "under",
+   8.5
+  ],
+  [
+   "davion mitchell",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "emanuel sharp",
+   "davion mitchell",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "fred vanvleet",
-   "reb",
+   "deanthony melton",
+   "fg3m",
    "over",
    2.5
   ],
   [
-   "fred vanvleet",
-   "reb",
+   "deanthony melton",
+   "fg3m",
    "under",
    2.5
   ],
   [
-   "isaiah hartenstein",
+   "deni avdija",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "deni avdija",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "derrick jones",
+   "pts",
+   "over",
+   8.5
+  ],
+  [
+   "derrick jones",
+   "pts",
+   "under",
+   8.5
+  ],
+  [
+   "devin booker",
    "ast",
+   "over",
+   5.5
+  ],
+  [
+   "devin booker",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "devin booker",
+   "pts",
+   "over",
+   25.5
+  ],
+  [
+   "devin booker",
+   "pts",
+   "under",
+   25.5
+  ],
+  [
+   "dillon brooks",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "dillon brooks",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "dillon brooks",
+   "pts",
+   "over",
+   14.5
+  ],
+  [
+   "dillon brooks",
+   "pts",
+   "under",
+   14.5
+  ],
+  [
+   "dominick barlow",
+   "reb",
    "over",
    4.5
   ],
   [
-   "isaiah hartenstein",
-   "ast",
+   "dominick barlow",
+   "reb",
    "under",
    4.5
   ],
   [
-   "isaiah hartenstein",
-   "pts",
+   "dyson daniels",
+   "ast",
    "over",
-   9.5
+   6.5
   ],
   [
-   "isaiah hartenstein",
-   "pts",
+   "dyson daniels",
+   "ast",
    "under",
-   9.5
+   6.5
   ],
   [
-   "isaiah hartenstein",
+   "giannis antetokounmpo",
+   "ast",
+   "over",
+   5.5
+  ],
+  [
+   "giannis antetokounmpo",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "immanuel quickley",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "immanuel quickley",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "immanuel quickley",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "immanuel quickley",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "isaac okoro",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "isaac okoro",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "ivica zubac",
    "reb",
    "over",
    11.5
   ],
   [
-   "isaiah hartenstein",
+   "ivica zubac",
    "reb",
    "under",
    11.5
   ],
   [
-   "isaiah joe",
+   "ja morant",
    "fg3m",
    "over",
-   3.5
+   1.5
   ],
   [
-   "isaiah joe",
+   "ja morant",
    "fg3m",
    "under",
-   3.5
+   1.5
+  ],
+  [
+   "jabari smith",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "jabari smith",
+   "fg3m",
+   "under",
+   1.5
   ],
   [
    "jabari smith",
@@ -770,677 +862,857 @@
    6.5
   ],
   [
-   "jaime jaquez",
+   "jaden mcdaniels",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "jaime jaquez",
+   "jaden mcdaniels",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "jake laravia",
+   "jakob poeltl",
+   "reb",
+   "over",
+   8.5
+  ],
+  [
+   "jakob poeltl",
+   "reb",
+   "under",
+   8.5
+  ],
+  [
+   "jakobe walter",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "jakobe walter",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "jakobe walter",
    "reb",
    "over",
    3.5
   ],
   [
-   "jake laravia",
+   "jakobe walter",
    "reb",
    "under",
    3.5
   ],
   [
-   "jamal murray",
+   "jalen brunson",
    "ast",
    "over",
-   4.5
+   6.5
   ],
   [
-   "jamal murray",
+   "jalen brunson",
    "ast",
    "under",
-   4.5
+   6.5
   ],
   [
-   "jamal murray",
+   "jalen brunson",
    "fg3m",
    "over",
    2.5
   ],
   [
-   "jamal murray",
+   "jalen brunson",
    "fg3m",
    "under",
    2.5
   ],
   [
-   "jared mccain",
-   "fg3m",
+   "jalen green",
+   "ast",
    "over",
    2.5
   ],
   [
-   "jared mccain",
-   "fg3m",
+   "jalen green",
+   "ast",
    "under",
    2.5
   ],
   [
-   "jared mccain",
+   "jalen green",
    "pts",
    "over",
    14.5
   ],
   [
-   "jared mccain",
+   "jalen green",
    "pts",
    "under",
    14.5
   ],
   [
-   "jared mccain",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "jared mccain",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "javonte green",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "javonte green",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "jayson tatum",
+   "jalen johnson",
    "ast",
    "over",
    6.5
   ],
   [
-   "jayson tatum",
+   "jalen johnson",
    "ast",
    "under",
    6.5
   ],
   [
-   "jayson tatum",
-   "fg3m",
-   "over",
-   3.5
-  ],
-  [
-   "jayson tatum",
-   "fg3m",
-   "under",
-   3.5
-  ],
-  [
-   "jeremiah fears",
+   "jalen johnson",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "jeremiah fears",
+   "jalen johnson",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "john collins",
+   "jalen smith",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "john collins",
+   "jalen smith",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "julian champagnie",
-   "fg3m",
+   "jaylen wells",
+   "reb",
    "over",
    3.5
   ],
   [
-   "julian champagnie",
-   "fg3m",
+   "jaylen wells",
+   "reb",
    "under",
    3.5
   ],
   [
-   "julius randle",
+   "joel embiid",
    "ast",
    "over",
    4.5
   ],
   [
-   "julius randle",
+   "joel embiid",
    "ast",
    "under",
    4.5
   ],
   [
-   "julius randle",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "julius randle",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "julius randle",
-   "pts",
-   "over",
-   20.5
-  ],
-  [
-   "julius randle",
-   "pts",
-   "under",
-   20.5
-  ],
-  [
-   "julius randle",
+   "joel embiid",
    "reb",
    "over",
-   5.5
+   8.5
   ],
   [
-   "julius randle",
+   "joel embiid",
    "reb",
    "under",
-   5.5
+   8.5
   ],
   [
-   "keegan murray",
+   "jonathan kuminga",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "keegan murray",
+   "jonathan kuminga",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "kenrich williams",
-   "fg3m",
+   "jordan goodwin",
+   "ast",
    "over",
-   1.5
+   2.5
   ],
   [
-   "kenrich williams",
-   "fg3m",
+   "jordan goodwin",
+   "ast",
    "under",
-   1.5
+   2.5
   ],
   [
-   "kenrich williams",
+   "jordan goodwin",
    "pts",
    "over",
-   9.5
+   8.5
   ],
   [
-   "kenrich williams",
+   "jordan goodwin",
    "pts",
    "under",
-   9.5
+   8.5
   ],
   [
-   "kenrich williams",
-   "reb",
+   "jose alvarado",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "jose alvarado",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "josh giddey",
+   "ast",
+   "over",
+   8.5
+  ],
+  [
+   "josh giddey",
+   "ast",
+   "under",
+   8.5
+  ],
+  [
+   "josh giddey",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "josh giddey",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "josh green",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "josh green",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "jrue holiday",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "jrue holiday",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "karl anthony towns",
+   "ast",
    "over",
    4.5
   ],
   [
-   "kenrich williams",
-   "reb",
+   "karl anthony towns",
+   "ast",
    "under",
    4.5
+  ],
+  [
+   "karl anthony towns",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "karl anthony towns",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "kelly oubre",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "kelly oubre",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "kevin durant",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "kevin durant",
+   "fg3m",
+   "under",
+   1.5
   ],
   [
    "kevin durant",
    "reb",
    "over",
-   4.5
+   5.5
   ],
   [
    "kevin durant",
    "reb",
    "under",
+   5.5
+  ],
+  [
+   "keyonte george",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "keyonte george",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "kingston flemings",
+   "ast",
+   "over",
    4.5
   ],
   [
-   "kevin huerter",
+   "kingston flemings",
    "ast",
+   "under",
+   4.5
+  ],
+  [
+   "klay thompson",
+   "fg3m",
    "over",
    3.5
   ],
   [
-   "kevin huerter",
-   "ast",
+   "klay thompson",
+   "fg3m",
    "under",
    3.5
   ],
   [
-   "kevin huerter",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "kevin huerter",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "kyle kuzma",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "kyle kuzma",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "kyrie irving",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "kyrie irving",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "kyrie irving",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "kyrie irving",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "luka doncic",
-   "reb",
-   "over",
-   6.5
-  ],
-  [
-   "luka doncic",
-   "reb",
-   "under",
-   6.5
-  ],
-  [
-   "malik monk",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "malik monk",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "michael porter",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "michael porter",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "michael porter",
+   "kris dunn",
    "pts",
    "over",
-   18.5
+   4.5
   ],
   [
-   "michael porter",
+   "kris dunn",
    "pts",
    "under",
-   18.5
+   4.5
   ],
   [
-   "michael porter",
+   "kris murray",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "kris murray",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "lebron james",
+   "ast",
+   "over",
+   6.5
+  ],
+  [
+   "lebron james",
+   "ast",
+   "under",
+   6.5
+  ],
+  [
+   "lebron james",
    "reb",
    "over",
    6.5
   ],
   [
-   "michael porter",
+   "lebron james",
    "reb",
    "under",
    6.5
   ],
   [
-   "mikel brown",
-   "ast",
+   "luguentz dort",
+   "fg3m",
    "over",
-   3.5
+   1.5
   ],
   [
-   "mikel brown",
-   "ast",
+   "luguentz dort",
+   "fg3m",
    "under",
-   3.5
+   1.5
   ],
   [
-   "mikel brown",
+   "matas buzelis",
    "fg3m",
    "over",
    2.5
   ],
   [
-   "mikel brown",
+   "matas buzelis",
    "fg3m",
    "under",
    2.5
   ],
   [
-   "mikel brown",
+   "max strus",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "max strus",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "max strus",
+   "pts",
+   "over",
+   7.5
+  ],
+  [
+   "max strus",
+   "pts",
+   "under",
+   7.5
+  ],
+  [
+   "mikal bridges",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "mikal bridges",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "mikal bridges",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "mikal bridges",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "miles bridges",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "miles bridges",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "miles bridges",
    "pts",
    "over",
    13.5
   ],
   [
-   "mikel brown",
+   "miles bridges",
    "pts",
    "under",
    13.5
   ],
   [
-   "mikel brown",
-   "reb",
-   "over",
-   2.5
-  ],
-  [
-   "mikel brown",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "naji marshall",
+   "nickeil alexander walker",
    "ast",
    "over",
    2.5
   ],
   [
-   "naji marshall",
+   "nickeil alexander walker",
    "ast",
    "under",
    2.5
   ],
   [
-   "nikola jokic",
-   "ast",
+   "nickeil alexander walker",
+   "fg3m",
    "over",
-   8.5
+   3.5
   ],
   [
-   "nikola jokic",
-   "ast",
+   "nickeil alexander walker",
+   "fg3m",
    "under",
-   8.5
+   3.5
   ],
   [
-   "nikola jokic",
+   "og anunoby",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "nikola jokic",
+   "og anunoby",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "noah clowney",
+   "onyeka okongwu",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "onyeka okongwu",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "onyeka okongwu",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "onyeka okongwu",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "oso ighodaro",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "oso ighodaro",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "oso ighodaro",
    "pts",
    "over",
-   8.5
+   7.5
   ],
   [
-   "noah clowney",
+   "oso ighodaro",
    "pts",
    "under",
-   8.5
+   7.5
   ],
   [
-   "paul reed",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "paul reed",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "payton pritchard",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "payton pritchard",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "payton pritchard",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "payton pritchard",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "pj washington",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "pj washington",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "quentin grimes",
+   "pascal siakam",
    "reb",
-   "over",
-   2.5
-  ],
-  [
-   "quentin grimes",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "ryan rollins",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "ryan rollins",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "saddiq bey",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "saddiq bey",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "sam hauser",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "sam hauser",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "shai gilgeous alexander",
-   "ast",
    "over",
    5.5
   ],
   [
-   "shai gilgeous alexander",
-   "ast",
+   "pascal siakam",
+   "reb",
    "under",
    5.5
   ],
   [
-   "shai gilgeous alexander",
+   "pelle larsson",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "pelle larsson",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "pelle larsson",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "pelle larsson",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "reed sheppard",
    "fg3m",
    "over",
    2.5
   ],
   [
-   "shai gilgeous alexander",
+   "reed sheppard",
    "fg3m",
    "under",
    2.5
   ],
   [
-   "shai gilgeous alexander",
-   "pts",
-   "over",
-   30.5
-  ],
-  [
-   "shai gilgeous alexander",
-   "pts",
-   "under",
-   30.5
-  ],
-  [
-   "shai gilgeous alexander",
+   "reed sheppard",
    "reb",
    "over",
-   4.5
+   2.5
   ],
   [
-   "shai gilgeous alexander",
+   "reed sheppard",
    "reb",
    "under",
-   4.5
+   2.5
   ],
   [
-   "stephon castle",
+   "rui hachimura",
+   "pts",
+   "over",
+   13.5
+  ],
+  [
+   "rui hachimura",
+   "pts",
+   "under",
+   13.5
+  ],
+  [
+   "scottie barnes",
+   "reb",
+   "over",
+   6.5
+  ],
+  [
+   "scottie barnes",
+   "reb",
+   "under",
+   6.5
+  ],
+  [
+   "sidy cissoko",
    "fg3m",
    "over",
-   2.5
+   1.5
   ],
   [
-   "stephon castle",
+   "sidy cissoko",
    "fg3m",
    "under",
-   2.5
+   1.5
+  ],
+  [
+   "tari eason",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "tari eason",
+   "fg3m",
+   "under",
+   1.5
   ],
   [
    "tari eason",
    "reb",
    "over",
-   4.5
+   5.5
   ],
   [
    "tari eason",
    "reb",
    "under",
+   5.5
+  ],
+  [
+   "taylor hendricks",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "taylor hendricks",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "terrence shannon",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "terrence shannon",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "toumani camara",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "toumani camara",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "tre jones",
+   "ast",
+   "over",
    4.5
   ],
   [
-   "tyler herro",
-   "fg3m",
+   "tre jones",
+   "ast",
+   "under",
+   4.5
+  ],
+  [
+   "ty jerome",
+   "ast",
+   "over",
+   5.5
+  ],
+  [
+   "ty jerome",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "ty jerome",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "ty jerome",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "tyrese haliburton",
+   "reb",
    "over",
    2.5
   ],
   [
-   "tyler herro",
-   "fg3m",
+   "tyrese haliburton",
+   "reb",
    "under",
    2.5
   ],
   [
-   "walker kessler",
-   "reb",
+   "tyrese maxey",
+   "ast",
    "over",
-   9.5
+   5.5
   ],
   [
-   "walker kessler",
+   "tyrese maxey",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "tyrese maxey",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "tyrese maxey",
    "reb",
    "under",
-   9.5
+   3.5
+  ],
+  [
+   "vj edgecombe",
+   "ast",
+   "over",
+   4.5
+  ],
+  [
+   "vj edgecombe",
+   "ast",
+   "under",
+   4.5
+  ],
+  [
+   "vj edgecombe",
+   "reb",
+   "over",
+   5.5
+  ],
+  [
+   "vj edgecombe",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "yaxel lendeborg",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "yaxel lendeborg",
+   "fg3m",
+   "under",
+   1.5
   ]
  ],
- "slate": "2026-11-30"
+ "slate": "2026-12-01"
 }

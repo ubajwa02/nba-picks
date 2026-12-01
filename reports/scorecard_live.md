@@ -42,7 +42,7 @@ Brier: model 0.1724 vs market-implied 0.1683 (n=68838; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 119-71-0, +6.26u, pending 0.
+Record 119-71-0, +6.26u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -241,6 +241,10 @@ Record 119-71-0, +6.26u, pending 0.
 | 2026-11-30 | Walker Kessler o9.5 reb | -125 | 12 | win | +0.80 |
 | 2026-11-30 | Keegan Murray u1.5 fg3m | -125 | 1 | win | +0.80 |
 | 2026-11-30 | Derrick White u2.5 fg3m | -167 | 2 | win | +0.60 |
+| 2026-12-01 | Amen Thompson u7.5 reb | -147 | None | pending | +0.00 |
+| 2026-12-01 | Buddy Hield u2.5 ast | -118 | None | pending | +0.00 |
+| 2026-12-01 | Cam Spencer o4.5 ast | -156 | None | pending | +0.00 |
+| 2026-12-01 | Davion Mitchell o1.5 fg3m | -169 | None | pending | +0.00 |
 
 ## Rows
 
