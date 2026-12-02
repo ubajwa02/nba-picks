@@ -42,7 +42,7 @@ Brier: model 0.1738 vs market-implied 0.1696 (n=69888; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 123-71-0, +9.02u, pending 0.
+Record 123-71-0, +9.02u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -245,6 +245,10 @@ Record 123-71-0, +9.02u, pending 0.
 | 2026-12-01 | Buddy Hield u2.5 ast | -118 | 0 | win | +0.85 |
 | 2026-12-01 | Cam Spencer o4.5 ast | -156 | 7 | win | +0.64 |
 | 2026-12-01 | Davion Mitchell o1.5 fg3m | -169 | 3 | win | +0.59 |
+| 2026-12-02 | Andrew Nembhard o1.5 fg3m | -133 | None | pending | +0.00 |
+| 2026-12-02 | Max Christie u6.5 pts | -123 | None | pending | +0.00 |
+| 2026-12-02 | Isaiah Hartenstein o3.5 ast | -143 | None | pending | +0.00 |
+| 2026-12-02 | Jake LaRavia o0.5 fg3m | -154 | None | pending | +0.00 |
 
 ## Rows
 
