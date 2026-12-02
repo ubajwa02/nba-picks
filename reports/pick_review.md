@@ -2,18 +2,21 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 120-71 on 191 graded posted picks, +6.90u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 114-68 (+4.77u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 38-21 (+7.78u); gap<5pts 79-49 (-2.32u); gap>=15pts 3-1 (+1.44u).
+- 123-71 on 194 graded posted picks, +9.02u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 117-68 (+6.89u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 40-21 (+9.30u); gap<5pts 80-49 (-1.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 42-29 (-1.55u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=69082): model Brier 0.1728 vs book 0.1686 (lower is better).
+- By prop split sample: fuller splits 45-29 (+0.57u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=69592): model Brier 0.1734 vs book 0.1693 (lower is better).
 
 ## 2026-12-01
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
+| Davion Mitchell o1.5 fg3m | win | +0.59 | 0.659 | 0.628 | +0.05 |  | career 101/330, season 12/19, last10 6/10 |
 | Cam Spencer o4.5 ast | win | +0.64 | 0.659 | 0.609 | +0.08 |  | career 56/118, season 13/21, last10 8/10 |
+| Buddy Hield u2.5 ast | win | +0.85 | 0.606 | 0.541 | +0.12 |  | career 214/335, season 12/17, last10 6/10 |
+| Amen Thompson u7.5 reb | win | +0.68 | 0.676 | 0.595 | +0.14 |  | career 126/243, season 12/20, last10 6/10 |
 
 ## 2026-11-30
 
