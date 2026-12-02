@@ -1,13 +1,19 @@
-# Pick review (cumulative, as of 2026-12-01)
+# Pick review (cumulative, as of 2026-12-02)
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 119-71 on 190 graded posted picks, +6.26u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 113-68 (+4.13u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 38-21 (+7.78u); gap<5pts 78-49 (-2.96u); gap>=15pts 3-1 (+1.44u).
+- 120-71 on 191 graded posted picks, +6.90u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 114-68 (+4.77u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 38-21 (+7.78u); gap<5pts 79-49 (-2.32u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 41-29 (-2.19u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=68838): model Brier 0.1724 vs book 0.1683 (lower is better).
+- By prop split sample: fuller splits 42-29 (-1.55u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=69082): model Brier 0.1728 vs book 0.1686 (lower is better).
+
+## 2026-12-01
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Cam Spencer o4.5 ast | win | +0.64 | 0.659 | 0.609 | +0.08 |  | career 56/118, season 13/21, last10 8/10 |
 
 ## 2026-11-30
 
