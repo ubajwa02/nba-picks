@@ -2,12 +2,21 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 123-71 on 194 graded posted picks, +9.02u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 117-68 (+6.89u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 40-21 (+9.30u); gap<5pts 80-49 (-1.73u); gap>=15pts 3-1 (+1.44u).
+- 124-74 on 198 graded posted picks, +6.77u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 118-71 (+4.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 41-23 (+8.06u); gap<5pts 80-50 (-2.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 45-29 (+0.57u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=69888): model Brier 0.1738 vs book 0.1696 (lower is better).
+- By prop split sample: fuller splits 46-32 (-1.68u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=71192): model Brier 0.1755 vs book 0.1712 (lower is better).
+
+## 2026-12-02
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Max Christie u6.5 pts | loss | -1.00 | 0.629 | 0.552 | +0.14 |  | career 142/290, season 11/17, last10 7/10 |
+| Jake LaRavia o0.5 fg3m | loss | -1.00 | 0.623 | 0.606 | +0.03 |  | career 134/246, season 13/20, last10 6/10 |
+| Isaiah Hartenstein o3.5 ast | loss | -1.00 | 0.657 | 0.589 | +0.12 |  | career 107/344, season 12/21, last10 7/10 |
+| Andrew Nembhard o1.5 fg3m | win | +0.75 | 0.654 | 0.571 | +0.15 |  | career 115/321, season 10/17, last10 6/10 |
 
 ## 2026-12-01
 
