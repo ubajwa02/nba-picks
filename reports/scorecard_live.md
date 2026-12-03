@@ -42,7 +42,7 @@ Brier: model 0.1755 vs market-implied 0.1712 (n=71192; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 124-74-0, +6.77u, pending 0.
+Record 124-74-0, +6.77u, pending 1.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -249,6 +249,7 @@ Record 124-74-0, +6.77u, pending 0.
 | 2026-12-02 | Max Christie u6.5 pts | -123 | 7 | loss | -1.00 |
 | 2026-12-02 | Isaiah Hartenstein o3.5 ast | -143 | 3 | loss | -1.00 |
 | 2026-12-02 | Jake LaRavia o0.5 fg3m | -154 | 0 | loss | -1.00 |
+| 2026-12-03 | Scoot Henderson u2.5 ast | -149 | None | pending | +0.00 |
 
 ## Rows
 
