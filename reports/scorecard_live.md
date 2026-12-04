@@ -42,7 +42,7 @@ Brier: model 0.1759 vs market-implied 0.1717 (n=71560; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 125-74-0, +7.44u, pending 0.
+Record 125-74-0, +7.44u, pending 2.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -250,6 +250,8 @@ Record 125-74-0, +7.44u, pending 0.
 | 2026-12-02 | Isaiah Hartenstein o3.5 ast | -143 | 3 | loss | -1.00 |
 | 2026-12-02 | Jake LaRavia o0.5 fg3m | -154 | 0 | loss | -1.00 |
 | 2026-12-03 | Scoot Henderson u2.5 ast | -149 | 2 | win | +0.67 |
+| 2026-12-04 | LeBron James u7.5 reb | -141 | None | pending | +0.00 |
+| 2026-12-04 | Stephon Castle o6.5 ast | -132 | None | pending | +0.00 |
 
 ## Rows
 
