@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 124-74 on 198 graded posted picks, +6.77u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 118-71 (+4.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 41-23 (+8.06u); gap<5pts 80-50 (-2.73u); gap>=15pts 3-1 (+1.44u).
+- 125-74 on 199 graded posted picks, +7.44u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 119-71 (+5.31u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 42-23 (+8.73u); gap<5pts 80-50 (-2.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 46-32 (-1.68u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=71192): model Brier 0.1755 vs book 0.1712 (lower is better).
+- By prop split sample: fuller splits 47-32 (-1.01u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=71560): model Brier 0.1759 vs book 0.1717 (lower is better).
+
+## 2026-12-03
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Scoot Henderson u2.5 ast | win | +0.67 | 0.667 | 0.598 | +0.11 |  | career 50/185, season 15/21, last10 6/10 |
 
 ## 2026-12-02
 
