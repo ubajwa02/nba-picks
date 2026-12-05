@@ -3,11 +3,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0949,
+   "ev": -0.0788,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
@@ -73,10 +73,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 63,
-     "n": 113,
-     "rate": 0.558,
-     "split": "with Devin Vassell"
+     "hits": 55,
+     "n": 99,
+     "rate": 0.556,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 56,
@@ -85,24 +85,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 55,
-     "n": 99,
-     "rate": 0.556,
-     "split": "with Dylan Harper"
+     "hits": 63,
+     "n": 113,
+     "rate": 0.558,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] De'Aaron Fox over 5.5 ast (@ DAL): p=0.539 (raw 0.542) vs DraftKings implied 0.595 EV -0.095 @ DraftKings | career 182/331, season 9/20, last5 1/5, last10 3/10, vs DAL 8/15, away 86/160, month 12 past seasons 30/52, rest 1 day 98/182, opp defence soft 55/93, with Devin Vassell 63/113, with Victor Wembanyama 56/98, with Dylan Harper 55/99"
+   "text": "[research] De'Aaron Fox over 5.5 ast (@ DAL): p=0.539 (raw 0.542) vs DraftKings implied 0.585 EV -0.079 @ DraftKings | career 182/331, season 9/20, last5 1/5, last10 3/10, vs DAL 8/15, away 86/160, month 12 past seasons 30/52, rest 1 day 98/182, opp defence soft 55/93, with Dylan Harper 55/99, with Victor Wembanyama 56/98, with Devin Vassell 63/113"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2054,
+   "ev": -0.1912,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
@@ -168,10 +168,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 50,
-     "n": 113,
-     "rate": 0.442,
-     "split": "with Devin Vassell"
+     "hits": 44,
+     "n": 99,
+     "rate": 0.444,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 42,
@@ -180,15 +180,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 44,
-     "n": 99,
-     "rate": 0.444,
-     "split": "with Dylan Harper"
+     "hits": 50,
+     "n": 113,
+     "rate": 0.442,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] De'Aaron Fox under 5.5 ast (@ DAL): p=0.473 (raw 0.458) vs DraftKings implied 0.595 EV -0.205 @ DraftKings | career 149/331, season 11/20, last5 4/5, last10 7/10, vs DAL 7/15, away 74/160, month 12 past seasons 22/52, rest 1 day 84/182, opp defence soft 38/93, with Devin Vassell 50/113, with Victor Wembanyama 42/98, with Dylan Harper 44/99"
+   "text": "[research] De'Aaron Fox under 5.5 ast (@ DAL): p=0.473 (raw 0.458) vs DraftKings implied 0.585 EV -0.191 @ DraftKings | career 149/331, season 11/20, last5 4/5, last10 7/10, vs DAL 7/15, away 74/160, month 12 past seasons 22/52, rest 1 day 84/182, opp defence soft 38/93, with Dylan Harper 44/99, with Victor Wembanyama 42/98, with Devin Vassell 50/113"
   },
   {
    "book": "DraftKings",
@@ -203,7 +203,7 @@
    "opp": "DAL",
    "player": "De'Aaron Fox",
    "player_id": "4066259",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:00Z",
    "prob": 0.7418,
    "prob_raw": 0.7882,
    "side": "over",
@@ -263,10 +263,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 86,
-     "n": 113,
-     "rate": 0.761,
-     "split": "with Devin Vassell"
+     "hits": 76,
+     "n": 99,
+     "rate": 0.768,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 70,
@@ -275,15 +275,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 76,
-     "n": 99,
-     "rate": 0.768,
-     "split": "with Dylan Harper"
+     "hits": 86,
+     "n": 113,
+     "rate": 0.761,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] De'Aaron Fox over 0.5 fg3m (@ DAL): p=0.742 (raw 0.788) vs DraftKings implied 0.685 EV +0.083 @ DraftKings | career 281/331, season 10/20, last5 2/5, last10 4/10, vs DAL 13/15, away 140/160, month 12 past seasons 46/52, rest 1 day 160/182, opp defence middle 84/105, with Devin Vassell 86/113, with Victor Wembanyama 70/98, with Dylan Harper 76/99"
+   "text": "[research] De'Aaron Fox over 0.5 fg3m (@ DAL): p=0.742 (raw 0.788) vs DraftKings implied 0.685 EV +0.083 @ DraftKings | career 281/331, season 10/20, last5 2/5, last10 4/10, vs DAL 13/15, away 140/160, month 12 past seasons 46/52, rest 1 day 160/182, opp defence middle 84/105, with Dylan Harper 76/99, with Victor Wembanyama 70/98, with Devin Vassell 86/113"
   },
   {
    "book": "DraftKings",
@@ -298,7 +298,7 @@
    "opp": "DAL",
    "player": "De'Aaron Fox",
    "player_id": "4066259",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:00Z",
    "prob": 0.2673,
    "prob_raw": 0.2118,
    "side": "under",
@@ -358,10 +358,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 27,
-     "n": 113,
-     "rate": 0.239,
-     "split": "with Devin Vassell"
+     "hits": 23,
+     "n": 99,
+     "rate": 0.232,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 28,
@@ -370,15 +370,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 23,
-     "n": 99,
-     "rate": 0.232,
-     "split": "with Dylan Harper"
+     "hits": 27,
+     "n": 113,
+     "rate": 0.239,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] De'Aaron Fox under 0.5 fg3m (@ DAL): p=0.267 (raw 0.212) vs DraftKings implied 0.685 EV -0.610 @ DraftKings | career 50/331, season 10/20, last5 3/5, last10 6/10, vs DAL 2/15, away 20/160, month 12 past seasons 6/52, rest 1 day 22/182, opp defence middle 21/105, with Devin Vassell 27/113, with Victor Wembanyama 28/98, with Dylan Harper 23/99"
+   "text": "[research] De'Aaron Fox under 0.5 fg3m (@ DAL): p=0.267 (raw 0.212) vs DraftKings implied 0.685 EV -0.610 @ DraftKings | career 50/331, season 10/20, last5 3/5, last10 6/10, vs DAL 2/15, away 20/160, month 12 past seasons 6/52, rest 1 day 22/182, opp defence middle 21/105, with Dylan Harper 23/99, with Victor Wembanyama 28/98, with Devin Vassell 27/113"
   },
   {
    "book": "DraftKings",
@@ -393,7 +393,7 @@
    "opp": "DAL",
    "player": "De'Aaron Fox",
    "player_id": "4066259",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:00Z",
    "prob": 0.7452,
    "prob_raw": 0.792,
    "side": "over",
@@ -453,10 +453,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 81,
-     "n": 113,
-     "rate": 0.717,
-     "split": "with Devin Vassell"
+     "hits": 69,
+     "n": 99,
+     "rate": 0.697,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 65,
@@ -465,15 +465,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 69,
-     "n": 99,
-     "rate": 0.697,
-     "split": "with Dylan Harper"
+     "hits": 81,
+     "n": 113,
+     "rate": 0.717,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] De'Aaron Fox over 12.5 pts (@ DAL): p=0.745 (raw 0.792) vs DraftKings implied 0.543 EV +0.371 @ DraftKings | career 289/331, season 9/20, last5 2/5, last10 4/10, vs DAL 14/15, away 142/160, month 12 past seasons 49/52, rest 1 day 161/182, opp defence middle 100/113, with Devin Vassell 81/113, with Victor Wembanyama 65/98, with Dylan Harper 69/99"
+   "text": "[research] De'Aaron Fox over 12.5 pts (@ DAL): p=0.745 (raw 0.792) vs DraftKings implied 0.543 EV +0.371 @ DraftKings | career 289/331, season 9/20, last5 2/5, last10 4/10, vs DAL 14/15, away 142/160, month 12 past seasons 49/52, rest 1 day 161/182, opp defence middle 100/113, with Dylan Harper 69/99, with Victor Wembanyama 65/98, with Devin Vassell 81/113"
   },
   {
    "book": "DraftKings",
@@ -488,7 +488,7 @@
    "opp": "DAL",
    "player": "De'Aaron Fox",
    "player_id": "4066259",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:00Z",
    "prob": 0.2638,
    "prob_raw": 0.208,
    "side": "under",
@@ -548,10 +548,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 32,
-     "n": 113,
-     "rate": 0.283,
-     "split": "with Devin Vassell"
+     "hits": 30,
+     "n": 99,
+     "rate": 0.303,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 33,
@@ -560,24 +560,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 30,
-     "n": 99,
-     "rate": 0.303,
-     "split": "with Dylan Harper"
+     "hits": 32,
+     "n": 113,
+     "rate": 0.283,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] De'Aaron Fox under 12.5 pts (@ DAL): p=0.264 (raw 0.208) vs DraftKings implied 0.543 EV -0.514 @ DraftKings | career 42/331, season 11/20, last5 3/5, last10 6/10, vs DAL 1/15, away 18/160, month 12 past seasons 3/52, rest 1 day 21/182, opp defence middle 13/113, with Devin Vassell 32/113, with Victor Wembanyama 33/98, with Dylan Harper 30/99"
+   "text": "[research] De'Aaron Fox under 12.5 pts (@ DAL): p=0.264 (raw 0.208) vs DraftKings implied 0.543 EV -0.514 @ DraftKings | career 42/331, season 11/20, last5 3/5, last10 6/10, vs DAL 1/15, away 18/160, month 12 past seasons 3/52, rest 1 day 21/182, opp defence middle 13/113, with Dylan Harper 30/99, with Victor Wembanyama 33/98, with Devin Vassell 32/113"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0266,
+   "ev": 0.0321,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -643,10 +643,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 54,
-     "n": 113,
-     "rate": 0.478,
-     "split": "with Devin Vassell"
+     "hits": 49,
+     "n": 99,
+     "rate": 0.495,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 44,
@@ -655,24 +655,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 49,
-     "n": 99,
-     "rate": 0.495,
-     "split": "with Dylan Harper"
+     "hits": 54,
+     "n": 113,
+     "rate": 0.478,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] De'Aaron Fox over 3.5 reb (@ DAL): p=0.555 (raw 0.562) vs DraftKings implied 0.540 EV +0.027 @ DraftKings | career 203/331, season 9/20, last5 2/5, last10 5/10, vs DAL 9/15, away 106/160, month 12 past seasons 37/52, rest 1 day 106/182, opp defence middle 75/127, with Devin Vassell 54/113, with Victor Wembanyama 44/98, with Dylan Harper 49/99"
+   "text": "[research] De'Aaron Fox over 3.5 reb (@ DAL): p=0.555 (raw 0.562) vs DraftKings implied 0.538 EV +0.032 @ DraftKings | career 203/331, season 9/20, last5 2/5, last10 5/10, vs DAL 9/15, away 106/160, month 12 past seasons 37/52, rest 1 day 106/182, opp defence middle 75/127, with Dylan Harper 49/99, with Victor Wembanyama 44/98, with Devin Vassell 54/113"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1551,
+   "ev": -0.1505,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -738,10 +738,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 59,
-     "n": 113,
-     "rate": 0.522,
-     "split": "with Devin Vassell"
+     "hits": 50,
+     "n": 99,
+     "rate": 0.505,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 54,
@@ -750,15 +750,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 50,
-     "n": 99,
-     "rate": 0.505,
-     "split": "with Dylan Harper"
+     "hits": 59,
+     "n": 113,
+     "rate": 0.522,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] De'Aaron Fox under 3.5 reb (@ DAL): p=0.457 (raw 0.438) vs DraftKings implied 0.540 EV -0.155 @ DraftKings | career 128/331, season 11/20, last5 3/5, last10 5/10, vs DAL 6/15, away 54/160, month 12 past seasons 15/52, rest 1 day 76/182, opp defence middle 52/127, with Devin Vassell 59/113, with Victor Wembanyama 54/98, with Dylan Harper 50/99"
+   "text": "[research] De'Aaron Fox under 3.5 reb (@ DAL): p=0.457 (raw 0.438) vs DraftKings implied 0.538 EV -0.150 @ DraftKings | career 128/331, season 11/20, last5 3/5, last10 5/10, vs DAL 6/15, away 54/160, month 12 past seasons 15/52, rest 1 day 76/182, opp defence middle 52/127, with Dylan Harper 50/99, with Victor Wembanyama 54/98, with Devin Vassell 59/113"
   },
   {
    "book": "DraftKings",
@@ -963,7 +963,7 @@
    "opp": "SA",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-04T21:47:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.6241,
    "prob_raw": 0.6492,
    "side": "over",
@@ -1058,7 +1058,7 @@
    "opp": "SA",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-04T21:47:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.387,
    "prob_raw": 0.3508,
    "side": "under",
@@ -1143,17 +1143,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2052,
+   "ev": -0.21,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-04T21:31:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.4731,
    "prob_raw": 0.4583,
    "side": "over",
@@ -1233,22 +1233,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Daniel Gafford over 6.5 reb (vs SA): p=0.473 (raw 0.458) vs DraftKings implied 0.595 EV -0.205 @ DraftKings | career 146/309, season 8/21, last5 2/5, last10 3/10, vs SA 6/10, home 72/151, month 12 past seasons 20/50, rest 1 day 91/171, opp defence middle 35/91, with Cooper Flagg 33/66, with Kyrie Irving 52/109, with P.J. Washington 73/159"
+   "text": "[research] Daniel Gafford over 6.5 reb (vs SA): p=0.473 (raw 0.458) vs DraftKings implied 0.599 EV -0.210 @ DraftKings | career 146/309, season 8/21, last5 2/5, last10 3/10, vs SA 6/10, home 72/151, month 12 past seasons 20/50, rest 1 day 91/171, opp defence middle 35/91, with Cooper Flagg 33/66, with Kyrie Irving 52/109, with P.J. Washington 73/159"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0951,
+   "ev": -0.1005,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-04T21:31:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.5386,
    "prob_raw": 0.5417,
    "side": "under",
@@ -1328,7 +1328,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Daniel Gafford under 6.5 reb (vs SA): p=0.539 (raw 0.542) vs DraftKings implied 0.595 EV -0.095 @ DraftKings | career 163/309, season 13/21, last5 3/5, last10 7/10, vs SA 4/10, home 79/151, month 12 past seasons 30/50, rest 1 day 80/171, opp defence middle 56/91, with Cooper Flagg 33/66, with Kyrie Irving 57/109, with P.J. Washington 86/159"
+   "text": "[research] Daniel Gafford under 6.5 reb (vs SA): p=0.539 (raw 0.542) vs DraftKings implied 0.599 EV -0.101 @ DraftKings | career 163/309, season 13/21, last5 3/5, last10 7/10, vs SA 4/10, home 79/151, month 12 past seasons 30/50, rest 1 day 80/171, opp defence middle 56/91, with Cooper Flagg 33/66, with Kyrie Irving 57/109, with P.J. Washington 86/159"
   },
   {
    "book": "DraftKings",
@@ -1903,11 +1903,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1512,
+   "ev": -0.1369,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5587,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 13.5,
    "opp": "SA",
@@ -1993,16 +1993,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] P.J. Washington over 13.5 pts (vs SA): p=0.474 (raw 0.460) vs DraftKings implied 0.559 EV -0.151 @ DraftKings | career 148/302, season 8/19, last5 3/5, last10 3/10, vs SA 5/11, home 77/144, month 12 past seasons 20/46, rest 1 day 77/164, opp defence tough 40/108, with Cooper Flagg 35/67, with Kyrie Irving 42/103, with Zaccharie Risacher 8/19"
+   "text": "[research] P.J. Washington over 13.5 pts (vs SA): p=0.474 (raw 0.460) vs DraftKings implied 0.549 EV -0.137 @ DraftKings | career 148/302, season 8/19, last5 3/5, last10 3/10, vs SA 5/11, home 77/144, month 12 past seasons 20/46, rest 1 day 77/164, opp defence tough 40/108, with Cooper Flagg 35/67, with Kyrie Irving 42/103, with Zaccharie Risacher 8/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0379,
+   "ev": -0.0218,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5587,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 13.5,
    "opp": "SA",
@@ -2088,16 +2088,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] P.J. Washington under 13.5 pts (vs SA): p=0.537 (raw 0.540) vs DraftKings implied 0.559 EV -0.038 @ DraftKings | career 154/302, season 11/19, last5 2/5, last10 7/10, vs SA 6/11, home 67/144, month 12 past seasons 26/46, rest 1 day 87/164, opp defence tough 68/108, with Cooper Flagg 32/67, with Kyrie Irving 61/103, with Zaccharie Risacher 11/19"
+   "text": "[research] P.J. Washington under 13.5 pts (vs SA): p=0.537 (raw 0.540) vs DraftKings implied 0.549 EV -0.022 @ DraftKings | career 154/302, season 11/19, last5 2/5, last10 7/10, vs SA 6/11, home 67/144, month 12 past seasons 26/46, rest 1 day 87/164, opp defence tough 68/108, with Cooper Flagg 32/67, with Kyrie Irving 61/103, with Zaccharie Risacher 11/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1715,
+   "ev": -0.1895,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -2183,16 +2183,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] P.J. Washington over 6.5 reb (vs SA): p=0.450 (raw 0.429) vs DraftKings implied 0.543 EV -0.172 @ DraftKings | career 125/302, season 8/19, last5 2/5, last10 3/10, vs SA 3/11, home 63/144, month 12 past seasons 18/46, rest 1 day 71/164, opp defence middle 35/96, with Cooper Flagg 35/67, with Kyrie Irving 52/103, with Zaccharie Risacher 8/19"
+   "text": "[research] P.J. Washington over 6.5 reb (vs SA): p=0.450 (raw 0.429) vs DraftKings implied 0.556 EV -0.190 @ DraftKings | career 125/302, season 8/19, last5 2/5, last10 3/10, vs SA 3/11, home 63/144, month 12 past seasons 18/46, rest 1 day 71/164, opp defence middle 35/96, with Cooper Flagg 35/67, with Kyrie Irving 52/103, with Zaccharie Risacher 8/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0328,
+   "ev": 0.0104,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -2278,16 +2278,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] P.J. Washington under 6.5 reb (vs SA): p=0.561 (raw 0.571) vs DraftKings implied 0.543 EV +0.033 @ DraftKings | career 177/302, season 11/19, last5 3/5, last10 7/10, vs SA 8/11, home 81/144, month 12 past seasons 28/46, rest 1 day 93/164, opp defence middle 61/96, with Cooper Flagg 32/67, with Kyrie Irving 51/103, with Zaccharie Risacher 11/19"
+   "text": "[research] P.J. Washington under 6.5 reb (vs SA): p=0.561 (raw 0.571) vs DraftKings implied 0.556 EV +0.010 @ DraftKings | career 177/302, season 11/19, last5 3/5, last10 7/10, vs SA 8/11, home 81/144, month 12 past seasons 28/46, rest 1 day 93/164, opp defence middle 61/96, with Cooper Flagg 32/67, with Kyrie Irving 51/103, with Zaccharie Risacher 11/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1442,
+   "ev": -0.1493,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2373,16 +2373,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Naji Marshall over 2.5 ast (vs SA): p=0.506 (raw 0.501) vs DraftKings implied 0.592 EV -0.144 @ DraftKings | career 151/312, season 10/18, last5 2/5, last10 4/10, vs SA 10/17, home 74/157, month 12 past seasons 18/48, rest 1 day 92/185, opp defence tough 38/85, with Cooper Flagg 49/81, with Kyrie Irving 25/54, with P.J. Washington 66/117"
+   "text": "[research] Naji Marshall over 2.5 ast (vs SA): p=0.506 (raw 0.501) vs DraftKings implied 0.595 EV -0.149 @ DraftKings | career 151/312, season 10/18, last5 2/5, last10 4/10, vs SA 10/17, home 74/157, month 12 past seasons 18/48, rest 1 day 92/185, opp defence tough 38/85, with Cooper Flagg 49/81, with Kyrie Irving 25/54, with P.J. Washington 66/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1459,
+   "ev": -0.151,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2468,16 +2468,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Naji Marshall under 2.5 ast (vs SA): p=0.505 (raw 0.499) vs DraftKings implied 0.592 EV -0.146 @ DraftKings | career 161/312, season 8/18, last5 3/5, last10 6/10, vs SA 7/17, home 83/157, month 12 past seasons 30/48, rest 1 day 93/185, opp defence tough 47/85, with Cooper Flagg 32/81, with Kyrie Irving 29/54, with P.J. Washington 51/117"
+   "text": "[research] Naji Marshall under 2.5 ast (vs SA): p=0.505 (raw 0.499) vs DraftKings implied 0.595 EV -0.151 @ DraftKings | career 161/312, season 8/18, last5 3/5, last10 6/10, vs SA 7/17, home 83/157, month 12 past seasons 30/48, rest 1 day 93/185, opp defence tough 47/85, with Cooper Flagg 32/81, with Kyrie Irving 29/54, with P.J. Washington 51/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1026,
+   "ev": -0.1125,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 10.5,
    "opp": "SA",
@@ -2563,16 +2563,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Naji Marshall over 10.5 pts (vs SA): p=0.493 (raw 0.484) vs DraftKings implied 0.549 EV -0.103 @ DraftKings | career 144/312, season 9/18, last5 2/5, last10 6/10, vs SA 6/17, home 62/157, month 12 past seasons 27/48, rest 1 day 87/185, opp defence tough 37/85, with Cooper Flagg 49/81, with Kyrie Irving 25/54, with P.J. Washington 66/117"
+   "text": "[research] Naji Marshall over 10.5 pts (vs SA): p=0.493 (raw 0.484) vs DraftKings implied 0.556 EV -0.113 @ DraftKings | career 144/312, season 9/18, last5 2/5, last10 6/10, vs SA 6/17, home 62/157, month 12 past seasons 27/48, rest 1 day 87/185, opp defence tough 37/85, with Cooper Flagg 49/81, with Kyrie Irving 25/54, with P.J. Washington 66/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.056,
+   "ev": -0.0664,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 10.5,
    "opp": "SA",
@@ -2658,16 +2658,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Naji Marshall under 10.5 pts (vs SA): p=0.519 (raw 0.516) vs DraftKings implied 0.549 EV -0.056 @ DraftKings | career 168/312, season 9/18, last5 3/5, last10 4/10, vs SA 11/17, home 95/157, month 12 past seasons 21/48, rest 1 day 98/185, opp defence tough 48/85, with Cooper Flagg 32/81, with Kyrie Irving 29/54, with P.J. Washington 51/117"
+   "text": "[research] Naji Marshall under 10.5 pts (vs SA): p=0.519 (raw 0.516) vs DraftKings implied 0.556 EV -0.066 @ DraftKings | career 168/312, season 9/18, last5 3/5, last10 4/10, vs SA 11/17, home 95/157, month 12 past seasons 21/48, rest 1 day 98/185, opp defence tough 48/85, with Cooper Flagg 32/81, with Kyrie Irving 29/54, with P.J. Washington 51/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1427,
+   "ev": 0.1301,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2753,16 +2753,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Naji Marshall over 2.5 reb (vs SA): p=0.631 (raw 0.658) vs DraftKings implied 0.552 EV +0.143 @ DraftKings | career 214/312, season 8/18, last5 1/5, last10 4/10, vs SA 13/17, home 104/157, month 12 past seasons 33/48, rest 1 day 131/185, opp defence middle 71/98, with Cooper Flagg 55/81, with Kyrie Irving 35/54, with P.J. Washington 79/117"
+   "text": "[research] Naji Marshall over 2.5 reb (vs SA): p=0.631 (raw 0.658) vs DraftKings implied 0.559 EV +0.130 @ DraftKings | career 214/312, season 8/18, last5 1/5, last10 4/10, vs SA 13/17, home 104/157, month 12 past seasons 33/48, rest 1 day 131/185, opp defence middle 71/98, with Cooper Flagg 55/81, with Kyrie Irving 35/54, with P.J. Washington 79/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3128,
+   "ev": -0.3204,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2848,16 +2848,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Naji Marshall under 2.5 reb (vs SA): p=0.380 (raw 0.342) vs DraftKings implied 0.552 EV -0.313 @ DraftKings | career 98/312, season 10/18, last5 4/5, last10 6/10, vs SA 4/17, home 53/157, month 12 past seasons 15/48, rest 1 day 54/185, opp defence middle 27/98, with Cooper Flagg 26/81, with Kyrie Irving 19/54, with P.J. Washington 38/117"
+   "text": "[research] Naji Marshall under 2.5 reb (vs SA): p=0.380 (raw 0.342) vs DraftKings implied 0.559 EV -0.320 @ DraftKings | career 98/312, season 10/18, last5 4/5, last10 6/10, vs SA 4/17, home 53/157, month 12 past seasons 15/48, rest 1 day 54/185, opp defence middle 27/98, with Cooper Flagg 26/81, with Kyrie Irving 19/54, with P.J. Washington 38/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1044,
+   "ev": 0.051,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.565,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
@@ -2923,16 +2923,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 117,
-     "n": 187,
-     "rate": 0.626,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 47,
      "n": 93,
      "rate": 0.505,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 117,
+     "n": 187,
+     "rate": 0.626,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 88,
@@ -2943,16 +2943,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Devin Vassell over 2.5 ast (@ DAL): p=0.594 (raw 0.612) vs DraftKings implied 0.538 EV +0.104 @ DraftKings | career 177/281, season 10/21, last5 4/5, last10 6/10, vs DAL 11/12, away 86/138, month 12 past seasons 30/52, rest 1 day 105/162, opp defence soft 47/78, with Victor Wembanyama 117/187, with Dylan Harper 47/93, without Stephon Castle 88/121"
+   "text": "[research] Devin Vassell over 2.5 ast (@ DAL): p=0.594 (raw 0.612) vs DraftKings implied 0.565 EV +0.051 @ DraftKings | career 177/281, season 10/21, last5 4/5, last10 6/10, vs DAL 11/12, away 86/138, month 12 past seasons 30/52, rest 1 day 105/162, opp defence soft 47/78, with Dylan Harper 47/93, with Victor Wembanyama 117/187, without Stephon Castle 88/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2232,
+   "ev": -0.2608,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.565,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
@@ -3018,16 +3018,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 70,
-     "n": 187,
-     "rate": 0.374,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 46,
      "n": 93,
      "rate": 0.495,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 70,
+     "n": 187,
+     "rate": 0.374,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 33,
@@ -3038,16 +3038,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Devin Vassell under 2.5 ast (@ DAL): p=0.418 (raw 0.389) vs DraftKings implied 0.538 EV -0.223 @ DraftKings | career 104/281, season 11/21, last5 1/5, last10 4/10, vs DAL 1/12, away 52/138, month 12 past seasons 22/52, rest 1 day 57/162, opp defence soft 31/78, with Victor Wembanyama 70/187, with Dylan Harper 46/93, without Stephon Castle 33/121"
+   "text": "[research] Devin Vassell under 2.5 ast (@ DAL): p=0.418 (raw 0.389) vs DraftKings implied 0.565 EV -0.261 @ DraftKings | career 104/281, season 11/21, last5 1/5, last10 4/10, vs DAL 1/12, away 52/138, month 12 past seasons 22/52, rest 1 day 57/162, opp defence soft 31/78, with Dylan Harper 46/93, with Victor Wembanyama 70/187, without Stephon Castle 33/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0478,
+   "ev": 0.0541,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -3113,16 +3113,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 120,
-     "n": 187,
-     "rate": 0.642,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 61,
      "n": 93,
      "rate": 0.656,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 120,
+     "n": 187,
+     "rate": 0.642,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 87,
@@ -3133,16 +3133,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Devin Vassell over 1.5 fg3m (@ DAL): p=0.627 (raw 0.653) vs DraftKings implied 0.599 EV +0.048 @ DraftKings | career 189/281, season 11/21, last5 4/5, last10 7/10, vs DAL 2/12, away 95/138, month 12 past seasons 34/52, rest 1 day 107/162, opp defence middle 56/80, with Victor Wembanyama 120/187, with Dylan Harper 61/93, without Stephon Castle 87/121"
+   "text": "[research] Devin Vassell over 1.5 fg3m (@ DAL): p=0.627 (raw 0.653) vs DraftKings implied 0.595 EV +0.054 @ DraftKings | career 189/281, season 11/21, last5 4/5, last10 7/10, vs DAL 2/12, away 95/138, month 12 past seasons 34/52, rest 1 day 107/162, opp defence middle 56/80, with Dylan Harper 61/93, with Victor Wembanyama 120/187, without Stephon Castle 87/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3593,
+   "ev": -0.3555,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -3208,16 +3208,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 67,
-     "n": 187,
-     "rate": 0.358,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 32,
      "n": 93,
      "rate": 0.344,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 67,
+     "n": 187,
+     "rate": 0.358,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 34,
@@ -3228,16 +3228,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Devin Vassell under 1.5 fg3m (@ DAL): p=0.384 (raw 0.347) vs DraftKings implied 0.599 EV -0.359 @ DraftKings | career 92/281, season 10/21, last5 1/5, last10 3/10, vs DAL 10/12, away 43/138, month 12 past seasons 18/52, rest 1 day 55/162, opp defence middle 24/80, with Victor Wembanyama 67/187, with Dylan Harper 32/93, without Stephon Castle 34/121"
+   "text": "[research] Devin Vassell under 1.5 fg3m (@ DAL): p=0.384 (raw 0.347) vs DraftKings implied 0.595 EV -0.355 @ DraftKings | career 92/281, season 10/21, last5 1/5, last10 3/10, vs DAL 10/12, away 43/138, month 12 past seasons 18/52, rest 1 day 55/162, opp defence middle 24/80, with Dylan Harper 32/93, with Victor Wembanyama 67/187, without Stephon Castle 34/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1627,
+   "ev": 0.2018,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
@@ -3303,16 +3303,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 127,
-     "n": 187,
-     "rate": 0.679,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 55,
      "n": 93,
      "rate": 0.591,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 127,
+     "n": 187,
+     "rate": 0.679,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 103,
@@ -3323,16 +3323,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Devin Vassell over 11.5 pts (@ DAL): p=0.653 (raw 0.685) vs DraftKings implied 0.562 EV +0.163 @ DraftKings | career 201/281, season 10/21, last5 3/5, last10 6/10, vs DAL 7/12, away 98/138, month 12 past seasons 37/52, rest 1 day 113/162, opp defence middle 63/89, with Victor Wembanyama 127/187, with Dylan Harper 55/93, without Stephon Castle 103/121"
+   "text": "[research] Devin Vassell over 11.5 pts (@ DAL): p=0.653 (raw 0.685) vs DraftKings implied 0.543 EV +0.202 @ DraftKings | career 201/281, season 10/21, last5 3/5, last10 6/10, vs DAL 7/12, away 98/138, month 12 past seasons 37/52, rest 1 day 113/162, opp defence middle 63/89, with Dylan Harper 55/93, with Victor Wembanyama 127/187, without Stephon Castle 103/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3636,
+   "ev": -0.3421,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
@@ -3398,16 +3398,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 60,
-     "n": 187,
-     "rate": 0.321,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 38,
      "n": 93,
      "rate": 0.409,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 60,
+     "n": 187,
+     "rate": 0.321,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 18,
@@ -3418,16 +3418,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Devin Vassell under 11.5 pts (@ DAL): p=0.357 (raw 0.315) vs DraftKings implied 0.562 EV -0.364 @ DraftKings | career 80/281, season 11/21, last5 2/5, last10 4/10, vs DAL 5/12, away 40/138, month 12 past seasons 15/52, rest 1 day 49/162, opp defence middle 26/89, with Victor Wembanyama 60/187, with Dylan Harper 38/93, without Stephon Castle 18/121"
+   "text": "[research] Devin Vassell under 11.5 pts (@ DAL): p=0.357 (raw 0.315) vs DraftKings implied 0.543 EV -0.342 @ DraftKings | career 80/281, season 11/21, last5 2/5, last10 4/10, vs DAL 5/12, away 40/138, month 12 past seasons 15/52, rest 1 day 49/162, opp defence middle 26/89, with Dylan Harper 38/93, with Victor Wembanyama 60/187, without Stephon Castle 18/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0876,
+   "ev": -0.014,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -3493,16 +3493,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 102,
-     "n": 187,
-     "rate": 0.545,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 58,
      "n": 93,
      "rate": 0.624,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 102,
+     "n": 187,
+     "rate": 0.545,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 67,
@@ -3513,16 +3513,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Devin Vassell over 3.5 reb (@ DAL): p=0.567 (raw 0.577) vs DraftKings implied 0.621 EV -0.088 @ DraftKings | career 158/281, season 12/21, last5 2/5, last10 6/10, vs DAL 9/12, away 83/138, month 12 past seasons 31/52, rest 1 day 92/162, opp defence middle 54/90, with Victor Wembanyama 102/187, with Dylan Harper 58/93, without Stephon Castle 67/121"
+   "text": "[research] Devin Vassell over 3.5 reb (@ DAL): p=0.567 (raw 0.577) vs DraftKings implied 0.575 EV -0.014 @ DraftKings | career 158/281, season 12/21, last5 2/5, last10 6/10, vs DAL 9/12, away 83/138, month 12 past seasons 31/52, rest 1 day 92/162, opp defence middle 54/90, with Dylan Harper 58/93, with Victor Wembanyama 102/187, without Stephon Castle 67/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2837,
+   "ev": -0.2259,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -3588,16 +3588,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 85,
-     "n": 187,
-     "rate": 0.455,
-     "split": "with Victor Wembanyama"
-    },
-    {
      "hits": 35,
      "n": 93,
      "rate": 0.376,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 85,
+     "n": 187,
+     "rate": 0.455,
+     "split": "with Victor Wembanyama"
     },
     {
      "hits": 54,
@@ -3608,16 +3608,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Devin Vassell under 3.5 reb (@ DAL): p=0.445 (raw 0.423) vs DraftKings implied 0.621 EV -0.284 @ DraftKings | career 123/281, season 9/21, last5 3/5, last10 4/10, vs DAL 3/12, away 55/138, month 12 past seasons 21/52, rest 1 day 70/162, opp defence middle 36/90, with Victor Wembanyama 85/187, with Dylan Harper 35/93, without Stephon Castle 54/121"
+   "text": "[research] Devin Vassell under 3.5 reb (@ DAL): p=0.445 (raw 0.423) vs DraftKings implied 0.575 EV -0.226 @ DraftKings | career 123/281, season 9/21, last5 3/5, last10 4/10, vs DAL 3/12, away 55/138, month 12 past seasons 21/52, rest 1 day 70/162, opp defence middle 36/90, with Dylan Harper 35/93, with Victor Wembanyama 85/187, without Stephon Castle 54/121"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.2988,
+   "ev": 0.2916,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5587,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 7.5,
    "opp": "DAL",
@@ -3683,10 +3683,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 208,
-     "n": 265,
-     "rate": 0.785,
-     "split": "with Devin Vassell"
+     "hits": 77,
+     "n": 110,
+     "rate": 0.7,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 156,
@@ -3695,24 +3695,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 77,
-     "n": 110,
-     "rate": 0.7,
-     "split": "with Dylan Harper"
+     "hits": 208,
+     "n": 265,
+     "rate": 0.785,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keldon Johnson over 7.5 pts (@ DAL): p=0.726 (raw 0.770) vs DraftKings implied 0.559 EV +0.299 @ DraftKings | career 273/337, season 14/23, last5 2/5, last10 6/10, vs DAL 13/17, away 134/166, month 12 past seasons 48/52, rest 1 day 158/199, opp defence middle 84/106, with Devin Vassell 208/265, with Victor Wembanyama 156/210, with Dylan Harper 77/110"
+   "text": "[research] Keldon Johnson over 7.5 pts (@ DAL): p=0.726 (raw 0.770) vs DraftKings implied 0.562 EV +0.292 @ DraftKings | career 273/337, season 14/23, last5 2/5, last10 6/10, vs DAL 13/17, away 134/166, month 12 past seasons 48/52, rest 1 day 158/199, opp defence middle 84/106, with Dylan Harper 77/110, with Victor Wembanyama 156/210, with Devin Vassell 208/265"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.4919,
+   "ev": -0.4947,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5587,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 7.5,
    "opp": "DAL",
@@ -3778,10 +3778,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 57,
-     "n": 265,
-     "rate": 0.215,
-     "split": "with Devin Vassell"
+     "hits": 33,
+     "n": 110,
+     "rate": 0.3,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 54,
@@ -3790,24 +3790,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 33,
-     "n": 110,
-     "rate": 0.3,
-     "split": "with Dylan Harper"
+     "hits": 57,
+     "n": 265,
+     "rate": 0.215,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keldon Johnson under 7.5 pts (@ DAL): p=0.284 (raw 0.230) vs DraftKings implied 0.559 EV -0.492 @ DraftKings | career 64/337, season 9/23, last5 3/5, last10 4/10, vs DAL 4/17, away 32/166, month 12 past seasons 4/52, rest 1 day 41/199, opp defence middle 22/106, with Devin Vassell 57/265, with Victor Wembanyama 54/210, with Dylan Harper 33/110"
+   "text": "[research] Keldon Johnson under 7.5 pts (@ DAL): p=0.284 (raw 0.230) vs DraftKings implied 0.562 EV -0.495 @ DraftKings | career 64/337, season 9/23, last5 3/5, last10 4/10, vs DAL 4/17, away 32/166, month 12 past seasons 4/52, rest 1 day 41/199, opp defence middle 22/106, with Dylan Harper 33/110, with Victor Wembanyama 54/210, with Devin Vassell 57/265"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1296,
+   "ev": 0.0893,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -3873,10 +3873,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 188,
-     "n": 265,
-     "rate": 0.709,
-     "split": "with Devin Vassell"
+     "hits": 73,
+     "n": 110,
+     "rate": 0.664,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 140,
@@ -3885,24 +3885,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 73,
-     "n": 110,
-     "rate": 0.664,
-     "split": "with Dylan Harper"
+     "hits": 188,
+     "n": 265,
+     "rate": 0.709,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keldon Johnson over 3.5 reb (@ DAL): p=0.672 (raw 0.708) vs DraftKings implied 0.595 EV +0.130 @ DraftKings | career 239/337, season 20/23, last5 3/5, last10 7/10, vs DAL 16/17, away 112/166, month 12 past seasons 38/52, rest 1 day 139/199, opp defence middle 71/116, with Devin Vassell 188/265, with Victor Wembanyama 140/210, with Dylan Harper 73/110"
+   "text": "[research] Keldon Johnson over 3.5 reb (@ DAL): p=0.672 (raw 0.708) vs DraftKings implied 0.617 EV +0.089 @ DraftKings | career 239/337, season 20/23, last5 3/5, last10 7/10, vs DAL 16/17, away 112/166, month 12 past seasons 38/52, rest 1 day 139/199, opp defence middle 71/116, with Dylan Harper 73/110, with Victor Wembanyama 140/210, with Devin Vassell 188/265"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.4321,
+   "ev": -0.4524,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
@@ -3968,10 +3968,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 77,
-     "n": 265,
-     "rate": 0.291,
-     "split": "with Devin Vassell"
+     "hits": 37,
+     "n": 110,
+     "rate": 0.336,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 70,
@@ -3980,15 +3980,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 37,
-     "n": 110,
-     "rate": 0.336,
-     "split": "with Dylan Harper"
+     "hits": 77,
+     "n": 265,
+     "rate": 0.291,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keldon Johnson under 3.5 reb (@ DAL): p=0.338 (raw 0.292) vs DraftKings implied 0.595 EV -0.432 @ DraftKings | career 98/337, season 3/23, last5 2/5, last10 3/10, vs DAL 1/17, away 54/166, month 12 past seasons 14/52, rest 1 day 60/199, opp defence middle 45/116, with Devin Vassell 77/265, with Victor Wembanyama 70/210, with Dylan Harper 37/110"
+   "text": "[research] Keldon Johnson under 3.5 reb (@ DAL): p=0.338 (raw 0.292) vs DraftKings implied 0.617 EV -0.452 @ DraftKings | career 98/337, season 3/23, last5 2/5, last10 3/10, vs DAL 1/17, away 54/166, month 12 past seasons 14/52, rest 1 day 60/199, opp defence middle 45/116, with Dylan Harper 37/110, with Victor Wembanyama 70/210, with Devin Vassell 77/265"
   },
   {
    "book": "DraftKings",
@@ -4183,11 +4183,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0295,
+   "ev": 0.0355,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 5.5,
    "opp": "SA",
@@ -4273,16 +4273,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Christie over 5.5 pts (vs SA): p=0.592 (raw 0.609) vs DraftKings implied 0.575 EV +0.029 @ DraftKings | career 167/291, season 7/18, last5 3/5, last10 4/10, vs SA 9/15, home 85/145, month 12 past seasons 26/42, rest 1 day 108/162, opp defence tough 51/83, with Cooper Flagg 66/84, with Kyrie Irving 15/26, with P.J. Washington 66/86"
+   "text": "[research] Max Christie over 5.5 pts (vs SA): p=0.592 (raw 0.609) vs DraftKings implied 0.571 EV +0.035 @ DraftKings | career 167/291, season 7/18, last5 3/5, last10 4/10, vs SA 9/15, home 85/145, month 12 past seasons 26/42, rest 1 day 108/162, opp defence tough 51/83, with Cooper Flagg 66/84, with Kyrie Irving 15/26, with P.J. Washington 66/86"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2697,
+   "ev": -0.2655,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 5.5,
    "opp": "SA",
@@ -4368,7 +4368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Christie under 5.5 pts (vs SA): p=0.420 (raw 0.391) vs DraftKings implied 0.575 EV -0.270 @ DraftKings | career 124/291, season 11/18, last5 2/5, last10 6/10, vs SA 6/15, home 60/145, month 12 past seasons 16/42, rest 1 day 54/162, opp defence tough 32/83, with Cooper Flagg 18/84, with Kyrie Irving 11/26, with P.J. Washington 20/86"
+   "text": "[research] Max Christie under 5.5 pts (vs SA): p=0.420 (raw 0.391) vs DraftKings implied 0.571 EV -0.266 @ DraftKings | career 124/291, season 11/18, last5 2/5, last10 6/10, vs SA 6/15, home 60/145, month 12 past seasons 16/42, rest 1 day 54/162, opp defence tough 32/83, with Cooper Flagg 18/84, with Kyrie Irving 11/26, with P.J. Washington 20/86"
   },
   {
    "book": "DraftKings",
@@ -4563,11 +4563,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2554,
+   "ev": -0.251,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -4633,10 +4633,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 91,
-     "n": 240,
-     "rate": 0.379,
-     "split": "with Devin Vassell"
+     "hits": 54,
+     "n": 110,
+     "rate": 0.491,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 86,
@@ -4645,24 +4645,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 54,
-     "n": 110,
-     "rate": 0.491,
-     "split": "with Dylan Harper"
+     "hits": 91,
+     "n": 240,
+     "rate": 0.379,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Julian Champagnie over 1.5 ast (@ DAL): p=0.438 (raw 0.414) vs DraftKings implied 0.588 EV -0.255 @ DraftKings | career 121/301, season 12/23, last5 3/5, last10 5/10, vs DAL 5/14, away 60/153, month 12 past seasons 9/43, rest 1 day 73/182, opp defence soft 39/85, with Devin Vassell 91/240, with Victor Wembanyama 86/216, with Dylan Harper 54/110"
+   "text": "[research] Julian Champagnie over 1.5 ast (@ DAL): p=0.438 (raw 0.414) vs DraftKings implied 0.585 EV -0.251 @ DraftKings | career 121/301, season 12/23, last5 3/5, last10 5/10, vs DAL 5/14, away 60/153, month 12 past seasons 9/43, rest 1 day 73/182, opp defence soft 39/85, with Dylan Harper 54/110, with Victor Wembanyama 86/216, with Devin Vassell 91/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.025,
+   "ev": -0.0192,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -4728,10 +4728,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 149,
-     "n": 240,
-     "rate": 0.621,
-     "split": "with Devin Vassell"
+     "hits": 56,
+     "n": 110,
+     "rate": 0.509,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 130,
@@ -4740,24 +4740,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 56,
-     "n": 110,
-     "rate": 0.509,
-     "split": "with Dylan Harper"
+     "hits": 149,
+     "n": 240,
+     "rate": 0.621,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Julian Champagnie under 1.5 ast (@ DAL): p=0.574 (raw 0.586) vs DraftKings implied 0.588 EV -0.025 @ DraftKings | career 180/301, season 11/23, last5 2/5, last10 5/10, vs DAL 9/14, away 93/153, month 12 past seasons 34/43, rest 1 day 109/182, opp defence soft 46/85, with Devin Vassell 149/240, with Victor Wembanyama 130/216, with Dylan Harper 56/110"
+   "text": "[research] Julian Champagnie under 1.5 ast (@ DAL): p=0.574 (raw 0.586) vs DraftKings implied 0.585 EV -0.019 @ DraftKings | career 180/301, season 11/23, last5 2/5, last10 5/10, vs DAL 9/14, away 93/153, month 12 past seasons 34/43, rest 1 day 109/182, opp defence soft 46/85, with Dylan Harper 56/110, with Victor Wembanyama 130/216, with Devin Vassell 149/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3309,
+   "ev": -0.3432,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.625,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
@@ -4823,10 +4823,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 79,
-     "n": 240,
-     "rate": 0.329,
-     "split": "with Devin Vassell"
+     "hits": 45,
+     "n": 110,
+     "rate": 0.409,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 79,
@@ -4835,24 +4835,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 45,
-     "n": 110,
-     "rate": 0.409,
-     "split": "with Dylan Harper"
+     "hits": 79,
+     "n": 240,
+     "rate": 0.329,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Julian Champagnie over 2.5 fg3m (@ DAL): p=0.410 (raw 0.380) vs DraftKings implied 0.614 EV -0.331 @ DraftKings | career 108/301, season 11/23, last5 1/5, last10 5/10, vs DAL 4/14, away 60/153, month 12 past seasons 14/43, rest 1 day 62/182, opp defence middle 36/80, with Devin Vassell 79/240, with Victor Wembanyama 79/216, with Dylan Harper 45/110"
+   "text": "[research] Julian Champagnie over 2.5 fg3m (@ DAL): p=0.410 (raw 0.380) vs DraftKings implied 0.625 EV -0.343 @ DraftKings | career 108/301, season 11/23, last5 1/5, last10 5/10, vs DAL 4/14, away 60/153, month 12 past seasons 14/43, rest 1 day 62/182, opp defence middle 36/80, with Dylan Harper 45/110, with Victor Wembanyama 79/216, with Devin Vassell 79/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0207,
+   "ev": -0.0387,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.625,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
@@ -4918,10 +4918,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 161,
-     "n": 240,
-     "rate": 0.671,
-     "split": "with Devin Vassell"
+     "hits": 65,
+     "n": 110,
+     "rate": 0.591,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 137,
@@ -4930,15 +4930,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 65,
-     "n": 110,
-     "rate": 0.591,
-     "split": "with Dylan Harper"
+     "hits": 161,
+     "n": 240,
+     "rate": 0.671,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Julian Champagnie under 2.5 fg3m (@ DAL): p=0.601 (raw 0.620) vs DraftKings implied 0.614 EV -0.021 @ DraftKings | career 193/301, season 12/23, last5 4/5, last10 5/10, vs DAL 10/14, away 93/153, month 12 past seasons 29/43, rest 1 day 120/182, opp defence middle 44/80, with Devin Vassell 161/240, with Victor Wembanyama 137/216, with Dylan Harper 65/110"
+   "text": "[research] Julian Champagnie under 2.5 fg3m (@ DAL): p=0.601 (raw 0.620) vs DraftKings implied 0.625 EV -0.039 @ DraftKings | career 193/301, season 12/23, last5 4/5, last10 5/10, vs DAL 10/14, away 93/153, month 12 past seasons 29/43, rest 1 day 120/182, opp defence middle 44/80, with Dylan Harper 65/110, with Victor Wembanyama 137/216, with Devin Vassell 161/240"
   },
   {
    "book": "DraftKings",
@@ -5013,10 +5013,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 115,
-     "n": 240,
-     "rate": 0.479,
-     "split": "with Devin Vassell"
+     "hits": 65,
+     "n": 110,
+     "rate": 0.591,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 112,
@@ -5025,15 +5025,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 65,
-     "n": 110,
-     "rate": 0.591,
-     "split": "with Dylan Harper"
+     "hits": 115,
+     "n": 240,
+     "rate": 0.479,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie over 8.5 pts (@ DAL): p=0.528 (raw 0.528) vs DraftKings implied 0.575 EV -0.081 @ DraftKings | career 160/301, season 13/23, last5 3/5, last10 7/10, vs DAL 7/14, away 83/153, month 12 past seasons 21/43, rest 1 day 94/182, opp defence middle 51/101, with Devin Vassell 115/240, with Victor Wembanyama 112/216, with Dylan Harper 65/110"
+   "text": "[research] Julian Champagnie over 8.5 pts (@ DAL): p=0.528 (raw 0.528) vs DraftKings implied 0.575 EV -0.081 @ DraftKings | career 160/301, season 13/23, last5 3/5, last10 7/10, vs DAL 7/14, away 83/153, month 12 past seasons 21/43, rest 1 day 94/182, opp defence middle 51/101, with Dylan Harper 65/110, with Victor Wembanyama 112/216, with Devin Vassell 115/240"
   },
   {
    "book": "DraftKings",
@@ -5108,10 +5108,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 125,
-     "n": 240,
-     "rate": 0.521,
-     "split": "with Devin Vassell"
+     "hits": 45,
+     "n": 110,
+     "rate": 0.409,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 104,
@@ -5120,24 +5120,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 45,
-     "n": 110,
-     "rate": 0.409,
-     "split": "with Dylan Harper"
+     "hits": 125,
+     "n": 240,
+     "rate": 0.521,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie under 8.5 pts (@ DAL): p=0.483 (raw 0.471) vs DraftKings implied 0.575 EV -0.159 @ DraftKings | career 141/301, season 10/23, last5 2/5, last10 3/10, vs DAL 7/14, away 70/153, month 12 past seasons 22/43, rest 1 day 88/182, opp defence middle 50/101, with Devin Vassell 125/240, with Victor Wembanyama 104/216, with Dylan Harper 45/110"
+   "text": "[research] Julian Champagnie under 8.5 pts (@ DAL): p=0.483 (raw 0.471) vs DraftKings implied 0.575 EV -0.159 @ DraftKings | career 141/301, season 10/23, last5 2/5, last10 3/10, vs DAL 7/14, away 70/153, month 12 past seasons 22/43, rest 1 day 88/182, opp defence middle 50/101, with Dylan Harper 45/110, with Victor Wembanyama 104/216, with Devin Vassell 125/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1335,
+   "ev": -0.1479,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 9.5,
    "opp": "DAL",
@@ -5203,10 +5203,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 99,
-     "n": 240,
-     "rate": 0.412,
-     "split": "with Devin Vassell"
+     "hits": 60,
+     "n": 110,
+     "rate": 0.545,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 96,
@@ -5215,24 +5215,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 60,
-     "n": 110,
-     "rate": 0.545,
-     "split": "with Dylan Harper"
+     "hits": 99,
+     "n": 240,
+     "rate": 0.412,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie over 9.5 pts (@ DAL): p=0.479 (raw 0.465) vs DraftKings implied 0.552 EV -0.134 @ DraftKings | career 140/301, season 12/23, last5 3/5, last10 6/10, vs DAL 7/14, away 75/153, month 12 past seasons 18/43, rest 1 day 78/182, opp defence middle 45/101, with Devin Vassell 99/240, with Victor Wembanyama 96/216, with Dylan Harper 60/110"
+   "text": "[research] Julian Champagnie over 9.5 pts (@ DAL): p=0.479 (raw 0.465) vs DraftKings implied 0.562 EV -0.148 @ DraftKings | career 140/301, season 12/23, last5 3/5, last10 6/10, vs DAL 7/14, away 75/153, month 12 past seasons 18/43, rest 1 day 78/182, opp defence middle 45/101, with Dylan Harper 60/110, with Victor Wembanyama 96/216, with Devin Vassell 99/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0352,
+   "ev": -0.0512,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 9.5,
    "opp": "DAL",
@@ -5298,10 +5298,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 141,
-     "n": 240,
-     "rate": 0.588,
-     "split": "with Devin Vassell"
+     "hits": 50,
+     "n": 110,
+     "rate": 0.455,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 120,
@@ -5310,24 +5310,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 50,
-     "n": 110,
-     "rate": 0.455,
-     "split": "with Dylan Harper"
+     "hits": 141,
+     "n": 240,
+     "rate": 0.588,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie under 9.5 pts (@ DAL): p=0.533 (raw 0.535) vs DraftKings implied 0.552 EV -0.035 @ DraftKings | career 161/301, season 11/23, last5 2/5, last10 4/10, vs DAL 7/14, away 78/153, month 12 past seasons 25/43, rest 1 day 104/182, opp defence middle 56/101, with Devin Vassell 141/240, with Victor Wembanyama 120/216, with Dylan Harper 50/110"
+   "text": "[research] Julian Champagnie under 9.5 pts (@ DAL): p=0.533 (raw 0.535) vs DraftKings implied 0.562 EV -0.051 @ DraftKings | career 161/301, season 11/23, last5 2/5, last10 4/10, vs DAL 7/14, away 78/153, month 12 past seasons 25/43, rest 1 day 104/182, opp defence middle 56/101, with Dylan Harper 50/110, with Victor Wembanyama 120/216, with Devin Vassell 141/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0851,
+   "ev": -0.1097,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -5393,10 +5393,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 102,
-     "n": 240,
-     "rate": 0.425,
-     "split": "with Devin Vassell"
+     "hits": 71,
+     "n": 110,
+     "rate": 0.645,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 101,
@@ -5405,24 +5405,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 71,
-     "n": 110,
-     "rate": 0.645,
-     "split": "with Dylan Harper"
+     "hits": 102,
+     "n": 240,
+     "rate": 0.425,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Julian Champagnie over 4.5 reb (@ DAL): p=0.492 (raw 0.482) vs DraftKings implied 0.538 EV -0.085 @ DraftKings | career 136/301, season 11/23, last5 3/5, last10 6/10, vs DAL 6/14, away 71/153, month 12 past seasons 20/43, rest 1 day 85/182, opp defence middle 53/101, with Devin Vassell 102/240, with Victor Wembanyama 101/216, with Dylan Harper 71/110"
+   "text": "[research] Julian Champagnie over 4.5 reb (@ DAL): p=0.492 (raw 0.482) vs DraftKings implied 0.552 EV -0.110 @ DraftKings | career 136/301, season 11/23, last5 3/5, last10 6/10, vs DAL 6/14, away 71/153, month 12 past seasons 20/43, rest 1 day 85/182, opp defence middle 53/101, with Dylan Harper 71/110, with Victor Wembanyama 101/216, with Devin Vassell 102/240"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.033,
+   "ev": -0.059,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -5488,10 +5488,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 138,
-     "n": 240,
-     "rate": 0.575,
-     "split": "with Devin Vassell"
+     "hits": 39,
+     "n": 110,
+     "rate": 0.355,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 115,
@@ -5500,15 +5500,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 39,
-     "n": 110,
-     "rate": 0.355,
-     "split": "with Dylan Harper"
+     "hits": 138,
+     "n": 240,
+     "rate": 0.575,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Julian Champagnie under 4.5 reb (@ DAL): p=0.520 (raw 0.518) vs DraftKings implied 0.538 EV -0.033 @ DraftKings | career 165/301, season 12/23, last5 2/5, last10 4/10, vs DAL 8/14, away 82/153, month 12 past seasons 23/43, rest 1 day 97/182, opp defence middle 48/101, with Devin Vassell 138/240, with Victor Wembanyama 115/216, with Dylan Harper 39/110"
+   "text": "[research] Julian Champagnie under 4.5 reb (@ DAL): p=0.520 (raw 0.518) vs DraftKings implied 0.552 EV -0.059 @ DraftKings | career 165/301, season 12/23, last5 2/5, last10 4/10, vs DAL 8/14, away 82/153, month 12 past seasons 23/43, rest 1 day 97/182, opp defence middle 48/101, with Dylan Harper 39/110, with Victor Wembanyama 115/216, with Devin Vassell 138/240"
   },
   {
    "book": "DraftKings",
@@ -5583,10 +5583,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 79,
-     "n": 160,
-     "rate": 0.494,
-     "split": "with Devin Vassell"
+     "hits": 60,
+     "n": 98,
+     "rate": 0.612,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 72,
@@ -5595,15 +5595,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 60,
-     "n": 98,
-     "rate": 0.612,
-     "split": "with Dylan Harper"
+     "hits": 79,
+     "n": 160,
+     "rate": 0.494,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle over 5.5 ast (@ DAL): p=0.520 (raw 0.519) vs DraftKings implied 0.595 EV -0.126 @ DraftKings | career 96/194, season 14/22, last5 5/5, last10 10/10, vs DAL 5/9, away 46/97, month 12 past seasons 10/25, rest 2+ days 14/42, opp defence soft 27/53, with Devin Vassell 79/160, with Victor Wembanyama 72/147, with Dylan Harper 60/98"
+   "text": "[research] Stephon Castle over 5.5 ast (@ DAL): p=0.520 (raw 0.519) vs DraftKings implied 0.595 EV -0.126 @ DraftKings | career 96/194, season 14/22, last5 5/5, last10 10/10, vs DAL 5/9, away 46/97, month 12 past seasons 10/25, rest 2+ days 14/42, opp defence soft 27/53, with Dylan Harper 60/98, with Victor Wembanyama 72/147, with Devin Vassell 79/160"
   },
   {
    "book": "DraftKings",
@@ -5678,10 +5678,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 81,
-     "n": 160,
-     "rate": 0.506,
-     "split": "with Devin Vassell"
+     "hits": 38,
+     "n": 98,
+     "rate": 0.388,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 75,
@@ -5690,24 +5690,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 38,
-     "n": 98,
-     "rate": 0.388,
-     "split": "with Dylan Harper"
+     "hits": 81,
+     "n": 160,
+     "rate": 0.506,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle under 5.5 ast (@ DAL): p=0.491 (raw 0.481) vs DraftKings implied 0.595 EV -0.175 @ DraftKings | career 98/194, season 8/22, last5 0/5, last10 0/10, vs DAL 4/9, away 51/97, month 12 past seasons 15/25, rest 2+ days 28/42, opp defence soft 26/53, with Devin Vassell 81/160, with Victor Wembanyama 75/147, with Dylan Harper 38/98"
+   "text": "[research] Stephon Castle under 5.5 ast (@ DAL): p=0.491 (raw 0.481) vs DraftKings implied 0.595 EV -0.175 @ DraftKings | career 98/194, season 8/22, last5 0/5, last10 0/10, vs DAL 4/9, away 51/97, month 12 past seasons 15/25, rest 2+ days 28/42, opp defence soft 26/53, with Dylan Harper 38/98, with Victor Wembanyama 75/147, with Devin Vassell 81/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2788,
+   "ev": -0.2366,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 6.5,
    "opp": "DAL",
@@ -5773,10 +5773,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 55,
-     "n": 160,
-     "rate": 0.344,
-     "split": "with Devin Vassell"
+     "hits": 47,
+     "n": 98,
+     "rate": 0.48,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 53,
@@ -5785,24 +5785,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 47,
-     "n": 98,
-     "rate": 0.48,
-     "split": "with Dylan Harper"
+     "hits": 55,
+     "n": 160,
+     "rate": 0.344,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle over 6.5 ast (@ DAL): p=0.422 (raw 0.394) vs DraftKings implied 0.585 EV -0.279 @ DraftKings | career 69/194, season 12/22, last5 5/5, last10 8/10, vs DAL 2/9, away 36/97, month 12 past seasons 8/25, rest 2+ days 11/42, opp defence soft 20/53, with Devin Vassell 55/160, with Victor Wembanyama 53/147, with Dylan Harper 47/98"
+   "text": "[research] Stephon Castle over 6.5 ast (@ DAL): p=0.422 (raw 0.394) vs DraftKings implied 0.552 EV -0.237 @ DraftKings | career 69/194, season 12/22, last5 5/5, last10 8/10, vs DAL 2/9, away 36/97, month 12 past seasons 8/25, rest 2+ days 11/42, opp defence soft 20/53, with Dylan Harper 47/98, with Victor Wembanyama 53/147, with Devin Vassell 55/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0083,
+   "ev": 0.0672,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 6.5,
    "opp": "DAL",
@@ -5868,10 +5868,10 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 105,
-     "n": 160,
-     "rate": 0.656,
-     "split": "with Devin Vassell"
+     "hits": 51,
+     "n": 98,
+     "rate": 0.52,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 94,
@@ -5880,30 +5880,30 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 51,
-     "n": 98,
-     "rate": 0.52,
-     "split": "with Dylan Harper"
+     "hits": 105,
+     "n": 160,
+     "rate": 0.656,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle under 6.5 ast (@ DAL): p=0.590 (raw 0.606) vs DraftKings implied 0.585 EV +0.008 @ DraftKings | career 125/194, season 10/22, last5 0/5, last10 2/10, vs DAL 7/9, away 61/97, month 12 past seasons 17/25, rest 2+ days 31/42, opp defence soft 33/53, with Devin Vassell 105/160, with Victor Wembanyama 94/147, with Dylan Harper 51/98"
+   "text": "[research] Stephon Castle under 6.5 ast (@ DAL): p=0.590 (raw 0.606) vs DraftKings implied 0.552 EV +0.067 @ DraftKings | career 125/194, season 10/22, last5 0/5, last10 2/10, vs DAL 7/9, away 61/97, month 12 past seasons 17/25, rest 2+ days 31/42, opp defence soft 33/53, with Dylan Harper 51/98, with Victor Wembanyama 94/147, with Devin Vassell 105/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2956,
+   "ev": -0.3048,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6536,
+   "implied": 0.6623,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
    "player": "Stephon Castle",
    "player_id": "4845367",
-   "price_observed_at": "2026-12-04T17:18:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.4604,
    "prob_raw": 0.4422,
    "side": "over",
@@ -5963,10 +5963,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 65,
-     "n": 160,
-     "rate": 0.406,
-     "split": "with Devin Vassell"
+     "hits": 43,
+     "n": 98,
+     "rate": 0.439,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 55,
@@ -5975,30 +5975,30 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 43,
-     "n": 98,
-     "rate": 0.439,
-     "split": "with Dylan Harper"
+     "hits": 65,
+     "n": 160,
+     "rate": 0.406,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephon Castle over 1.5 fg3m (@ DAL): p=0.460 (raw 0.442) vs DraftKings implied 0.654 EV -0.296 @ DraftKings | career 75/194, season 16/22, last5 5/5, last10 9/10, vs DAL 5/9, away 36/97, month 12 past seasons 6/25, rest 2+ days 20/42, opp defence middle 21/58, with Devin Vassell 65/160, with Victor Wembanyama 55/147, with Dylan Harper 43/98"
+   "text": "[research] Stephon Castle over 1.5 fg3m (@ DAL): p=0.460 (raw 0.442) vs DraftKings implied 0.662 EV -0.305 @ DraftKings | career 75/194, season 16/22, last5 5/5, last10 9/10, vs DAL 5/9, away 36/97, month 12 past seasons 6/25, rest 2+ days 20/42, opp defence middle 21/58, with Dylan Harper 43/98, with Victor Wembanyama 55/147, with Devin Vassell 65/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1565,
+   "ev": -0.1676,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6536,
+   "implied": 0.6623,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
    "player": "Stephon Castle",
    "player_id": "4845367",
-   "price_observed_at": "2026-12-04T17:18:00Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.5513,
    "prob_raw": 0.5578,
    "side": "under",
@@ -6058,10 +6058,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 95,
-     "n": 160,
-     "rate": 0.594,
-     "split": "with Devin Vassell"
+     "hits": 55,
+     "n": 98,
+     "rate": 0.561,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 92,
@@ -6070,15 +6070,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 55,
-     "n": 98,
-     "rate": 0.561,
-     "split": "with Dylan Harper"
+     "hits": 95,
+     "n": 160,
+     "rate": 0.594,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephon Castle under 1.5 fg3m (@ DAL): p=0.551 (raw 0.558) vs DraftKings implied 0.654 EV -0.157 @ DraftKings | career 119/194, season 6/22, last5 0/5, last10 1/10, vs DAL 4/9, away 61/97, month 12 past seasons 19/25, rest 2+ days 22/42, opp defence middle 37/58, with Devin Vassell 95/160, with Victor Wembanyama 92/147, with Dylan Harper 55/98"
+   "text": "[research] Stephon Castle under 1.5 fg3m (@ DAL): p=0.551 (raw 0.558) vs DraftKings implied 0.662 EV -0.168 @ DraftKings | career 119/194, season 6/22, last5 0/5, last10 1/10, vs DAL 4/9, away 61/97, month 12 past seasons 19/25, rest 2+ days 22/42, opp defence middle 37/58, with Dylan Harper 55/98, with Victor Wembanyama 92/147, with Devin Vassell 95/160"
   },
   {
    "book": "DraftKings",
@@ -6153,10 +6153,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 88,
-     "n": 160,
-     "rate": 0.55,
-     "split": "with Devin Vassell"
+     "hits": 53,
+     "n": 98,
+     "rate": 0.541,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 68,
@@ -6165,15 +6165,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 53,
-     "n": 98,
-     "rate": 0.541,
-     "split": "with Dylan Harper"
+     "hits": 88,
+     "n": 160,
+     "rate": 0.55,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephon Castle over 16.5 pts (@ DAL): p=0.521 (raw 0.520) vs DraftKings implied 0.556 EV -0.062 @ DraftKings | career 96/194, season 13/22, last5 5/5, last10 9/10, vs DAL 5/9, away 47/97, month 12 past seasons 11/25, rest 2+ days 20/42, opp defence middle 31/58, with Devin Vassell 88/160, with Victor Wembanyama 68/147, with Dylan Harper 53/98"
+   "text": "[research] Stephon Castle over 16.5 pts (@ DAL): p=0.521 (raw 0.520) vs DraftKings implied 0.556 EV -0.062 @ DraftKings | career 96/194, season 13/22, last5 5/5, last10 9/10, vs DAL 5/9, away 47/97, month 12 past seasons 11/25, rest 2+ days 20/42, opp defence middle 31/58, with Dylan Harper 53/98, with Victor Wembanyama 68/147, with Devin Vassell 88/160"
   },
   {
    "book": "DraftKings",
@@ -6248,10 +6248,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 72,
-     "n": 160,
-     "rate": 0.45,
-     "split": "with Devin Vassell"
+     "hits": 45,
+     "n": 98,
+     "rate": 0.459,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 79,
@@ -6260,15 +6260,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 45,
-     "n": 98,
-     "rate": 0.459,
-     "split": "with Dylan Harper"
+     "hits": 72,
+     "n": 160,
+     "rate": 0.45,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephon Castle under 16.5 pts (@ DAL): p=0.490 (raw 0.480) vs DraftKings implied 0.556 EV -0.117 @ DraftKings | career 98/194, season 9/22, last5 0/5, last10 1/10, vs DAL 4/9, away 50/97, month 12 past seasons 14/25, rest 2+ days 22/42, opp defence middle 27/58, with Devin Vassell 72/160, with Victor Wembanyama 79/147, with Dylan Harper 45/98"
+   "text": "[research] Stephon Castle under 16.5 pts (@ DAL): p=0.490 (raw 0.480) vs DraftKings implied 0.556 EV -0.117 @ DraftKings | career 98/194, season 9/22, last5 0/5, last10 1/10, vs DAL 4/9, away 50/97, month 12 past seasons 14/25, rest 2+ days 22/42, opp defence middle 27/58, with Dylan Harper 45/98, with Victor Wembanyama 79/147, with Devin Vassell 72/160"
   },
   {
    "book": "DraftKings",
@@ -6283,7 +6283,7 @@
    "opp": "DAL",
    "player": "Stephon Castle",
    "player_id": "4845367",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.4557,
    "prob_raw": 0.4363,
    "side": "over",
@@ -6343,10 +6343,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 73,
-     "n": 160,
-     "rate": 0.456,
-     "split": "with Devin Vassell"
+     "hits": 43,
+     "n": 98,
+     "rate": 0.439,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 56,
@@ -6355,15 +6355,15 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 43,
-     "n": 98,
-     "rate": 0.439,
-     "split": "with Dylan Harper"
+     "hits": 73,
+     "n": 160,
+     "rate": 0.456,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephon Castle over 17.5 pts (@ DAL): p=0.456 (raw 0.436) vs DraftKings implied 0.546 EV -0.166 @ DraftKings | career 81/194, season 11/22, last5 4/5, last10 8/10, vs DAL 4/9, away 44/97, month 12 past seasons 8/25, rest 2+ days 16/42, opp defence middle 26/58, with Devin Vassell 73/160, with Victor Wembanyama 56/147, with Dylan Harper 43/98"
+   "text": "[research] Stephon Castle over 17.5 pts (@ DAL): p=0.456 (raw 0.436) vs DraftKings implied 0.546 EV -0.166 @ DraftKings | career 81/194, season 11/22, last5 4/5, last10 8/10, vs DAL 4/9, away 44/97, month 12 past seasons 8/25, rest 2+ days 16/42, opp defence middle 26/58, with Dylan Harper 43/98, with Victor Wembanyama 56/147, with Devin Vassell 73/160"
   },
   {
    "book": "DraftKings",
@@ -6378,7 +6378,7 @@
    "opp": "DAL",
    "player": "Stephon Castle",
    "player_id": "4845367",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.5559,
    "prob_raw": 0.5637,
    "side": "under",
@@ -6438,10 +6438,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 87,
-     "n": 160,
-     "rate": 0.544,
-     "split": "with Devin Vassell"
+     "hits": 55,
+     "n": 98,
+     "rate": 0.561,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 91,
@@ -6450,24 +6450,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 55,
-     "n": 98,
-     "rate": 0.561,
-     "split": "with Dylan Harper"
+     "hits": 87,
+     "n": 160,
+     "rate": 0.544,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephon Castle under 17.5 pts (@ DAL): p=0.556 (raw 0.564) vs DraftKings implied 0.546 EV +0.017 @ DraftKings | career 113/194, season 11/22, last5 1/5, last10 2/10, vs DAL 5/9, away 53/97, month 12 past seasons 17/25, rest 2+ days 26/42, opp defence middle 32/58, with Devin Vassell 87/160, with Victor Wembanyama 91/147, with Dylan Harper 55/98"
+   "text": "[research] Stephon Castle under 17.5 pts (@ DAL): p=0.556 (raw 0.564) vs DraftKings implied 0.546 EV +0.017 @ DraftKings | career 113/194, season 11/22, last5 1/5, last10 2/10, vs DAL 5/9, away 53/97, month 12 past seasons 17/25, rest 2+ days 26/42, opp defence middle 32/58, with Dylan Harper 55/98, with Victor Wembanyama 91/147, with Devin Vassell 87/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3022,
+   "ev": -0.3099,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
@@ -6533,10 +6533,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 54,
-     "n": 160,
-     "rate": 0.338,
-     "split": "with Devin Vassell"
+     "hits": 40,
+     "n": 98,
+     "rate": 0.408,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 46,
@@ -6545,24 +6545,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 40,
-     "n": 98,
-     "rate": 0.408,
-     "split": "with Dylan Harper"
+     "hits": 54,
+     "n": 160,
+     "rate": 0.338,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephon Castle over 5.5 reb (@ DAL): p=0.388 (raw 0.352) vs DraftKings implied 0.556 EV -0.302 @ DraftKings | career 64/194, season 10/22, last5 3/5, last10 4/10, vs DAL 4/9, away 34/97, month 12 past seasons 3/25, rest 2+ days 15/42, opp defence middle 22/68, with Devin Vassell 54/160, with Victor Wembanyama 46/147, with Dylan Harper 40/98"
+   "text": "[research] Stephon Castle over 5.5 reb (@ DAL): p=0.388 (raw 0.352) vs DraftKings implied 0.562 EV -0.310 @ DraftKings | career 64/194, season 10/22, last5 3/5, last10 4/10, vs DAL 4/9, away 34/97, month 12 past seasons 3/25, rest 2+ days 15/42, opp defence middle 22/68, with Dylan Harper 40/98, with Victor Wembanyama 46/147, with Devin Vassell 54/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1222,
+   "ev": 0.1097,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
@@ -6628,10 +6628,10 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 106,
-     "n": 160,
-     "rate": 0.662,
-     "split": "with Devin Vassell"
+     "hits": 58,
+     "n": 98,
+     "rate": 0.592,
+     "split": "with Dylan Harper"
     },
     {
      "hits": 101,
@@ -6640,24 +6640,24 @@
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 58,
-     "n": 98,
-     "rate": 0.592,
-     "split": "with Dylan Harper"
+     "hits": 106,
+     "n": 160,
+     "rate": 0.662,
+     "split": "with Devin Vassell"
     }
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephon Castle under 5.5 reb (@ DAL): p=0.623 (raw 0.648) vs DraftKings implied 0.556 EV +0.122 @ DraftKings | career 130/194, season 12/22, last5 2/5, last10 6/10, vs DAL 5/9, away 63/97, month 12 past seasons 22/25, rest 2+ days 27/42, opp defence middle 46/68, with Devin Vassell 106/160, with Victor Wembanyama 101/147, with Dylan Harper 58/98"
+   "text": "[research] Stephon Castle under 5.5 reb (@ DAL): p=0.623 (raw 0.648) vs DraftKings implied 0.562 EV +0.110 @ DraftKings | career 130/194, season 12/22, last5 2/5, last10 6/10, vs DAL 5/9, away 63/97, month 12 past seasons 22/25, rest 2+ days 27/42, opp defence middle 46/68, with Dylan Harper 58/98, with Victor Wembanyama 101/147, with Devin Vassell 106/160"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1172,
+   "ev": 0.111,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 5.5,
    "opp": "SA",
@@ -6737,16 +6737,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Morez Johnson Jr. over 5.5 pts (vs SA): p=0.617 (raw 0.641) vs DraftKings implied 0.552 EV +0.117 @ DraftKings | career 13/20, season 13/20, last5 4/5, last10 5/10, vs SA 2/2, home 7/10, rest 1 day 7/10, opp defence tough 3/6, with Cooper Flagg 12/19, with Kyrie Irving 11/16, with P.J. Washington 11/18"
+   "text": "[research] Morez Johnson Jr. over 5.5 pts (vs SA): p=0.617 (raw 0.641) vs DraftKings implied 0.556 EV +0.111 @ DraftKings | career 13/20, season 13/20, last5 4/5, last10 5/10, vs SA 2/2, home 7/10, rest 1 day 7/10, opp defence tough 3/6, with Cooper Flagg 12/19, with Kyrie Irving 11/16, with P.J. Washington 11/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.287,
+   "ev": -0.2909,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 5.5,
    "opp": "SA",
@@ -6826,16 +6826,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Morez Johnson Jr. under 5.5 pts (vs SA): p=0.394 (raw 0.359) vs DraftKings implied 0.552 EV -0.287 @ DraftKings | career 7/20, season 7/20, last5 1/5, last10 5/10, vs SA 0/2, home 3/10, rest 1 day 3/10, opp defence tough 3/6, with Cooper Flagg 7/19, with Kyrie Irving 5/16, with P.J. Washington 7/18"
+   "text": "[research] Morez Johnson Jr. under 5.5 pts (vs SA): p=0.394 (raw 0.359) vs DraftKings implied 0.556 EV -0.291 @ DraftKings | career 7/20, season 7/20, last5 1/5, last10 5/10, vs SA 0/2, home 3/10, rest 1 day 3/10, opp defence tough 3/6, with Cooper Flagg 7/19, with Kyrie Irving 5/16, with P.J. Washington 7/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.141,
+   "ev": -0.1563,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "SA",
@@ -6915,16 +6915,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Morez Johnson Jr. over 3.5 reb (vs SA): p=0.508 (raw 0.503) vs DraftKings implied 0.592 EV -0.141 @ DraftKings | career 10/20, season 10/20, last5 4/5, last10 6/10, vs SA 0/2, home 5/10, rest 1 day 5/10, opp defence middle 4/7, with Cooper Flagg 10/19, with Kyrie Irving 8/16, with P.J. Washington 8/18"
+   "text": "[research] Morez Johnson Jr. over 3.5 reb (vs SA): p=0.508 (raw 0.503) vs DraftKings implied 0.602 EV -0.156 @ DraftKings | career 10/20, season 10/20, last5 4/5, last10 6/10, vs SA 0/2, home 5/10, rest 1 day 5/10, opp defence middle 4/7, with Cooper Flagg 10/19, with Kyrie Irving 8/16, with P.J. Washington 8/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.1491,
+   "ev": -0.1642,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "SA",
@@ -7004,16 +7004,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Morez Johnson Jr. under 3.5 reb (vs SA): p=0.503 (raw 0.497) vs DraftKings implied 0.592 EV -0.149 @ DraftKings | career 10/20, season 10/20, last5 1/5, last10 4/10, vs SA 2/2, home 5/10, rest 1 day 5/10, opp defence middle 3/7, with Cooper Flagg 9/19, with Kyrie Irving 8/16, with P.J. Washington 10/18"
+   "text": "[research] Morez Johnson Jr. under 3.5 reb (vs SA): p=0.503 (raw 0.497) vs DraftKings implied 0.602 EV -0.164 @ DraftKings | career 10/20, season 10/20, last5 1/5, last10 4/10, vs SA 2/2, home 5/10, rest 1 day 5/10, opp defence middle 3/7, with Cooper Flagg 9/19, with Kyrie Irving 8/16, with P.J. Washington 10/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3105,
+   "ev": -0.3067,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -7079,16 +7079,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 32,
-     "n": 93,
-     "rate": 0.344,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 31,
      "n": 95,
      "rate": 0.326,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 32,
+     "n": 93,
+     "rate": 0.344,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 6,
@@ -7099,16 +7099,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dylan Harper over 4.5 ast (@ DAL): p=0.383 (raw 0.346) vs DraftKings implied 0.556 EV -0.310 @ DraftKings | career 37/110, season 7/18, last5 1/5, last10 2/10, vs DAL 2/6, away 16/56, month 12 past seasons 6/15, rest 1 day 22/62, opp defence soft 10/25, with Devin Vassell 32/93, with Victor Wembanyama 31/95, without Stephon Castle 6/12"
+   "text": "[research] Dylan Harper over 4.5 ast (@ DAL): p=0.383 (raw 0.346) vs DraftKings implied 0.552 EV -0.307 @ DraftKings | career 37/110, season 7/18, last5 1/5, last10 2/10, vs DAL 2/6, away 16/56, month 12 past seasons 6/15, rest 1 day 22/62, opp defence soft 10/25, with Victor Wembanyama 31/95, with Devin Vassell 32/93, without Stephon Castle 6/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1304,
+   "ev": 0.1367,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -7174,16 +7174,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 61,
-     "n": 93,
-     "rate": 0.656,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 64,
      "n": 95,
      "rate": 0.674,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 61,
+     "n": 93,
+     "rate": 0.656,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 6,
@@ -7194,16 +7194,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dylan Harper under 4.5 ast (@ DAL): p=0.628 (raw 0.654) vs DraftKings implied 0.556 EV +0.130 @ DraftKings | career 73/110, season 11/18, last5 4/5, last10 8/10, vs DAL 4/6, away 40/56, month 12 past seasons 9/15, rest 1 day 40/62, opp defence soft 15/25, with Devin Vassell 61/93, with Victor Wembanyama 64/95, without Stephon Castle 6/12"
+   "text": "[research] Dylan Harper under 4.5 ast (@ DAL): p=0.628 (raw 0.654) vs DraftKings implied 0.552 EV +0.137 @ DraftKings | career 73/110, season 11/18, last5 4/5, last10 8/10, vs DAL 4/6, away 40/56, month 12 past seasons 9/15, rest 1 day 40/62, opp defence soft 15/25, with Victor Wembanyama 64/95, with Devin Vassell 61/93, without Stephon Castle 6/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.5448,
+   "ev": -0.5511,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6897,
+   "implied": 0.6993,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -7269,16 +7269,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 23,
-     "n": 93,
-     "rate": 0.247,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 24,
      "n": 95,
      "rate": 0.253,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 23,
+     "n": 93,
+     "rate": 0.247,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 0,
@@ -7289,16 +7289,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Dylan Harper over 1.5 fg3m (@ DAL): p=0.314 (raw 0.264) vs DraftKings implied 0.690 EV -0.545 @ DraftKings | career 27/110, season 6/18, last5 2/5, last10 3/10, vs DAL 1/6, away 17/56, month 12 past seasons 2/15, rest 1 day 14/62, opp defence middle 10/27, with Devin Vassell 23/93, with Victor Wembanyama 24/95, without Stephon Castle 0/12"
+   "text": "[research] Dylan Harper over 1.5 fg3m (@ DAL): p=0.314 (raw 0.264) vs DraftKings implied 0.699 EV -0.551 @ DraftKings | career 27/110, season 6/18, last5 2/5, last10 3/10, vs DAL 1/6, away 17/56, month 12 past seasons 2/15, rest 1 day 14/62, opp defence middle 10/27, with Victor Wembanyama 24/95, with Devin Vassell 23/93, without Stephon Castle 0/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.0094,
+   "ev": -0.0046,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6897,
+   "implied": 0.6993,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
@@ -7364,16 +7364,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 70,
-     "n": 93,
-     "rate": 0.753,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 71,
      "n": 95,
      "rate": 0.747,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 70,
+     "n": 93,
+     "rate": 0.753,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 12,
@@ -7384,22 +7384,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Dylan Harper under 1.5 fg3m (@ DAL): p=0.696 (raw 0.736) vs DraftKings implied 0.690 EV +0.009 @ DraftKings | career 83/110, season 12/18, last5 3/5, last10 7/10, vs DAL 5/6, away 39/56, month 12 past seasons 13/15, rest 1 day 48/62, opp defence middle 17/27, with Devin Vassell 70/93, with Victor Wembanyama 71/95, without Stephon Castle 12/12"
+   "text": "[research] Dylan Harper under 1.5 fg3m (@ DAL): p=0.696 (raw 0.736) vs DraftKings implied 0.699 EV -0.005 @ DraftKings | career 83/110, season 12/18, last5 3/5, last10 7/10, vs DAL 5/6, away 39/56, month 12 past seasons 13/15, rest 1 day 48/62, opp defence middle 17/27, with Victor Wembanyama 71/95, with Devin Vassell 70/93, without Stephon Castle 12/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.354,
+   "ev": -0.3361,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 17.5,
    "opp": "DAL",
    "player": "Dylan Harper",
    "player_id": "5037871",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.3569,
    "prob_raw": 0.3144,
    "side": "over",
@@ -7459,16 +7459,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 26,
-     "n": 93,
-     "rate": 0.28,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 25,
      "n": 95,
      "rate": 0.263,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 26,
+     "n": 93,
+     "rate": 0.28,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 2,
@@ -7479,22 +7479,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dylan Harper over 17.5 pts (@ DAL): p=0.357 (raw 0.314) vs DraftKings implied 0.552 EV -0.354 @ DraftKings | career 29/110, season 11/18, last5 4/5, last10 6/10, vs DAL 2/6, away 15/56, month 12 past seasons 3/15, rest 1 day 15/62, opp defence middle 7/36, with Devin Vassell 26/93, with Victor Wembanyama 25/95, without Stephon Castle 2/12"
+   "text": "[research] Dylan Harper over 17.5 pts (@ DAL): p=0.357 (raw 0.314) vs DraftKings implied 0.538 EV -0.336 @ DraftKings | career 29/110, season 11/18, last5 4/5, last10 6/10, vs DAL 2/6, away 15/56, month 12 past seasons 3/15, rest 1 day 15/62, opp defence middle 7/36, with Victor Wembanyama 25/95, with Devin Vassell 26/93, without Stephon Castle 2/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1834,
+   "ev": 0.216,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 17.5,
    "opp": "DAL",
    "player": "Dylan Harper",
    "player_id": "5037871",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.6538,
    "prob_raw": 0.6856,
    "side": "under",
@@ -7554,16 +7554,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 67,
-     "n": 93,
-     "rate": 0.72,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 70,
      "n": 95,
      "rate": 0.737,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 67,
+     "n": 93,
+     "rate": 0.72,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 10,
@@ -7574,7 +7574,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dylan Harper under 17.5 pts (@ DAL): p=0.654 (raw 0.686) vs DraftKings implied 0.552 EV +0.183 @ DraftKings | career 81/110, season 7/18, last5 1/5, last10 4/10, vs DAL 4/6, away 41/56, month 12 past seasons 12/15, rest 1 day 47/62, opp defence middle 29/36, with Devin Vassell 67/93, with Victor Wembanyama 70/95, without Stephon Castle 10/12"
+   "text": "[research] Dylan Harper under 17.5 pts (@ DAL): p=0.654 (raw 0.686) vs DraftKings implied 0.538 EV +0.216 @ DraftKings | career 81/110, season 7/18, last5 1/5, last10 4/10, vs DAL 4/6, away 41/56, month 12 past seasons 12/15, rest 1 day 47/62, opp defence middle 29/36, with Victor Wembanyama 70/95, with Devin Vassell 67/93, without Stephon Castle 10/12"
   },
   {
    "book": "DraftKings",
@@ -7649,16 +7649,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 23,
-     "n": 93,
-     "rate": 0.247,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 21,
      "n": 95,
      "rate": 0.221,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 23,
+     "n": 93,
+     "rate": 0.247,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 2,
@@ -7669,7 +7669,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dylan Harper over 18.5 pts (@ DAL): p=0.319 (raw 0.270) vs DraftKings implied 0.559 EV -0.428 @ DraftKings | career 25/110, season 9/18, last5 4/5, last10 5/10, vs DAL 2/6, away 14/56, month 12 past seasons 3/15, rest 1 day 13/62, opp defence middle 6/36, with Devin Vassell 23/93, with Victor Wembanyama 21/95, without Stephon Castle 2/12"
+   "text": "[research] Dylan Harper over 18.5 pts (@ DAL): p=0.319 (raw 0.270) vs DraftKings implied 0.559 EV -0.428 @ DraftKings | career 25/110, season 9/18, last5 4/5, last10 5/10, vs DAL 2/6, away 14/56, month 12 past seasons 3/15, rest 1 day 13/62, opp defence middle 6/36, with Victor Wembanyama 21/95, with Devin Vassell 23/93, without Stephon Castle 2/12"
   },
   {
    "book": "DraftKings",
@@ -7744,16 +7744,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 70,
-     "n": 93,
-     "rate": 0.753,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 74,
      "n": 95,
      "rate": 0.779,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 70,
+     "n": 93,
+     "rate": 0.753,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 10,
@@ -7764,16 +7764,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dylan Harper under 18.5 pts (@ DAL): p=0.691 (raw 0.730) vs DraftKings implied 0.559 EV +0.236 @ DraftKings | career 85/110, season 9/18, last5 1/5, last10 5/10, vs DAL 4/6, away 42/56, month 12 past seasons 12/15, rest 1 day 49/62, opp defence middle 30/36, with Devin Vassell 70/93, with Victor Wembanyama 74/95, without Stephon Castle 10/12"
+   "text": "[research] Dylan Harper under 18.5 pts (@ DAL): p=0.691 (raw 0.730) vs DraftKings implied 0.559 EV +0.236 @ DraftKings | career 85/110, season 9/18, last5 1/5, last10 5/10, vs DAL 4/6, away 42/56, month 12 past seasons 12/15, rest 1 day 49/62, opp defence middle 30/36, with Victor Wembanyama 74/95, with Devin Vassell 70/93, without Stephon Castle 10/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2133,
+   "ev": -0.2317,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -7839,16 +7839,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 42,
-     "n": 93,
-     "rate": 0.452,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 40,
      "n": 95,
      "rate": 0.421,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 42,
+     "n": 93,
+     "rate": 0.452,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 4,
@@ -7859,16 +7859,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper over 4.5 reb (@ DAL): p=0.460 (raw 0.442) vs DraftKings implied 0.585 EV -0.213 @ DraftKings | career 44/110, season 12/18, last5 2/5, last10 5/10, vs DAL 3/6, away 20/56, month 12 past seasons 4/15, rest 1 day 24/62, opp defence middle 18/44, with Devin Vassell 42/93, with Victor Wembanyama 40/95, without Stephon Castle 4/12"
+   "text": "[research] Dylan Harper over 4.5 reb (@ DAL): p=0.460 (raw 0.442) vs DraftKings implied 0.599 EV -0.232 @ DraftKings | career 44/110, season 12/18, last5 2/5, last10 5/10, vs DAL 3/6, away 20/56, month 12 past seasons 4/15, rest 1 day 24/62, opp defence middle 18/44, with Victor Wembanyama 40/95, with Devin Vassell 42/93, without Stephon Castle 4/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0568,
+   "ev": -0.0789,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
@@ -7934,16 +7934,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 51,
-     "n": 93,
-     "rate": 0.548,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 55,
      "n": 95,
      "rate": 0.579,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 51,
+     "n": 93,
+     "rate": 0.548,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 8,
@@ -7954,7 +7954,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper under 4.5 reb (@ DAL): p=0.552 (raw 0.558) vs DraftKings implied 0.585 EV -0.057 @ DraftKings | career 66/110, season 6/18, last5 3/5, last10 5/10, vs DAL 3/6, away 36/56, month 12 past seasons 11/15, rest 1 day 38/62, opp defence middle 26/44, with Devin Vassell 51/93, with Victor Wembanyama 55/95, without Stephon Castle 8/12"
+   "text": "[research] Dylan Harper under 4.5 reb (@ DAL): p=0.552 (raw 0.558) vs DraftKings implied 0.599 EV -0.079 @ DraftKings | career 66/110, season 6/18, last5 3/5, last10 5/10, vs DAL 3/6, away 36/56, month 12 past seasons 11/15, rest 1 day 38/62, opp defence middle 26/44, with Victor Wembanyama 55/95, with Devin Vassell 51/93, without Stephon Castle 8/12"
   },
   {
    "book": "DraftKings",
@@ -8029,16 +8029,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 26,
-     "n": 93,
-     "rate": 0.28,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 25,
      "n": 95,
      "rate": 0.263,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 26,
+     "n": 93,
+     "rate": 0.28,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 3,
@@ -8049,7 +8049,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper over 5.5 reb (@ DAL): p=0.314 (raw 0.264) vs DraftKings implied 0.610 EV -0.485 @ DraftKings | career 27/110, season 7/18, last5 1/5, last10 3/10, vs DAL 0/6, away 10/56, month 12 past seasons 2/15, rest 1 day 14/62, opp defence middle 11/44, with Devin Vassell 26/93, with Victor Wembanyama 25/95, without Stephon Castle 3/12"
+   "text": "[research] Dylan Harper over 5.5 reb (@ DAL): p=0.314 (raw 0.264) vs DraftKings implied 0.610 EV -0.485 @ DraftKings | career 27/110, season 7/18, last5 1/5, last10 3/10, vs DAL 0/6, away 10/56, month 12 past seasons 2/15, rest 1 day 14/62, opp defence middle 11/44, with Victor Wembanyama 25/95, with Devin Vassell 26/93, without Stephon Castle 3/12"
   },
   {
    "book": "DraftKings",
@@ -8124,16 +8124,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 67,
-     "n": 93,
-     "rate": 0.72,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 70,
      "n": 95,
      "rate": 0.737,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 67,
+     "n": 93,
+     "rate": 0.72,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 9,
@@ -8144,16 +8144,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper under 5.5 reb (@ DAL): p=0.696 (raw 0.736) vs DraftKings implied 0.610 EV +0.142 @ DraftKings | career 83/110, season 11/18, last5 4/5, last10 7/10, vs DAL 6/6, away 46/56, month 12 past seasons 13/15, rest 1 day 48/62, opp defence middle 33/44, with Devin Vassell 67/93, with Victor Wembanyama 70/95, without Stephon Castle 9/12"
+   "text": "[research] Dylan Harper under 5.5 reb (@ DAL): p=0.696 (raw 0.736) vs DraftKings implied 0.610 EV +0.142 @ DraftKings | career 83/110, season 11/18, last5 4/5, last10 7/10, vs DAL 6/6, away 46/56, month 12 past seasons 13/15, rest 1 day 48/62, opp defence middle 33/44, with Victor Wembanyama 70/95, with Devin Vassell 67/93, without Stephon Castle 9/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.4002,
+   "ev": -0.383,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -8239,16 +8239,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cooper Flagg over 6.5 ast (vs SA): p=0.345 (raw 0.300) vs DraftKings implied 0.575 EV -0.400 @ DraftKings | career 22/90, season 9/20, last5 3/5, last10 5/10, vs SA 0/5, home 12/44, month 12 past seasons 3/13, rest 1 day 12/49, opp defence tough 1/22, with Kyrie Irving 8/17, with P.J. Washington 19/67, with Zaccharie Risacher 9/20"
+   "text": "[research] Cooper Flagg over 6.5 ast (vs SA): p=0.345 (raw 0.300) vs DraftKings implied 0.559 EV -0.383 @ DraftKings | career 22/90, season 9/20, last5 3/5, last10 5/10, vs SA 0/5, home 12/44, month 12 past seasons 3/13, rest 1 day 12/49, opp defence tough 1/22, with Kyrie Irving 8/17, with P.J. Washington 19/67, with Zaccharie Risacher 9/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1585,
+   "ev": 0.1918,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -8334,16 +8334,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cooper Flagg under 6.5 ast (vs SA): p=0.666 (raw 0.700) vs DraftKings implied 0.575 EV +0.159 @ DraftKings | career 68/90, season 11/20, last5 2/5, last10 5/10, vs SA 5/5, home 32/44, month 12 past seasons 10/13, rest 1 day 37/49, opp defence tough 21/22, with Kyrie Irving 9/17, with P.J. Washington 48/67, with Zaccharie Risacher 11/20"
+   "text": "[research] Cooper Flagg under 6.5 ast (vs SA): p=0.666 (raw 0.700) vs DraftKings implied 0.559 EV +0.192 @ DraftKings | career 68/90, season 11/20, last5 2/5, last10 5/10, vs SA 5/5, home 32/44, month 12 past seasons 10/13, rest 1 day 37/49, opp defence tough 21/22, with Kyrie Irving 9/17, with P.J. Washington 48/67, with Zaccharie Risacher 11/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.253,
+   "ev": -0.249,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "SA",
@@ -8429,16 +8429,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cooper Flagg over 1.5 fg3m (vs SA): p=0.404 (raw 0.371) vs DraftKings implied 0.540 EV -0.253 @ DraftKings | career 29/90, season 10/20, last5 2/5, last10 5/10, vs SA 3/5, home 17/44, month 12 past seasons 2/13, rest 1 day 15/49, opp defence middle 13/33, with Kyrie Irving 9/17, with P.J. Washington 19/67, with Zaccharie Risacher 10/20"
+   "text": "[research] Cooper Flagg over 1.5 fg3m (vs SA): p=0.404 (raw 0.371) vs DraftKings implied 0.538 EV -0.249 @ DraftKings | career 29/90, season 10/20, last5 2/5, last10 5/10, vs SA 3/5, home 17/44, month 12 past seasons 2/13, rest 1 day 15/49, opp defence middle 13/33, with Kyrie Irving 9/17, with P.J. Washington 19/67, with Zaccharie Risacher 10/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1238,
+   "ev": 0.1299,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "SA",
@@ -8524,7 +8524,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cooper Flagg under 1.5 fg3m (vs SA): p=0.608 (raw 0.629) vs DraftKings implied 0.540 EV +0.124 @ DraftKings | career 61/90, season 10/20, last5 3/5, last10 5/10, vs SA 2/5, home 27/44, month 12 past seasons 11/13, rest 1 day 34/49, opp defence middle 20/33, with Kyrie Irving 8/17, with P.J. Washington 48/67, with Zaccharie Risacher 10/20"
+   "text": "[research] Cooper Flagg under 1.5 fg3m (vs SA): p=0.608 (raw 0.629) vs DraftKings implied 0.538 EV +0.130 @ DraftKings | career 61/90, season 10/20, last5 3/5, last10 5/10, vs SA 2/5, home 27/44, month 12 past seasons 11/13, rest 1 day 34/49, opp defence middle 20/33, with Kyrie Irving 8/17, with P.J. Washington 48/67, with Zaccharie Risacher 10/20"
   },
   {
    "book": "DraftKings",
@@ -8539,7 +8539,7 @@
    "opp": "SA",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:13:00Z",
    "prob": 0.4504,
    "prob_raw": 0.4296,
    "side": "over",
@@ -8634,7 +8634,7 @@
    "opp": "SA",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:13:00Z",
    "prob": 0.5612,
    "prob_raw": 0.5704,
    "side": "under",
@@ -8909,11 +8909,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.147,
+   "ev": -0.1034,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -8999,16 +8999,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cooper Flagg over 6.5 reb (vs SA): p=0.485 (raw 0.473) vs DraftKings implied 0.568 EV -0.147 @ DraftKings | career 45/90, season 9/20, last5 3/5, last10 5/10, vs SA 2/5, home 22/44, month 12 past seasons 4/13, rest 1 day 20/49, opp defence middle 13/33, with Kyrie Irving 8/17, with P.J. Washington 35/67, with Zaccharie Risacher 9/20"
+   "text": "[research] Cooper Flagg over 6.5 reb (vs SA): p=0.485 (raw 0.473) vs DraftKings implied 0.540 EV -0.103 @ DraftKings | career 45/90, season 9/20, last5 3/5, last10 5/10, vs SA 2/5, home 22/44, month 12 past seasons 4/13, rest 1 day 20/49, opp defence middle 13/33, with Kyrie Irving 8/17, with P.J. Washington 35/67, with Zaccharie Risacher 9/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0723,
+   "ev": -0.0249,
    "fair": null,
    "game_id": "401909451",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -9094,7 +9094,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cooper Flagg under 6.5 reb (vs SA): p=0.527 (raw 0.527) vs DraftKings implied 0.568 EV -0.072 @ DraftKings | career 45/90, season 11/20, last5 2/5, last10 5/10, vs SA 3/5, home 22/44, month 12 past seasons 9/13, rest 1 day 29/49, opp defence middle 20/33, with Kyrie Irving 9/17, with P.J. Washington 32/67, with Zaccharie Risacher 11/20"
+   "text": "[research] Cooper Flagg under 6.5 reb (vs SA): p=0.527 (raw 0.527) vs DraftKings implied 0.540 EV -0.025 @ DraftKings | career 45/90, season 11/20, last5 2/5, last10 5/10, vs SA 3/5, home 22/44, month 12 past seasons 9/13, rest 1 day 29/49, opp defence middle 20/33, with Kyrie Irving 9/17, with P.J. Washington 32/67, with Zaccharie Risacher 11/20"
   },
   {
    "book": "DraftKings",
@@ -9169,16 +9169,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 119,
-     "n": 187,
-     "rate": 0.636,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 51,
      "n": 95,
      "rate": 0.537,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 119,
+     "n": 187,
+     "rate": 0.636,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 53,
@@ -9189,7 +9189,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 2.5 ast (@ DAL): p=0.600 (raw 0.619) vs DraftKings implied 0.595 EV +0.007 @ DraftKings | career 139/224, season 13/21, last5 3/5, last10 7/10, vs DAL 4/10, away 64/108, month 12 past seasons 23/32, rest 1 day 79/128, opp defence soft 35/58, with Devin Vassell 119/187, with Dylan Harper 51/95, without Stephon Castle 53/77"
+   "text": "[research] Victor Wembanyama over 2.5 ast (@ DAL): p=0.600 (raw 0.619) vs DraftKings implied 0.595 EV +0.007 @ DraftKings | career 139/224, season 13/21, last5 3/5, last10 7/10, vs DAL 4/10, away 64/108, month 12 past seasons 23/32, rest 1 day 79/128, opp defence soft 35/58, with Dylan Harper 51/95, with Devin Vassell 119/187, without Stephon Castle 53/77"
   },
   {
    "book": "DraftKings",
@@ -9264,16 +9264,16 @@
      "split": "opp defence soft"
     },
     {
-     "hits": 68,
-     "n": 187,
-     "rate": 0.364,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 44,
      "n": 95,
      "rate": 0.463,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 68,
+     "n": 187,
+     "rate": 0.364,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 24,
@@ -9284,7 +9284,197 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 2.5 ast (@ DAL): p=0.412 (raw 0.381) vs DraftKings implied 0.595 EV -0.308 @ DraftKings | career 85/224, season 8/21, last5 2/5, last10 3/10, vs DAL 6/10, away 44/108, month 12 past seasons 9/32, rest 1 day 49/128, opp defence soft 23/58, with Devin Vassell 68/187, with Dylan Harper 44/95, without Stephon Castle 24/77"
+   "text": "[research] Victor Wembanyama under 2.5 ast (@ DAL): p=0.412 (raw 0.381) vs DraftKings implied 0.595 EV -0.308 @ DraftKings | career 85/224, season 8/21, last5 2/5, last10 3/10, vs DAL 6/10, away 44/108, month 12 past seasons 9/32, rest 1 day 49/128, opp defence soft 23/58, with Dylan Harper 44/95, with Devin Vassell 68/187, without Stephon Castle 24/77"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-04",
+   "ev": -0.2839,
+   "fair": null,
+   "game_id": "401909451",
+   "home": false,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DAL",
+   "player": "Victor Wembanyama",
+   "player_id": "5104157",
+   "price_observed_at": "2026-12-05T00:56:19Z",
+   "prob": 0.4366,
+   "prob_raw": 0.4123,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 95,
+     "n": 224,
+     "rate": 0.424,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 21,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 42,
+     "n": 108,
+     "rate": 0.389,
+     "split": "away"
+    },
+    {
+     "hits": 16,
+     "n": 32,
+     "rate": 0.5,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 53,
+     "n": 128,
+     "rate": 0.414,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 27,
+     "n": 58,
+     "rate": 0.466,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 29,
+     "n": 95,
+     "rate": 0.305,
+     "split": "with Dylan Harper"
+    },
+    {
+     "hits": 82,
+     "n": 187,
+     "rate": 0.439,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 42,
+     "n": 77,
+     "rate": 0.545,
+     "split": "without Stephon Castle"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Victor Wembanyama over 3.5 ast (@ DAL): p=0.437 (raw 0.412) vs DraftKings implied 0.610 EV -0.284 @ DraftKings | career 95/224, season 7/21, last5 1/5, last10 4/10, vs DAL 3/10, away 42/108, month 12 past seasons 16/32, rest 1 day 53/128, opp defence soft 27/58, with Dylan Harper 29/95, with Devin Vassell 82/187, without Stephon Castle 42/77"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-04",
+   "ev": -0.0572,
+   "fair": null,
+   "game_id": "401909451",
+   "home": false,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DAL",
+   "player": "Victor Wembanyama",
+   "player_id": "5104157",
+   "price_observed_at": "2026-12-05T00:56:19Z",
+   "prob": 0.5749,
+   "prob_raw": 0.5877,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 129,
+     "n": 224,
+     "rate": 0.576,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 21,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 66,
+     "n": 108,
+     "rate": 0.611,
+     "split": "away"
+    },
+    {
+     "hits": 16,
+     "n": 32,
+     "rate": 0.5,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 75,
+     "n": 128,
+     "rate": 0.586,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 31,
+     "n": 58,
+     "rate": 0.534,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 66,
+     "n": 95,
+     "rate": 0.695,
+     "split": "with Dylan Harper"
+    },
+    {
+     "hits": 105,
+     "n": 187,
+     "rate": 0.561,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 35,
+     "n": 77,
+     "rate": 0.455,
+     "split": "without Stephon Castle"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Victor Wembanyama under 3.5 ast (@ DAL): p=0.575 (raw 0.588) vs DraftKings implied 0.610 EV -0.057 @ DraftKings | career 129/224, season 14/21, last5 4/5, last10 6/10, vs DAL 7/10, away 66/108, month 12 past seasons 16/32, rest 1 day 75/128, opp defence soft 31/58, with Dylan Harper 66/95, with Devin Vassell 105/187, without Stephon Castle 35/77"
   },
   {
    "book": "DraftKings",
@@ -9359,16 +9549,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 113,
-     "n": 187,
-     "rate": 0.604,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 50,
      "n": 95,
      "rate": 0.526,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 113,
+     "n": 187,
+     "rate": 0.604,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 48,
@@ -9379,7 +9569,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 1.5 fg3m (@ DAL): p=0.598 (raw 0.617) vs DraftKings implied 0.658 EV -0.091 @ DraftKings | career 138/224, season 14/21, last5 4/5, last10 7/10, vs DAL 5/10, away 65/108, month 12 past seasons 18/32, rest 1 day 80/128, opp defence middle 37/52, with Devin Vassell 113/187, with Dylan Harper 50/95, without Stephon Castle 48/77"
+   "text": "[research] Victor Wembanyama over 1.5 fg3m (@ DAL): p=0.598 (raw 0.617) vs DraftKings implied 0.658 EV -0.091 @ DraftKings | career 138/224, season 14/21, last5 4/5, last10 7/10, vs DAL 5/10, away 65/108, month 12 past seasons 18/32, rest 1 day 80/128, opp defence middle 37/52, with Dylan Harper 50/95, with Devin Vassell 113/187, without Stephon Castle 48/77"
   },
   {
    "book": "DraftKings",
@@ -9454,16 +9644,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 74,
-     "n": 187,
-     "rate": 0.396,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 45,
      "n": 95,
      "rate": 0.474,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 74,
+     "n": 187,
+     "rate": 0.396,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 29,
@@ -9474,7 +9664,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 1.5 fg3m (@ DAL): p=0.413 (raw 0.383) vs DraftKings implied 0.658 EV -0.372 @ DraftKings | career 86/224, season 7/21, last5 1/5, last10 3/10, vs DAL 5/10, away 43/108, month 12 past seasons 14/32, rest 1 day 48/128, opp defence middle 15/52, with Devin Vassell 74/187, with Dylan Harper 45/95, without Stephon Castle 29/77"
+   "text": "[research] Victor Wembanyama under 1.5 fg3m (@ DAL): p=0.413 (raw 0.383) vs DraftKings implied 0.658 EV -0.372 @ DraftKings | career 86/224, season 7/21, last5 1/5, last10 3/10, vs DAL 5/10, away 43/108, month 12 past seasons 14/32, rest 1 day 48/128, opp defence middle 15/52, with Dylan Harper 45/95, with Devin Vassell 74/187, without Stephon Castle 29/77"
   },
   {
    "book": "DraftKings",
@@ -9549,16 +9739,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 46,
-     "n": 187,
-     "rate": 0.246,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 27,
      "n": 95,
      "rate": 0.284,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 46,
+     "n": 187,
+     "rate": 0.246,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 14,
@@ -9569,7 +9759,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 29.5 pts (@ DAL): p=0.331 (raw 0.284) vs DraftKings implied 0.546 EV -0.395 @ DraftKings | career 56/224, season 11/21, last5 4/5, last10 6/10, vs DAL 3/10, away 23/108, month 12 past seasons 9/32, rest 1 day 35/128, opp defence middle 16/65, with Devin Vassell 46/187, with Dylan Harper 27/95, without Stephon Castle 14/77"
+   "text": "[research] Victor Wembanyama over 29.5 pts (@ DAL): p=0.331 (raw 0.284) vs DraftKings implied 0.546 EV -0.395 @ DraftKings | career 56/224, season 11/21, last5 4/5, last10 6/10, vs DAL 3/10, away 23/108, month 12 past seasons 9/32, rest 1 day 35/128, opp defence middle 16/65, with Dylan Harper 27/95, with Devin Vassell 46/187, without Stephon Castle 14/77"
   },
   {
    "book": "DraftKings",
@@ -9644,16 +9834,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 141,
-     "n": 187,
-     "rate": 0.754,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 68,
      "n": 95,
      "rate": 0.716,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 141,
+     "n": 187,
+     "rate": 0.754,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 63,
@@ -9664,22 +9854,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 29.5 pts (@ DAL): p=0.679 (raw 0.716) vs DraftKings implied 0.546 EV +0.243 @ DraftKings | career 168/224, season 10/21, last5 1/5, last10 4/10, vs DAL 7/10, away 85/108, month 12 past seasons 23/32, rest 1 day 93/128, opp defence middle 49/65, with Devin Vassell 141/187, with Dylan Harper 68/95, without Stephon Castle 63/77"
+   "text": "[research] Victor Wembanyama under 29.5 pts (@ DAL): p=0.679 (raw 0.716) vs DraftKings implied 0.546 EV +0.243 @ DraftKings | career 168/224, season 10/21, last5 1/5, last10 4/10, vs DAL 7/10, away 85/108, month 12 past seasons 23/32, rest 1 day 93/128, opp defence middle 49/65, with Dylan Harper 68/95, with Devin Vassell 141/187, without Stephon Castle 63/77"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.4568,
+   "ev": -0.4538,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 30.5,
    "opp": "DAL",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.3001,
    "prob_raw": 0.2482,
    "side": "over",
@@ -9739,16 +9929,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 40,
-     "n": 187,
-     "rate": 0.214,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 25,
      "n": 95,
      "rate": 0.263,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 40,
+     "n": 187,
+     "rate": 0.214,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 12,
@@ -9759,22 +9949,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 30.5 pts (@ DAL): p=0.300 (raw 0.248) vs DraftKings implied 0.552 EV -0.457 @ DraftKings | career 49/224, season 10/21, last5 4/5, last10 6/10, vs DAL 3/10, away 19/108, month 12 past seasons 6/32, rest 1 day 30/128, opp defence middle 14/65, with Devin Vassell 40/187, with Dylan Harper 25/95, without Stephon Castle 12/77"
+   "text": "[research] Victor Wembanyama over 30.5 pts (@ DAL): p=0.300 (raw 0.248) vs DraftKings implied 0.549 EV -0.454 @ DraftKings | career 49/224, season 10/21, last5 4/5, last10 6/10, vs DAL 3/10, away 19/108, month 12 past seasons 6/32, rest 1 day 30/128, opp defence middle 14/65, with Dylan Harper 25/95, with Devin Vassell 40/187, without Stephon Castle 12/77"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.2845,
+   "ev": 0.2916,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 30.5,
    "opp": "DAL",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.7097,
    "prob_raw": 0.7518,
    "side": "under",
@@ -9834,16 +10024,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 147,
-     "n": 187,
-     "rate": 0.786,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 70,
      "n": 95,
      "rate": 0.737,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 147,
+     "n": 187,
+     "rate": 0.786,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 65,
@@ -9854,16 +10044,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 30.5 pts (@ DAL): p=0.710 (raw 0.752) vs DraftKings implied 0.552 EV +0.284 @ DraftKings | career 175/224, season 11/21, last5 1/5, last10 4/10, vs DAL 7/10, away 89/108, month 12 past seasons 26/32, rest 1 day 98/128, opp defence middle 51/65, with Devin Vassell 147/187, with Dylan Harper 70/95, without Stephon Castle 65/77"
+   "text": "[research] Victor Wembanyama under 30.5 pts (@ DAL): p=0.710 (raw 0.752) vs DraftKings implied 0.549 EV +0.292 @ DraftKings | career 175/224, season 11/21, last5 1/5, last10 4/10, vs DAL 7/10, away 89/108, month 12 past seasons 26/32, rest 1 day 98/128, opp defence middle 51/65, with Dylan Harper 70/95, with Devin Vassell 147/187, without Stephon Castle 65/77"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.2754,
+   "ev": -0.2675,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "DAL",
@@ -9929,16 +10119,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 70,
-     "n": 187,
-     "rate": 0.374,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 36,
      "n": 95,
      "rate": 0.379,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 70,
+     "n": 187,
+     "rate": 0.374,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 23,
@@ -9949,16 +10139,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 12.5 reb (@ DAL): p=0.394 (raw 0.359) vs DraftKings implied 0.543 EV -0.275 @ DraftKings | career 78/224, season 9/21, last5 3/5, last10 4/10, vs DAL 3/10, away 33/108, month 12 past seasons 10/32, rest 1 day 48/128, opp defence middle 29/80, with Devin Vassell 70/187, with Dylan Harper 36/95, without Stephon Castle 23/77"
+   "text": "[research] Victor Wembanyama over 12.5 reb (@ DAL): p=0.394 (raw 0.359) vs DraftKings implied 0.538 EV -0.268 @ DraftKings | career 78/224, season 9/21, last5 3/5, last10 4/10, vs DAL 3/10, away 33/108, month 12 past seasons 10/32, rest 1 day 48/128, opp defence middle 29/80, with Dylan Harper 36/95, with Devin Vassell 70/187, without Stephon Castle 23/77"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": 0.1359,
+   "ev": 0.1482,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "DAL",
@@ -10024,16 +10214,16 @@
      "split": "opp defence middle"
     },
     {
-     "hits": 117,
-     "n": 187,
-     "rate": 0.626,
-     "split": "with Devin Vassell"
-    },
-    {
      "hits": 59,
      "n": 95,
      "rate": 0.621,
      "split": "with Dylan Harper"
+    },
+    {
+     "hits": 117,
+     "n": 187,
+     "rate": 0.626,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 54,
@@ -10044,7 +10234,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 12.5 reb (@ DAL): p=0.617 (raw 0.641) vs DraftKings implied 0.543 EV +0.136 @ DraftKings | career 146/224, season 12/21, last5 2/5, last10 6/10, vs DAL 7/10, away 75/108, month 12 past seasons 22/32, rest 1 day 80/128, opp defence middle 51/80, with Devin Vassell 117/187, with Dylan Harper 59/95, without Stephon Castle 54/77"
+   "text": "[research] Victor Wembanyama under 12.5 reb (@ DAL): p=0.617 (raw 0.641) vs DraftKings implied 0.538 EV +0.148 @ DraftKings | career 146/224, season 12/21, last5 2/5, last10 6/10, vs DAL 7/10, away 75/108, month 12 past seasons 22/32, rest 1 day 80/128, opp defence middle 51/80, with Dylan Harper 59/95, with Devin Vassell 117/187, without Stephon Castle 54/77"
   },
   {
    "book": "DraftKings",
@@ -11389,7 +11579,7 @@
    "opp": "SA",
    "player": "Kyrie Irving",
    "player_id": "6442",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.5794,
    "prob_raw": 0.5933,
    "side": "over",
@@ -11484,7 +11674,7 @@
    "opp": "SA",
    "player": "Kyrie Irving",
    "player_id": "6442",
-   "price_observed_at": "2026-12-05T00:09:02Z",
+   "price_observed_at": "2026-12-05T00:56:19Z",
    "prob": 0.4321,
    "prob_raw": 0.4067,
    "side": "under",
@@ -11949,37 +12139,37 @@
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.3058,
+   "ev": -0.4544,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6579,
    "k": 40.0,
-   "line": 3.5,
+   "line": 2.5,
    "opp": "DAL",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-05T00:09:02Z",
-   "prob": 0.4366,
-   "prob_raw": 0.4123,
+   "price_observed_at": "2026-12-05T00:56:19Z",
+   "prob": 0.359,
+   "prob_raw": 0.3168,
    "side": "over",
    "splits": [
     {
-     "hits": 95,
+     "hits": 73,
      "n": 224,
-     "rate": 0.424,
+     "rate": 0.326,
      "split": "career"
     },
     {
-     "hits": 7,
+     "hits": 8,
      "n": 21,
-     "rate": 0.333,
+     "rate": 0.381,
      "split": "season"
     },
     {
-     "hits": 1,
+     "hits": 3,
      "n": 5,
-     "rate": 0.2,
+     "rate": 0.6,
      "split": "last5"
     },
     {
@@ -11989,92 +12179,92 @@
      "split": "last10"
     },
     {
-     "hits": 3,
+     "hits": 2,
      "n": 10,
-     "rate": 0.3,
+     "rate": 0.2,
      "split": "vs DAL"
     },
     {
-     "hits": 42,
+     "hits": 30,
      "n": 108,
-     "rate": 0.389,
+     "rate": 0.278,
      "split": "away"
     },
     {
-     "hits": 16,
+     "hits": 10,
      "n": 32,
-     "rate": 0.5,
+     "rate": 0.312,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 53,
+     "hits": 42,
      "n": 128,
-     "rate": 0.414,
+     "rate": 0.328,
      "split": "rest 1 day"
     },
     {
-     "hits": 27,
-     "n": 58,
-     "rate": 0.466,
-     "split": "opp defence soft"
+     "hits": 19,
+     "n": 52,
+     "rate": 0.365,
+     "split": "opp defence middle"
     },
     {
-     "hits": 82,
-     "n": 187,
-     "rate": 0.439,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 29,
+     "hits": 24,
      "n": 95,
-     "rate": 0.305,
+     "rate": 0.253,
      "split": "with Dylan Harper"
     },
     {
-     "hits": 42,
+     "hits": 60,
+     "n": 187,
+     "rate": 0.321,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 20,
      "n": 77,
-     "rate": 0.545,
+     "rate": 0.26,
      "split": "without Stephon Castle"
     }
    ],
-   "stat": "ast",
+   "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 3.5 ast (@ DAL): p=0.437 (raw 0.412) vs DraftKings implied 0.629 EV -0.306 @ DraftKings | career 95/224, season 7/21, last5 1/5, last10 4/10, vs DAL 3/10, away 42/108, month 12 past seasons 16/32, rest 1 day 53/128, opp defence soft 27/58, with Devin Vassell 82/187, with Dylan Harper 29/95, without Stephon Castle 42/77"
+   "text": "[research] Victor Wembanyama over 2.5 fg3m (@ DAL): p=0.359 (raw 0.317) vs DraftKings implied 0.658 EV -0.454 @ DraftKings | career 73/224, season 8/21, last5 3/5, last10 4/10, vs DAL 2/10, away 30/108, month 12 past seasons 10/32, rest 1 day 42/128, opp defence middle 19/52, with Dylan Harper 24/95, with Devin Vassell 60/187, without Stephon Castle 20/77"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-04",
-   "ev": -0.0859,
+   "ev": -0.0093,
    "fair": null,
    "game_id": "401909451",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6579,
    "k": 40.0,
-   "line": 3.5,
+   "line": 2.5,
    "opp": "DAL",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-05T00:09:02Z",
-   "prob": 0.5749,
-   "prob_raw": 0.5877,
+   "price_observed_at": "2026-12-05T00:56:19Z",
+   "prob": 0.6518,
+   "prob_raw": 0.6832,
    "side": "under",
    "splits": [
     {
-     "hits": 129,
+     "hits": 151,
      "n": 224,
-     "rate": 0.576,
+     "rate": 0.674,
      "split": "career"
     },
     {
-     "hits": 14,
+     "hits": 13,
      "n": 21,
-     "rate": 0.667,
+     "rate": 0.619,
      "split": "season"
     },
     {
-     "hits": 4,
+     "hits": 2,
      "n": 5,
-     "rate": 0.8,
+     "rate": 0.4,
      "split": "last5"
     },
     {
@@ -12084,60 +12274,60 @@
      "split": "last10"
     },
     {
-     "hits": 7,
+     "hits": 8,
      "n": 10,
-     "rate": 0.7,
+     "rate": 0.8,
      "split": "vs DAL"
     },
     {
-     "hits": 66,
+     "hits": 78,
      "n": 108,
-     "rate": 0.611,
+     "rate": 0.722,
      "split": "away"
     },
     {
-     "hits": 16,
+     "hits": 22,
      "n": 32,
-     "rate": 0.5,
+     "rate": 0.688,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 75,
+     "hits": 86,
      "n": 128,
-     "rate": 0.586,
+     "rate": 0.672,
      "split": "rest 1 day"
     },
     {
-     "hits": 31,
-     "n": 58,
-     "rate": 0.534,
-     "split": "opp defence soft"
+     "hits": 33,
+     "n": 52,
+     "rate": 0.635,
+     "split": "opp defence middle"
     },
     {
-     "hits": 105,
-     "n": 187,
-     "rate": 0.561,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 66,
+     "hits": 71,
      "n": 95,
-     "rate": 0.695,
+     "rate": 0.747,
      "split": "with Dylan Harper"
     },
     {
-     "hits": 35,
+     "hits": 127,
+     "n": 187,
+     "rate": 0.679,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 57,
      "n": 77,
-     "rate": 0.455,
+     "rate": 0.74,
      "split": "without Stephon Castle"
     }
    ],
-   "stat": "ast",
+   "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 3.5 ast (@ DAL): p=0.575 (raw 0.588) vs DraftKings implied 0.629 EV -0.086 @ DraftKings | career 129/224, season 14/21, last5 4/5, last10 6/10, vs DAL 7/10, away 66/108, month 12 past seasons 16/32, rest 1 day 75/128, opp defence soft 31/58, with Devin Vassell 105/187, with Dylan Harper 66/95, without Stephon Castle 35/77"
+   "text": "[research] Victor Wembanyama under 2.5 fg3m (@ DAL): p=0.652 (raw 0.683) vs DraftKings implied 0.658 EV -0.009 @ DraftKings | career 151/224, season 13/21, last5 2/5, last10 6/10, vs DAL 8/10, away 78/108, month 12 past seasons 22/32, rest 1 day 86/128, opp defence middle 33/52, with Dylan Harper 71/95, with Devin Vassell 127/187, without Stephon Castle 57/77"
   }
  ],
- "run_id": "run-2026-12-05T00:09:02Z",
+ "run_id": "run-2026-12-05T00:56:19Z",
  "slate": "2026-12-04",
  "status": "research/watchlist only"
 }
