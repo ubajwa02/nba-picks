@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 125-74 on 199 graded posted picks, +7.44u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 119-71 (+5.31u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 42-23 (+8.73u); gap<5pts 80-50 (-2.73u); gap>=15pts 3-1 (+1.44u).
+- 126-74 on 200 graded posted picks, +8.15u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 120-71 (+6.02u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 43-23 (+9.44u); gap<5pts 80-50 (-2.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 47-32 (-1.01u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=71560): model Brier 0.1759 vs book 0.1717 (lower is better).
+- By prop split sample: fuller splits 48-32 (-0.30u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=71700): model Brier 0.176 vs book 0.1718 (lower is better).
+
+## 2026-12-04
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| LeBron James u7.5 reb | win | +0.71 | 0.657 | 0.585 | +0.12 |  | career 167/312, season 11/17, last10 8/10 |
 
 ## 2026-12-03
 
