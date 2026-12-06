@@ -1,48 +1,48 @@
 # Live scorecard
 
-Settled predictions since 2026-10-20: **71838** (deduplicated). Descriptive only: tiny sample, no inference. Market prob = 1/price (includes vig).
+Settled predictions since 2026-10-20: **72094** (deduplicated). Descriptive only: tiny sample, no inference. Market prob = 1/price (includes vig).
 
-Brier: model 0.1762 vs market-implied 0.172 (n=71838; lower is better).
+Brier: model 0.1765 vs market-implied 0.1723 (n=72094; lower is better).
 
 ## Calibration
 
 | prob bucket | n | predicted | market | actual |
 |---|---|---|---|---|
-| <40% | 35283 | 0.142 | 0.218 | 0.169 |
-| 40-50% | 10529 | 0.452 | 0.553 | 0.490 |
-| 50-60% | 10644 | 0.548 | 0.576 | 0.518 |
-| 60-70% | 7011 | 0.645 | 0.617 | 0.588 |
-| >=70% | 8371 | 0.825 | 0.799 | 0.754 |
+| <40% | 35339 | 0.142 | 0.219 | 0.170 |
+| 40-50% | 10601 | 0.452 | 0.553 | 0.490 |
+| 50-60% | 10716 | 0.548 | 0.576 | 0.518 |
+| 60-70% | 7053 | 0.645 | 0.617 | 0.588 |
+| >=70% | 8385 | 0.825 | 0.799 | 0.754 |
 
 ## By EV bucket
 
 | group | n | wins | win rate | units |
 |---|---|---|---|---|
-| EV 0-5% | 1490 | 734 | 0.493 | -190.69 |
-| EV 5-15% | 2020 | 1039 | 0.514 | -158.79 |
-| EV<0 | 13466 | 6657 | 0.494 | -1684.80 |
-| EV>=15% | 2359 | 1221 | 0.518 | -125.03 |
+| EV 0-5% | 1502 | 740 | 0.493 | -192.44 |
+| EV 5-15% | 2039 | 1053 | 0.516 | -152.98 |
+| EV<0 | 13570 | 6705 | 0.494 | -1704.53 |
+| EV>=15% | 2372 | 1227 | 0.517 | -127.51 |
 
 ## By market
 
 | group | n | wins | win rate | units |
 |---|---|---|---|---|
-| ml | 584 | 292 | 0.500 | -30.15 |
-| prop | 69245 | 25790 | 0.372 | -17102.19 |
-| spread | 930 | 465 | 0.500 | -42.51 |
-| total | 1079 | 539 | 0.500 | -50.40 |
+| ml | 588 | 294 | 0.500 | -30.24 |
+| prop | 69483 | 25909 | 0.373 | -17134.26 |
+| spread | 936 | 468 | 0.500 | -42.76 |
+| total | 1087 | 543 | 0.500 | -50.72 |
 
 ## By decision
 
 | group | n | wins | win rate | units |
 |---|---|---|---|---|
-| hold | 3913 | 2022 | 0.517 | -237.26 |
-| reject | 67107 | 24643 | 0.367 | -16921.86 |
-| watch | 818 | 421 | 0.515 | -66.13 |
+| hold | 3926 | 2028 | 0.517 | -239.74 |
+| reject | 67326 | 24748 | 0.368 | -16958.06 |
+| watch | 842 | 438 | 0.520 | -60.18 |
 
 ## Posted leans (1u flat)
 
-Record 126-75-0, +7.15u, pending 1.
+Record 127-75-0, +7.78u, pending 0.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -252,7 +252,7 @@ Record 126-75-0, +7.15u, pending 1.
 | 2026-12-03 | Scoot Henderson u2.5 ast | -149 | 2 | win | +0.67 |
 | 2026-12-04 | LeBron James u7.5 reb | -141 | 4 | win | +0.71 |
 | 2026-12-04 | Stephon Castle o6.5 ast | -132 | 4 | loss | -1.00 |
-| 2026-12-05 | Daniss Jenkins u5.5 ast | -161 | None | pending | +0.00 |
+| 2026-12-05 | Daniss Jenkins u5.5 ast | -161 | 3 | win | +0.62 |
 
 ## Rows
 
@@ -554,6 +554,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Scoot Henderson pts under 14.5 (401909896) | hold | 0.806 | 0.562 | +0.434 | win |
 | prop | Collin Murray-Boyles pts under 14.5 (401910012) | hold | 0.810 | 0.565 | +0.434 | win |
 | total | over 223.5 (401910000) | hold | 0.751 | 0.524 | +0.434 | loss |
+| prop | Kris Murray reb under 4.5 (401909453) | hold | 0.838 | 0.585 | +0.433 | loss |
 | prop | Brice Sensabaugh pts under 15.5 (401910017) | hold | 0.770 | 0.538 | +0.433 | win |
 | prop | Austin Reaves pts under 26.5 (401909946) | hold | 0.770 | 0.538 | +0.432 | loss |
 | prop | Bennett Stirtz pts under 7.5 (401909902) | hold | 0.774 | 0.541 | +0.432 | loss |
@@ -736,6 +737,7 @@ Record 126-75-0, +7.15u, pending 1.
 | ml | home (401909980) | hold | 0.250 | 0.182 | +0.377 | loss |
 | spread | home 6.5 (401909935) | hold | 0.733 | 0.533 | +0.376 | win |
 | prop | Fred VanVleet ast under 6.5 (401909283) | hold | 0.786 | 0.571 | +0.376 | win |
+| prop | Isaiah Joe pts under 15.5 (401909452) | hold | 0.740 | 0.538 | +0.376 | loss |
 | prop | Mikal Bridges pts under 11.5 (401909319) | hold | 0.764 | 0.556 | +0.376 | loss |
 | prop | Shai Gilgeous-Alexander pts under 33.5 (401909975) | hold | 0.752 | 0.546 | +0.375 | win |
 | total | under 239.5 (401909839) | hold | 0.720 | 0.524 | +0.375 | loss |
@@ -755,6 +757,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jake LaRavia pts under 7.5 (401910005) | hold | 0.750 | 0.546 | +0.372 | win |
 | prop | Sidy Cissoko pts under 5.5 (401909932) | hold | 0.771 | 0.562 | +0.372 | loss |
 | prop | Bones Hyland fg3m under 2.5 (401909331) | hold | 0.754 | 0.549 | +0.372 | loss |
+| ml | home (401909452) | hold | 0.506 | 0.369 | +0.372 | loss |
 | spread | home 5.5 (401909935) | hold | 0.706 | 0.515 | +0.372 | win |
 | prop | Darryn Peterson ast under 4.5 (401909928) | hold | 0.762 | 0.556 | +0.372 | loss |
 | prop | Scottie Barnes pts under 21.5 (401909885) | hold | 0.733 | 0.535 | +0.372 | loss |
@@ -860,6 +863,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Herbert Jones pts under 8.5 (401910000) | hold | 0.761 | 0.565 | +0.347 | win |
 | prop | Sam Hauser pts over 6.5 (401910015) | hold | 0.732 | 0.543 | +0.347 | win |
 | prop | Tyrese Maxey ast under 6.5 (401909897) | hold | 0.783 | 0.581 | +0.346 | win |
+| prop | Kris Murray pts under 6.5 (401909453) | hold | 0.744 | 0.552 | +0.346 | loss |
 | prop | Isaiah Hartenstein pts under 9.5 (401909929) | hold | 0.660 | 0.490 | +0.346 | win |
 | prop | Brayden Burries ast under 3.5 (401909992) | hold | 0.805 | 0.599 | +0.345 | loss |
 | prop | Daniss Jenkins ast under 6.5 (401910062) | hold | 0.768 | 0.571 | +0.345 | win |
@@ -1138,6 +1142,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Moritz Wagner pts over 7.5 (401909306) | hold | 0.712 | 0.549 | +0.297 | loss |
 | prop | Darius Garland reb under 3.5 (401909920) | hold | 0.831 | 0.641 | +0.296 | loss |
 | prop | Keegan Murray pts under 12.5 (401910083) | hold | 0.708 | 0.546 | +0.296 | win |
+| prop | Scoot Henderson ast under 3.5 (401909453) | hold | 0.805 | 0.621 | +0.296 | win |
 | prop | Shai Gilgeous-Alexander fg3m under 1.5 (401909902) | hold | 0.592 | 0.457 | +0.296 | loss |
 | prop | Joel Embiid fg3m under 1.5 (401910010) | hold | 0.888 | 0.685 | +0.296 | win |
 | prop | Derik Queen pts over 9.5 (401909310) | hold | 0.704 | 0.543 | +0.296 | win |
@@ -1296,6 +1301,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Trae Young pts under 20.5 (401909287) | hold | 0.688 | 0.541 | +0.273 | loss |
 | prop | Donovan Mitchell pts under 26.5 (401909995) | hold | 0.684 | 0.538 | +0.273 | loss |
 | prop | Stephon Castle reb under 6.5 (401910066) | hold | 0.758 | 0.595 | +0.273 | loss |
+| spread | home 5.5 (401909452) | hold | 0.664 | 0.522 | +0.272 | loss |
 | prop | Dean Wade pts under 5.5 (401909997) | hold | 0.684 | 0.538 | +0.272 | loss |
 | prop | Landry Shamet pts under 10.5 (401909940) | hold | 0.707 | 0.556 | +0.272 | win |
 | prop | Dyson Daniels pts under 11.5 (401909909) | hold | 0.680 | 0.535 | +0.272 | win |
@@ -1429,6 +1435,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | away 2.5 (401910037) | hold | 0.647 | 0.515 | +0.257 | win |
 | ml | away (401909298) | hold | 0.576 | 0.459 | +0.256 | loss |
 | prop | Darius Garland pts under 21.5 (401909950) | hold | 0.683 | 0.543 | +0.256 | loss |
+| prop | Scoot Henderson pts under 15.5 (401909453) | hold | 0.694 | 0.552 | +0.256 | win |
 | prop | Donovan Mitchell pts under 26.5 (401909298) | hold | 0.668 | 0.532 | +0.256 | win |
 | prop | Damian Lillard pts under 19.5 (401909944) | hold | 0.638 | 0.508 | +0.256 | win |
 | prop | Nikola Jokic pts under 26.5 (401909980) | hold | 0.683 | 0.543 | +0.256 | win |
@@ -1462,6 +1469,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jarrett Allen pts under 14.5 (401909307) | hold | 0.669 | 0.535 | +0.251 | win |
 | prop | Toumani Camara fg3m under 2.5 (401910089) | hold | 0.680 | 0.543 | +0.251 | loss |
 | prop | RJ Barrett pts over 20.5 (401909931) | hold | 0.680 | 0.543 | +0.251 | win |
+| prop | Robert Williams III pts over 4.5 (401909453) | hold | 0.683 | 0.546 | +0.251 | loss |
 | prop | Kris Dunn ast over 2.5 (401910025) | hold | 0.786 | 0.629 | +0.250 | win |
 | prop | Bobby Portis pts under 7.5 (401910086) | hold | 0.679 | 0.543 | +0.250 | loss |
 | prop | Ja'Kobe Walter reb under 3.5 (401909955) | hold | 0.561 | 0.448 | +0.250 | loss |
@@ -1682,6 +1690,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jose Alvarado ast under 2.5 (401910071) | hold | 0.677 | 0.552 | +0.225 | win |
 | prop | Max Strus fg3m under 2.5 (401909935) | hold | 0.677 | 0.552 | +0.225 | loss |
 | prop | Mario Hezonja fg3m under 1.5 (401910007) | hold | 0.688 | 0.562 | +0.225 | loss |
+| prop | Deni Avdija pts under 26.5 (401909453) | hold | 0.655 | 0.535 | +0.225 | win |
 | prop | John Collins pts under 12.5 (401910062) | hold | 0.677 | 0.552 | +0.225 | loss |
 | prop | Bones Hyland reb under 2.5 (401910074) | hold | 0.747 | 0.610 | +0.225 | loss |
 | spread | home 4.5 (401909892) | hold | 0.641 | 0.524 | +0.225 | loss |
@@ -1716,6 +1725,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | away -10.5 (401910045) | hold | 0.653 | 0.535 | +0.222 | win |
 | spread | away 7.5 (401909946) | hold | 0.640 | 0.524 | +0.222 | win |
 | prop | Victor Wembanyama pts under 26.5 (401909879) | hold | 0.650 | 0.532 | +0.221 | loss |
+| prop | Ausar Thompson pts over 9.5 (401909452) | hold | 0.702 | 0.575 | +0.221 | win |
 | prop | Isaiah Stewart pts under 8.5 (401909927) | hold | 0.686 | 0.562 | +0.221 | win |
 | prop | Jamal Shead fg3m under 1.5 (401909292) | hold | 0.694 | 0.568 | +0.221 | win |
 | prop | Trey Lyles reb under 4.5 (401910003) | hold | 0.671 | 0.549 | +0.221 | loss |
@@ -1724,6 +1734,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Kyshawn George reb under 4.5 (401909954) | hold | 0.667 | 0.546 | +0.221 | win |
 | prop | Davion Mitchell pts over 12.5 (401909935) | hold | 0.678 | 0.556 | +0.220 | loss |
 | spread | away 13.5 (401910088) | hold | 0.645 | 0.528 | +0.220 | win |
+| prop | Kris Murray ast under 1.5 (401909453) | hold | 0.697 | 0.571 | +0.220 | loss |
 | prop | Baylor Scheierman ast under 2.5 (401910035) | hold | 0.798 | 0.654 | +0.220 | win |
 | prop | Julius Randle ast under 4.5 (401909983) | hold | 0.604 | 0.495 | +0.220 | loss |
 | prop | Jaime Jaquez Jr. pts over 14.5 (401909292) | hold | 0.670 | 0.549 | +0.220 | loss |
@@ -2034,6 +2045,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Kevin Huerter ast under 3.5 (401909314) | hold | 0.710 | 0.595 | +0.192 | loss |
 | prop | Marcus Smart pts under 8.5 (401909902) | hold | 0.674 | 0.565 | +0.192 | loss |
 | prop | Kyrie Irving pts over 19.5 (401909933) | hold | 0.644 | 0.541 | +0.192 | win |
+| prop | Ja Morant reb under 3.5 (401909453) | hold | 0.705 | 0.592 | +0.192 | win |
 | total | under 234.5 (401909880) | hold | 0.638 | 0.535 | +0.192 | loss |
 | prop | Brandon Miller pts under 23.5 (401909883) | hold | 0.641 | 0.538 | +0.192 | loss |
 | prop | Daniel Gafford pts over 8.5 (401909933) | hold | 0.662 | 0.556 | +0.192 | loss |
@@ -2606,6 +2618,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jake LaRavia pts over 5.5 (401910064) | hold | 0.629 | 0.546 | +0.151 | loss |
 | prop | Keldon Johnson reb under 5.5 (401909958) | hold | 0.650 | 0.565 | +0.151 | win |
 | prop | Darryn Peterson reb under 4.5 (401909963) | hold | 0.629 | 0.546 | +0.151 | win |
+| prop | Toumani Camara pts under 13.5 (401909453) | hold | 0.639 | 0.556 | +0.151 | win |
 | prop | Meleek Thomas fg3m over 1.5 (401909298) | hold | 0.738 | 0.641 | +0.151 | win |
 | prop | Jamal Murray pts over 22.5 (401910077) | hold | 0.636 | 0.552 | +0.151 | win |
 | ml | away (401910013) | hold | 0.772 | 0.671 | +0.151 | win |
@@ -2756,6 +2769,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Fred VanVleet fg3m over 2.5 (401909957) | hold | 0.624 | 0.546 | +0.142 | win |
 | prop | Keaton Wagler pts over 10.5 (401909304) | hold | 0.641 | 0.562 | +0.142 | win |
 | ml | home (401910005) | hold | 0.856 | 0.749 | +0.142 | win |
+| prop | Donovan Clingan pts under 12.5 (401909453) | watch | 0.634 | 0.556 | +0.142 | win |
 | prop | Ivica Zubac reb under 8.5 (401909307) | hold | 0.638 | 0.559 | +0.142 | loss |
 | prop | Stephon Castle pts under 17.5 (401909890) | hold | 0.607 | 0.532 | +0.142 | win |
 | prop | Alperen Sengun pts over 17.5 (401909916) | hold | 0.631 | 0.552 | +0.142 | win |
@@ -2804,6 +2818,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Myles Turner reb over 4.5 (401910023) | hold | 0.690 | 0.606 | +0.139 | win |
 | prop | Jalen Johnson fg3m under 1.5 (401909992) | hold | 0.712 | 0.625 | +0.139 | win |
 | total | under 232.5 (401909869) | hold | 0.609 | 0.535 | +0.139 | loss |
+| prop | Taylor Hendricks pts over 7.5 (401909453) | watch | 0.643 | 0.565 | +0.139 | win |
 | prop | Ayo Dosunmu pts under 19.5 (401909331) | watch | 0.619 | 0.543 | +0.139 | loss |
 | prop | Day'Ron Sharpe reb under 7.5 (401909983) | hold | 0.647 | 0.568 | +0.139 | loss |
 | prop | Kyshawn George ast under 4.5 (401909941) | hold | 0.674 | 0.592 | +0.139 | loss |
@@ -2812,6 +2827,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home -2.5 (401909905) | hold | 0.578 | 0.507 | +0.139 | win |
 | prop | Jeremiah Fears ast under 4.5 (401909914) | hold | 0.525 | 0.461 | +0.139 | loss |
 | prop | Miles Bridges pts under 14.5 (401909332) | hold | 0.606 | 0.532 | +0.138 | win |
+| prop | Isaiah Stewart reb under 4.5 (401909453) | watch | 0.654 | 0.575 | +0.138 | loss |
 | total | over 228.5 (401910017) | hold | 0.596 | 0.524 | +0.138 | loss |
 | prop | Damian Lillard fg3m under 2.5 (401909880) | hold | 0.508 | 0.446 | +0.138 | loss |
 | spread | home -4.5 (401909326) | hold | 0.591 | 0.519 | +0.138 | loss |
@@ -2921,6 +2937,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home 8.5 (401910035) | hold | 0.588 | 0.519 | +0.132 | win |
 | prop | Reed Sheppard fg3m over 1.5 (401910008) | hold | 0.622 | 0.549 | +0.132 | win |
 | ml | away (401909323) | watch | 0.275 | 0.243 | +0.132 | loss |
+| prop | Cam Spencer reb under 3.5 (401909453) | watch | 0.699 | 0.617 | +0.132 | loss |
 | prop | Damian Lillard reb under 3.5 (401910003) | hold | 0.662 | 0.585 | +0.132 | win |
 | prop | Dejounte Murray ast over 6.5 (401909889) | hold | 0.524 | 0.463 | +0.132 | loss |
 | prop | Sion James ast under 3.5 (401910005) | watch | 0.662 | 0.585 | +0.132 | loss |
@@ -3119,6 +3136,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Andrew Nembhard pts over 14.5 (401909307) | hold | 0.616 | 0.549 | +0.121 | loss |
 | prop | Onyeka Okongwu fg3m under 1.5 (401909909) | hold | 0.630 | 0.562 | +0.121 | loss |
 | prop | Josh Green fg3m under 1.5 (401910044) | hold | 0.784 | 0.699 | +0.121 | loss |
+| prop | Neemias Queta pts over 9.5 (401909452) | watch | 0.629 | 0.562 | +0.120 | win |
 | prop | Svi Mykhailiuk fg3m over 0.5 (401909290) | hold | 0.778 | 0.694 | +0.120 | loss |
 | prop | Jaylen Brown pts over 21.5 (401909912) | hold | 0.622 | 0.556 | +0.120 | win |
 | prop | John Collins reb under 6.5 (401909878) | hold | 0.554 | 0.495 | +0.120 | loss |
@@ -3225,6 +3243,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 230.5 (401909335) | watch | 0.584 | 0.524 | +0.115 | loss |
 | prop | Dennis Schroder ast under 5.5 (401909897) | hold | 0.626 | 0.562 | +0.115 | loss |
 | prop | Darius Garland ast under 7.5 (401909962) | hold | 0.676 | 0.606 | +0.115 | win |
+| prop | Toumani Camara fg3m under 2.5 (401909453) | watch | 0.634 | 0.568 | +0.115 | win |
 | prop | Sandro Mamukelashvili reb under 4.5 (401909971) | hold | 0.606 | 0.543 | +0.115 | win |
 | prop | Jakob Poeltl reb under 7.5 (401910039) | hold | 0.626 | 0.562 | +0.115 | loss |
 | prop | Kevin Durant pts under 22.5 (401909998) | hold | 0.606 | 0.543 | +0.115 | win |
@@ -3540,6 +3559,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Oso Ighodaro pts under 7.5 (401909936) | hold | 0.628 | 0.571 | +0.100 | win |
 | total | under 228.5 (401909891) | watch | 0.588 | 0.535 | +0.100 | win |
 | prop | Ausar Thompson reb over 6.5 (401909946) | hold | 0.651 | 0.592 | +0.100 | win |
+| prop | Scoot Henderson reb under 3.5 (401909453) | watch | 0.687 | 0.625 | +0.099 | win |
 | prop | Cameron Boozer pts under 17.5 (401909970) | watch | 0.607 | 0.552 | +0.099 | win |
 | total | over 212.5 (401909994) | watch | 0.576 | 0.524 | +0.099 | win |
 | prop | Kyrie Irving pts under 23.5 (401910025) | watch | 0.611 | 0.556 | +0.099 | loss |
@@ -3694,6 +3714,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Evan Mobley fg3m over 1.5 (401909893) | hold | 0.396 | 0.362 | +0.093 | loss |
 | prop | Miles Bridges pts under 15.5 (401909979) | watch | 0.584 | 0.535 | +0.093 | win |
 | prop | Terrence Shannon Jr. ast under 3.5 (401910084) | hold | 0.604 | 0.552 | +0.093 | win |
+| prop | Daniss Jenkins ast under 5.5 (401909452) | watch | 0.674 | 0.617 | +0.092 | win |
 | prop | Joel Embiid ast under 4.5 (401910023) | hold | 0.654 | 0.599 | +0.092 | loss |
 | prop | Dillon Brooks ast over 1.5 (401909332) | hold | 0.723 | 0.662 | +0.092 | win |
 | prop | Bones Hyland fg3m over 1.5 (401909320) | hold | 0.587 | 0.538 | +0.092 | loss |
@@ -3755,6 +3776,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jakob Poeltl pts under 7.5 (401909281) | hold | 0.609 | 0.559 | +0.090 | loss |
 | prop | Kelly Oubre Jr. reb under 4.5 (401909884) | hold | 0.665 | 0.610 | +0.090 | win |
 | total | under 234.5 (401909307) | hold | 0.566 | 0.519 | +0.090 | loss |
+| prop | Cedric Coward pts under 17.5 (401909453) | watch | 0.596 | 0.546 | +0.090 | win |
 | prop | VJ Edgecombe pts over 12.5 (401910037) | hold | 0.612 | 0.562 | +0.090 | loss |
 | prop | Tyler Herro fg3m over 2.5 (401909924) | hold | 0.586 | 0.538 | +0.090 | win |
 | prop | Jalen Johnson fg3m under 1.5 (401909952) | hold | 0.664 | 0.610 | +0.090 | win |
@@ -3771,6 +3793,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jalen Smith ast under 2.5 (401910011) | hold | 0.712 | 0.654 | +0.089 | loss |
 | spread | away 12.5 (401909933) | hold | 0.578 | 0.531 | +0.089 | win |
 | prop | Daniss Jenkins fg3m over 1.5 (401909954) | hold | 0.458 | 0.420 | +0.089 | win |
+| prop | Isaiah Stewart pts over 8.5 (401909453) | watch | 0.619 | 0.568 | +0.089 | win |
 | prop | Aaron Nesmith ast under 1.5 (401909904) | watch | 0.592 | 0.543 | +0.089 | loss |
 | prop | Shai Gilgeous-Alexander pts under 32.5 (401910014) | watch | 0.592 | 0.543 | +0.089 | loss |
 | spread | home -2.5 (401910062) | hold | 0.558 | 0.512 | +0.089 | win |
@@ -3889,6 +3912,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Donovan Clingan ast under 2.5 (401910037) | hold | 0.694 | 0.641 | +0.083 | loss |
 | prop | Rui Hachimura pts over 14.5 (401909935) | hold | 0.589 | 0.543 | +0.083 | win |
 | spread | home -6.5 (401910072) | watch | 0.555 | 0.512 | +0.083 | loss |
+| prop | Deni Avdija pts under 25.5 (401909453) | watch | 0.602 | 0.556 | +0.083 | win |
 | prop | RJ Barrett pts over 21.5 (401909931) | hold | 0.602 | 0.556 | +0.083 | win |
 | prop | De'Aaron Fox pts under 14.5 (401909917) | hold | 0.605 | 0.559 | +0.083 | win |
 | prop | Coby White pts under 14.5 (401909953) | hold | 0.602 | 0.556 | +0.083 | win |
@@ -4192,6 +4216,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 218.5 (401909315) | hold | 0.555 | 0.519 | +0.070 | loss |
 | spread | home -6.5 (401910014) | watch | 0.560 | 0.524 | +0.070 | loss |
 | prop | Jaylen Wells ast under 1.5 (401910019) | watch | 0.575 | 0.538 | +0.070 | win |
+| prop | Toumani Camara ast under 1.5 (401909453) | watch | 0.575 | 0.538 | +0.070 | loss |
 | prop | Kingston Flemings ast under 4.5 (401910070) | hold | 0.591 | 0.552 | +0.069 | win |
 | spread | home -6.5 (401910085) | watch | 0.543 | 0.507 | +0.069 | loss |
 | prop | Aaron Wiggins pts over 12.5 (401909305) | watch | 0.604 | 0.565 | +0.069 | win |
@@ -4265,6 +4290,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Darius Garland pts over 19.5 (401909321) | watch | 0.576 | 0.541 | +0.066 | loss |
 | prop | Davion Mitchell pts over 12.5 (401909921) | hold | 0.579 | 0.543 | +0.066 | win |
 | prop | Donovan Mitchell pts under 25.5 (401909319) | watch | 0.589 | 0.552 | +0.066 | loss |
+| prop | Deni Avdija ast under 6.5 (401909453) | watch | 0.576 | 0.541 | +0.066 | win |
 | prop | Jaylen Wells pts over 11.5 (401909875) | hold | 0.589 | 0.552 | +0.066 | win |
 | prop | Aday Mara pts under 9.5 (401910014) | watch | 0.579 | 0.543 | +0.066 | loss |
 | prop | Sandro Mamukelashvili fg3m over 0.5 (401909285) | watch | 0.751 | 0.704 | +0.066 | loss |
@@ -4320,13 +4346,16 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Andrew Nembhard pts over 15.5 (401909956) | hold | 0.581 | 0.546 | +0.064 | loss |
 | prop | Alperen Sengun pts over 19.5 (401910064) | watch | 0.578 | 0.543 | +0.064 | win |
 | spread | home 4.5 (401909973) | hold | 0.567 | 0.533 | +0.064 | loss |
+| prop | Ty Jerome pts under 20.5 (401909453) | watch | 0.578 | 0.543 | +0.064 | win |
 | prop | Saddiq Bey pts over 11.5 (401909889) | hold | 0.597 | 0.562 | +0.064 | loss |
 | ml | home (401909328) | hold | 0.439 | 0.413 | +0.063 | loss |
 | prop | Derrick White ast under 4.5 (401909288) | hold | 0.591 | 0.556 | +0.063 | loss |
+| prop | Jaylen Wells fg3m over 1.5 (401909453) | watch | 0.622 | 0.585 | +0.063 | win |
 | prop | Jared McCain reb under 3.5 (401909929) | hold | 0.648 | 0.610 | +0.063 | win |
 | prop | Dejounte Murray ast over 5.5 (401909889) | hold | 0.648 | 0.610 | +0.063 | loss |
 | prop | Luka Doncic fg3m over 4.5 (401910017) | watch | 0.578 | 0.543 | +0.063 | loss |
 | ml | home (401910040) | hold | 0.892 | 0.839 | +0.063 | win |
+| prop | Deni Avdija reb under 7.5 (401909453) | watch | 0.584 | 0.549 | +0.063 | loss |
 | prop | Collin Murray-Boyles pts under 10.5 (401910002) | hold | 0.572 | 0.538 | +0.063 | win |
 | prop | Andrew Wiggins ast over 1.5 (401909982) | watch | 0.587 | 0.552 | +0.063 | loss |
 | total | over 234.5 (401910007) | hold | 0.562 | 0.528 | +0.063 | win |
@@ -4580,6 +4609,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Tyrese Maxey pts over 24.5 (401910037) | hold | 0.585 | 0.556 | +0.052 | loss |
 | prop | Zach Edey pts under 8.5 (401909331) | hold | 0.612 | 0.581 | +0.052 | win |
 | prop | Bam Adebayo pts under 18.5 (401909282) | hold | 0.578 | 0.549 | +0.052 | loss |
+| total | over 205.5 (401909452) | watch | 0.551 | 0.524 | +0.052 | win |
 | prop | Tyler Herro reb under 4.5 (401910020) | hold | 0.642 | 0.610 | +0.052 | win |
 | prop | Pascal Siakam pts over 22.5 (401909307) | hold | 0.569 | 0.541 | +0.052 | loss |
 | prop | Landry Shamet fg3m under 2.5 (401909960) | hold | 0.642 | 0.610 | +0.052 | win |
@@ -4589,6 +4619,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Landry Shamet pts under 8.5 (401909967) | hold | 0.575 | 0.546 | +0.052 | loss |
 | total | over 235.5 (401910070) | hold | 0.539 | 0.512 | +0.052 | loss |
 | prop | Julian Champagnie pts under 10.5 (401909958) | watch | 0.575 | 0.546 | +0.052 | loss |
+| prop | Donovan Clingan reb under 12.5 (401909453) | watch | 0.591 | 0.562 | +0.052 | win |
 | prop | Kris Dunn pts under 7.5 (401909304) | hold | 0.601 | 0.571 | +0.052 | win |
 | prop | De'Aaron Fox pts under 13.5 (401909333) | hold | 0.588 | 0.559 | +0.052 | win |
 | prop | Gui Santos pts under 7.5 (401910019) | watch | 0.591 | 0.562 | +0.052 | loss |
@@ -4629,6 +4660,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 225.5 (401910089) | watch | 0.545 | 0.519 | +0.050 | loss |
 | total | over 220.5 (401909941) | hold | 0.533 | 0.507 | +0.050 | loss |
 | prop | Nickeil Alexander-Walker fg3m under 2.5 (401909898) | watch | 0.453 | 0.431 | +0.050 | win |
+| prop | Jaylen Wells pts over 9.5 (401909453) | watch | 0.565 | 0.538 | +0.050 | loss |
 | prop | Jalen Smith pts over 9.5 (401909278) | hold | 0.584 | 0.556 | +0.050 | loss |
 | prop | Austin Reaves reb over 2.5 (401909333) | hold | 0.644 | 0.613 | +0.050 | win |
 | prop | Dean Wade pts under 4.5 (401910037) | hold | 0.607 | 0.578 | +0.050 | win |
@@ -4652,6 +4684,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Danny Wolf reb under 5.5 (401909322) | watch | 0.570 | 0.543 | +0.050 | win |
 | prop | Draymond Green reb under 5.5 (401909959) | reject | 0.570 | 0.543 | +0.050 | win |
 | prop | Ajay Mitchell ast over 2.5 (401909094) | hold | 0.660 | 0.629 | +0.050 | loss |
+| prop | Cam Spencer ast over 4.5 (401909453) | watch | 0.628 | 0.599 | +0.050 | win |
 | prop | Brayden Burries reb under 4.5 (401909924) | reject | 0.583 | 0.556 | +0.049 | loss |
 | total | over 228.5 (401909888) | watch | 0.550 | 0.524 | +0.049 | win |
 | prop | Aaron Gordon ast under 2.5 (401910015) | watch | 0.677 | 0.645 | +0.049 | win |
@@ -4718,6 +4751,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Dylan Harper fg3m over 1.5 (401909944) | hold | 0.382 | 0.365 | +0.047 | loss |
 | spread | away 9.5 (401909882) | hold | 0.548 | 0.524 | +0.047 | loss |
 | prop | Deni Avdija pts under 24.5 (401910037) | reject | 0.575 | 0.549 | +0.047 | loss |
+| prop | Ty Jerome fg3m under 2.5 (401909453) | watch | 0.623 | 0.595 | +0.047 | win |
 | prop | Terrence Shannon Jr. ast under 3.5 (401910060) | watch | 0.619 | 0.592 | +0.047 | loss |
 | prop | VJ Edgecombe fg3m under 1.5 (401909976) | reject | 0.513 | 0.490 | +0.047 | win |
 | prop | Keon Ellis pts under 7.5 (401909904) | watch | 0.581 | 0.556 | +0.047 | win |
@@ -4765,6 +4799,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Josh Green fg3m under 1.5 (401910075) | reject | 0.736 | 0.704 | +0.045 | win |
 | prop | Collin Sexton pts under 11.5 (401910044) | reject | 0.587 | 0.562 | +0.045 | loss |
 | prop | Anfernee Simons reb under 2.5 (401909897) | reject | 0.565 | 0.541 | +0.045 | win |
+| prop | Derrick White pts over 11.5 (401909452) | watch | 0.584 | 0.559 | +0.045 | win |
 | prop | Cedric Coward fg3m over 1.5 (401909955) | hold | 0.622 | 0.595 | +0.045 | loss |
 | prop | Bennett Stirtz fg3m over 1.5 (401910038) | reject | 0.622 | 0.595 | +0.045 | loss |
 | prop | Jaylen Wells fg3m over 1.5 (401909838) | watch | 0.622 | 0.595 | +0.045 | loss |
@@ -4927,6 +4962,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Day'Ron Sharpe reb under 7.5 (401909322) | watch | 0.571 | 0.549 | +0.039 | loss |
 | prop | Josh Giddey reb under 6.5 (401909969) | reject | 0.590 | 0.568 | +0.039 | win |
 | prop | Jeremiah Fears ast over 3.5 (401909928) | reject | 0.622 | 0.599 | +0.039 | loss |
+| total | over 222.5 (401909453) | watch | 0.551 | 0.531 | +0.039 | loss |
 | prop | LaMelo Ball reb under 4.5 (401909915) | reject | 0.641 | 0.617 | +0.039 | loss |
 | prop | Zaccharie Risacher pts under 9.5 (401910065) | watch | 0.577 | 0.556 | +0.039 | win |
 | prop | VJ Edgecombe fg3m under 1.5 (401909280) | reject | 0.504 | 0.485 | +0.039 | win |
@@ -5419,6 +5455,7 @@ Record 126-75-0, +7.15u, pending 1.
 | ml | home (401909949) | watch | 0.163 | 0.159 | +0.022 | loss |
 | prop | Scottie Barnes ast over 5.5 (401909906) | reject | 0.571 | 0.559 | +0.022 | loss |
 | prop | Jaylen Wells fg3m over 1.5 (401909927) | reject | 0.587 | 0.575 | +0.022 | loss |
+| prop | Deni Avdija fg3m over 1.5 (401909453) | reject | 0.623 | 0.610 | +0.022 | win |
 | prop | Kyrie Irving pts over 21.5 (401909956) | reject | 0.568 | 0.556 | +0.022 | win |
 | prop | Devin Vassell pts under 12.5 (401909901) | reject | 0.544 | 0.532 | +0.022 | win |
 | prop | Luguentz Dort pts under 7.5 (401909893) | reject | 0.571 | 0.559 | +0.022 | win |
@@ -5440,6 +5477,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home -6.5 (401909290) | reject | 0.540 | 0.528 | +0.022 | win |
 | prop | Moussa Diabate ast under 2.5 (401909305) | reject | 0.659 | 0.645 | +0.022 | win |
 | prop | Cameron Johnson fg3m under 2.5 (401910062) | reject | 0.659 | 0.645 | +0.022 | win |
+| prop | Taylor Hendricks reb under 4.5 (401909453) | reject | 0.627 | 0.613 | +0.022 | loss |
 | prop | Jarrett Allen pts under 13.5 (401909869) | reject | 0.552 | 0.541 | +0.022 | win |
 | total | over 227.5 (401910077) | reject | 0.530 | 0.519 | +0.021 | loss |
 | prop | Jalen Smith reb under 7.5 (401910087) | reject | 0.604 | 0.592 | +0.021 | loss |
@@ -5479,6 +5517,8 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Joel Embiid pts over 18.5 (401909961) | reject | 0.546 | 0.535 | +0.020 | loss |
 | prop | Davion Mitchell fg3m over 1.5 (401909982) | reject | 0.654 | 0.641 | +0.020 | win |
 | prop | Noah Clowney reb under 4.5 (401910063) | reject | 0.634 | 0.621 | +0.020 | win |
+| prop | Ja Morant pts under 19.5 (401909453) | reject | 0.561 | 0.549 | +0.020 | loss |
+| total | over 223.5 (401909453) | watch | 0.530 | 0.519 | +0.020 | loss |
 | prop | Kenrich Williams pts under 7.5 (401909310) | reject | 0.567 | 0.556 | +0.020 | win |
 | ml | away (401909283) | reject | 0.680 | 0.667 | +0.020 | loss |
 | prop | Keegan Murray fg3m under 1.5 (401910060) | reject | 0.583 | 0.571 | +0.020 | win |
@@ -5603,9 +5643,11 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 231.5 (401910017) | watch | 0.533 | 0.524 | +0.017 | loss |
 | total | over 219.5 (401910079) | watch | 0.533 | 0.524 | +0.017 | loss |
 | prop | Aaron Wiggins reb over 2.5 (401910085) | reject | 0.628 | 0.617 | +0.017 | win |
+| prop | Ty Jerome reb over 2.5 (401909453) | reject | 0.628 | 0.617 | +0.017 | win |
 | prop | Harrison Barnes fg3m under 1.5 (401910066) | reject | 0.664 | 0.654 | +0.017 | win |
 | prop | Zion Williamson pts under 22.5 (401909335) | reject | 0.541 | 0.532 | +0.017 | loss |
 | prop | Quentin Grimes pts over 8.5 (401910081) | reject | 0.565 | 0.556 | +0.017 | win |
+| prop | Ja Morant pts over 17.5 (401909453) | reject | 0.552 | 0.543 | +0.016 | win |
 | prop | Davion Mitchell ast under 7.5 (401909935) | reject | 0.591 | 0.581 | +0.016 | loss |
 | prop | Scottie Barnes ast under 5.5 (401910072) | reject | 0.616 | 0.606 | +0.016 | loss |
 | prop | Jonathan Kuminga pts over 11.5 (401909869) | reject | 0.568 | 0.559 | +0.016 | loss |
@@ -5661,6 +5703,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Day'Ron Sharpe pts under 9.5 (401909877) | reject | 0.561 | 0.552 | +0.015 | win |
 | prop | Yaxel Lendeborg fg3m over 1.5 (401909959) | reject | 0.601 | 0.592 | +0.015 | win |
 | prop | Luka Doncic reb over 5.5 (401910064) | reject | 0.597 | 0.588 | +0.015 | loss |
+| prop | Ja Morant ast over 6.5 (401909453) | reject | 0.546 | 0.538 | +0.015 | loss |
 | prop | Julius Randle fg3m under 1.5 (401909939) | reject | 0.634 | 0.625 | +0.015 | win |
 | prop | Ace Bailey reb under 6.5 (401909947) | reject | 0.608 | 0.599 | +0.015 | win |
 | prop | Anfernee Simons fg3m over 1.5 (401909317) | reject | 0.630 | 0.621 | +0.015 | win |
@@ -6036,6 +6079,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ja'Kobe Walter pts under 11.5 (401909906) | reject | 0.548 | 0.546 | +0.003 | win |
 | prop | Anthony Davis pts over 22.5 (401910012) | reject | 0.533 | 0.532 | +0.003 | win |
 | prop | Tim Hardaway Jr. reb under 2.5 (401909871) | reject | 0.647 | 0.645 | +0.003 | win |
+| prop | Zach Edey pts under 8.5 (401909453) | reject | 0.539 | 0.538 | +0.003 | loss |
 | prop | Marcus Smart pts over 6.5 (401910043) | reject | 0.563 | 0.562 | +0.002 | loss |
 | prop | Terrence Shannon Jr. pts under 12.5 (401909947) | reject | 0.563 | 0.562 | +0.002 | win |
 | prop | Trey Lyles pts under 7.5 (401910060) | reject | 0.573 | 0.571 | +0.002 | loss |
@@ -58630,6 +58674,114 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Max Christie pts under 5.5 (401909451) | reject | 0.548 | 0.571 | - | win |
 | prop | Stephon Castle ast over 6.5 (401909451) | reject | 0.603 | 0.552 | - | loss |
 | prop | Stephon Castle ast under 6.5 (401909451) | reject | 0.397 | 0.552 | - | win |
+| prop | Paul George pts over 17.5 (401909452) | reject | 0.500 | 0.543 | - | loss |
+| prop | Paul George pts under 17.5 (401909452) | reject | 0.500 | 0.543 | - | win |
+| prop | Derrick White pts over 12.5 (401909452) | reject | 0.504 | 0.562 | - | loss |
+| prop | Derrick White pts under 12.5 (401909452) | reject | 0.496 | 0.562 | - | win |
+| prop | Duncan Robinson pts over 12.5 (401909452) | reject | 0.713 | 0.535 | - | loss |
+| prop | Duncan Robinson pts under 12.5 (401909452) | reject | 0.287 | 0.535 | - | win |
+| prop | John Collins pts over 9.5 (401909452) | reject | 0.604 | 0.543 | - | win |
+| prop | John Collins pts under 9.5 (401909452) | reject | 0.396 | 0.543 | - | loss |
+| prop | Jayson Tatum pts over 25.5 (401909452) | reject | 0.471 | 0.538 | - | win |
+| prop | Jayson Tatum pts under 25.5 (401909452) | reject | 0.529 | 0.538 | - | loss |
+| prop | Sam Hauser pts over 6.5 (401909452) | reject | 0.741 | 0.588 | - | loss |
+| prop | Sam Hauser pts under 6.5 (401909452) | reject | 0.259 | 0.588 | - | win |
+| prop | Kevin Huerter pts over 8.5 (401909452) | reject | 0.657 | 0.546 | - | win |
+| prop | Kevin Huerter pts under 8.5 (401909452) | reject | 0.343 | 0.546 | - | loss |
+| prop | Paul Reed pts over 9.5 (401909452) | reject | 0.637 | 0.549 | - | loss |
+| prop | Paul Reed pts under 9.5 (401909452) | reject | 0.363 | 0.549 | - | win |
+| prop | Isaiah Joe pts under 14.5 (401909452) | reject | 0.701 | 0.538 | - | loss |
+| prop | Neemias Queta pts over 8.5 (401909452) | reject | 0.717 | 0.556 | - | win |
+| prop | Ausar Thompson pts over 10.5 (401909452) | reject | 0.590 | 0.538 | - | win |
+| prop | Ausar Thompson pts under 10.5 (401909452) | reject | 0.410 | 0.538 | - | loss |
+| prop | Paul George ast over 3.5 (401909452) | reject | 0.560 | 0.543 | - | loss |
+| prop | Paul George ast under 3.5 (401909452) | reject | 0.440 | 0.543 | - | win |
+| prop | Duncan Robinson ast over 1.5 (401909452) | reject | 0.569 | 0.613 | - | win |
+| prop | Duncan Robinson ast under 1.5 (401909452) | reject | 0.431 | 0.613 | - | loss |
+| prop | Jayson Tatum ast over 6.5 (401909452) | reject | 0.487 | 0.562 | - | loss |
+| prop | Jayson Tatum ast under 6.5 (401909452) | reject | 0.513 | 0.562 | - | win |
+| prop | Payton Pritchard ast over 3.5 (401909452) | reject | 0.646 | 0.546 | - | win |
+| prop | Payton Pritchard ast under 3.5 (401909452) | reject | 0.354 | 0.546 | - | loss |
+| prop | Kevin Huerter ast over 2.5 (401909452) | reject | 0.615 | 0.588 | - | win |
+| prop | Kevin Huerter ast under 2.5 (401909452) | reject | 0.385 | 0.588 | - | loss |
+| prop | Isaiah Joe ast over 2.5 (401909452) | reject | 0.310 | 0.568 | - | loss |
+| prop | Isaiah Joe ast under 2.5 (401909452) | reject | 0.690 | 0.568 | - | win |
+| prop | Ausar Thompson ast over 5.5 (401909452) | reject | 0.476 | 0.571 | - | win |
+| prop | Ausar Thompson ast under 5.5 (401909452) | reject | 0.524 | 0.571 | - | loss |
+| prop | Paul George reb over 4.5 (401909452) | reject | 0.532 | 0.602 | - | win |
+| prop | Paul George reb under 4.5 (401909452) | reject | 0.468 | 0.602 | - | loss |
+| prop | Derrick White reb over 2.5 (401909452) | reject | 0.600 | 0.637 | - | win |
+| prop | Derrick White reb under 2.5 (401909452) | reject | 0.400 | 0.637 | - | loss |
+| prop | Duncan Robinson reb over 2.5 (401909452) | reject | 0.253 | 0.641 | - | loss |
+| prop | Duncan Robinson reb under 2.5 (401909452) | reject | 0.747 | 0.641 | - | win |
+| prop | John Collins reb over 5.5 (401909452) | reject | 0.342 | 0.562 | - | loss |
+| prop | John Collins reb under 5.5 (401909452) | reject | 0.658 | 0.562 | - | win |
+| prop | Jayson Tatum reb over 7.5 (401909452) | reject | 0.459 | 0.562 | - | loss |
+| prop | Jayson Tatum reb under 7.5 (401909452) | reject | 0.541 | 0.562 | - | win |
+| prop | Sam Hauser reb over 2.5 (401909452) | reject | 0.555 | 0.578 | - | loss |
+| prop | Sam Hauser reb under 2.5 (401909452) | reject | 0.445 | 0.578 | - | win |
+| prop | Payton Pritchard reb over 2.5 (401909452) | reject | 0.549 | 0.617 | - | loss |
+| prop | Payton Pritchard reb under 2.5 (401909452) | reject | 0.451 | 0.617 | - | win |
+| prop | Kevin Huerter reb over 2.5 (401909452) | reject | 0.566 | 0.581 | - | win |
+| prop | Kevin Huerter reb under 2.5 (401909452) | reject | 0.434 | 0.581 | - | loss |
+| prop | Paul Reed reb over 6.5 (401909452) | reject | 0.547 | 0.565 | - | loss |
+| prop | Paul Reed reb under 6.5 (401909452) | reject | 0.453 | 0.565 | - | win |
+| prop | Mitchell Robinson reb over 5.5 (401909452) | reject | 0.497 | 0.575 | - | loss |
+| prop | Mitchell Robinson reb under 5.5 (401909452) | reject | 0.503 | 0.575 | - | win |
+| prop | Isaiah Joe reb over 3.5 (401909452) | reject | 0.229 | 0.599 | - | loss |
+| prop | Isaiah Joe reb under 3.5 (401909452) | reject | 0.771 | 0.599 | - | win |
+| prop | Neemias Queta reb over 6.5 (401909452) | reject | 0.609 | 0.585 | - | loss |
+| prop | Neemias Queta reb under 6.5 (401909452) | reject | 0.391 | 0.585 | - | win |
+| prop | Ausar Thompson reb over 7.5 (401909452) | reject | 0.529 | 0.556 | - | win |
+| prop | Ausar Thompson reb under 7.5 (401909452) | reject | 0.471 | 0.556 | - | loss |
+| prop | Daniss Jenkins reb over 3.5 (401909452) | reject | 0.495 | 0.588 | - | loss |
+| prop | Daniss Jenkins reb under 3.5 (401909452) | reject | 0.505 | 0.588 | - | win |
+| prop | Paul George fg3m over 2.5 (401909452) | reject | 0.565 | 0.578 | - | loss |
+| prop | Paul George fg3m under 2.5 (401909452) | reject | 0.435 | 0.578 | - | win |
+| prop | Derrick White fg3m over 1.5 (401909452) | reject | 0.587 | 0.633 | - | win |
+| prop | Derrick White fg3m under 1.5 (401909452) | reject | 0.413 | 0.633 | - | loss |
+| prop | Duncan Robinson fg3m over 2.5 (401909452) | reject | 0.678 | 0.575 | - | loss |
+| prop | Duncan Robinson fg3m under 2.5 (401909452) | reject | 0.322 | 0.575 | - | win |
+| prop | John Collins fg3m over 1.5 (401909452) | reject | 0.433 | 0.658 | - | win |
+| prop | John Collins fg3m under 1.5 (401909452) | reject | 0.567 | 0.658 | - | loss |
+| prop | Jayson Tatum fg3m over 2.5 (401909452) | reject | 0.517 | 0.595 | - | win |
+| prop | Jayson Tatum fg3m under 2.5 (401909452) | reject | 0.483 | 0.595 | - | loss |
+| prop | Sam Hauser fg3m over 1.5 (401909452) | reject | 0.698 | 0.602 | - | loss |
+| prop | Sam Hauser fg3m under 1.5 (401909452) | reject | 0.302 | 0.602 | - | win |
+| prop | Payton Pritchard fg3m over 2.5 (401909452) | reject | 0.478 | 0.617 | - | loss |
+| prop | Payton Pritchard fg3m under 2.5 (401909452) | reject | 0.522 | 0.617 | - | win |
+| prop | Kevin Huerter fg3m over 1.5 (401909452) | reject | 0.412 | 0.667 | - | loss |
+| prop | Kevin Huerter fg3m under 1.5 (401909452) | reject | 0.588 | 0.667 | - | win |
+| prop | Isaiah Joe fg3m over 3.5 (401909452) | reject | 0.230 | 0.606 | - | win |
+| prop | Isaiah Joe fg3m under 3.5 (401909452) | reject | 0.770 | 0.606 | - | loss |
+| prop | Daniss Jenkins fg3m over 1.5 (401909452) | reject | 0.537 | 0.559 | - | win |
+| prop | Daniss Jenkins fg3m under 1.5 (401909452) | reject | 0.463 | 0.559 | - | loss |
+| prop | Ty Jerome pts under 21.5 (401909453) | reject | 0.627 | 0.552 | - | win |
+| prop | Toumani Camara pts over 12.5 (401909453) | reject | 0.416 | 0.538 | - | loss |
+| prop | Toumani Camara pts under 12.5 (401909453) | reject | 0.584 | 0.538 | - | win |
+| prop | Kris Murray pts over 7.5 (401909453) | reject | 0.199 | 0.559 | - | win |
+| prop | Kris Murray pts under 7.5 (401909453) | reject | 0.801 | 0.559 | - | loss |
+| prop | Scoot Henderson pts under 14.5 (401909453) | reject | 0.649 | 0.552 | - | loss |
+| prop | Scoot Henderson ast over 2.5 (401909453) | reject | 0.349 | 0.641 | - | win |
+| prop | Scoot Henderson ast under 2.5 (401909453) | reject | 0.651 | 0.641 | - | loss |
+| prop | Scoot Henderson reb over 2.5 (401909453) | reject | 0.496 | 0.575 | - | win |
+| prop | Scoot Henderson reb under 2.5 (401909453) | reject | 0.504 | 0.575 | - | loss |
+| prop | Donovan Clingan reb over 11.5 (401909453) | reject | 0.521 | 0.571 | - | loss |
+| prop | Donovan Clingan reb under 11.5 (401909453) | reject | 0.479 | 0.571 | - | win |
+| prop | Paul Reed ast over 1.5 (401909452) | reject | 0.622 | 0.562 | - | win |
+| prop | Paul Reed ast under 1.5 (401909452) | reject | 0.378 | 0.562 | - | loss |
+| prop | Mitchell Robinson pts over 4.5 (401909452) | reject | 0.498 | 0.571 | - | loss |
+| prop | Mitchell Robinson pts under 4.5 (401909452) | reject | 0.502 | 0.571 | - | win |
+| prop | Daniss Jenkins pts over 14.5 (401909452) | reject | 0.453 | 0.546 | - | win |
+| prop | Daniss Jenkins pts under 14.5 (401909452) | reject | 0.547 | 0.546 | - | loss |
+| prop | John Collins pts over 10.5 (401909452) | reject | 0.547 | 0.556 | - | win |
+| prop | John Collins pts under 10.5 (401909452) | reject | 0.453 | 0.556 | - | loss |
+| prop | Neemias Queta ast over 1.5 (401909452) | reject | 0.622 | 0.599 | - | win |
+| prop | Neemias Queta ast under 1.5 (401909452) | reject | 0.378 | 0.599 | - | loss |
+| prop | Ja Morant pts over 18.5 (401909453) | reject | 0.495 | 0.552 | - | win |
+| prop | Ja Morant pts under 18.5 (401909453) | reject | 0.505 | 0.552 | - | loss |
+| prop | Cedric Coward fg3m over 1.5 (401909453) | reject | 0.598 | 0.658 | - | loss |
+| prop | Cedric Coward fg3m under 1.5 (401909453) | reject | 0.402 | 0.658 | - | win |
 | prop | Yves Missi pts under 6.5 (401910042) | reject | 0.549 | 0.549 | -0.000 | win |
 | prop | Caleb Martin pts over 6.5 (401909332) | reject | 0.565 | 0.565 | -0.000 | loss |
 | prop | Damian Lillard pts over 19.5 (401910024) | reject | 0.555 | 0.556 | -0.000 | loss |
@@ -58831,6 +58983,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Dyson Daniels reb over 6.5 (401909305) | reject | 0.578 | 0.581 | -0.006 | win |
 | spread | home -3.5 (401909966) | reject | 0.507 | 0.510 | -0.006 | win |
 | prop | Kel'el Ware pts over 9.5 (401909292) | reject | 0.534 | 0.538 | -0.006 | loss |
+| prop | Cedric Coward fg3m under 2.5 (401909453) | reject | 0.645 | 0.649 | -0.006 | win |
 | ml | away (401910022) | reject | 0.129 | 0.130 | -0.006 | loss |
 | prop | De'Andre Hunter pts over 9.5 (401909879) | reject | 0.549 | 0.552 | -0.006 | win |
 | prop | Terrence Shannon Jr. fg3m over 0.5 (401909984) | reject | 0.690 | 0.694 | -0.006 | loss |
@@ -58878,6 +59031,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jaxson Hayes pts under 8.5 (401909334) | reject | 0.533 | 0.538 | -0.008 | loss |
 | prop | Jaime Jaquez Jr. pts over 14.5 (401910009) | reject | 0.528 | 0.532 | -0.008 | loss |
 | total | under 227.5 (401909932) | reject | 0.517 | 0.522 | -0.008 | loss |
+| total | over 207.5 (401909452) | reject | 0.508 | 0.512 | -0.008 | win |
 | total | over 222.5 (401909949) | reject | 0.508 | 0.512 | -0.008 | loss |
 | prop | Christian Braun pts over 11.5 (401909918) | reject | 0.542 | 0.546 | -0.008 | win |
 | total | over 230.5 (401909909) | reject | 0.524 | 0.528 | -0.008 | loss |
@@ -58907,6 +59061,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Bilal Coulibaly fg3m under 1.5 (401909868) | reject | 0.684 | 0.690 | -0.009 | win |
 | spread | away 9.5 (401909297) | reject | 0.517 | 0.522 | -0.009 | win |
 | total | under 221.5 (401909319) | reject | 0.532 | 0.537 | -0.009 | loss |
+| prop | Cam Spencer pts over 12.5 (401909453) | reject | 0.551 | 0.556 | -0.009 | win |
 | prop | Nickeil Alexander-Walker pts under 20.5 (401909450) | reject | 0.545 | 0.549 | -0.009 | loss |
 | prop | Josh Giddey ast under 8.5 (401909870) | reject | 0.590 | 0.595 | -0.009 | win |
 | prop | Sidy Cissoko ast over 1.5 (401910037) | reject | 0.551 | 0.556 | -0.009 | loss |
@@ -58919,6 +59074,7 @@ Record 126-75-0, +7.15u, pending 1.
 | ml | home (401909984) | reject | 0.915 | 0.923 | -0.009 | loss |
 | prop | Ayo Dosunmu ast under 4.5 (401910060) | reject | 0.597 | 0.602 | -0.009 | loss |
 | prop | Georges Niang pts over 6.5 (401910035) | reject | 0.536 | 0.541 | -0.009 | loss |
+| prop | Taylor Hendricks fg3m under 1.5 (401909453) | reject | 0.688 | 0.694 | -0.009 | win |
 | prop | Keegan Murray reb under 4.5 (401910083) | reject | 0.604 | 0.610 | -0.009 | loss |
 | total | under 223.5 (401909284) | reject | 0.530 | 0.535 | -0.009 | loss |
 | prop | Tyrese Maxey ast under 5.5 (401909328) | reject | 0.541 | 0.546 | -0.009 | loss |
@@ -59016,6 +59172,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Cam Spencer pts over 6.5 (401909875) | reject | 0.543 | 0.549 | -0.012 | win |
 | prop | Bobby Portis reb over 4.5 (401909998) | reject | 0.578 | 0.585 | -0.012 | win |
 | total | over 223.5 (401909948) | reject | 0.504 | 0.510 | -0.012 | loss |
+| spread | away 4.5 (401909453) | reject | 0.524 | 0.531 | -0.012 | win |
 | prop | Donovan Mitchell reb over 4.5 (401909940) | reject | 0.555 | 0.562 | -0.012 | loss |
 | prop | Grayson Allen reb over 2.5 (401909897) | reject | 0.555 | 0.562 | -0.012 | win |
 | prop | Sandro Mamukelashvili reb under 4.5 (401909921) | reject | 0.534 | 0.541 | -0.012 | win |
@@ -59226,6 +59383,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Aaron Gordon pts under 12.5 (401909334) | reject | 0.552 | 0.562 | -0.018 | win |
 | prop | Dejounte Murray pts over 16.5 (401909889) | reject | 0.546 | 0.556 | -0.018 | loss |
 | ml | home (401910083) | reject | 0.765 | 0.779 | -0.018 | win |
+| prop | Scoot Henderson fg3m under 1.5 (401909453) | reject | 0.592 | 0.602 | -0.018 | loss |
 | prop | Day'Ron Sharpe pts over 8.5 (401909997) | reject | 0.542 | 0.552 | -0.018 | loss |
 | prop | Joel Embiid pts under 24.5 (401909280) | reject | 0.525 | 0.535 | -0.018 | win |
 | prop | Onyeka Okongwu reb over 7.5 (401909939) | reject | 0.531 | 0.541 | -0.018 | loss |
@@ -59305,6 +59463,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Malik Monk ast under 3.5 (401909964) | reject | 0.556 | 0.568 | -0.021 | win |
 | prop | Zach Edey pts under 9.5 (401909875) | reject | 0.544 | 0.556 | -0.021 | win |
 | prop | Bobby Portis pts over 10.5 (401909282) | reject | 0.550 | 0.562 | -0.021 | loss |
+| prop | Cedric Coward ast under 3.5 (401909453) | reject | 0.532 | 0.543 | -0.021 | win |
 | prop | Miles Bridges pts over 16.5 (401909936) | reject | 0.541 | 0.552 | -0.021 | win |
 | prop | Shai Gilgeous-Alexander ast over 5.5 (401909941) | reject | 0.526 | 0.538 | -0.021 | win |
 | prop | Giannis Antetokounmpo ast under 5.5 (401910070) | reject | 0.526 | 0.538 | -0.021 | win |
@@ -59470,6 +59629,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jock Landale reb under 4.5 (401909893) | reject | 0.538 | 0.552 | -0.026 | loss |
 | prop | James Harden pts over 17.5 (401909093) | reject | 0.541 | 0.556 | -0.026 | loss |
 | prop | Bobby Portis fg3m under 1.5 (401910030) | reject | 0.641 | 0.658 | -0.026 | win |
+| prop | Sidy Cissoko pts under 8.5 (401909453) | reject | 0.547 | 0.562 | -0.026 | win |
 | prop | Aaron Nesmith reb under 3.5 (401910034) | reject | 0.557 | 0.571 | -0.026 | win |
 | prop | Jaylen Wells pts under 10.5 (401909331) | reject | 0.544 | 0.559 | -0.026 | win |
 | prop | Jaden McDaniels reb over 5.5 (401909984) | reject | 0.550 | 0.565 | -0.026 | loss |
@@ -59562,6 +59722,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 223.5 (401909451) | reject | 0.502 | 0.517 | -0.028 | loss |
 | prop | Ja'Kobe Walter reb over 3.5 (401910072) | reject | 0.562 | 0.578 | -0.028 | loss |
 | prop | Kyshawn George fg3m under 1.5 (401909954) | reject | 0.405 | 0.417 | -0.028 | loss |
+| prop | Jaylen Wells reb under 3.5 (401909453) | reject | 0.604 | 0.621 | -0.028 | loss |
 | prop | Jalen Brunson ast under 6.5 (401910071) | reject | 0.585 | 0.602 | -0.028 | win |
 | spread | away 1.5 (401909880) | reject | 0.500 | 0.515 | -0.028 | win |
 | prop | Naz Reid reb over 7.5 (401910047) | reject | 0.559 | 0.575 | -0.028 | loss |
@@ -59814,6 +59975,7 @@ Record 126-75-0, +7.15u, pending 1.
 | ml | home (401909895) | reject | 0.714 | 0.740 | -0.035 | loss |
 | prop | Pelle Larsson fg3m over 0.5 (401909935) | reject | 0.571 | 0.592 | -0.035 | loss |
 | prop | Sandro Mamukelashvili reb under 4.5 (401909892) | reject | 0.473 | 0.490 | -0.035 | loss |
+| spread | away 3.5 (401909453) | reject | 0.492 | 0.510 | -0.035 | win |
 | spread | away 7.5 (401909895) | reject | 0.505 | 0.524 | -0.036 | win |
 | ml | away (401909971) | reject | 0.857 | 0.889 | -0.036 | win |
 | prop | Kasparas Jakucionis reb over 2.5 (401909872) | reject | 0.610 | 0.633 | -0.036 | win |
@@ -59912,6 +60074,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jarace Walker fg3m over 1.5 (401909282) | reject | 0.550 | 0.571 | -0.038 | win |
 | prop | Keyonte George pts under 20.5 (401909917) | reject | 0.523 | 0.543 | -0.038 | win |
 | prop | Onyeka Okongwu pts under 12.5 (401909952) | reject | 0.534 | 0.556 | -0.038 | loss |
+| ml | home (401909453) | reject | 0.606 | 0.630 | -0.038 | loss |
 | prop | Andrew Nembhard reb over 2.5 (401909328) | reject | 0.520 | 0.541 | -0.038 | win |
 | prop | Neemias Queta reb under 7.5 (401909924) | reject | 0.576 | 0.599 | -0.038 | loss |
 | prop | Jerami Grant fg3m over 1.5 (401909914) | reject | 0.531 | 0.552 | -0.038 | win |
@@ -59948,6 +60111,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jrue Holiday fg3m under 2.5 (401909918) | reject | 0.624 | 0.649 | -0.039 | loss |
 | prop | Aaron Wiggins fg3m under 2.5 (401909952) | reject | 0.624 | 0.649 | -0.039 | loss |
 | prop | Matas Buzelis ast under 2.5 (401909995) | reject | 0.624 | 0.649 | -0.039 | win |
+| prop | Robert Williams III reb over 5.5 (401909453) | reject | 0.540 | 0.562 | -0.039 | win |
 | prop | Isaiah Hartenstein reb under 11.5 (401910038) | reject | 0.525 | 0.546 | -0.039 | win |
 | total | under 223.5 (401909877) | reject | 0.512 | 0.533 | -0.039 | loss |
 | prop | Aaron Wiggins reb over 2.5 (401909450) | reject | 0.586 | 0.610 | -0.039 | win |
@@ -60178,6 +60342,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 229.5 (401909917) | reject | 0.506 | 0.531 | -0.045 | win |
 | prop | Julian Champagnie reb over 3.5 (401909988) | reject | 0.593 | 0.621 | -0.045 | win |
 | ml | away (401909315) | reject | 0.782 | 0.819 | -0.045 | win |
+| ml | away (401909453) | reject | 0.394 | 0.413 | -0.045 | win |
 | prop | Stephon Castle ast under 6.5 (401910027) | reject | 0.575 | 0.602 | -0.045 | win |
 | prop | Donovan Mitchell pts under 24.5 (401909900) | reject | 0.513 | 0.538 | -0.045 | win |
 | ml | away (401909451) | reject | 0.731 | 0.766 | -0.045 | win |
@@ -60459,6 +60624,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Evan Mobley pts under 17.5 (401909093) | reject | 0.509 | 0.538 | -0.054 | loss |
 | prop | Kel'el Ware pts under 8.5 (401909992) | reject | 0.517 | 0.546 | -0.054 | win |
 | prop | Yaxel Lendeborg reb under 7.5 (401909324) | reject | 0.560 | 0.592 | -0.054 | loss |
+| spread | home -3.5 (401909453) | reject | 0.508 | 0.537 | -0.054 | loss |
 | total | over 229.5 (401909938) | reject | 0.489 | 0.517 | -0.054 | loss |
 | prop | Paul George ast over 3.5 (401909288) | reject | 0.520 | 0.549 | -0.054 | loss |
 | prop | Duncan Robinson ast under 2.5 (401909946) | reject | 0.607 | 0.641 | -0.054 | loss |
@@ -60908,6 +61074,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Yaxel Lendeborg reb under 7.5 (401909302) | reject | 0.553 | 0.592 | -0.066 | win |
 | prop | Tyrese Maxey ast under 5.5 (401909289) | reject | 0.559 | 0.599 | -0.066 | win |
 | prop | Collin Gillespie reb over 2.5 (401909962) | reject | 0.573 | 0.613 | -0.066 | loss |
+| prop | Cam Spencer fg3m over 1.5 (401909453) | reject | 0.569 | 0.610 | -0.066 | win |
 | prop | Aaron Gordon pts under 15.5 (401909876) | reject | 0.502 | 0.538 | -0.066 | win |
 | total | over 228.5 (401910026) | reject | 0.489 | 0.524 | -0.066 | loss |
 | prop | Michael Porter Jr. pts under 18.5 (401909329) | reject | 0.519 | 0.556 | -0.066 | win |
@@ -60932,6 +61099,7 @@ Record 126-75-0, +7.15u, pending 1.
 | ml | home (401909985) | reject | 0.694 | 0.744 | -0.067 | win |
 | prop | Jrue Holiday reb over 3.5 (401910003) | reject | 0.507 | 0.543 | -0.067 | win |
 | prop | Trey Murphy III pts under 15.5 (401910042) | reject | 0.502 | 0.538 | -0.067 | win |
+| prop | Sidy Cissoko pts over 7.5 (401909453) | reject | 0.524 | 0.562 | -0.067 | loss |
 | prop | Shai Gilgeous-Alexander ast under 5.5 (401909975) | reject | 0.552 | 0.592 | -0.067 | win |
 | prop | Jalen Brunson pts over 27.5 (401909967) | reject | 0.507 | 0.543 | -0.067 | loss |
 | prop | Onyeka Okongwu reb under 8.5 (401910029) | reject | 0.555 | 0.595 | -0.067 | loss |
@@ -61047,6 +61215,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Darius Garland ast under 6.5 (401909335) | reject | 0.534 | 0.575 | -0.071 | loss |
 | prop | Zach Edey pts under 9.5 (401909955) | reject | 0.497 | 0.535 | -0.071 | win |
 | prop | Jock Landale pts under 7.5 (401909893) | reject | 0.519 | 0.559 | -0.071 | win |
+| prop | Zach Edey reb under 6.5 (401909453) | reject | 0.540 | 0.581 | -0.071 | loss |
 | prop | Tre Jones pts under 10.5 (401910041) | reject | 0.502 | 0.541 | -0.071 | loss |
 | prop | Georges Niang pts under 8.5 (401910000) | reject | 0.505 | 0.543 | -0.071 | win |
 | ml | home (401909898) | reject | 0.366 | 0.394 | -0.071 | win |
@@ -61131,6 +61300,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jrue Holiday ast under 4.5 (401910089) | reject | 0.552 | 0.595 | -0.073 | win |
 | prop | Reed Sheppard pts over 7.5 (401910064) | reject | 0.504 | 0.543 | -0.073 | win |
 | prop | Mario Hezonja ast under 1.5 (401910007) | reject | 0.530 | 0.571 | -0.073 | loss |
+| prop | Cedric Coward reb under 7.5 (401909453) | reject | 0.515 | 0.556 | -0.073 | loss |
 | prop | Davion Mitchell reb under 2.5 (401909998) | reject | 0.576 | 0.621 | -0.073 | loss |
 | prop | Jeremiah Fears reb over 4.5 (401909914) | reject | 0.419 | 0.452 | -0.073 | loss |
 | prop | Obi Toppin fg3m under 1.5 (401910034) | reject | 0.542 | 0.585 | -0.073 | win |
@@ -61261,6 +61431,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Pascal Siakam pts under 22.5 (401910038) | reject | 0.501 | 0.543 | -0.077 | win |
 | prop | Domantas Sabonis pts over 16.5 (401909899) | reject | 0.501 | 0.543 | -0.077 | loss |
 | prop | Cameron Boozer fg3m under 2.5 (401909291) | reject | 0.611 | 0.662 | -0.077 | win |
+| prop | Ja Morant fg3m under 1.5 (401909453) | reject | 0.595 | 0.645 | -0.077 | loss |
 | prop | Devin Booker ast under 5.5 (401909936) | reject | 0.559 | 0.606 | -0.077 | loss |
 | prop | De'Aaron Fox pts over 13.5 (401909969) | reject | 0.515 | 0.559 | -0.077 | win |
 | prop | LeBron James pts over 16.5 (401910037) | reject | 0.507 | 0.549 | -0.077 | win |
@@ -61360,6 +61531,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Brandin Podziemski pts over 15.5 (401909876) | reject | 0.514 | 0.559 | -0.080 | win |
 | prop | Caleb Wilson ast over 2.5 (401909926) | reject | 0.506 | 0.549 | -0.080 | loss |
 | prop | Andrew Wiggins pts under 12.5 (401909921) | reject | 0.511 | 0.556 | -0.080 | win |
+| spread | home -4.5 (401909453) | reject | 0.476 | 0.517 | -0.080 | loss |
 | prop | Derrick Jones Jr. reb under 4.5 (401909935) | reject | 0.554 | 0.602 | -0.080 | loss |
 | prop | Jabari Smith Jr. pts over 14.5 (401909902) | reject | 0.489 | 0.532 | -0.080 | win |
 | prop | Joel Embiid reb under 8.5 (401909280) | reject | 0.503 | 0.546 | -0.080 | win |
@@ -61395,6 +61567,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 222.5 (401909949) | reject | 0.492 | 0.535 | -0.081 | win |
 | prop | Stephon Castle fg3m under 2.5 (401910066) | reject | 0.589 | 0.641 | -0.081 | loss |
 | prop | Tyrese Haliburton fg3m under 2.5 (401910068) | reject | 0.589 | 0.641 | -0.081 | win |
+| prop | Donovan Clingan ast under 2.5 (401909453) | reject | 0.589 | 0.641 | -0.081 | win |
 | prop | Luguentz Dort pts over 9.5 (401910085) | reject | 0.517 | 0.562 | -0.081 | loss |
 | prop | Zach LaVine pts under 21.5 (401909879) | reject | 0.508 | 0.552 | -0.081 | loss |
 | prop | OG Anunoby pts over 17.5 (401909960) | reject | 0.500 | 0.543 | -0.081 | win |
@@ -61519,6 +61692,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Deni Avdija reb under 6.5 (401910074) | reject | 0.523 | 0.571 | -0.084 | loss |
 | prop | Franz Wagner reb under 6.5 (401909994) | reject | 0.523 | 0.571 | -0.084 | loss |
 | prop | Ace Bailey reb over 5.5 (401910017) | reject | 0.558 | 0.610 | -0.084 | win |
+| total | under 207.5 (401909452) | reject | 0.492 | 0.537 | -0.084 | loss |
 | prop | Mikal Bridges reb under 2.5 (401909940) | reject | 0.400 | 0.437 | -0.084 | loss |
 | prop | Terrence Shannon Jr. pts under 12.5 (401910040) | reject | 0.514 | 0.562 | -0.084 | loss |
 | prop | Bam Adebayo ast over 3.5 (401909937) | reject | 0.562 | 0.613 | -0.084 | loss |
@@ -62032,6 +62206,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jakob Poeltl pts under 5.5 (401909931) | reject | 0.484 | 0.538 | -0.099 | loss |
 | prop | OG Anunoby reb under 5.5 (401909280) | reject | 0.530 | 0.588 | -0.099 | win |
 | prop | Georges Niang pts over 7.5 (401909285) | reject | 0.506 | 0.562 | -0.099 | win |
+| prop | Daniss Jenkins pts over 13.5 (401909452) | reject | 0.503 | 0.559 | -0.100 | win |
 | prop | Sandro Mamukelashvili fg3m under 1.5 (401909906) | reject | 0.621 | 0.690 | -0.100 | loss |
 | prop | Neemias Queta pts under 8.5 (401910015) | reject | 0.481 | 0.535 | -0.100 | loss |
 | prop | Jamison Battle fg3m over 1.5 (401909308) | reject | 0.566 | 0.629 | -0.100 | win |
@@ -62137,6 +62312,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Giannis Antetokounmpo fg3m under 0.5 (401909998) | reject | 0.594 | 0.662 | -0.103 | win |
 | prop | Keon Ellis pts over 6.5 (401909279) | reject | 0.504 | 0.562 | -0.103 | loss |
 | prop | Max Christie reb over 2.5 (401909283) | reject | 0.568 | 0.633 | -0.103 | loss |
+| prop | Payton Pritchard pts over 12.5 (401909452) | reject | 0.504 | 0.562 | -0.103 | win |
 | prop | Josh Giddey ast over 9.5 (401910087) | reject | 0.496 | 0.552 | -0.103 | loss |
 | prop | Pelle Larsson fg3m under 0.5 (401909935) | reject | 0.429 | 0.478 | -0.103 | win |
 | prop | Sam Merrill pts under 8.5 (401909893) | reject | 0.498 | 0.556 | -0.103 | loss |
@@ -62154,6 +62330,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | away -3.5 (401909325) | reject | 0.466 | 0.519 | -0.103 | loss |
 | prop | Caleb Wilson pts under 18.5 (401909278) | reject | 0.498 | 0.556 | -0.103 | loss |
 | prop | Tyrese Maxey pts over 25.5 (401909912) | reject | 0.498 | 0.556 | -0.103 | win |
+| prop | Neemias Queta reb over 7.5 (401909452) | reject | 0.515 | 0.575 | -0.103 | loss |
 | ml | home (401909977) | reject | 0.199 | 0.222 | -0.103 | loss |
 | ml | home (401910026) | reject | 0.615 | 0.686 | -0.103 | win |
 | prop | Jalen Green pts under 16.5 (401909936) | reject | 0.487 | 0.543 | -0.103 | win |
@@ -62380,6 +62557,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | RJ Barrett pts under 20.5 (401910002) | reject | 0.479 | 0.538 | -0.110 | loss |
 | ml | away (401909328) | reject | 0.561 | 0.630 | -0.110 | win |
 | prop | Zion Williamson reb over 5.5 (401909894) | reject | 0.503 | 0.565 | -0.110 | win |
+| total | under 223.5 (401909453) | reject | 0.470 | 0.528 | -0.110 | win |
 | prop | Andrew Wiggins ast over 1.5 (401909998) | reject | 0.512 | 0.575 | -0.110 | loss |
 | prop | Alex Sarr ast over 1.5 (401910012) | reject | 0.512 | 0.575 | -0.110 | win |
 | prop | Isaac Okoro reb under 2.5 (401910011) | reject | 0.567 | 0.637 | -0.110 | loss |
@@ -62395,6 +62573,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jalen Brunson pts over 26.5 (401909940) | reject | 0.481 | 0.541 | -0.110 | win |
 | prop | LeBron James pts under 17.5 (401909945) | reject | 0.481 | 0.541 | -0.110 | loss |
 | prop | Robert Williams III reb over 6.5 (401909880) | reject | 0.505 | 0.568 | -0.110 | win |
+| prop | Daniss Jenkins pts under 13.5 (401909452) | reject | 0.497 | 0.559 | -0.110 | loss |
 | prop | Scottie Barnes ast over 5.5 (401909308) | reject | 0.549 | 0.617 | -0.110 | loss |
 | prop | Miles McBride fg3m over 1.5 (401910002) | reject | 0.483 | 0.543 | -0.110 | loss |
 | prop | Tyler Herro reb under 4.5 (401909292) | reject | 0.486 | 0.546 | -0.111 | loss |
@@ -62438,6 +62617,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Darius Garland ast under 6.5 (401910084) | reject | 0.483 | 0.543 | -0.111 | loss |
 | total | over 225.5 (401909906) | reject | 0.469 | 0.528 | -0.111 | win |
 | prop | Jabari Smith Jr. pts over 14.5 (401909874) | reject | 0.491 | 0.552 | -0.112 | win |
+| prop | Toumani Camara reb over 4.5 (401909453) | reject | 0.532 | 0.599 | -0.112 | win |
 | total | under 226.5 (401910006) | reject | 0.475 | 0.535 | -0.112 | loss |
 | spread | home -4.5 (401909902) | reject | 0.465 | 0.524 | -0.112 | win |
 | prop | Daniss Jenkins reb under 3.5 (401910013) | reject | 0.526 | 0.592 | -0.112 | loss |
@@ -62630,6 +62810,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Daniss Jenkins reb under 3.5 (401910076) | reject | 0.505 | 0.571 | -0.117 | win |
 | prop | Cameron Johnson ast under 2.5 (401909334) | reject | 0.548 | 0.621 | -0.117 | loss |
 | prop | Tyrese Maxey reb over 2.5 (401910050) | reject | 0.559 | 0.633 | -0.117 | loss |
+| prop | Payton Pritchard pts under 12.5 (401909452) | reject | 0.496 | 0.562 | -0.117 | loss |
 | prop | Jonathan Kuminga ast over 2.5 (401909901) | reject | 0.401 | 0.455 | -0.117 | win |
 | total | over 234.5 (401909322) | reject | 0.456 | 0.517 | -0.117 | loss |
 | prop | Keon Ellis pts under 6.5 (401909279) | reject | 0.496 | 0.562 | -0.117 | win |
@@ -62950,6 +63131,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Anthony Davis reb over 10.5 (401909991) | reject | 0.514 | 0.588 | -0.127 | loss |
 | prop | Cade Cunningham fg3m over 2.5 (401909954) | reject | 0.393 | 0.450 | -0.127 | loss |
 | spread | away 5.5 (401910006) | reject | 0.443 | 0.507 | -0.127 | win |
+| prop | Cedric Coward reb over 7.5 (401909453) | reject | 0.485 | 0.556 | -0.127 | win |
 | ml | home (401909989) | reject | 0.776 | 0.889 | -0.127 | win |
 | prop | Javonte Green fg3m over 0.5 (401909982) | reject | 0.578 | 0.662 | -0.127 | loss |
 | prop | LeBron James pts under 16.5 (401909280) | reject | 0.469 | 0.538 | -0.127 | loss |
@@ -63034,6 +63216,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Tari Eason pts under 9.5 (401909957) | reject | 0.466 | 0.535 | -0.129 | loss |
 | prop | Ajay Mitchell pts over 10.5 (401909094) | reject | 0.495 | 0.568 | -0.129 | win |
 | prop | Jayson Tatum pts under 25.5 (401909315) | reject | 0.473 | 0.543 | -0.129 | loss |
+| prop | Sidy Cissoko ast under 1.5 (401909453) | reject | 0.551 | 0.633 | -0.129 | loss |
 | total | under 227.5 (401909983) | reject | 0.460 | 0.528 | -0.129 | loss |
 | prop | Jaden McDaniels pts under 17.5 (401910084) | reject | 0.481 | 0.552 | -0.129 | win |
 | prop | John Collins reb under 6.5 (401909908) | reject | 0.528 | 0.606 | -0.130 | win |
@@ -63100,6 +63283,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home 2.5 (401909986) | reject | 0.443 | 0.510 | -0.132 | loss |
 | prop | Zach LaVine ast over 2.5 (401909964) | reject | 0.428 | 0.493 | -0.132 | loss |
 | total | under 241.5 (401909995) | reject | 0.455 | 0.524 | -0.132 | win |
+| total | under 222.5 (401909453) | reject | 0.449 | 0.517 | -0.132 | win |
 | prop | Quentin Grimes fg3m over 1.5 (401909333) | reject | 0.536 | 0.617 | -0.132 | win |
 | prop | Ty Jerome reb over 2.5 (401909955) | reject | 0.543 | 0.625 | -0.132 | win |
 | prop | Julian Champagnie pts under 10.5 (401910088) | reject | 0.474 | 0.546 | -0.132 | win |
@@ -63149,6 +63333,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Al Horford reb over 3.5 (401910035) | reject | 0.495 | 0.571 | -0.133 | loss |
 | prop | Patrick Williams reb over 3.5 (401909984) | reject | 0.507 | 0.585 | -0.133 | win |
 | prop | Jalen Smith fg3m over 1.5 (401909926) | reject | 0.427 | 0.493 | -0.133 | loss |
+| prop | Sidy Cissoko fg3m under 1.5 (401909453) | reject | 0.539 | 0.621 | -0.133 | win |
 | spread | away -3.5 (401909973) | reject | 0.466 | 0.537 | -0.133 | win |
 | prop | Wendell Carter Jr. fg3m under 0.5 (401909964) | reject | 0.377 | 0.435 | -0.133 | win |
 | prop | Ajay Mitchell ast over 3.5 (401909291) | reject | 0.532 | 0.613 | -0.133 | win |
@@ -63344,6 +63529,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Herbert Jones ast over 1.5 (401910042) | reject | 0.531 | 0.617 | -0.139 | win |
 | prop | Sandro Mamukelashvili fg3m over 0.5 (401909934) | reject | 0.598 | 0.694 | -0.139 | loss |
 | prop | Dillon Brooks ast under 2.5 (401909932) | reject | 0.555 | 0.645 | -0.139 | win |
+| prop | Cedric Coward ast over 3.5 (401909453) | reject | 0.468 | 0.543 | -0.139 | loss |
 | prop | Jarrett Allen pts under 12.5 (401909893) | reject | 0.478 | 0.556 | -0.139 | loss |
 | prop | Tristan da Silva pts over 12.5 (401910046) | reject | 0.478 | 0.556 | -0.139 | win |
 | prop | Karl-Anthony Towns reb over 12.5 (401909326) | reject | 0.489 | 0.568 | -0.139 | loss |
@@ -63355,6 +63541,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 225.5 (401910089) | reject | 0.455 | 0.528 | -0.140 | win |
 | prop | Zach LaVine reb under 3.5 (401910045) | reject | 0.518 | 0.602 | -0.140 | loss |
 | prop | Cedric Coward ast under 3.5 (401909321) | reject | 0.518 | 0.602 | -0.140 | win |
+| prop | Sidy Cissoko reb under 3.5 (401909453) | reject | 0.518 | 0.602 | -0.140 | loss |
 | prop | John Collins pts over 11.5 (401910076) | reject | 0.473 | 0.549 | -0.140 | loss |
 | prop | Keegan Murray reb under 5.5 (401910060) | reject | 0.525 | 0.610 | -0.140 | win |
 | prop | Bilal Coulibaly reb over 3.5 (401909977) | reject | 0.509 | 0.592 | -0.140 | win |
@@ -63454,6 +63641,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 221.5 (401910005) | reject | 0.459 | 0.535 | -0.142 | win |
 | prop | Trae Young pts over 17.5 (401909954) | reject | 0.459 | 0.535 | -0.142 | win |
 | prop | Tyrese Maxey pts over 23.5 (401909280) | reject | 0.474 | 0.552 | -0.143 | win |
+| prop | Zach Edey pts over 8.5 (401909453) | reject | 0.461 | 0.538 | -0.143 | win |
 | prop | Trey Murphy III pts over 16.5 (401910081) | reject | 0.474 | 0.552 | -0.143 | win |
 | prop | Kenrich Williams pts under 8.5 (401909320) | reject | 0.474 | 0.552 | -0.143 | loss |
 | prop | Cam Spencer fg3m under 1.5 (401909895) | reject | 0.591 | 0.690 | -0.143 | win |
@@ -63487,6 +63675,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Malik Monk ast over 3.5 (401909951) | reject | 0.498 | 0.581 | -0.143 | loss |
 | prop | Keyonte George ast over 6.5 (401910017) | reject | 0.507 | 0.592 | -0.143 | win |
 | spread | home 13.5 (401910066) | reject | 0.453 | 0.528 | -0.143 | win |
+| total | under 205.5 (401909452) | reject | 0.449 | 0.524 | -0.143 | loss |
 | prop | Jake LaRavia reb over 3.5 (401909906) | reject | 0.522 | 0.610 | -0.143 | loss |
 | prop | Tyrese Maxey ast under 5.5 (401910037) | reject | 0.492 | 0.575 | -0.143 | win |
 | prop | Trae Young ast over 8.5 (401909941) | reject | 0.471 | 0.549 | -0.143 | loss |
@@ -63591,6 +63780,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Max Strus pts over 9.5 (401909935) | reject | 0.454 | 0.532 | -0.146 | loss |
 | prop | Domantas Sabonis reb under 12.5 (401909313) | reject | 0.496 | 0.581 | -0.146 | loss |
 | prop | Andrew Wiggins reb under 2.5 (401909317) | reject | 0.496 | 0.581 | -0.146 | win |
+| prop | Ty Jerome ast over 4.5 (401909453) | reject | 0.508 | 0.595 | -0.146 | loss |
 | prop | Jaylen Wells pts under 9.5 (401910019) | reject | 0.472 | 0.552 | -0.146 | loss |
 | prop | Kel'el Ware reb over 7.5 (401909915) | reject | 0.508 | 0.595 | -0.146 | win |
 | prop | Alex Sarr pts under 10.5 (401909868) | reject | 0.472 | 0.552 | -0.146 | loss |
@@ -63783,6 +63973,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Julian Champagnie fg3m under 2.5 (401909333) | reject | 0.468 | 0.552 | -0.153 | win |
 | prop | Mikel Brown Jr. ast over 3.5 (401909997) | reject | 0.487 | 0.575 | -0.153 | win |
 | prop | Luka Doncic pts over 37.5 (401910017) | reject | 0.458 | 0.541 | -0.153 | loss |
+| prop | Sidy Cissoko pts under 7.5 (401909453) | reject | 0.476 | 0.562 | -0.153 | win |
 | prop | Jamal Shead pts over 7.5 (401909308) | reject | 0.465 | 0.549 | -0.153 | loss |
 | prop | Toumani Camara reb over 4.5 (401910089) | reject | 0.484 | 0.571 | -0.153 | win |
 | total | over 231.5 (401909918) | reject | 0.444 | 0.524 | -0.153 | loss |
@@ -63844,6 +64035,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Danny Wolf pts under 9.5 (401909983) | reject | 0.477 | 0.565 | -0.155 | loss |
 | prop | Darius Acuff Jr. ast under 7.5 (401910067) | reject | 0.486 | 0.575 | -0.155 | win |
 | prop | Obi Toppin reb over 4.5 (401909328) | reject | 0.459 | 0.543 | -0.155 | loss |
+| prop | Ja Morant ast under 6.5 (401909453) | reject | 0.454 | 0.538 | -0.155 | win |
 | prop | Scottie Barnes reb under 6.5 (401910002) | reject | 0.503 | 0.595 | -0.155 | win |
 | prop | Toumani Camara reb under 3.5 (401910003) | reject | 0.522 | 0.617 | -0.155 | loss |
 | prop | Brandin Podziemski pts over 16.5 (401909876) | reject | 0.472 | 0.559 | -0.155 | win |
@@ -63893,6 +64085,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Fred VanVleet fg3m over 2.5 (401909283) | reject | 0.387 | 0.459 | -0.157 | win |
 | prop | Scoot Henderson reb over 2.5 (401910089) | reject | 0.479 | 0.568 | -0.157 | win |
 | prop | Brice Sensabaugh reb under 3.5 (401910075) | reject | 0.530 | 0.629 | -0.157 | loss |
+| prop | Neemias Queta reb under 7.5 (401909452) | reject | 0.485 | 0.575 | -0.157 | win |
 | prop | Kris Dunn ast under 3.5 (401910059) | reject | 0.524 | 0.621 | -0.157 | win |
 | prop | Luke Kennard pts under 8.5 (401910001) | reject | 0.479 | 0.568 | -0.157 | loss |
 | prop | Toumani Camara reb under 3.5 (401910024) | reject | 0.511 | 0.606 | -0.157 | loss |
@@ -64458,6 +64651,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 222.5 (401909330) | reject | 0.427 | 0.517 | -0.174 | loss |
 | prop | Kentavious Caldwell-Pope pts under 4.5 (401909317) | reject | 0.472 | 0.571 | -0.174 | loss |
 | prop | Kel'el Ware reb under 7.5 (401909915) | reject | 0.492 | 0.595 | -0.174 | loss |
+| prop | Ty Jerome ast under 4.5 (401909453) | reject | 0.492 | 0.595 | -0.174 | win |
 | prop | Austin Reaves pts over 22.5 (401909294) | reject | 0.442 | 0.535 | -0.174 | win |
 | prop | Anthony Black fg3m under 1.5 (401909306) | reject | 0.459 | 0.556 | -0.174 | loss |
 | spread | away 2.5 (401909335) | reject | 0.444 | 0.537 | -0.174 | win |
@@ -64497,6 +64691,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Yves Missi reb under 6.5 (401909310) | reject | 0.466 | 0.565 | -0.175 | loss |
 | prop | Anfernee Simons fg3m under 2.5 (401909093) | reject | 0.535 | 0.649 | -0.175 | win |
 | prop | Jaylen Brown reb under 6.5 (401910037) | reject | 0.497 | 0.602 | -0.175 | win |
+| prop | Derrick White ast over 4.5 (401909452) | reject | 0.503 | 0.610 | -0.176 | win |
 | prop | Josh Giddey reb over 6.5 (401909926) | reject | 0.391 | 0.474 | -0.176 | loss |
 | prop | Jaylen Wells pts under 12.5 (401909875) | reject | 0.463 | 0.562 | -0.176 | loss |
 | prop | Paul Reed reb over 7.5 (401910029) | reject | 0.488 | 0.592 | -0.176 | loss |
@@ -64533,6 +64728,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Andrew Wiggins pts over 9.5 (401910030) | reject | 0.448 | 0.543 | -0.176 | loss |
 | prop | Daniel Gafford ast over 1.5 (401910016) | reject | 0.512 | 0.621 | -0.176 | win |
 | prop | Isaac Okoro reb under 2.5 (401909318) | reject | 0.521 | 0.633 | -0.176 | loss |
+| prop | Ja Morant pts under 17.5 (401909453) | reject | 0.448 | 0.543 | -0.176 | loss |
 | prop | Keldon Johnson reb under 5.5 (401910004) | reject | 0.482 | 0.585 | -0.177 | win |
 | prop | Ja Morant ast under 6.5 (401909895) | reject | 0.499 | 0.606 | -0.177 | win |
 | prop | Ace Bailey pts over 14.5 (401910089) | reject | 0.463 | 0.562 | -0.177 | loss |
@@ -64683,6 +64879,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Yaxel Lendeborg ast under 3.5 (401910035) | reject | 0.499 | 0.610 | -0.181 | win |
 | spread | away 7.5 (401909324) | reject | 0.436 | 0.533 | -0.181 | loss |
 | prop | Jeremiah Fears reb under 2.5 (401909894) | reject | 0.364 | 0.444 | -0.181 | loss |
+| prop | Robert Williams III reb under 5.5 (401909453) | reject | 0.460 | 0.562 | -0.181 | loss |
 | prop | Josh Hart reb under 7.5 (401909280) | reject | 0.443 | 0.541 | -0.181 | win |
 | prop | Brandin Podziemski reb under 4.5 (401909324) | reject | 0.468 | 0.571 | -0.181 | win |
 | prop | Jalen Brunson pts over 26.5 (401910071) | reject | 0.438 | 0.535 | -0.181 | win |
@@ -64786,6 +64983,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Desmond Bane pts over 18.5 (401909306) | reject | 0.451 | 0.552 | -0.184 | win |
 | prop | Ty Jerome pts over 23.5 (401910036) | reject | 0.451 | 0.552 | -0.184 | win |
 | prop | Jaylen Wells pts over 10.5 (401909331) | reject | 0.456 | 0.559 | -0.184 | loss |
+| prop | Derrick White ast under 4.5 (401909452) | reject | 0.497 | 0.610 | -0.184 | loss |
 | prop | Donovan Clingan ast under 1.5 (401910003) | reject | 0.516 | 0.633 | -0.184 | loss |
 | prop | Nikola Jokic pts over 25.5 (401909286) | reject | 0.451 | 0.552 | -0.185 | loss |
 | prop | Herbert Jones reb under 2.5 (401910027) | reject | 0.474 | 0.581 | -0.185 | loss |
@@ -64906,6 +65104,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | under 216.5 (401910075) | reject | 0.421 | 0.519 | -0.188 | loss |
 | prop | Evan Mobley fg3m under 0.5 (401909093) | reject | 0.340 | 0.418 | -0.189 | loss |
 | prop | Scottie Barnes fg3m over 0.5 (401909920) | reject | 0.545 | 0.671 | -0.189 | loss |
+| prop | Donovan Clingan fg3m over 0.5 (401909453) | reject | 0.545 | 0.671 | -0.189 | win |
 | prop | Christian Braun pts under 11.5 (401909286) | reject | 0.443 | 0.546 | -0.189 | loss |
 | total | under 232.5 (401909928) | reject | 0.430 | 0.531 | -0.189 | loss |
 | spread | away 5.5 (401909928) | reject | 0.436 | 0.537 | -0.189 | loss |
@@ -64967,6 +65166,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Aaron Gordon ast under 2.5 (401909957) | reject | 0.522 | 0.645 | -0.190 | win |
 | total | under 212.5 (401909994) | reject | 0.424 | 0.524 | -0.190 | loss |
 | prop | Victor Wembanyama reb over 10.5 (401909890) | reject | 0.471 | 0.581 | -0.190 | win |
+| prop | Jaylen Wells pts under 9.5 (401909453) | reject | 0.435 | 0.538 | -0.190 | win |
 | prop | Jarrett Allen reb over 7.5 (401909967) | reject | 0.440 | 0.543 | -0.190 | win |
 | prop | Trey Murphy III reb under 4.5 (401910081) | reject | 0.445 | 0.549 | -0.191 | loss |
 | prop | Evan Mobley pts over 17.5 (401909929) | reject | 0.455 | 0.562 | -0.191 | loss |
@@ -64986,6 +65186,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ausar Thompson reb under 7.5 (401909982) | reject | 0.460 | 0.568 | -0.191 | loss |
 | prop | CJ McCollum fg3m under 1.5 (401909939) | reject | 0.449 | 0.556 | -0.191 | win |
 | prop | Sidy Cissoko ast under 1.5 (401910037) | reject | 0.449 | 0.556 | -0.191 | win |
+| prop | Cam Spencer pts under 12.5 (401909453) | reject | 0.449 | 0.556 | -0.191 | loss |
 | prop | Payton Pritchard fg3m under 1.5 (401909288) | reject | 0.529 | 0.654 | -0.191 | loss |
 | prop | P.J. Washington reb over 7.5 (401909290) | reject | 0.481 | 0.595 | -0.191 | loss |
 | prop | Matas Buzelis reb over 4.5 (401910041) | reject | 0.496 | 0.613 | -0.191 | win |
@@ -65096,6 +65297,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jrue Holiday pts under 13.5 (401909932) | reject | 0.445 | 0.552 | -0.194 | loss |
 | prop | Meleek Thomas fg3m under 2.5 (401909995) | reject | 0.513 | 0.637 | -0.194 | win |
 | prop | Desmond Bane fg3m under 2.5 (401909911) | reject | 0.361 | 0.448 | -0.194 | loss |
+| prop | Sidy Cissoko pts over 8.5 (401909453) | reject | 0.453 | 0.562 | -0.194 | loss |
 | prop | Klay Thompson pts under 12.5 (401909317) | reject | 0.438 | 0.543 | -0.194 | win |
 | prop | Jarrett Allen reb over 8.5 (401909093) | reject | 0.458 | 0.568 | -0.194 | loss |
 | prop | Ayo Dosunmu fg3m over 1.5 (401910003) | reject | 0.491 | 0.610 | -0.194 | win |
@@ -65267,6 +65469,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Karl-Anthony Towns pts over 20.5 (401909886) | reject | 0.442 | 0.552 | -0.200 | loss |
 | prop | Jalen Johnson ast over 7.5 (401909898) | reject | 0.462 | 0.578 | -0.200 | loss |
 | total | over 228.5 (401910066) | reject | 0.415 | 0.519 | -0.200 | win |
+| prop | Ja Morant pts over 19.5 (401909453) | reject | 0.439 | 0.549 | -0.200 | win |
 | prop | Jrue Holiday ast under 4.5 (401909944) | reject | 0.460 | 0.575 | -0.200 | win |
 | total | under 233.5 (401910048) | reject | 0.428 | 0.535 | -0.200 | win |
 | prop | Victor Wembanyama reb over 11.5 (401909879) | reject | 0.457 | 0.571 | -0.200 | loss |
@@ -65274,6 +65477,7 @@ Record 126-75-0, +7.15u, pending 1.
 | total | over 242.5 (401909881) | reject | 0.410 | 0.512 | -0.200 | win |
 | spread | home 1.5 (401909961) | reject | 0.417 | 0.522 | -0.200 | loss |
 | prop | Cedric Coward ast over 3.5 (401909321) | reject | 0.482 | 0.602 | -0.200 | loss |
+| prop | Sidy Cissoko reb over 3.5 (401909453) | reject | 0.482 | 0.602 | -0.200 | win |
 | prop | Zach LaVine reb over 3.5 (401910045) | reject | 0.482 | 0.602 | -0.200 | win |
 | prop | Andrew Wiggins pts over 12.5 (401909881) | reject | 0.435 | 0.543 | -0.200 | win |
 | prop | Anfernee Simons fg3m under 1.5 (401909884) | reject | 0.400 | 0.500 | -0.201 | loss |
@@ -65538,6 +65742,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Grayson Allen pts over 15.5 (401909868) | reject | 0.437 | 0.552 | -0.209 | loss |
 | prop | Luka Doncic fg3m under 4.5 (401909313) | reject | 0.468 | 0.592 | -0.209 | win |
 | prop | Brandin Podziemski reb over 4.5 (401909959) | reject | 0.485 | 0.613 | -0.209 | loss |
+| prop | Zach Edey reb over 6.5 (401909453) | reject | 0.460 | 0.581 | -0.209 | win |
 | prop | Ivica Zubac ast over 1.5 (401909985) | reject | 0.491 | 0.621 | -0.209 | win |
 | prop | Andrew Wiggins ast over 1.5 (401910009) | reject | 0.491 | 0.621 | -0.209 | win |
 | prop | Zion Williamson reb under 4.5 (401909894) | reject | 0.359 | 0.455 | -0.209 | loss |
@@ -65552,6 +65757,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Draymond Green reb over 5.5 (401909959) | reject | 0.430 | 0.543 | -0.210 | loss |
 | prop | Danny Wolf reb over 5.5 (401909322) | reject | 0.430 | 0.543 | -0.210 | loss |
 | prop | Jaylen Wells ast over 1.5 (401910019) | reject | 0.425 | 0.538 | -0.210 | loss |
+| prop | Toumani Camara ast over 1.5 (401909453) | reject | 0.425 | 0.538 | -0.210 | win |
 | prop | Darryn Peterson ast under 3.5 (401910017) | reject | 0.491 | 0.621 | -0.210 | win |
 | prop | Jayson Tatum ast over 6.5 (401909877) | reject | 0.452 | 0.571 | -0.210 | win |
 | prop | Mikal Bridges fg3m over 1.5 (401909296) | reject | 0.293 | 0.370 | -0.210 | win |
@@ -65736,6 +65942,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Toumani Camara reb over 4.5 (401909336) | reject | 0.456 | 0.581 | -0.216 | win |
 | total | under 235.5 (401909937) | reject | 0.409 | 0.522 | -0.216 | win |
 | prop | Gui Santos pts under 8.5 (401909959) | reject | 0.440 | 0.562 | -0.216 | win |
+| prop | Deni Avdija ast over 6.5 (401909453) | reject | 0.424 | 0.541 | -0.216 | loss |
 | prop | Brice Sensabaugh fg3m over 1.5 (401910033) | reject | 0.475 | 0.606 | -0.216 | win |
 | prop | Tre Jones pts over 11.5 (401910048) | reject | 0.435 | 0.556 | -0.216 | win |
 | prop | Ajay Mitchell pts over 11.5 (401909094) | reject | 0.435 | 0.556 | -0.216 | win |
@@ -65809,6 +66016,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | T.J. McConnell pts under 7.5 (401909307) | reject | 0.420 | 0.538 | -0.218 | win |
 | prop | Onyeka Okongwu fg3m over 1.5 (401909992) | reject | 0.427 | 0.546 | -0.218 | win |
 | prop | Michael Porter Jr. pts over 22.5 (401909939) | reject | 0.420 | 0.538 | -0.218 | win |
+| prop | Toumani Camara reb under 4.5 (401909453) | reject | 0.468 | 0.599 | -0.218 | loss |
 | prop | Mitchell Robinson pts over 6.5 (401909278) | reject | 0.477 | 0.610 | -0.218 | win |
 | prop | Cedric Coward reb under 7.5 (401910019) | reject | 0.429 | 0.549 | -0.219 | win |
 | prop | Josh Giddey ast under 8.5 (401910041) | reject | 0.462 | 0.592 | -0.219 | loss |
@@ -65965,6 +66173,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jonathan Kuminga ast over 2.5 (401909331) | reject | 0.454 | 0.585 | -0.223 | loss |
 | prop | DeMar DeRozan pts under 11.5 (401909957) | reject | 0.436 | 0.562 | -0.223 | win |
 | prop | Naz Reid reb over 8.5 (401909305) | reject | 0.444 | 0.571 | -0.224 | win |
+| prop | Ty Jerome pts over 20.5 (401909453) | reject | 0.422 | 0.543 | -0.224 | loss |
 | prop | Quentin Grimes pts under 9.5 (401909285) | reject | 0.439 | 0.565 | -0.224 | win |
 | prop | Michael Porter Jr. reb over 7.5 (401909997) | reject | 0.462 | 0.595 | -0.224 | loss |
 | prop | AJ Dybantsa pts over 16.5 (401909954) | reject | 0.434 | 0.559 | -0.224 | win |
@@ -66523,6 +66732,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Devin Booker fg3m under 1.5 (401909332) | reject | 0.451 | 0.595 | -0.243 | loss |
 | prop | Brook Lopez reb under 3.5 (401909905) | reject | 0.467 | 0.617 | -0.243 | win |
 | prop | Morez Johnson Jr. pts over 6.5 (401910065) | reject | 0.411 | 0.543 | -0.243 | win |
+| prop | Deni Avdija reb over 7.5 (401909453) | reject | 0.416 | 0.549 | -0.243 | win |
 | prop | Ty Jerome ast over 5.5 (401909321) | reject | 0.407 | 0.538 | -0.243 | win |
 | prop | Ivica Zubac pts over 12.5 (401910048) | reject | 0.418 | 0.552 | -0.243 | win |
 | prop | Tyler Herro fg3m over 2.5 (401910020) | reject | 0.461 | 0.610 | -0.243 | win |
@@ -66814,6 +67024,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home -9.5 (401910001) | reject | 0.397 | 0.533 | -0.255 | loss |
 | prop | Terrence Shannon Jr. pts over 12.5 (401910021) | reject | 0.419 | 0.562 | -0.255 | loss |
 | prop | Josh Giddey reb over 6.5 (401909945) | reject | 0.401 | 0.538 | -0.255 | win |
+| prop | Derrick White pts under 11.5 (401909452) | reject | 0.416 | 0.559 | -0.255 | loss |
 | prop | Noah Clowney reb over 4.5 (401909997) | reject | 0.454 | 0.610 | -0.255 | loss |
 | prop | Anthony Davis ast under 1.5 (401909315) | reject | 0.487 | 0.654 | -0.255 | win |
 | prop | Neemias Queta reb over 7.5 (401909288) | reject | 0.438 | 0.588 | -0.255 | loss |
@@ -66872,6 +67083,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Trey Lyles pts over 6.5 (401910003) | reject | 0.400 | 0.538 | -0.257 | win |
 | prop | Jalen Brunson pts over 28.5 (401909319) | reject | 0.406 | 0.546 | -0.257 | loss |
 | prop | Jalen Brunson fg3m under 2.5 (401910002) | reject | 0.459 | 0.617 | -0.257 | loss |
+| prop | Sidy Cissoko fg3m over 1.5 (401909453) | reject | 0.461 | 0.621 | -0.257 | loss |
 | prop | Gui Santos pts over 7.5 (401910035) | reject | 0.415 | 0.559 | -0.257 | win |
 | prop | Desmond Bane pts over 19.5 (401910031) | reject | 0.399 | 0.538 | -0.257 | loss |
 | prop | Ausar Thompson reb under 7.5 (401910013) | reject | 0.442 | 0.595 | -0.257 | win |
@@ -66937,6 +67149,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Shai Gilgeous-Alexander pts over 32.5 (401909310) | reject | 0.405 | 0.546 | -0.260 | win |
 | prop | VJ Edgecombe reb under 5.5 (401909328) | reject | 0.428 | 0.578 | -0.260 | win |
 | prop | Aaron Gordon ast over 2.5 (401909957) | reject | 0.478 | 0.645 | -0.260 | loss |
+| prop | Cedric Coward pts over 17.5 (401909453) | reject | 0.404 | 0.546 | -0.260 | loss |
 | prop | Brice Sensabaugh reb over 3.5 (401910044) | reject | 0.460 | 0.621 | -0.260 | win |
 | prop | Gui Santos fg3m over 0.5 (401910016) | reject | 0.443 | 0.599 | -0.260 | loss |
 | prop | Bobby Portis reb over 4.5 (401910086) | reject | 0.451 | 0.610 | -0.260 | win |
@@ -67082,6 +67295,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Cameron Boozer pts over 17.5 (401910019) | reject | 0.413 | 0.562 | -0.265 | loss |
 | prop | Bennett Stirtz pts over 6.5 (401909291) | reject | 0.415 | 0.565 | -0.265 | win |
 | prop | Anthony Davis pts under 22.5 (401910031) | reject | 0.401 | 0.546 | -0.265 | win |
+| ml | away (401909452) | reject | 0.494 | 0.672 | -0.265 | win |
 | prop | Tari Eason fg3m over 1.5 (401909957) | reject | 0.288 | 0.392 | -0.265 | win |
 | prop | Jalen Johnson pts over 20.5 (401909952) | reject | 0.393 | 0.535 | -0.265 | loss |
 | prop | Justin Champagnie reb under 5.5 (401909868) | reject | 0.397 | 0.541 | -0.265 | win |
@@ -67243,6 +67457,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Nickeil Alexander-Walker pts over 19.5 (401909330) | reject | 0.400 | 0.549 | -0.272 | win |
 | prop | Dennis Schroder pts over 14.5 (401909277) | reject | 0.405 | 0.556 | -0.272 | loss |
 | spread | away -4.5 (401909940) | reject | 0.393 | 0.539 | -0.272 | win |
+| prop | Donovan Clingan reb over 12.5 (401909453) | reject | 0.409 | 0.562 | -0.272 | loss |
 | prop | John Collins pts over 10.5 (401910004) | reject | 0.402 | 0.552 | -0.272 | win |
 | prop | Tre Johnson pts under 8.5 (401909277) | reject | 0.405 | 0.556 | -0.272 | win |
 | prop | Keyonte George reb under 3.5 (401910017) | reject | 0.423 | 0.581 | -0.272 | win |
@@ -67492,6 +67707,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Derrick Jones Jr. fg3m over 1.5 (401910025) | reject | 0.491 | 0.685 | -0.283 | loss |
 | prop | RJ Barrett pts under 21.5 (401909931) | reject | 0.398 | 0.556 | -0.283 | loss |
 | prop | Keldon Johnson reb over 4.5 (401909933) | reject | 0.422 | 0.588 | -0.283 | win |
+| prop | Deni Avdija pts over 25.5 (401909453) | reject | 0.398 | 0.556 | -0.283 | loss |
 | prop | Keyonte George pts over 21.5 (401910075) | reject | 0.390 | 0.543 | -0.283 | loss |
 | prop | Kyrie Irving pts under 20.5 (401909933) | reject | 0.398 | 0.556 | -0.283 | loss |
 | prop | Jonathan Kuminga reb over 5.5 (401909984) | reject | 0.385 | 0.538 | -0.283 | loss |
@@ -67671,6 +67887,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Caleb Martin reb over 2.5 (401909933) | reject | 0.449 | 0.633 | -0.291 | win |
 | total | under 224.5 (401910019) | reject | 0.372 | 0.524 | -0.291 | win |
 | prop | Dylan Harper pts under 16.5 (401909944) | reject | 0.379 | 0.535 | -0.291 | win |
+| prop | Sidy Cissoko ast over 1.5 (401909453) | reject | 0.449 | 0.633 | -0.291 | win |
 | total | under 220.5 (401909331) | reject | 0.376 | 0.531 | -0.291 | loss |
 | prop | Jarace Walker reb over 5.5 (401909904) | reject | 0.396 | 0.559 | -0.291 | win |
 | prop | Dyson Daniels ast over 5.5 (401909992) | reject | 0.401 | 0.565 | -0.291 | loss |
@@ -67733,6 +67950,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jaime Jaquez Jr. ast under 2.5 (401909971) | reject | 0.329 | 0.465 | -0.294 | loss |
 | prop | Isaiah Hartenstein ast under 3.5 (401910038) | reject | 0.426 | 0.602 | -0.294 | win |
 | prop | Immanuel Quickley ast under 4.5 (401910002) | reject | 0.433 | 0.613 | -0.294 | loss |
+| prop | Cam Spencer fg3m under 1.5 (401909453) | reject | 0.431 | 0.610 | -0.294 | loss |
 | prop | Tari Eason reb over 6.5 (401909998) | reject | 0.399 | 0.565 | -0.294 | win |
 | prop | Taylor Hendricks pts over 9.5 (401910036) | reject | 0.401 | 0.568 | -0.294 | loss |
 | prop | Saddiq Bey fg3m over 2.5 (401910013) | reject | 0.411 | 0.581 | -0.294 | loss |
@@ -68335,6 +68553,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Terrence Shannon Jr. fg3m over 1.5 (401910060) | reject | 0.383 | 0.565 | -0.321 | loss |
 | prop | Aaron Nesmith reb over 3.5 (401910008) | reject | 0.365 | 0.538 | -0.321 | loss |
 | total | under 219.5 (401910050) | reject | 0.348 | 0.512 | -0.321 | loss |
+| prop | Donovan Clingan fg3m under 0.5 (401909453) | reject | 0.455 | 0.671 | -0.321 | loss |
 | prop | Scottie Barnes fg3m under 0.5 (401909920) | reject | 0.455 | 0.671 | -0.321 | win |
 | prop | Nickeil Alexander-Walker pts over 20.5 (401909909) | reject | 0.367 | 0.541 | -0.321 | win |
 | prop | Dejounte Murray fg3m over 1.5 (401909928) | reject | 0.333 | 0.490 | -0.322 | loss |
@@ -68345,6 +68564,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Tre Jones ast over 4.5 (401909318) | reject | 0.371 | 0.546 | -0.322 | win |
 | prop | Reed Sheppard pts over 11.5 (401909998) | reject | 0.377 | 0.556 | -0.322 | loss |
 | prop | Toumani Camara pts over 11.5 (401910074) | reject | 0.377 | 0.556 | -0.322 | win |
+| prop | Scoot Henderson fg3m over 1.5 (401909453) | reject | 0.408 | 0.602 | -0.322 | win |
 | prop | Jrue Holiday reb under 3.5 (401909965) | reject | 0.401 | 0.592 | -0.322 | win |
 | prop | Sandro Mamukelashvili pts over 10.5 (401910017) | reject | 0.385 | 0.568 | -0.322 | loss |
 | prop | Cedric Coward reb over 7.5 (401909300) | reject | 0.383 | 0.565 | -0.322 | loss |
@@ -68426,6 +68646,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jared McCain fg3m over 1.5 (401909291) | reject | 0.438 | 0.649 | -0.325 | win |
 | prop | Dyson Daniels pts over 10.5 (401909305) | reject | 0.371 | 0.549 | -0.325 | win |
 | prop | Isaiah Hartenstein reb over 9.5 (401909891) | reject | 0.394 | 0.585 | -0.325 | win |
+| prop | Ty Jerome pts over 21.5 (401909453) | reject | 0.373 | 0.552 | -0.326 | loss |
 | prop | Payton Pritchard ast under 3.5 (401909903) | reject | 0.404 | 0.599 | -0.326 | win |
 | prop | Jonathan Kuminga ast over 2.5 (401909915) | reject | 0.323 | 0.478 | -0.326 | win |
 | prop | Onyeka Okongwu reb over 8.5 (401909287) | reject | 0.366 | 0.543 | -0.326 | win |
@@ -68473,6 +68694,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Tari Eason reb over 5.5 (401910072) | reject | 0.407 | 0.606 | -0.329 | win |
 | prop | Ryan Rollins fg3m over 1.5 (401909327) | reject | 0.409 | 0.610 | -0.329 | win |
 | prop | Caleb Wilson reb under 5.5 (401909912) | reject | 0.404 | 0.602 | -0.329 | loss |
+| prop | Isaiah Stewart pts under 8.5 (401909453) | reject | 0.381 | 0.568 | -0.329 | loss |
 | prop | Julius Randle reb over 6.5 (401909306) | reject | 0.383 | 0.571 | -0.329 | win |
 | prop | Jared McCain fg3m over 2.5 (401910038) | reject | 0.377 | 0.562 | -0.329 | loss |
 | prop | Jordan Goodwin reb over 4.5 (401909311) | reject | 0.409 | 0.610 | -0.329 | win |
@@ -68696,6 +68918,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Payton Pritchard ast under 3.5 (401909288) | reject | 0.377 | 0.571 | -0.340 | loss |
 | prop | Stephon Castle pts over 16.5 (401909958) | reject | 0.366 | 0.556 | -0.340 | loss |
 | prop | Brayden Burries reb under 5.5 (401910066) | reject | 0.379 | 0.575 | -0.340 | win |
+| prop | Neemias Queta pts under 9.5 (401909452) | reject | 0.371 | 0.562 | -0.340 | loss |
 | prop | Naji Marshall reb over 3.5 (401909332) | reject | 0.402 | 0.610 | -0.340 | loss |
 | prop | Saddiq Bey ast over 2.5 (401909980) | reject | 0.358 | 0.543 | -0.340 | win |
 | prop | Svi Mykhailiuk pts under 5.5 (401909290) | reject | 0.368 | 0.559 | -0.341 | win |
@@ -68721,6 +68944,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Victor Wembanyama pts over 26.5 (401909879) | reject | 0.350 | 0.532 | -0.341 | win |
 | prop | Josh Green pts over 4.5 (401909311) | reject | 0.383 | 0.581 | -0.342 | win |
 | prop | Sandro Mamukelashvili pts under 7.5 (401909906) | reject | 0.376 | 0.571 | -0.342 | loss |
+| prop | Donovan Clingan pts over 12.5 (401909453) | reject | 0.366 | 0.556 | -0.342 | loss |
 | prop | Klay Thompson pts under 8.5 (401909921) | reject | 0.374 | 0.568 | -0.342 | loss |
 | prop | Buddy Hield pts over 9.5 (401909309) | reject | 0.360 | 0.546 | -0.342 | win |
 | prop | Bam Adebayo pts over 20.5 (401909937) | reject | 0.350 | 0.532 | -0.342 | loss |
@@ -68891,6 +69115,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Darius Acuff Jr. pts under 22.5 (401910028) | reject | 0.359 | 0.552 | -0.351 | win |
 | prop | Naz Reid ast over 2.5 (401909305) | reject | 0.384 | 0.592 | -0.351 | win |
 | prop | Tyrese Maxey pts over 28.5 (401909897) | reject | 0.345 | 0.532 | -0.351 | win |
+| prop | Toumani Camara pts over 13.5 (401909453) | reject | 0.361 | 0.556 | -0.351 | loss |
 | prop | Collin Murray-Boyles reb over 5.5 (401910072) | reject | 0.382 | 0.588 | -0.351 | loss |
 | prop | Darius Garland ast over 7.5 (401910025) | reject | 0.382 | 0.588 | -0.351 | loss |
 | prop | Keegan Murray reb over 4.5 (401910083) | reject | 0.396 | 0.610 | -0.351 | win |
@@ -68938,6 +69163,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Keegan Murray reb over 4.5 (401909313) | reject | 0.366 | 0.565 | -0.353 | win |
 | prop | Tari Eason reb under 5.5 (401909323) | reject | 0.394 | 0.610 | -0.353 | win |
 | prop | Alperen Sengun ast under 4.5 (401909874) | reject | 0.390 | 0.602 | -0.353 | loss |
+| prop | Jaylen Wells fg3m under 1.5 (401909453) | reject | 0.378 | 0.585 | -0.353 | loss |
 | prop | Cedric Coward pts over 16.5 (401909331) | reject | 0.351 | 0.543 | -0.354 | win |
 | prop | Desmond Bane pts over 19.5 (401909281) | reject | 0.351 | 0.543 | -0.354 | win |
 | prop | Jayson Tatum reb under 7.5 (401909903) | reject | 0.385 | 0.595 | -0.354 | win |
@@ -68961,11 +69187,13 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Jaden McDaniels ast over 3.5 (401909984) | reject | 0.382 | 0.592 | -0.355 | win |
 | prop | Miles Bridges ast under 2.5 (401910083) | reject | 0.371 | 0.575 | -0.355 | loss |
 | prop | Jakob Poeltl ast over 1.5 (401909308) | reject | 0.389 | 0.602 | -0.355 | win |
+| prop | Deni Avdija pts over 26.5 (401909453) | reject | 0.345 | 0.535 | -0.355 | loss |
 | prop | Kyle Kuzma pts over 12.5 (401909971) | reject | 0.354 | 0.549 | -0.355 | loss |
 | prop | Victor Wembanyama pts over 25.5 (401909890) | reject | 0.353 | 0.546 | -0.355 | win |
 | prop | Julius Randle pts over 20.5 (401909948) | reject | 0.358 | 0.556 | -0.355 | loss |
 | prop | Damian Lillard fg3m over 3.5 (401910024) | reject | 0.411 | 0.637 | -0.355 | loss |
 | prop | Ty Jerome reb over 3.5 (401910076) | reject | 0.411 | 0.637 | -0.355 | win |
+| prop | Toumani Camara fg3m over 2.5 (401909453) | reject | 0.366 | 0.568 | -0.355 | loss |
 | prop | Michael Porter Jr. ast over 1.5 (401909948) | reject | 0.427 | 0.662 | -0.355 | loss |
 | prop | Kevin Durant ast under 3.5 (401909283) | reject | 0.371 | 0.575 | -0.355 | win |
 | prop | Miles Bridges pts under 14.5 (401909932) | reject | 0.347 | 0.538 | -0.355 | loss |
@@ -69045,6 +69273,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Kobe Sanders reb over 2.5 (401909950) | reject | 0.403 | 0.629 | -0.359 | loss |
 | prop | Jalen Green fg3m over 1.5 (401909958) | reject | 0.344 | 0.538 | -0.359 | loss |
 | prop | Yaxel Lendeborg pts over 20.5 (401910075) | reject | 0.346 | 0.541 | -0.359 | win |
+| prop | Donovan Clingan ast over 2.5 (401909453) | reject | 0.411 | 0.641 | -0.359 | loss |
 | prop | Stephon Castle fg3m over 2.5 (401910066) | reject | 0.411 | 0.641 | -0.359 | win |
 | prop | Tyrese Haliburton fg3m over 2.5 (401910068) | reject | 0.411 | 0.641 | -0.359 | loss |
 | prop | Kyshawn George pts under 14.5 (401910012) | reject | 0.344 | 0.538 | -0.360 | loss |
@@ -69066,6 +69295,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Keyonte George reb over 3.5 (401909290) | reject | 0.348 | 0.543 | -0.360 | win |
 | prop | Austin Reaves ast over 5.5 (401909906) | reject | 0.390 | 0.610 | -0.360 | loss |
 | prop | Tari Eason pts over 12.5 (401909283) | reject | 0.355 | 0.556 | -0.360 | loss |
+| spread | away -5.5 (401909452) | reject | 0.336 | 0.526 | -0.361 | win |
 | prop | Jalen Suggs ast under 3.5 (401909994) | reject | 0.365 | 0.571 | -0.361 | loss |
 | prop | Caleb Martin pts over 5.5 (401910016) | reject | 0.348 | 0.543 | -0.361 | win |
 | prop | Egor Demin pts over 9.5 (401909972) | reject | 0.349 | 0.546 | -0.361 | win |
@@ -69101,6 +69331,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Keaton Wagler pts under 10.5 (401909304) | reject | 0.359 | 0.562 | -0.362 | loss |
 | prop | Nate Ament pts over 8.5 (401909992) | reject | 0.357 | 0.559 | -0.362 | loss |
 | prop | Devin Booker reb over 3.5 (401910001) | reject | 0.406 | 0.637 | -0.362 | win |
+| prop | Jaylen Wells reb over 3.5 (401909453) | reject | 0.396 | 0.621 | -0.362 | win |
 | prop | Ja'Kobe Walter reb over 4.5 (401910088) | reject | 0.358 | 0.562 | -0.362 | loss |
 | total | over 238.5 (401910068) | reject | 0.337 | 0.528 | -0.362 | loss |
 | prop | Jalen Suggs pts over 11.5 (401909314) | reject | 0.347 | 0.543 | -0.362 | loss |
@@ -69143,6 +69374,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Aday Mara reb over 5.5 (401909907) | reject | 0.376 | 0.592 | -0.364 | win |
 | prop | Ty Jerome reb under 2.5 (401910069) | reject | 0.400 | 0.629 | -0.364 | loss |
 | prop | Robert Williams III reb under 5.5 (401910024) | reject | 0.342 | 0.538 | -0.364 | win |
+| prop | Scoot Henderson pts over 14.5 (401909453) | reject | 0.351 | 0.552 | -0.364 | win |
 | prop | Keyonte George ast over 7.5 (401910017) | reject | 0.374 | 0.588 | -0.364 | win |
 | prop | Javonte Green reb over 3.5 (401910062) | reject | 0.347 | 0.546 | -0.364 | loss |
 | prop | Matisse Thybulle pts under 5.5 (401909880) | reject | 0.357 | 0.562 | -0.365 | win |
@@ -69189,6 +69421,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Bobby Portis pts over 8.5 (401910030) | reject | 0.350 | 0.552 | -0.367 | win |
 | prop | Quentin Grimes pts under 9.5 (401909333) | reject | 0.348 | 0.549 | -0.367 | win |
 | prop | Donovan Clingan reb over 10.5 (401909944) | reject | 0.368 | 0.581 | -0.367 | loss |
+| prop | Ty Jerome fg3m over 2.5 (401909453) | reject | 0.377 | 0.595 | -0.367 | loss |
 | prop | Keegan Murray pts over 13.5 (401909993) | reject | 0.339 | 0.535 | -0.367 | loss |
 | prop | Alex Caruso fg3m under 1.5 (401909965) | reject | 0.434 | 0.685 | -0.367 | win |
 | prop | Tyler Herro pts over 23.5 (401909322) | reject | 0.352 | 0.556 | -0.367 | win |
@@ -69228,6 +69461,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Bam Adebayo fg3m over 1.5 (401909282) | reject | 0.413 | 0.654 | -0.369 | loss |
 | prop | Pascal Siakam pts under 21.5 (401910008) | reject | 0.351 | 0.556 | -0.369 | loss |
 | prop | Ajay Mitchell pts over 19.5 (401909965) | reject | 0.343 | 0.543 | -0.369 | loss |
+| prop | Taylor Hendricks pts under 7.5 (401909453) | reject | 0.357 | 0.565 | -0.369 | loss |
 | prop | Caleb Martin reb over 3.5 (401910033) | reject | 0.349 | 0.552 | -0.369 | win |
 | prop | Jeremiah Fears ast under 3.5 (401909928) | reject | 0.378 | 0.599 | -0.369 | win |
 | prop | Landry Shamet pts over 13.5 (401909319) | reject | 0.352 | 0.559 | -0.369 | loss |
@@ -69296,6 +69530,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ryan Rollins pts over 15.5 (401909900) | reject | 0.347 | 0.552 | -0.372 | loss |
 | prop | Cedric Coward fg3m under 1.5 (401910076) | reject | 0.374 | 0.595 | -0.372 | loss |
 | prop | Ausar Thompson reb under 6.5 (401909908) | reject | 0.339 | 0.541 | -0.372 | win |
+| prop | Ja Morant fg3m over 1.5 (401909453) | reject | 0.405 | 0.645 | -0.373 | win |
 | prop | Keegan Murray reb over 4.5 (401910067) | reject | 0.350 | 0.559 | -0.373 | win |
 | prop | Cedric Coward pts over 16.5 (401910007) | reject | 0.345 | 0.549 | -0.373 | win |
 | prop | Naz Reid ast over 2.5 (401909318) | reject | 0.358 | 0.571 | -0.373 | loss |
@@ -69441,6 +69676,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Payton Pritchard pts over 16.5 (401909877) | reject | 0.345 | 0.559 | -0.382 | loss |
 | prop | Rui Hachimura fg3m under 1.5 (401910059) | reject | 0.370 | 0.599 | -0.382 | loss |
 | prop | Gui Santos reb under 3.5 (401910000) | reject | 0.377 | 0.610 | -0.382 | loss |
+| prop | Deni Avdija fg3m under 1.5 (401909453) | reject | 0.377 | 0.610 | -0.382 | loss |
 | prop | Joel Embiid pts over 22.5 (401910069) | reject | 0.338 | 0.546 | -0.382 | loss |
 | prop | Baylor Scheierman fg3m over 1.5 (401909924) | reject | 0.396 | 0.641 | -0.382 | win |
 | prop | Darius Acuff Jr. fg3m under 2.5 (401910045) | reject | 0.359 | 0.581 | -0.382 | win |
@@ -69570,6 +69806,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | home 3.5 (401910000) | reject | 0.319 | 0.524 | -0.391 | win |
 | prop | Kelly Oubre Jr. pts over 13.5 (401910038) | reject | 0.331 | 0.543 | -0.391 | win |
 | prop | Tyler Herro ast under 3.5 (401909327) | reject | 0.369 | 0.606 | -0.391 | loss |
+| prop | Cam Spencer ast under 4.5 (401909453) | reject | 0.372 | 0.610 | -0.391 | loss |
 | prop | Mario Hezonja pts over 8.5 (401909900) | reject | 0.346 | 0.568 | -0.391 | loss |
 | prop | Matas Buzelis reb over 5.5 (401910032) | reject | 0.338 | 0.556 | -0.391 | loss |
 | prop | Dyson Daniels ast over 5.5 (401909909) | reject | 0.369 | 0.606 | -0.391 | loss |
@@ -69581,6 +69818,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ajay Mitchell pts over 18.5 (401909310) | reject | 0.338 | 0.556 | -0.391 | loss |
 | prop | Paul George ast over 4.5 (401909924) | reject | 0.358 | 0.588 | -0.391 | win |
 | prop | Jamal Shead fg3m over 1.5 (401909955) | reject | 0.331 | 0.543 | -0.392 | win |
+| prop | Taylor Hendricks reb over 4.5 (401909453) | reject | 0.373 | 0.613 | -0.392 | win |
 | prop | Ace Bailey ast under 1.5 (401910033) | reject | 0.395 | 0.649 | -0.392 | loss |
 | prop | De'Andre Hunter reb over 4.5 (401909964) | reject | 0.310 | 0.510 | -0.392 | loss |
 | prop | Derrick White fg3m over 2.5 (401909924) | reject | 0.306 | 0.503 | -0.392 | loss |
@@ -69672,6 +69910,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Andrew Wiggins reb over 3.5 (401909951) | reject | 0.384 | 0.637 | -0.396 | loss |
 | prop | Jock Landale pts under 5.5 (401909874) | reject | 0.345 | 0.571 | -0.397 | loss |
 | prop | Aaron Wiggins reb under 2.5 (401910085) | reject | 0.372 | 0.617 | -0.397 | loss |
+| prop | Ty Jerome reb under 2.5 (401909453) | reject | 0.372 | 0.617 | -0.397 | loss |
 | prop | Zach LaVine reb over 3.5 (401909313) | reject | 0.382 | 0.633 | -0.397 | win |
 | prop | Jarrett Allen reb over 9.5 (401910068) | reject | 0.353 | 0.585 | -0.397 | win |
 | prop | Nickeil Alexander-Walker reb over 3.5 (401909992) | reject | 0.353 | 0.585 | -0.397 | win |
@@ -69698,6 +69937,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | James Harden ast over 6.5 (401909929) | reject | 0.352 | 0.585 | -0.398 | loss |
 | prop | Collin Gillespie pts over 10.5 (401910018) | reject | 0.332 | 0.552 | -0.398 | loss |
 | prop | Precious Achiuwa pts under 8.5 (401909951) | reject | 0.334 | 0.556 | -0.398 | win |
+| prop | Isaiah Stewart reb over 4.5 (401909453) | reject | 0.346 | 0.575 | -0.398 | win |
 | prop | Toumani Camara fg3m over 2.5 (401909325) | reject | 0.376 | 0.625 | -0.398 | loss |
 | prop | De'Aaron Fox pts over 15.5 (401909933) | reject | 0.325 | 0.541 | -0.399 | loss |
 | prop | Reed Sheppard ast over 3.5 (401909991) | reject | 0.360 | 0.599 | -0.399 | win |
@@ -69998,6 +70238,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Neemias Queta reb over 8.5 (401909315) | reject | 0.320 | 0.552 | -0.421 | loss |
 | prop | De'Andre Hunter fg3m under 1.5 (401909324) | reject | 0.379 | 0.654 | -0.421 | loss |
 | prop | Collin Gillespie fg3m over 1.5 (401909936) | reject | 0.381 | 0.658 | -0.421 | win |
+| prop | Robert Williams III pts under 4.5 (401909453) | reject | 0.317 | 0.546 | -0.421 | win |
 | prop | Sandro Mamukelashvili fg3m under 0.5 (401909934) | reject | 0.402 | 0.694 | -0.421 | win |
 | prop | Devin Vassell fg3m over 1.5 (401910045) | reject | 0.379 | 0.654 | -0.421 | win |
 | prop | Aaron Wiggins fg3m over 2.5 (401909952) | reject | 0.376 | 0.649 | -0.421 | win |
@@ -70274,6 +70515,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ryan Rollins ast over 4.5 (401909322) | reject | 0.346 | 0.621 | -0.443 | loss |
 | prop | Emanuel Sharp pts over 5.5 (401909295) | reject | 0.298 | 0.535 | -0.444 | win |
 | prop | Scoot Henderson ast over 2.5 (401910089) | reject | 0.333 | 0.599 | -0.444 | loss |
+| prop | Isaiah Joe pts over 14.5 (401909452) | reject | 0.299 | 0.538 | -0.444 | win |
 | prop | Kelly Oubre Jr. reb over 4.5 (401910085) | reject | 0.333 | 0.599 | -0.444 | loss |
 | prop | Julius Randle fg3m over 1.5 (401909997) | reject | 0.361 | 0.649 | -0.444 | win |
 | prop | Jake LaRavia reb over 4.5 (401910017) | reject | 0.325 | 0.585 | -0.444 | win |
@@ -70297,6 +70539,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Sam Hauser reb under 2.5 (401909994) | reject | 0.346 | 0.625 | -0.446 | win |
 | prop | Donovan Clingan pts over 12.5 (401910003) | reject | 0.308 | 0.556 | -0.446 | loss |
 | prop | Will Richard fg3m under 0.5 (401910059) | reject | 0.379 | 0.685 | -0.446 | loss |
+| prop | Scoot Henderson pts over 15.5 (401909453) | reject | 0.306 | 0.552 | -0.446 | loss |
 | prop | Michael Porter Jr. fg3m over 3.5 (401910082) | reject | 0.353 | 0.637 | -0.446 | win |
 | prop | Ausar Thompson pts over 11.5 (401909308) | reject | 0.309 | 0.559 | -0.446 | win |
 | prop | Stephon Castle pts over 16.5 (401909302) | reject | 0.309 | 0.559 | -0.446 | win |
@@ -70382,6 +70625,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Rui Hachimura reb over 5.5 (401909935) | reject | 0.327 | 0.599 | -0.454 | win |
 | prop | Matas Buzelis reb over 5.5 (401910041) | reject | 0.327 | 0.599 | -0.454 | win |
 | prop | Scoot Henderson ast over 2.5 (401910074) | reject | 0.333 | 0.610 | -0.454 | loss |
+| prop | Cedric Coward fg3m over 2.5 (401909453) | reject | 0.355 | 0.649 | -0.454 | loss |
 | prop | Rui Hachimura pts over 15.5 (401909905) | reject | 0.297 | 0.543 | -0.454 | win |
 | total | over 239.5 (401909839) | reject | 0.280 | 0.512 | -0.454 | win |
 | prop | Keaton Wagler ast over 2.5 (401910059) | reject | 0.352 | 0.645 | -0.454 | win |
@@ -70585,6 +70829,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Brandon Ingram fg3m over 1.5 (401909321) | reject | 0.288 | 0.543 | -0.470 | win |
 | prop | Derik Queen reb over 8.5 (401910067) | reject | 0.306 | 0.578 | -0.470 | loss |
 | prop | Donovan Clingan fg3m under 0.5 (401910003) | reject | 0.353 | 0.667 | -0.470 | win |
+| prop | Kris Murray ast over 1.5 (401909453) | reject | 0.303 | 0.571 | -0.470 | win |
 | prop | Quenton Jackson fg3m under 0.5 (401909307) | reject | 0.331 | 0.625 | -0.471 | loss |
 | prop | Dillon Brooks ast under 1.5 (401909943) | reject | 0.346 | 0.654 | -0.471 | win |
 | prop | Paul Reed ast under 1.5 (401910029) | reject | 0.346 | 0.654 | -0.471 | loss |
@@ -70611,6 +70856,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Baylor Scheierman reb under 2.5 (401910078) | reject | 0.312 | 0.592 | -0.472 | loss |
 | prop | Dylan Harper pts under 15.5 (401909988) | reject | 0.291 | 0.552 | -0.472 | loss |
 | prop | De'Anthony Melton ast over 3.5 (401909324) | reject | 0.338 | 0.641 | -0.472 | win |
+| prop | Daniss Jenkins ast over 5.5 (401909452) | reject | 0.326 | 0.617 | -0.472 | loss |
 | prop | Zaccharie Risacher reb under 3.5 (401910016) | reject | 0.321 | 0.610 | -0.473 | win |
 | prop | Sion James fg3m over 1.5 (401909305) | reject | 0.312 | 0.592 | -0.473 | loss |
 | prop | Jaime Jaquez Jr. fg3m under 0.5 (401909924) | reject | 0.197 | 0.373 | -0.473 | loss |
@@ -70711,6 +70957,7 @@ Record 126-75-0, +7.15u, pending 1.
 | spread | away -6.5 (401909935) | reject | 0.267 | 0.515 | -0.481 | loss |
 | prop | Jaylen Brown pts under 19.5 (401910037) | reject | 0.288 | 0.556 | -0.481 | loss |
 | prop | Brayden Burries fg3m over 1.5 (401910020) | reject | 0.288 | 0.556 | -0.481 | win |
+| prop | Ausar Thompson pts under 9.5 (401909452) | reject | 0.298 | 0.575 | -0.481 | loss |
 | prop | Allen Graves reb over 4.5 (401910072) | reject | 0.282 | 0.543 | -0.481 | win |
 | prop | Austin Reaves pts over 25.5 (401909946) | reject | 0.279 | 0.538 | -0.482 | win |
 | prop | Darius Garland pts over 22.5 (401909920) | reject | 0.280 | 0.541 | -0.482 | loss |
@@ -70813,6 +71060,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Dean Wade pts over 5.5 (401909317) | reject | 0.297 | 0.581 | -0.490 | loss |
 | prop | Nikola Jokic fg3m over 1.5 (401910062) | reject | 0.336 | 0.658 | -0.490 | win |
 | prop | Franz Wagner fg3m over 1.5 (401909314) | reject | 0.336 | 0.658 | -0.490 | loss |
+| prop | Neemias Queta pts under 8.5 (401909452) | reject | 0.283 | 0.556 | -0.490 | loss |
 | prop | Kelly Oubre Jr. fg3m over 1.5 (401910038) | reject | 0.288 | 0.565 | -0.490 | win |
 | prop | Sidy Cissoko fg3m over 1.5 (401910003) | reject | 0.357 | 0.699 | -0.490 | win |
 | prop | Isaac Okoro fg3m over 1.5 (401910071) | reject | 0.325 | 0.637 | -0.490 | loss |
@@ -70901,6 +71149,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Neemias Queta pts over 10.5 (401909903) | reject | 0.286 | 0.571 | -0.499 | loss |
 | prop | Amen Thompson ast under 3.5 (401909916) | reject | 0.311 | 0.621 | -0.499 | win |
 | prop | Aaron Gordon ast over 2.5 (401910015) | reject | 0.323 | 0.645 | -0.499 | loss |
+| prop | Scoot Henderson reb over 3.5 (401909453) | reject | 0.313 | 0.625 | -0.499 | loss |
 | prop | Payton Pritchard ast under 3.5 (401909916) | reject | 0.291 | 0.581 | -0.500 | win |
 | prop | Darius Garland reb over 2.5 (401909920) | reject | 0.321 | 0.641 | -0.500 | win |
 | prop | Darryn Peterson ast over 3.5 (401909917) | reject | 0.316 | 0.633 | -0.500 | win |
@@ -70922,6 +71171,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Julian Champagnie pts over 13.5 (401910066) | reject | 0.271 | 0.543 | -0.502 | win |
 | prop | Kevin Huerter fg3m over 1.5 (401909883) | reject | 0.339 | 0.680 | -0.502 | loss |
 | prop | Jarrett Allen pts over 15.5 (401910087) | reject | 0.272 | 0.546 | -0.502 | win |
+| prop | Ja Morant reb over 3.5 (401909453) | reject | 0.295 | 0.592 | -0.502 | loss |
 | prop | Ziaire Williams pts under 10.5 (401909952) | reject | 0.280 | 0.562 | -0.502 | loss |
 | prop | Neemias Queta ast over 2.5 (401909315) | reject | 0.323 | 0.649 | -0.502 | loss |
 | prop | Peyton Watson pts over 12.5 (401909307) | reject | 0.274 | 0.549 | -0.502 | win |
@@ -71021,6 +71271,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Daniss Jenkins ast over 5.5 (401910029) | reject | 0.301 | 0.621 | -0.515 | loss |
 | prop | Pascal Siakam ast over 4.5 (401909884) | reject | 0.288 | 0.595 | -0.516 | loss |
 | prop | Kris Murray reb over 3.5 (401909331) | reject | 0.269 | 0.556 | -0.516 | win |
+| prop | Isaiah Joe pts over 15.5 (401909452) | reject | 0.260 | 0.538 | -0.516 | win |
 | prop | De'Anthony Melton fg3m over 2.5 (401909324) | reject | 0.318 | 0.658 | -0.516 | win |
 | prop | Tyrese Maxey ast over 6.5 (401910050) | reject | 0.293 | 0.606 | -0.516 | win |
 | prop | Matisse Thybulle pts over 7.5 (401909952) | reject | 0.273 | 0.565 | -0.516 | loss |
@@ -71063,6 +71314,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Svi Mykhailiuk pts over 9.5 (401910044) | reject | 0.258 | 0.538 | -0.520 | loss |
 | prop | Royce O'Neale pts over 7.5 (401909305) | reject | 0.257 | 0.535 | -0.520 | win |
 | prop | Ace Bailey reb under 4.5 (401910017) | reject | 0.294 | 0.613 | -0.521 | loss |
+| prop | Cam Spencer reb over 3.5 (401909453) | reject | 0.301 | 0.629 | -0.521 | win |
 | prop | Kentavious Caldwell-Pope reb over 3.5 (401910077) | reject | 0.290 | 0.606 | -0.521 | win |
 | prop | Matisse Thybulle reb over 2.5 (401909952) | reject | 0.271 | 0.565 | -0.521 | loss |
 | total | over 237.5 (401909837) | reject | 0.253 | 0.528 | -0.521 | loss |
@@ -71181,6 +71433,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Collin Sexton fg3m under 0.5 (401909333) | reject | 0.310 | 0.667 | -0.536 | loss |
 | prop | Malik Monk pts over 11.5 (401909324) | reject | 0.254 | 0.546 | -0.536 | loss |
 | prop | Tyrese Proctor ast over 3.5 (401909307) | reject | 0.290 | 0.625 | -0.536 | loss |
+| prop | Kris Murray pts over 6.5 (401909453) | reject | 0.256 | 0.552 | -0.536 | win |
 | prop | Jaylin Williams ast over 2.5 (401909891) | reject | 0.265 | 0.571 | -0.536 | loss |
 | prop | Kelly Oubre Jr. reb under 2.5 (401909956) | reject | 0.259 | 0.559 | -0.536 | win |
 | prop | Rudy Gobert pts over 8.5 (401909947) | reject | 0.261 | 0.562 | -0.536 | win |
@@ -71288,6 +71541,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Ja'Kobe Walter reb over 4.5 (401909931) | reject | 0.200 | 0.444 | -0.550 | loss |
 | prop | Nolan Traore reb over 2.5 (401909306) | reject | 0.288 | 0.641 | -0.551 | loss |
 | prop | Josh Giddey pts over 14.5 (401910041) | reject | 0.252 | 0.562 | -0.551 | loss |
+| prop | Taylor Hendricks fg3m over 1.5 (401909453) | reject | 0.312 | 0.694 | -0.551 | loss |
 | prop | Bobby Portis pts under 8.5 (401909935) | reject | 0.246 | 0.549 | -0.551 | win |
 | prop | Naji Marshall reb over 3.5 (401909316) | reject | 0.280 | 0.625 | -0.552 | loss |
 | prop | Brayden Burries ast over 3.5 (401909322) | reject | 0.280 | 0.625 | -0.552 | loss |
@@ -71862,6 +72116,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Mikal Bridges pts over 12.5 (401910034) | reject | 0.174 | 0.556 | -0.686 | loss |
 | prop | Isaiah Joe pts over 17.5 (401910076) | reject | 0.173 | 0.552 | -0.686 | loss |
 | prop | Keldon Johnson pts over 10.5 (401909958) | reject | 0.174 | 0.556 | -0.686 | loss |
+| prop | Scoot Henderson ast over 3.5 (401909453) | reject | 0.195 | 0.621 | -0.686 | loss |
 | prop | Draymond Green pts over 5.5 (401909324) | reject | 0.175 | 0.559 | -0.687 | win |
 | prop | Coby White ast over 4.5 (401909305) | reject | 0.190 | 0.606 | -0.687 | win |
 | prop | Ajay Mitchell fg3m over 1.5 (401910038) | reject | 0.219 | 0.699 | -0.687 | win |
@@ -71928,6 +72183,7 @@ Record 126-75-0, +7.15u, pending 1.
 | prop | Sam Hauser pts over 11.5 (401910028) | reject | 0.152 | 0.541 | -0.718 | win |
 | prop | Nolan Traore ast over 4.5 (401910011) | reject | 0.177 | 0.629 | -0.718 | loss |
 | prop | Dennis Schroder fg3m over 1.5 (401909908) | reject | 0.198 | 0.704 | -0.719 | loss |
+| prop | Kris Murray reb over 4.5 (401909453) | reject | 0.162 | 0.578 | -0.720 | win |
 | prop | Thomas Bryant fg3m over 1.5 (401909981) | reject | 0.156 | 0.559 | -0.720 | win |
 | prop | Franz Wagner pts over 23.5 (401909936) | reject | 0.153 | 0.546 | -0.721 | loss |
 | prop | Jarace Walker ast over 4.5 (401909909) | reject | 0.171 | 0.613 | -0.721 | loss |

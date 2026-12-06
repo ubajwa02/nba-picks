@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 126-75 on 201 graded posted picks, +7.15u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 120-72 (+5.02u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 43-23 (+9.44u); gap<5pts 80-51 (-3.73u); gap>=15pts 3-1 (+1.44u).
+- 127-75 on 202 graded posted picks, +7.77u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 121-72 (+5.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 44-23 (+10.06u); gap<5pts 80-51 (-3.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 48-33 (-1.30u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=71838): model Brier 0.1762 vs book 0.172 (lower is better).
+- By prop split sample: fuller splits 49-33 (-0.68u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=72094): model Brier 0.1765 vs book 0.1723 (lower is better).
+
+## 2026-12-05
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Daniss Jenkins u5.5 ast | win | +0.62 | 0.674 | 0.617 | +0.09 |  | career 86/111, season 16/21, last10 8/10 |
 
 ## 2026-12-04
 
