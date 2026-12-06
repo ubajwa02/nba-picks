@@ -42,7 +42,7 @@ Brier: model 0.1765 vs market-implied 0.1723 (n=72094; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 127-75-0, +7.78u, pending 0.
+Record 127-75-0, +7.78u, pending 3.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -253,6 +253,9 @@ Record 127-75-0, +7.78u, pending 0.
 | 2026-12-04 | LeBron James u7.5 reb | -141 | 4 | win | +0.71 |
 | 2026-12-04 | Stephon Castle o6.5 ast | -132 | 4 | loss | -1.00 |
 | 2026-12-05 | Daniss Jenkins u5.5 ast | -161 | 3 | win | +0.62 |
+| 2026-12-06 | Brook Lopez o4.5 reb | -145 | None | pending | +0.00 |
+| 2026-12-06 | Brice Sensabaugh u4.5 reb | -164 | None | pending | +0.00 |
+| 2026-12-06 | Aaron Gordon u11.5 pts | -132 | None | pending | +0.00 |
 
 ## Rows
 
