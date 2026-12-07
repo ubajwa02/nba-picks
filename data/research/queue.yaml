@@ -1,4 +1,4 @@
-updated: '2026-12-06T05:54:24Z'
+updated: '2026-12-07T04:45:10Z'
 queue:
 - kind: overconfident
   market: ml
@@ -6,17 +6,17 @@ queue:
   variant: blend toward market / wider sigma
   hypothesis: A model weight below the current blend or a larger sigma fixes overconfidence
     seen live.
-  added: '2026-12-06T05:54:24Z'
+  added: '2026-12-07T04:45:10Z'
 - kind: slow_adapt
   market: ml
-  evidence: Brier worsened by 0.012 between halves
+  evidence: Brier worsened by 0.011 between halves
   variant: hl30
   hypothesis: Early-season errors are large; faster decay adapts sooner.
-  added: '2026-12-06T05:54:24Z'
+  added: '2026-12-07T04:45:10Z'
 probation:
 - market: ml
-  reason: calibration error 0.064
+  reason: calibration error 0.063
 - market: spread
   reason: calibration error 0.069
 - market: total
-  reason: calibration error 0.082
+  reason: calibration error 0.080

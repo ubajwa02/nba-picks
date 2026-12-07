@@ -2,18 +2,20 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 128-75 on 203 graded posted picks, +8.38u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 122-72 (+6.25u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 45-23 (+10.67u); gap<5pts 80-51 (-3.73u); gap>=15pts 3-1 (+1.44u).
+- 130-75 on 205 graded posted picks, +9.83u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 124-72 (+7.70u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 47-23 (+12.12u); gap<5pts 80-51 (-3.73u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 50-33 (-0.07u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=72318): model Brier 0.1767 vs book 0.1726 (lower is better).
+- By prop split sample: fuller splits 52-33 (+1.38u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=72854): model Brier 0.1773 vs book 0.1732 (lower is better).
 
 ## 2026-12-06
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
+| Brook Lopez o4.5 reb | win | +0.69 | 0.671 | 0.592 | +0.13 |  | career 192/351, season 12/21, last10 6/10 |
 | Brice Sensabaugh u4.5 reb | win | +0.61 | 0.684 | 0.621 | +0.10 |  | career 161/200, season 20/23, last10 8/10 |
+| Aaron Gordon u11.5 pts | win | +0.76 | 0.628 | 0.569 | +0.10 |  | career 95/296, season 10/19, last10 6/10 |
 
 ## 2026-12-05
 
