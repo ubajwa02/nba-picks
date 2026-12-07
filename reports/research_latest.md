@@ -1,6 +1,6 @@
 # Model research: walk-forward results
 
-Generated 2026-11-30T23:02:19Z at commit `b011aa0`. Splits (ESPN season years): explore [2015, 2020], validate [2021, 2023]; holdout [2024, 2026] untouched.
+Generated 2026-12-07T23:27:54Z at commit `528aae5`. Splits (ESPN season years): explore [2015, 2020], validate [2021, 2023]; holdout [2024, 2026] untouched.
 
 Each variant is refit every game day on games before that day and priced against one sportsbook's closing line (DraftKings where ESPN has it, else the next book in a fixed priority list). 'Blend' mixes model and de-vigged market in logit space with a weight chosen on explore only. Log-loss gain is market minus blend (positive = blend better). ROI is flat 1 unit at the closing price.
 

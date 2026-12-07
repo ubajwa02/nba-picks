@@ -1,60 +1,60 @@
 {
- "at": "2026-11-30T22:59:13Z",
- "commit": "b011aa0",
+ "at": "2026-12-07T23:26:33Z",
+ "commit": "528aae5",
  "diagnostics": {
   "markets": {
    "ml": {
-    "n": 795,
-    "calibration_error": 0.0724460743175015,
-    "logloss": 0.6044546106815168,
-    "market_logloss": 0.5873572368409163,
-    "brier_drift": -0.005787943708172982
+    "n": 877,
+    "calibration_error": 0.06297240764227305,
+    "logloss": 0.61415860462947,
+    "market_logloss": 0.5952487595491713,
+    "brier_drift": 0.011436110458146603
    },
    "spread": {
-    "n": 878,
-    "calibration_error": 0.06037099727998917,
-    "logloss": 0.6988519204413203,
-    "market_logloss": 0.6930000541953325,
-    "brier_drift": -0.011009719391813166
+    "n": 959,
+    "calibration_error": 0.06901278888391688,
+    "logloss": 0.7020054154741484,
+    "market_logloss": 0.6928250690112724,
+    "brier_drift": -0.0077683444635512355
    },
    "total": {
-    "n": 879,
-    "calibration_error": 0.07404349608132112,
-    "logloss": 0.7053080382201969,
-    "market_logloss": 0.6921240015568642,
-    "brier_drift": 0.014055664659145206
+    "n": 964,
+    "calibration_error": 0.08037928426133338,
+    "logloss": 0.7057346678308837,
+    "market_logloss": 0.6922645341116974,
+    "brier_drift": 0.012981179738921544
    },
    "prop": {
-    "n": 91269,
-    "calibration_error": 0.025769436146413555,
-    "logloss": 0.4792074546778546,
+    "n": 95493,
+    "calibration_error": 0.02817763299251458,
+    "logloss": 0.48980468053094284,
     "market_logloss": 0.6750090138746553,
-    "brier_drift": 0.03010937115379006
+    "brier_drift": 0.03895867671225878
    }
   },
-  "findings": 8,
+  "findings": 9,
   "queued": 2,
   "probation": [
    [
     "ml",
-    "calibration error 0.072"
+    "calibration error 0.063"
    ],
    [
     "spread",
-    "calibration error 0.060"
+    "calibration error 0.069"
    ],
    [
     "total",
-    "calibration error 0.074"
+    "calibration error 0.080"
    ]
   ]
  },
  "forward_prop_check": {
-  "model": "props-v1",
+  "model": "props-v0",
   "n": 150,
-  "calibration_error": 0.08224708517247008,
+  "calibration_error": 0.12297984943132544,
   "threshold": 0.06,
-  "action": "demoted to props-v0"
+  "action": "none"
  },
  "game_challengers": "ran queued challengers (see reports/research_latest.md)",
  "prop_challengers": {
