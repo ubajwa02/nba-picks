@@ -807,8 +807,9 @@ def fd_filter(ctx: Ctx, preds: list[dict], slate: str):
     path = f"{ctx.root}/state/fd_props.json"
     cache = jload(path, {})
     if cache.get("slate") != slate:
-        cache = dict(slate=slate, games={}, props=[], prices={})
+        cache = dict(slate=slate, games={}, props=[], prices={}, quotes={})
     cache.setdefault("prices", {})
+    cache.setdefault("quotes", {})
     pool = LN.pick_leans(preds, ctx.cfg, slate, iso(ctx.now), pool=True)
     games = {g["game_id"]: g for g in ctx.store.q("SELECT game_id, home, away, start_utc FROM games")}
     need: dict[str, set] = defaultdict(set)
@@ -825,7 +826,10 @@ def fd_filter(ctx: Ctx, preds: list[dict], slate: str):
             for gid, mks in todo.items():
                 if gid not in ev:
                     continue
-                books = oddsapi.parse_event_links(oddsapi.fetch_event_links(key, ev[gid], mks), games[gid]["home"], games[gid]["away"])
+                raw = oddsapi.fetch_event_links(key, ev[gid], mks, books=oddsapi.BOOKS + oddsapi.CONSENSUS_BOOKS)
+                books = oddsapi.parse_event_links(raw, games[gid]["home"], games[gid]["away"])
+                for k, q in oddsapi.parse_prop_quotes(raw).items():
+                    cache["quotes"][k] = q
                 props |= oddsapi.fd_prop_set(books)
                 cache["prices"].update(oddsapi.fd_prop_prices(books))
                 cache["games"][gid] = sorted(set(cache["games"].get(gid) or []) | set(mks))
@@ -843,6 +847,56 @@ def fd_filter(ctx: Ctx, preds: list[dict], slate: str):
             return False                # no FanDuel data for this game: not bettable as far as we know
         return (oddsapi.norm_name(p.get("player_name") or p.get("player") or ""), p["stat"], p["selection"], float(p["line"])) in have
     return fd_ok, ""
+
+
+def price_quote(ctx: Ctx, slate: str):
+    """p -> FanDuel price edge for a prediction row (oddsapi.price_edge), or None; from the quotes that
+    fd_filter cached for this slate. None (no function) when no quotes were cached."""
+    cache = jload(f"{ctx.root}/state/fd_props.json", {})
+    quotes = cache.get("quotes") or {}
+    if cache.get("slate") != slate or not quotes:
+        return None
+    mb = int((ctx.cfg.get("leans") or {}).get("min_books", 2))
+
+    def quote(p: dict):
+        k = f'{oddsapi.norm_name(p.get("player_name") or p.get("player") or "")}|{p["stat"]}|{float(p["line"])}'
+        q = quotes.get(k)
+        return oddsapi.price_edge(q, p["selection"], min_books=mb) if q else None
+    return quote
+
+
+def _log_price_edges(ctx: Ctx, preds: list[dict], quote, slate: str, posted: list[dict]) -> None:
+    """Research record for the price-edge rule: every not-started prop side we could price at FanDuel against
+    the other books, posted or not, so the rule (and any threshold) can be scored on results later. Never raises."""
+    if quote is None:
+        return
+    try:
+        done = {(str(l["player_id"]), l["stat"], float(l["line"]), l["selection"]) for l in posted}
+        rows, seen = [], set()
+        for p in preds:
+            if p.get("selection") not in ("over", "under") or p.get("line") is None or not p.get("player_id"):
+                continue
+            if p.get("start_utc") and p["start_utc"] <= iso(ctx.now):
+                continue
+            k = (str(p["player_id"]), p["stat"], float(p["line"]), p["selection"])
+            if k in seen:
+                continue
+            seen.add(k)
+            q = quote(p)
+            if not q:
+                continue
+            rows.append(dict(slate=slate, at=iso(ctx.now), game_id=p["game_id"], player_id=str(p["player_id"]), stat=p["stat"],
+                             line=float(p["line"]), side=p["selection"], fd_price_american=q["price_american"],
+                             fair=round(q["fair"], 4), books=q["books"], edge=round(q["edge"], 4),
+                             model_prob=None if p.get("prob") is None else round(p["prob"], 4), posted=k in done))
+        if rows:
+            d = f"{ctx.root}/research/price_edge"
+            os.makedirs(d, exist_ok=True)
+            with open(f"{d}/{slate[:7]}.jsonl", "a") as f:
+                for r in rows:
+                    f.write(json.dumps(r, sort_keys=True) + "\n")
+    except Exception as e:
+        ctx.fail("price_edge_log", e)
 
 
 def _log_fd_prices(ctx: Ctx, leans: list[dict], preds: list[dict], slate: str) -> None:
@@ -942,8 +996,12 @@ def post_leans(ctx: Ctx) -> dict:
         if p["pred_id"] in cur:
             preds.append(dict(p, start_utc=(games.get(p["game_id"]) or {}).get("start_utc")))
     fd_ok, fd_note = fd_filter(ctx, preds, slate)
-    leans = LN.pick_leans(preds, ctx.cfg, slate, iso(ctx.now), fd_ok=fd_ok)
+    quote = price_quote(ctx, slate) if fd_ok is not None else None
+    leans = LN.pick_leans(preds, ctx.cfg, slate, iso(ctx.now), fd_ok=fd_ok, quote=quote)
+    if quote is None and (ctx.cfg.get("leans") or {}).get("rule") == "price_edge":
+        fd_note = (fd_note + " " if fd_note else "") + "FanDuel prices could not be compared with other books today, so picks fell back to the model rule."
     _log_fd_prices(ctx, leans, preds, slate)
+    _log_price_edges(ctx, preds, quote, slate, leans)
     for l in leans:
         LN.track.add(ctx.root, l)
     leans = [dict(l, lean_id=LN.track.lean_id(l)) for l in leans]

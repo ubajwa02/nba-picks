@@ -58,10 +58,16 @@ def lean_label(p: dict) -> str:
     return f"{name} {p['selection'][0]}{p['line']:g} {p['stat']}"
 
 
-def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: bool = False, fd_ok=None) -> list[dict]:
+def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: bool = False, fd_ok=None,
+               quote=None) -> list[dict]:
     """The posted leans (strict rule), or with pool=True the wider list of clean, not-started props
-    ranked by win chance that parlays and the lotto draw from (they must always be built)."""
+    ranked by win chance that parlays and the lotto draw from (they must always be built).
+
+    With leans.rule 'price_edge' and a quote function (pipeline.price_quote), posted leans use the
+    price-edge rule instead (see _price_edge_leans)."""
     lc = dict(cfg["leans"])
+    if not pool and quote is not None and lc.get("rule") == "price_edge":
+        return _price_edge_leans(preds, cfg, slate, now_iso, fd_ok, quote)
     if pool:
         lc.update(min_prob=0.50, min_decimal=1.15, min_last10=0, per_game=4, max_leans=18)
     best: dict[tuple, dict] = {}
@@ -101,6 +107,53 @@ def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: boo
         out.append(dict(game_id=p["game_id"], label=lean_label(p), line=p["line"], market="prop", player_id=str(p["player_id"]),
                         price_american=decimal_to_american(p["price_dec"]), prob=round(p["prob"], 4), selection=p["selection"],
                         slate=slate, source="props_v1", stake=cfg["stakes"]["straight"], stat=p["stat"]))
+        if len(out) >= lc["max_leans"]:
+            break
+    return out
+
+
+def _price_edge_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, fd_ok, quote) -> list[dict]:
+    """Price-edge rule (2026-12-07). Evidence: on 13,635 graded DraftKings props (Oct 20 - Dec 6) the model
+    carries no information beyond the de-vigged price (hit minus fair within +/-1.4 sd at every threshold),
+    and every stat/side/minutes/player-history segment loses at the book's price out of sample. So a pick
+    is chosen by price alone: FanDuel's price for a side must beat the fair chance from the other books'
+    de-vigged prices (median of at least leans.min_books) by leans.min_edge. The model is not used to pick.
+    Graded at the FanDuel price. Same data checks, one per player, per_game, max_leans."""
+    lc = cfg["leans"]
+    qc = cfg.get("quality") or {}
+    best: dict[str, dict] = {}
+    for p in preds:
+        if p.get("market") != "prop" or p.get("category") != "straight" or p.get("selection") not in ("over", "under"):
+            continue
+        if not _clean_decision(p) or p.get("line") is None or not p.get("player_id") or not p.get("stat"):
+            continue
+        if p.get("start_utc") and p["start_utc"] <= now_iso:
+            continue
+        if fd_ok is not None and not fd_ok(p):
+            continue
+        ex = _inputs(p).get("explain") or {}
+        flags = list(ex.get("flags") or []) + list(_inputs(p).get("quality_flags") or [])
+        if any(k in f for f in flags for k in JUNK_FLAGS):
+            continue
+        q = quote(p)
+        if not q or q["fair"] < lc.get("min_fair", 0.40) or not (lc["min_decimal"] <= q["price_dec"] <= lc.get("max_decimal", 2.6)):
+            continue
+        if not (lc.get("min_edge", 0.03) <= q["edge"] <= qc.get("max_ev", 0.15)):
+            continue                      # too small to beat noise, or implausibly large (likely a stale or mismatched line)
+        pid = str(p["player_id"])
+        if pid not in best or q["edge"] > best[pid]["q"]["edge"]:
+            best[pid] = dict(p=p, q=q)
+    out, per_game = [], {}
+    for b in sorted(best.values(), key=lambda b: -b["q"]["edge"]):
+        p, q = b["p"], b["q"]
+        if per_game.get(p["game_id"], 0) >= lc["per_game"]:
+            continue
+        per_game[p["game_id"]] = per_game.get(p["game_id"], 0) + 1
+        out.append(dict(game_id=p["game_id"], label=lean_label(p), line=p["line"], market="prop", player_id=str(p["player_id"]),
+                        price_american=int(q["price_american"]), prob=round(q["fair"], 4), selection=p["selection"],
+                        slate=slate, source="price_edge", stake=cfg["stakes"]["straight"], stat=p["stat"], book="FanDuel",
+                        edge=round(q["edge"], 4), fair_books=q["books"],
+                        model_prob=None if p.get("prob") is None else round(p["prob"], 4)))
         if len(out) >= lc["max_leans"]:
             break
     return out

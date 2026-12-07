@@ -17,10 +17,15 @@ import unicodedata
 import urllib.parse
 
 from ..http import FetchError, get_json
+from ..odds import american_to_decimal
 from ..teams import from_name
 
 BASE = "https://api.the-odds-api.com/v4/sports/basketball_nba"
 BOOKS = ("draftkings", "fanduel")
+# Price-edge rule (2026-12-07): other books whose de-vigged prices form the fair chance a FanDuel price is
+# judged against. The Odds API bills every group of up to 10 bookmakers as one region, so BOOKS plus these
+# eight (10 in all) costs the same credits as BOOKS alone.
+CONSENSUS_BOOKS = ("pinnacle", "betmgm", "williamhill_us", "betrivers", "fanatics", "espnbet", "bovada", "betonlineag")
 PROP_MARKETS = {"player_points": "pts", "player_rebounds": "reb", "player_assists": "ast", "player_threes": "fg3m"}
 GAME_MARKETS = {"h2h": "ml", "spreads": "spread", "totals": "total"}
 MARKETS = tuple(GAME_MARKETS) + tuple(PROP_MARKETS)
@@ -43,8 +48,8 @@ def fetch_events(key: str) -> list[dict]:
     return _get("/events", key)
 
 
-def fetch_event_links(key: str, event_id: str, markets=MARKETS) -> dict:
-    return _get(f"/events/{event_id}/odds", key, bookmakers=",".join(BOOKS), markets=",".join(markets),
+def fetch_event_links(key: str, event_id: str, markets=MARKETS, books=BOOKS) -> dict:
+    return _get(f"/events/{event_id}/odds", key, bookmakers=",".join(books), markets=",".join(markets),
                 oddsFormat="american", includeLinks="true", includeSids="true")
 
 
@@ -144,3 +149,55 @@ def fd_prop_set(books: dict) -> set:
     return {(o["player"], o["stat"], o["selection"], float(o["line"]))
             for o in books.get("fanduel", []) if o.get("market") == "prop" and o.get("line") is not None
             and o.get("player") and o.get("stat")}
+
+
+def parse_prop_quotes(d: dict) -> dict:
+    """{"player|stat|line": {book: {"over": American, "under": American}}} for every book in an event-odds
+    response (all books, not only those with bet-slip links)."""
+    out: dict[str, dict] = {}
+    for bm in d.get("bookmakers") or []:
+        book = bm.get("key")
+        for m in bm.get("markets") or []:
+            stat = PROP_MARKETS.get(m.get("key"))
+            if not stat:
+                continue
+            for o in m.get("outcomes") or []:
+                name, point, price = o.get("name"), o.get("point"), o.get("price")
+                if name not in ("Over", "Under") or point is None or not price or not o.get("description"):
+                    continue
+                k = f'{norm_name(o["description"])}|{stat}|{float(point)}'
+                out.setdefault(k, {}).setdefault(book, {})[name.lower()] = price
+    return out
+
+
+def price_edge(quotes: dict, side: str, book: str = "fanduel", min_books: int = 2) -> dict | None:
+    """The bet book's price for one side of a prop line against the fair chance from the other books.
+
+    quotes is one line's {book: {"over", "under"}}. Each other book with both sides priced (implied sum
+    1.00-1.15) gives a de-vigged chance; the fair chance is their median. None when the bet book does not
+    price the side or fewer than min_books other books price the line.
+    """
+    mine = (quotes.get(book) or {}).get(side)
+    if not mine or side not in ("over", "under"):
+        return None
+    fairs = []
+    for b, pr in quotes.items():
+        if b == book or not pr.get("over") or not pr.get("under"):
+            continue
+        try:
+            po, pu = 1 / american_to_decimal(pr["over"]), 1 / american_to_decimal(pr["under"])
+        except (TypeError, ValueError):
+            continue
+        if not 1.0 <= po + pu <= 1.15:
+            continue
+        fairs.append((po if side == "over" else pu) / (po + pu))
+    if len(fairs) < min_books:
+        return None
+    fairs.sort()
+    n = len(fairs)
+    fair = fairs[n // 2] if n % 2 else (fairs[n // 2 - 1] + fairs[n // 2]) / 2
+    try:
+        dec = american_to_decimal(mine)
+    except (TypeError, ValueError):
+        return None
+    return dict(price_american=mine, price_dec=dec, fair=fair, books=n, edge=fair * dec - 1)
