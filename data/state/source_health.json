@@ -4,17 +4,17 @@
   "last_detail": "",
   "last_error": "2026-12-02T04:37:36Z",
   "last_error_detail": "401910072: played without minutes for player 2993874",
-  "last_ok": "2026-12-07T04:45:10Z"
+  "last_ok": "2026-12-08T04:41:41Z"
  },
  "espn_injuries": {
   "consecutive_failures": 0,
-  "last_detail": "92 listed",
-  "last_ok": "2026-12-08T00:33:48Z"
+  "last_detail": "93 listed",
+  "last_ok": "2026-12-08T04:41:41Z"
  },
  "espn_odds": {
   "consecutive_failures": 0,
   "last_detail": "",
-  "last_ok": "2026-12-08T00:33:48Z"
+  "last_ok": "2026-12-08T04:41:41Z"
  },
  "espn_props": {
   "consecutive_failures": 0,
@@ -28,12 +28,12 @@
   "last_detail": "",
   "last_error": "2026-11-29T05:05:23Z",
   "last_error_detail": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=100: None URLError(gaierror(8, 'nodename nor servname provided, or not known'))",
-  "last_ok": "2026-12-08T00:33:48Z"
+  "last_ok": "2026-12-08T04:41:41Z"
  },
  "moviodds": {
-  "consecutive_failures": 176,
+  "consecutive_failures": 177,
   "last_detail": "260 quotes; 0 unmapped",
-  "last_error": "2026-12-08T00:33:48Z",
+  "last_error": "2026-12-08T04:41:41Z",
   "last_error_detail": "https://moviodds.com/odds?sport=basketball: 401 Unauthorized",
   "last_ok": "2026-11-16T01:26:14Z"
  },
