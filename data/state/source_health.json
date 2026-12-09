@@ -8,13 +8,13 @@
  },
  "espn_injuries": {
   "consecutive_failures": 0,
-  "last_detail": "94 listed",
-  "last_ok": "2026-12-09T21:45:46Z"
+  "last_detail": "95 listed",
+  "last_ok": "2026-12-09T23:48:35Z"
  },
  "espn_odds": {
   "consecutive_failures": 0,
   "last_detail": "",
-  "last_ok": "2026-12-09T21:45:46Z"
+  "last_ok": "2026-12-09T23:48:35Z"
  },
  "espn_props": {
   "consecutive_failures": 0,
@@ -28,12 +28,12 @@
   "last_detail": "",
   "last_error": "2026-11-29T05:05:23Z",
   "last_error_detail": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=100: None URLError(gaierror(8, 'nodename nor servname provided, or not known'))",
-  "last_ok": "2026-12-09T21:45:46Z"
+  "last_ok": "2026-12-09T23:48:35Z"
  },
  "moviodds": {
-  "consecutive_failures": 186,
+  "consecutive_failures": 187,
   "last_detail": "260 quotes; 0 unmapped",
-  "last_error": "2026-12-09T21:45:46Z",
+  "last_error": "2026-12-09T23:48:35Z",
   "last_error_detail": "https://moviodds.com/odds?sport=basketball: 401 Unauthorized",
   "last_ok": "2026-11-16T01:26:14Z"
  },
