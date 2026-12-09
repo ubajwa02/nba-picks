@@ -43,7 +43,7 @@
  },
  "401937080": {
   "event_url": "https://sportsbook.draftkings.com/event/35151198",
-  "observed_at": "2026-12-08T23:35:15Z",
+  "observed_at": "2026-12-09T00:36:53Z",
   "outcomes": [
    {
     "line": null,
@@ -70,15 +70,15 @@
     "selection": "away"
    },
    {
-    "line": 216.5,
+    "line": 217.5,
     "market": "total",
-    "outcome_id": "0OU87578426O21650_1",
+    "outcome_id": "0OU87578426O21750_1",
     "selection": "over"
    },
    {
-    "line": 216.5,
+    "line": 217.5,
     "market": "total",
-    "outcome_id": "0OU87578426U21650_3",
+    "outcome_id": "0OU87578426U21750_3",
     "selection": "under"
    }
   ]
