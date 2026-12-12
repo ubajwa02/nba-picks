@@ -3090,18 +3090,18 @@
   "snap_id": "293bfe3a0ceb0a75"
  },
  "401910090|ml|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   3.96,
+   4.06,
    null
   ],
-  "snap_id": "b6036514976ad078"
+  "snap_id": "166efe317dfb249b"
  },
  "401910090|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    3.47,
@@ -3110,18 +3110,18 @@
   "snap_id": "47f7e8524a233830"
  },
  "401910090|ml|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   1.2681,
+   1.2591,
    null
   ],
-  "snap_id": "f5fe5c12a64681ae"
+  "snap_id": "3cb6562e9fc74149"
  },
  "401910090|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.3279,
@@ -3130,18 +3130,18 @@
   "snap_id": "37f187c7d60c331d"
  },
  "401910090|spread|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   8.5,
-   1.9434,
+   9.5,
+   1.8772,
    null
   ],
-  "snap_id": "76bd86755a4eef6a"
+  "snap_id": "81564ce1fd258e5b"
  },
  "401910090|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    8.5,
    1.9091,
@@ -3150,18 +3150,18 @@
   "snap_id": "7d0fee4f088b95de"
  },
  "401910090|spread|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   -8.5,
-   1.8772,
+   -9.5,
+   1.9434,
    null
   ],
-  "snap_id": "8f4bbdae4b2d5c21"
+  "snap_id": "e37c9e33c5f49841"
  },
  "401910090|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -8.5,
    1.9091,
@@ -3170,18 +3170,18 @@
   "snap_id": "ee665c397b565436"
  },
  "401910090|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   226.5,
-   1.9434,
+   225.5,
+   1.8772,
    null
   ],
-  "snap_id": "d057601c1e179663"
+  "snap_id": "dfdacfd172931cee"
  },
  "401910090|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    226.5,
    1.9091,
@@ -3190,18 +3190,18 @@
   "snap_id": "0169e1ff72578ceb"
  },
  "401910090|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   226.5,
-   1.8772,
+   225.5,
+   1.9434,
    null
   ],
-  "snap_id": "514b15f927241968"
+  "snap_id": "58a433299a653c1d"
  },
  "401910090|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    226.5,
    1.9091,
@@ -3211,7 +3211,7 @@
  },
  "401910091|ml|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.9174,
@@ -3221,7 +3221,7 @@
  },
  "401910091|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.02,
@@ -3231,7 +3231,7 @@
  },
  "401910091|ml|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.9174,
@@ -3241,7 +3241,7 @@
  },
  "401910091|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.8264,
@@ -3250,18 +3250,18 @@
   "snap_id": "b8cb362f1cf3a2e2"
  },
  "401910091|spread|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   1.5,
+   -1.5,
    2.0,
    null
   ],
-  "snap_id": "b795e4071cda4e3d"
+  "snap_id": "61802dfe159c1576"
  },
  "401910091|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    1.5,
    1.9091,
@@ -3269,19 +3269,39 @@
   ],
   "snap_id": "1e5ce3920db24e1c"
  },
- "401910091|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-12T00:15:59Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+ "401910091|spread|home||||DraftKings|espn|current": {
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   216.5,
+   1.5,
+   1.8264,
+   null
+  ],
+  "snap_id": "c1be9aa0561cad42"
+ },
+ "401910091|spread|home||||DraftKings|espn|open": {
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
+  "sig": [
+   -1.5,
    1.9091,
    null
   ],
-  "snap_id": "2592165d28752881"
+  "snap_id": "71288735e137c39d"
+ },
+ "401910091|total|over||||DraftKings|espn|current": {
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
+  "sig": [
+   217.5,
+   1.9091,
+   null
+  ],
+  "snap_id": "5b4d7633e6b253e4"
  },
  "401910091|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    216.5,
    1.9091,
@@ -3290,18 +3310,18 @@
   "snap_id": "104d9cdfbf9eded6"
  },
  "401910091|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-12T00:15:59Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   216.5,
+   217.5,
    1.9091,
    null
   ],
-  "snap_id": "f0fe8f573569e7ff"
+  "snap_id": "818675642e1fe187"
  },
  "401910091|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    216.5,
    1.9091,
@@ -3310,18 +3330,18 @@
   "snap_id": "480de6679ffd41ac"
  },
  "401910092|ml|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   2.25,
+   2.3,
    null
   ],
-  "snap_id": "d3893106e7e20c6d"
+  "snap_id": "725336e89e01e7b4"
  },
  "401910092|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.28,
@@ -3330,18 +3350,18 @@
   "snap_id": "e56767cba2f0eadd"
  },
  "401910092|ml|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   1.6757,
+   1.6452,
    null
   ],
-  "snap_id": "709ba113a2a42dc6"
+  "snap_id": "6298b076a8c8b03c"
  },
  "401910092|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.6579,
@@ -3351,7 +3371,7 @@
  },
  "401910092|spread|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    3.5,
    1.8772,
@@ -3361,7 +3381,7 @@
  },
  "401910092|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    3.5,
    1.8929,
@@ -3371,7 +3391,7 @@
  },
  "401910092|spread|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -3.5,
    1.9434,
@@ -3381,7 +3401,7 @@
  },
  "401910092|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -3.5,
    1.9259,
@@ -3390,18 +3410,18 @@
   "snap_id": "0fbe7b6fb13348b1"
  },
  "401910092|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    215.5,
-   1.9091,
+   1.9434,
    null
   ],
-  "snap_id": "c620c3622d12ca18"
+  "snap_id": "ceaf06f08484dfb7"
  },
  "401910092|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    216.5,
    1.9091,
@@ -3410,18 +3430,18 @@
   "snap_id": "7a367964a086ba80"
  },
  "401910092|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    215.5,
-   1.9091,
+   1.8772,
    null
   ],
-  "snap_id": "fc4ad13def05b263"
+  "snap_id": "d90e292ea14bbcf6"
  },
  "401910092|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    216.5,
    1.9091,
@@ -3431,7 +3451,7 @@
  },
  "401910093|ml|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.24,
@@ -3441,7 +3461,7 @@
  },
  "401910093|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.3,
@@ -3451,7 +3471,7 @@
  },
  "401910093|ml|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.6803,
@@ -3461,7 +3481,7 @@
  },
  "401910093|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.6494,
@@ -3470,18 +3490,18 @@
   "snap_id": "62120197db4e19f0"
  },
  "401910093|spread|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    3.5,
-   1.8929,
+   1.8696,
    null
   ],
-  "snap_id": "bc77a0f4eac7f788"
+  "snap_id": "33ed73fb6dc0da49"
  },
  "401910093|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    3.5,
    1.9091,
@@ -3490,18 +3510,18 @@
   "snap_id": "41fcdc0792548732"
  },
  "401910093|spread|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -3.5,
-   1.9259,
+   1.9524,
    null
   ],
-  "snap_id": "1a4ff1825f97ed82"
+  "snap_id": "af69a6f1bed5a8a3"
  },
  "401910093|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -3.5,
    1.9091,
@@ -3510,18 +3530,18 @@
   "snap_id": "d184933ee3705523"
  },
  "401910093|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   234.5,
-   1.9091,
+   233.5,
+   1.9259,
    null
   ],
-  "snap_id": "0ab8a2d3142e98a7"
+  "snap_id": "4f071d932440ddbb"
  },
  "401910093|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    234.5,
    1.9091,
@@ -3530,18 +3550,18 @@
   "snap_id": "5035fb8f61d21a35"
  },
  "401910093|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   234.5,
-   1.9091,
+   233.5,
+   1.8929,
    null
   ],
-  "snap_id": "1ae06c9c1e96be4a"
+  "snap_id": "d725eeb754031bcb"
  },
  "401910093|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    234.5,
    1.9091,
@@ -3551,7 +3571,7 @@
  },
  "401910094|ml|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.15,
@@ -3561,7 +3581,7 @@
  },
  "401910094|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.12,
@@ -3571,7 +3591,7 @@
  },
  "401910094|ml|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.7353,
@@ -3581,7 +3601,7 @@
  },
  "401910094|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.7519,
@@ -3591,7 +3611,7 @@
  },
  "401910094|spread|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    2.5,
    1.8696,
@@ -3601,7 +3621,7 @@
  },
  "401910094|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    2.5,
    1.8696,
@@ -3611,7 +3631,7 @@
  },
  "401910094|spread|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -2.5,
    1.9524,
@@ -3621,7 +3641,7 @@
  },
  "401910094|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -2.5,
    1.9524,
@@ -3630,18 +3650,18 @@
   "snap_id": "4aee2e2a27b99e09"
  },
  "401910094|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   225.5,
-   1.9091,
+   224.5,
+   1.8772,
    null
   ],
-  "snap_id": "59e1870eaa7a8965"
+  "snap_id": "ffbc02e37d913d59"
  },
  "401910094|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    225.5,
    1.9091,
@@ -3650,18 +3670,18 @@
   "snap_id": "56f9ee13b654b6ce"
  },
  "401910094|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   225.5,
-   1.9091,
+   224.5,
+   1.9434,
    null
   ],
-  "snap_id": "64cecf3aff3a41ee"
+  "snap_id": "51ae1735ab8e9071"
  },
  "401910094|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    225.5,
    1.9091,
@@ -3670,18 +3690,18 @@
   "snap_id": "3f5d1ef3fcd6910e"
  },
  "401910095|ml|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   1.7194,
+   1.7692,
    null
   ],
-  "snap_id": "e19f51942d1a832e"
+  "snap_id": "0c37026c8cdf757d"
  },
  "401910095|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.7463,
@@ -3690,18 +3710,18 @@
   "snap_id": "f3f175917ac11d9d"
  },
  "401910095|ml|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-12T00:15:59Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   2.17,
+   2.1,
    null
   ],
-  "snap_id": "998e0cc819a9b2b2"
+  "snap_id": "fd9f01d2b02e2fd5"
  },
  "401910095|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.13,
@@ -3710,18 +3730,18 @@
   "snap_id": "2b65e55eced88878"
  },
  "401910095|spread|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -2.5,
-   1.8772,
+   1.9524,
    null
   ],
-  "snap_id": "a7afa4726bf7ed4a"
+  "snap_id": "a240239f62e4c043"
  },
  "401910095|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -2.5,
    1.9091,
@@ -3730,18 +3750,18 @@
   "snap_id": "1dcf50e2fa87c68f"
  },
  "401910095|spread|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    2.5,
-   1.9434,
+   1.8696,
    null
   ],
-  "snap_id": "0478f1a86d2be7f7"
+  "snap_id": "e198c7ce71eb2679"
  },
  "401910095|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    2.5,
    1.9091,
@@ -3750,18 +3770,18 @@
   "snap_id": "faef885de814a6ad"
  },
  "401910095|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   220.5,
+   216.5,
    1.9091,
    null
   ],
-  "snap_id": "b1f17460de6aeb90"
+  "snap_id": "227c6bad22bf7b0f"
  },
  "401910095|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    220.5,
    1.9091,
@@ -3770,18 +3790,18 @@
   "snap_id": "5fd641a9bf26cf91"
  },
  "401910095|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   220.5,
+   216.5,
    1.9091,
    null
   ],
-  "snap_id": "da9f4d42d0fa7ca6"
+  "snap_id": "dd0682f59d0f78d0"
  },
  "401910095|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    220.5,
    1.9091,
@@ -3790,18 +3810,18 @@
   "snap_id": "89fcfeef3af205a0"
  },
  "401910096|ml|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   1.4717,
+   1.4464,
    null
   ],
-  "snap_id": "f1a97b3a1f912045"
+  "snap_id": "148253eca201b57f"
  },
  "401910096|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.431,
@@ -3810,18 +3830,18 @@
   "snap_id": "4f6f714539ab48c9"
  },
  "401910096|ml|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
-   2.77,
+   2.86,
    null
   ],
-  "snap_id": "5065a138d306bfa6"
+  "snap_id": "5f6a43293bae616b"
  },
  "401910096|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.92,
@@ -3830,18 +3850,18 @@
   "snap_id": "98ce5cd83f20453b"
  },
  "401910096|spread|away||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   -6.5,
-   1.9346,
+   -5.5,
+   1.885,
    null
   ],
-  "snap_id": "2f8f15bc93a0924d"
+  "snap_id": "ba1a868197d4240e"
  },
  "401910096|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -6.5,
    1.9091,
@@ -3850,18 +3870,18 @@
   "snap_id": "eee5cdebd7084fa0"
  },
  "401910096|spread|home||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   6.5,
-   1.885,
+   5.5,
+   1.9346,
    null
   ],
-  "snap_id": "95f265ce0f1efa3c"
+  "snap_id": "f3a531e02cf43986"
  },
  "401910096|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    6.5,
    1.9091,
@@ -3870,18 +3890,18 @@
   "snap_id": "37647badc7b614e9"
  },
  "401910096|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   231.5,
-   1.8929,
+   235.5,
+   1.9524,
    null
   ],
-  "snap_id": "fbf04f8187ce8658"
+  "snap_id": "0503a56cacbe96f1"
  },
  "401910096|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    231.5,
    1.9091,
@@ -3890,18 +3910,18 @@
   "snap_id": "b6ae42347569c338"
  },
  "401910096|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   231.5,
-   1.9259,
+   235.5,
+   1.8696,
    null
   ],
-  "snap_id": "c3aa2199747f2983"
+  "snap_id": "3849dbe8f0f47fb2"
  },
  "401910096|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    231.5,
    1.9091,
@@ -3911,7 +3931,7 @@
  },
  "401910097|ml|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.08,
@@ -3921,7 +3941,7 @@
  },
  "401910097|ml|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    2.08,
@@ -3931,7 +3951,7 @@
  },
  "401910097|ml|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.7812,
@@ -3941,7 +3961,7 @@
  },
  "401910097|ml|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    null,
    1.7812,
@@ -3951,7 +3971,7 @@
  },
  "401910097|spread|away||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    1.5,
    1.9434,
@@ -3961,7 +3981,7 @@
  },
  "401910097|spread|away||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    1.5,
    1.9259,
@@ -3971,7 +3991,7 @@
  },
  "401910097|spread|home||||DraftKings|espn|current": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -1.5,
    1.8772,
@@ -3981,7 +4001,7 @@
  },
  "401910097|spread|home||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    -1.5,
    1.8929,
@@ -3990,18 +4010,18 @@
   "snap_id": "c2ed14be0f79f099"
  },
  "401910097|total|over||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   225.5,
-   1.9091,
+   227.5,
+   1.9259,
    null
   ],
-  "snap_id": "19fa63f442ee78e5"
+  "snap_id": "b21b5abd937fd830"
  },
  "401910097|total|over||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    225.5,
    1.9091,
@@ -4010,18 +4030,18 @@
   "snap_id": "e65393a58c799187"
  },
  "401910097|total|under||||DraftKings|espn|current": {
-  "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "first_seen": "2026-12-12T04:53:11Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
-   225.5,
-   1.9091,
+   227.5,
+   1.8929,
    null
   ],
-  "snap_id": "73903c90f8c32a8a"
+  "snap_id": "46fe405aa51a8771"
  },
  "401910097|total|under||||DraftKings|espn|open": {
   "first_seen": "2026-12-11T23:44:14Z",
-  "last_seen": "2026-12-12T00:15:59Z",
+  "last_seen": "2026-12-12T04:53:11Z",
   "sig": [
    225.5,
    1.9091,
