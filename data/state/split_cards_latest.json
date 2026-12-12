@@ -3,11 +3,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0826,
+   "ev": -0.0975,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
@@ -93,16 +93,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Derrick White over 4.5 ast (vs SA): p=0.499 (raw 0.491) vs DraftKings implied 0.543 EV -0.083 @ DraftKings | career 182/388, season 14/23, last5 4/5, last10 7/10, vs SA 6/8, home 94/198, month 12 past seasons 25/53, rest 2+ days 50/100, opp defence tough 60/131, with Jayson Tatum 130/299, with Paul George 11/19, with Payton Pritchard 166/338"
+   "text": "[research] Derrick White over 4.5 ast (vs SA): p=0.499 (raw 0.491) vs DraftKings implied 0.552 EV -0.098 @ DraftKings | career 182/388, season 14/23, last5 4/5, last10 7/10, vs SA 6/8, home 94/198, month 12 past seasons 25/53, rest 2+ days 50/100, opp defence tough 60/131, with Jayson Tatum 130/299, with Paul George 11/19, with Payton Pritchard 166/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0558,
+   "ev": -0.0712,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
@@ -188,22 +188,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Derrick White under 4.5 ast (vs SA): p=0.513 (raw 0.509) vs DraftKings implied 0.543 EV -0.056 @ DraftKings | career 206/388, season 9/23, last5 1/5, last10 3/10, vs SA 2/8, home 104/198, month 12 past seasons 28/53, rest 2+ days 50/100, opp defence tough 71/131, with Jayson Tatum 169/299, with Paul George 8/19, with Payton Pritchard 172/338"
+   "text": "[research] Derrick White under 4.5 ast (vs SA): p=0.513 (raw 0.509) vs DraftKings implied 0.552 EV -0.071 @ DraftKings | career 206/388, season 9/23, last5 1/5, last10 3/10, vs SA 2/8, home 104/198, month 12 past seasons 28/53, rest 2+ days 50/100, opp defence tough 71/131, with Jayson Tatum 169/299, with Paul George 8/19, with Payton Pritchard 172/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0655,
+   "ev": 0.0448,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "SA",
    "player": "Derrick White",
    "player_id": "3078576",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.6874,
    "prob_raw": 0.7258,
    "side": "over",
@@ -283,22 +283,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Derrick White over 1.5 fg3m (vs SA): p=0.687 (raw 0.726) vs DraftKings implied 0.645 EV +0.066 @ DraftKings | career 282/388, season 14/23, last5 5/5, last10 8/10, vs SA 7/8, home 145/198, month 12 past seasons 40/53, rest 2+ days 80/100, opp defence tough 97/130, with Jayson Tatum 212/299, with Paul George 11/19, with Payton Pritchard 253/338"
+   "text": "[research] Derrick White over 1.5 fg3m (vs SA): p=0.687 (raw 0.726) vs DraftKings implied 0.658 EV +0.045 @ DraftKings | career 282/388, season 14/23, last5 5/5, last10 8/10, vs SA 7/8, home 145/198, month 12 past seasons 40/53, rest 2+ days 80/100, opp defence tough 97/130, with Jayson Tatum 212/299, with Paul George 11/19, with Payton Pritchard 253/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.4997,
+   "ev": -0.5094,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "SA",
    "player": "Derrick White",
    "player_id": "3078576",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.3228,
    "prob_raw": 0.2742,
    "side": "under",
@@ -378,16 +378,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Derrick White under 1.5 fg3m (vs SA): p=0.323 (raw 0.274) vs DraftKings implied 0.645 EV -0.500 @ DraftKings | career 106/388, season 9/23, last5 0/5, last10 2/10, vs SA 1/8, home 53/198, month 12 past seasons 13/53, rest 2+ days 20/100, opp defence tough 33/130, with Jayson Tatum 87/299, with Paul George 8/19, with Payton Pritchard 85/338"
+   "text": "[research] Derrick White under 1.5 fg3m (vs SA): p=0.323 (raw 0.274) vs DraftKings implied 0.658 EV -0.509 @ DraftKings | career 106/388, season 9/23, last5 0/5, last10 2/10, vs SA 1/8, home 53/198, month 12 past seasons 13/53, rest 2+ days 20/100, opp defence tough 33/130, with Jayson Tatum 87/299, with Paul George 8/19, with Payton Pritchard 85/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0795,
+   "ev": 0.0973,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 12.5,
    "opp": "SA",
@@ -473,16 +473,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Derrick White over 12.5 pts (vs SA): p=0.593 (raw 0.611) vs DraftKings implied 0.549 EV +0.080 @ DraftKings | career 238/388, season 11/23, last5 3/5, last10 5/10, vs SA 7/8, home 128/198, month 12 past seasons 35/53, rest 2+ days 67/100, opp defence tough 84/134, with Jayson Tatum 174/299, with Paul George 9/19, with Payton Pritchard 217/338"
+   "text": "[research] Derrick White over 12.5 pts (vs SA): p=0.593 (raw 0.611) vs DraftKings implied 0.540 EV +0.097 @ DraftKings | career 238/388, season 11/23, last5 3/5, last10 5/10, vs SA 7/8, home 128/198, month 12 past seasons 35/53, rest 2+ days 67/100, opp defence tough 84/134, with Jayson Tatum 174/299, with Paul George 9/19, with Payton Pritchard 217/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2388,
+   "ev": -0.2262,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 12.5,
    "opp": "SA",
@@ -568,7 +568,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Derrick White under 12.5 pts (vs SA): p=0.418 (raw 0.389) vs DraftKings implied 0.549 EV -0.239 @ DraftKings | career 150/388, season 12/23, last5 2/5, last10 5/10, vs SA 1/8, home 70/198, month 12 past seasons 18/53, rest 2+ days 33/100, opp defence tough 50/134, with Jayson Tatum 125/299, with Paul George 10/19, with Payton Pritchard 121/338"
+   "text": "[research] Derrick White under 12.5 pts (vs SA): p=0.418 (raw 0.389) vs DraftKings implied 0.540 EV -0.226 @ DraftKings | career 150/388, season 12/23, last5 2/5, last10 5/10, vs SA 1/8, home 70/198, month 12 past seasons 18/53, rest 2+ days 33/100, opp defence tough 50/134, with Jayson Tatum 125/299, with Paul George 10/19, with Payton Pritchard 121/338"
   },
   {
    "book": "DraftKings",
@@ -773,7 +773,7 @@
    "opp": "SA",
    "player": "Jayson Tatum",
    "player_id": "4065648",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.3794,
    "prob_raw": 0.3415,
    "side": "over",
@@ -868,7 +868,7 @@
    "opp": "SA",
    "player": "Jayson Tatum",
    "player_id": "4065648",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.6316,
    "prob_raw": 0.6585,
    "side": "under",
@@ -953,11 +953,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0971,
+   "ev": -0.047,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -1043,16 +1043,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jayson Tatum over 2.5 fg3m (vs SA): p=0.557 (raw 0.566) vs DraftKings implied 0.617 EV -0.097 @ DraftKings | career 177/311, season 11/22, last5 2/5, last10 6/10, vs SA 5/7, home 84/152, month 12 past seasons 21/36, rest 2+ days 60/95, opp defence tough 61/103, with Paul George 10/18, with Derrick White 171/299, with Payton Pritchard 144/264"
+   "text": "[research] Jayson Tatum over 2.5 fg3m (vs SA): p=0.557 (raw 0.566) vs DraftKings implied 0.585 EV -0.047 @ DraftKings | career 177/311, season 11/22, last5 2/5, last10 6/10, vs SA 5/7, home 84/152, month 12 past seasons 21/36, rest 2+ days 60/95, opp defence tough 61/103, with Paul George 10/18, with Derrick White 171/299, with Payton Pritchard 144/264"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.264,
+   "ev": -0.2232,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -1138,7 +1138,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jayson Tatum under 2.5 fg3m (vs SA): p=0.454 (raw 0.434) vs DraftKings implied 0.617 EV -0.264 @ DraftKings | career 134/311, season 11/22, last5 3/5, last10 4/10, vs SA 2/7, home 68/152, month 12 past seasons 15/36, rest 2+ days 35/95, opp defence tough 42/103, with Paul George 8/18, with Derrick White 128/299, with Payton Pritchard 120/264"
+   "text": "[research] Jayson Tatum under 2.5 fg3m (vs SA): p=0.454 (raw 0.434) vs DraftKings implied 0.585 EV -0.223 @ DraftKings | career 134/311, season 11/22, last5 3/5, last10 4/10, vs SA 2/7, home 68/152, month 12 past seasons 15/36, rest 2+ days 35/95, opp defence tough 42/103, with Paul George 8/18, with Derrick White 128/299, with Payton Pritchard 120/264"
   },
   {
    "book": "DraftKings",
@@ -1333,11 +1333,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0253,
+   "ev": -0.0094,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 25.5,
    "opp": "SA",
@@ -1423,16 +1423,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jayson Tatum over 25.5 pts (vs SA): p=0.530 (raw 0.530) vs DraftKings implied 0.543 EV -0.025 @ DraftKings | career 172/311, season 10/22, last5 2/5, last10 4/10, vs SA 3/7, home 78/152, month 12 past seasons 20/36, rest 2+ days 61/95, opp defence tough 56/114, with Paul George 9/18, with Derrick White 164/299, with Payton Pritchard 136/264"
+   "text": "[research] Jayson Tatum over 25.5 pts (vs SA): p=0.530 (raw 0.530) vs DraftKings implied 0.535 EV -0.009 @ DraftKings | career 172/311, season 10/22, last5 2/5, last10 4/10, vs SA 3/7, home 78/152, month 12 past seasons 20/36, rest 2+ days 61/95, opp defence tough 56/114, with Paul George 9/18, with Derrick White 164/299, with Payton Pritchard 136/264"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1131,
+   "ev": -0.0987,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 25.5,
    "opp": "SA",
@@ -1518,7 +1518,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jayson Tatum under 25.5 pts (vs SA): p=0.482 (raw 0.470) vs DraftKings implied 0.543 EV -0.113 @ DraftKings | career 139/311, season 12/22, last5 3/5, last10 6/10, vs SA 4/7, home 74/152, month 12 past seasons 16/36, rest 2+ days 34/95, opp defence tough 58/114, with Paul George 9/18, with Derrick White 135/299, with Payton Pritchard 128/264"
+   "text": "[research] Jayson Tatum under 25.5 pts (vs SA): p=0.482 (raw 0.470) vs DraftKings implied 0.535 EV -0.099 @ DraftKings | career 139/311, season 12/22, last5 3/5, last10 6/10, vs SA 4/7, home 74/152, month 12 past seasons 16/36, rest 2+ days 34/95, opp defence tough 58/114, with Paul George 9/18, with Derrick White 135/299, with Payton Pritchard 128/264"
   },
   {
    "book": "DraftKings",
@@ -1713,11 +1713,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0031,
+   "ev": 0.0023,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -1803,16 +1803,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] De'Aaron Fox over 5.5 ast (@ BOS): p=0.542 (raw 0.546) vs DraftKings implied 0.543 EV -0.003 @ DraftKings | career 184/333, season 11/22, last5 2/5, last10 3/10, vs BOS 2/8, away 88/162, month 12 past seasons 30/52, rest 2+ days 52/87, opp defence tough 58/118, with Victor Wembanyama 58/100, with Devin Vassell 65/115, with Stephon Castle 66/117"
+   "text": "[research] De'Aaron Fox over 5.5 ast (@ BOS): p=0.542 (raw 0.546) vs DraftKings implied 0.540 EV +0.002 @ DraftKings | career 184/333, season 11/22, last5 2/5, last10 3/10, vs BOS 2/8, away 88/162, month 12 past seasons 30/52, rest 2+ days 52/87, opp defence tough 58/118, with Victor Wembanyama 58/100, with Devin Vassell 65/115, with Stephon Castle 66/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1354,
+   "ev": -0.1307,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -1898,7 +1898,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] De'Aaron Fox under 5.5 ast (@ BOS): p=0.470 (raw 0.454) vs DraftKings implied 0.543 EV -0.135 @ DraftKings | career 149/333, season 11/22, last5 3/5, last10 7/10, vs BOS 6/8, away 74/162, month 12 past seasons 22/52, rest 2+ days 35/87, opp defence tough 60/118, with Victor Wembanyama 42/100, with Devin Vassell 50/115, with Stephon Castle 51/117"
+   "text": "[research] De'Aaron Fox under 5.5 ast (@ BOS): p=0.470 (raw 0.454) vs DraftKings implied 0.540 EV -0.131 @ DraftKings | career 149/333, season 11/22, last5 3/5, last10 7/10, vs BOS 6/8, away 74/162, month 12 past seasons 22/52, rest 2+ days 35/87, opp defence tough 60/118, with Victor Wembanyama 42/100, with Devin Vassell 50/115, with Stephon Castle 51/117"
   },
   {
    "book": "DraftKings",
@@ -2663,11 +2663,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.3527,
+   "ev": -0.3487,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2753,16 +2753,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Payton Pritchard over 2.5 fg3m (vs SA): p=0.400 (raw 0.366) vs DraftKings implied 0.617 EV -0.353 @ DraftKings | career 131/358, season 10/24, last5 2/5, last10 4/10, vs SA 1/5, home 67/183, month 12 past seasons 22/49, rest 2+ days 32/96, opp defence tough 45/123, with Jayson Tatum 83/264, with Paul George 9/20, with Derrick White 121/338"
+   "text": "[research] Payton Pritchard over 2.5 fg3m (vs SA): p=0.400 (raw 0.366) vs DraftKings implied 0.614 EV -0.349 @ DraftKings | career 131/358, season 10/24, last5 2/5, last10 4/10, vs SA 1/5, home 67/183, month 12 past seasons 22/49, rest 2+ days 32/96, opp defence tough 45/123, with Jayson Tatum 83/264, with Paul George 9/20, with Derrick White 121/338"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0091,
+   "ev": -0.003,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -2848,7 +2848,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Payton Pritchard under 2.5 fg3m (vs SA): p=0.612 (raw 0.634) vs DraftKings implied 0.617 EV -0.009 @ DraftKings | career 227/358, season 14/24, last5 3/5, last10 6/10, vs SA 4/5, home 116/183, month 12 past seasons 27/49, rest 2+ days 64/96, opp defence tough 78/123, with Jayson Tatum 181/264, with Paul George 11/20, with Derrick White 217/338"
+   "text": "[research] Payton Pritchard under 2.5 fg3m (vs SA): p=0.612 (raw 0.634) vs DraftKings implied 0.614 EV -0.003 @ DraftKings | career 227/358, season 14/24, last5 3/5, last10 6/10, vs SA 4/5, home 116/183, month 12 past seasons 27/49, rest 2+ days 64/96, opp defence tough 78/123, with Jayson Tatum 181/264, with Paul George 11/20, with Derrick White 217/338"
   },
   {
    "book": "DraftKings",
@@ -2863,7 +2863,7 @@
    "opp": "SA",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.397,
    "prob_raw": 0.363,
    "side": "over",
@@ -2958,7 +2958,7 @@
    "opp": "SA",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.6142,
    "prob_raw": 0.637,
    "side": "under",
@@ -3423,11 +3423,201 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0163,
+   "ev": -0.3545,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.625,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "SA",
+   "player": "Payton Pritchard",
+   "player_id": "4066354",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4034,
+   "prob_raw": 0.3709,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 139,
+     "n": 358,
+     "rate": 0.388,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 24,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "vs SA"
+    },
+    {
+     "hits": 71,
+     "n": 183,
+     "rate": 0.388,
+     "split": "home"
+    },
+    {
+     "hits": 27,
+     "n": 49,
+     "rate": 0.551,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 31,
+     "n": 96,
+     "rate": 0.323,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 41,
+     "n": 104,
+     "rate": 0.394,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 85,
+     "n": 264,
+     "rate": 0.322,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "with Paul George"
+    },
+    {
+     "hits": 125,
+     "n": 338,
+     "rate": 0.37,
+     "split": "with Derrick White"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Payton Pritchard over 3.5 reb (vs SA): p=0.403 (raw 0.371) vs DraftKings implied 0.625 EV -0.354 @ DraftKings | career 139/358, season 8/24, last5 0/5, last10 2/10, vs SA 2/5, home 71/183, month 12 past seasons 27/49, rest 2+ days 31/96, opp defence middle 41/104, with Jayson Tatum 85/264, with Paul George 8/20, with Derrick White 125/338"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0274,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.625,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "SA",
+   "player": "Payton Pritchard",
+   "player_id": "4066354",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.6078,
+   "prob_raw": 0.6291,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 219,
+     "n": 358,
+     "rate": 0.612,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 24,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "vs SA"
+    },
+    {
+     "hits": 112,
+     "n": 183,
+     "rate": 0.612,
+     "split": "home"
+    },
+    {
+     "hits": 22,
+     "n": 49,
+     "rate": 0.449,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 65,
+     "n": 96,
+     "rate": 0.677,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 63,
+     "n": 104,
+     "rate": 0.606,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 179,
+     "n": 264,
+     "rate": 0.678,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "with Paul George"
+    },
+    {
+     "hits": 213,
+     "n": 338,
+     "rate": 0.63,
+     "split": "with Derrick White"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Payton Pritchard under 3.5 reb (vs SA): p=0.608 (raw 0.629) vs DraftKings implied 0.625 EV -0.027 @ DraftKings | career 219/358, season 16/24, last5 5/5, last10 8/10, vs SA 3/5, home 112/183, month 12 past seasons 22/49, rest 2+ days 65/96, opp defence middle 63/104, with Jayson Tatum 179/264, with Paul George 12/20, with Derrick White 213/338"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0269,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "SA",
@@ -3513,16 +3703,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Paul George over 3.5 ast (vs SA): p=0.529 (raw 0.529) vs DraftKings implied 0.538 EV -0.016 @ DraftKings | career 137/246, season 9/20, last5 2/5, last10 5/10, vs SA 8/10, home 62/114, month 12 past seasons 28/44, rest 2+ days 51/83, opp defence tough 37/82, with Jayson Tatum 7/18, with Derrick White 8/19, with Payton Pritchard 9/20"
+   "text": "[research] Paul George over 3.5 ast (vs SA): p=0.529 (raw 0.529) vs DraftKings implied 0.543 EV -0.027 @ DraftKings | career 137/246, season 9/20, last5 2/5, last10 5/10, vs SA 8/10, home 62/114, month 12 past seasons 28/44, rest 2+ days 51/83, opp defence tough 37/82, with Jayson Tatum 7/18, with Derrick White 8/19, with Payton Pritchard 9/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1019,
+   "ev": -0.1116,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "SA",
@@ -3608,16 +3798,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Paul George under 3.5 ast (vs SA): p=0.483 (raw 0.471) vs DraftKings implied 0.538 EV -0.102 @ DraftKings | career 109/246, season 11/20, last5 3/5, last10 5/10, vs SA 2/10, home 52/114, month 12 past seasons 16/44, rest 2+ days 32/83, opp defence tough 45/82, with Jayson Tatum 11/18, with Derrick White 11/19, with Payton Pritchard 11/20"
+   "text": "[research] Paul George under 3.5 ast (vs SA): p=0.483 (raw 0.471) vs DraftKings implied 0.543 EV -0.112 @ DraftKings | career 109/246, season 11/20, last5 3/5, last10 5/10, vs SA 2/10, home 52/114, month 12 past seasons 16/44, rest 2+ days 32/83, opp defence tough 45/82, with Jayson Tatum 11/18, with Derrick White 11/19, with Payton Pritchard 11/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1079,
+   "ev": -0.0724,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -3703,16 +3893,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Paul George over 2.5 fg3m (vs SA): p=0.507 (raw 0.501) vs DraftKings implied 0.568 EV -0.108 @ DraftKings | career 130/246, season 10/20, last5 1/5, last10 3/10, vs SA 6/10, home 57/114, month 12 past seasons 22/44, rest 2+ days 34/83, opp defence tough 37/69, with Jayson Tatum 9/18, with Derrick White 10/19, with Payton Pritchard 10/20"
+   "text": "[research] Paul George over 2.5 fg3m (vs SA): p=0.507 (raw 0.501) vs DraftKings implied 0.546 EV -0.072 @ DraftKings | career 130/246, season 10/20, last5 1/5, last10 3/10, vs SA 6/10, home 57/114, month 12 past seasons 22/44, rest 2+ days 34/83, opp defence tough 37/69, with Jayson Tatum 9/18, with Derrick White 10/19, with Payton Pritchard 10/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1115,
+   "ev": -0.0761,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -3798,7 +3988,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Paul George under 2.5 fg3m (vs SA): p=0.505 (raw 0.499) vs DraftKings implied 0.568 EV -0.112 @ DraftKings | career 116/246, season 10/20, last5 4/5, last10 7/10, vs SA 4/10, home 57/114, month 12 past seasons 22/44, rest 2+ days 49/83, opp defence tough 32/69, with Jayson Tatum 9/18, with Derrick White 9/19, with Payton Pritchard 10/20"
+   "text": "[research] Paul George under 2.5 fg3m (vs SA): p=0.505 (raw 0.499) vs DraftKings implied 0.546 EV -0.076 @ DraftKings | career 116/246, season 10/20, last5 4/5, last10 7/10, vs SA 4/10, home 57/114, month 12 past seasons 22/44, rest 2+ days 49/83, opp defence tough 32/69, with Jayson Tatum 9/18, with Derrick White 9/19, with Payton Pritchard 10/20"
   },
   {
    "book": "DraftKings",
@@ -3993,17 +4183,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0022,
+   "ev": 0.0033,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 17.5,
    "opp": "SA",
    "player": "Paul George",
    "player_id": "4251",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.5513,
    "prob_raw": 0.5578,
    "side": "over",
@@ -4083,22 +4273,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Paul George over 17.5 pts (vs SA): p=0.551 (raw 0.558) vs DraftKings implied 0.552 EV -0.002 @ DraftKings | career 146/246, season 10/20, last5 1/5, last10 4/10, vs SA 7/10, home 71/114, month 12 past seasons 28/44, rest 2+ days 45/83, opp defence tough 39/79, with Jayson Tatum 8/18, with Derrick White 9/19, with Payton Pritchard 10/20"
+   "text": "[research] Paul George over 17.5 pts (vs SA): p=0.551 (raw 0.558) vs DraftKings implied 0.549 EV +0.003 @ DraftKings | career 146/246, season 10/20, last5 1/5, last10 4/10, vs SA 7/10, home 71/114, month 12 past seasons 28/44, rest 2+ days 45/83, opp defence tough 39/79, with Jayson Tatum 8/18, with Derrick White 9/19, with Payton Pritchard 10/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1667,
+   "ev": -0.1621,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 17.5,
    "opp": "SA",
    "player": "Paul George",
    "player_id": "4251",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.4604,
    "prob_raw": 0.4422,
    "side": "under",
@@ -4178,7 +4368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Paul George under 17.5 pts (vs SA): p=0.460 (raw 0.442) vs DraftKings implied 0.552 EV -0.167 @ DraftKings | career 100/246, season 10/20, last5 4/5, last10 6/10, vs SA 3/10, home 43/114, month 12 past seasons 16/44, rest 2+ days 38/83, opp defence tough 40/79, with Jayson Tatum 10/18, with Derrick White 10/19, with Payton Pritchard 10/20"
+   "text": "[research] Paul George under 17.5 pts (vs SA): p=0.460 (raw 0.442) vs DraftKings implied 0.549 EV -0.162 @ DraftKings | career 100/246, season 10/20, last5 4/5, last10 6/10, vs SA 3/10, home 43/114, month 12 past seasons 16/44, rest 2+ days 38/83, opp defence tough 40/79, with Jayson Tatum 10/18, with Derrick White 10/19, with Payton Pritchard 10/20"
   },
   {
    "book": "DraftKings",
@@ -4373,17 +4563,207 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0182,
+   "ev": -0.2588,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "SA",
+   "player": "Paul George",
+   "player_id": "4251",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4519,
+   "prob_raw": 0.4315,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 113,
+     "n": 246,
+     "rate": 0.459,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "vs SA"
+    },
+    {
+     "hits": 56,
+     "n": 114,
+     "rate": 0.491,
+     "split": "home"
+    },
+    {
+     "hits": 21,
+     "n": 44,
+     "rate": 0.477,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 33,
+     "n": 83,
+     "rate": 0.398,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 28,
+     "n": 72,
+     "rate": 0.389,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 7,
+     "n": 18,
+     "rate": 0.389,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 7,
+     "n": 19,
+     "rate": 0.368,
+     "split": "with Derrick White"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "with Payton Pritchard"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Paul George over 5.5 reb (vs SA): p=0.452 (raw 0.431) vs DraftKings implied 0.610 EV -0.259 @ DraftKings | career 113/246, season 8/20, last5 1/5, last10 4/10, vs SA 2/10, home 56/114, month 12 past seasons 21/44, rest 2+ days 33/83, opp defence middle 28/72, with Jayson Tatum 7/18, with Derrick White 7/19, with Payton Pritchard 8/20"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0821,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "SA",
+   "player": "Paul George",
+   "player_id": "4251",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.5597,
+   "prob_raw": 0.5685,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 133,
+     "n": 246,
+     "rate": 0.541,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "vs SA"
+    },
+    {
+     "hits": 58,
+     "n": 114,
+     "rate": 0.509,
+     "split": "home"
+    },
+    {
+     "hits": 23,
+     "n": 44,
+     "rate": 0.523,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 50,
+     "n": 83,
+     "rate": 0.602,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 44,
+     "n": 72,
+     "rate": 0.611,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 11,
+     "n": 18,
+     "rate": 0.611,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 12,
+     "n": 19,
+     "rate": 0.632,
+     "split": "with Derrick White"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "with Payton Pritchard"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Paul George under 5.5 reb (vs SA): p=0.560 (raw 0.569) vs DraftKings implied 0.610 EV -0.082 @ DraftKings | career 133/246, season 12/20, last5 4/5, last10 6/10, vs SA 8/10, home 58/114, month 12 past seasons 23/44, rest 2+ days 50/83, opp defence middle 44/72, with Jayson Tatum 11/18, with Derrick White 12/19, with Payton Pritchard 12/20"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0129,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
    "player": "Mitchell Robinson",
    "player_id": "4351852",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.5336,
    "prob_raw": 0.5353,
    "side": "over",
@@ -4463,22 +4843,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Mitchell Robinson over 4.5 pts (vs SA): p=0.534 (raw 0.535) vs DraftKings implied 0.543 EV -0.018 @ DraftKings | career 134/237, season 8/18, last5 3/5, last10 4/10, vs SA 5/12, home 69/117, month 12 past seasons 19/29, rest 2+ days 47/87, opp defence tough 46/89, with Jayson Tatum 8/17, with Paul George 7/15, with Derrick White 8/18"
+   "text": "[research] Mitchell Robinson over 4.5 pts (vs SA): p=0.534 (raw 0.535) vs DraftKings implied 0.540 EV -0.013 @ DraftKings | career 134/237, season 8/18, last5 3/5, last10 4/10, vs SA 5/12, home 69/117, month 12 past seasons 19/29, rest 2+ days 47/87, opp defence tough 46/89, with Jayson Tatum 8/17, with Paul George 7/15, with Derrick White 8/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1202,
+   "ev": -0.1154,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
    "player": "Mitchell Robinson",
    "player_id": "4351852",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.4781,
    "prob_raw": 0.4647,
    "side": "under",
@@ -4558,7 +4938,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Mitchell Robinson under 4.5 pts (vs SA): p=0.478 (raw 0.465) vs DraftKings implied 0.543 EV -0.120 @ DraftKings | career 103/237, season 10/18, last5 2/5, last10 6/10, vs SA 7/12, home 48/117, month 12 past seasons 10/29, rest 2+ days 40/87, opp defence tough 43/89, with Jayson Tatum 9/17, with Paul George 8/15, with Derrick White 10/18"
+   "text": "[research] Mitchell Robinson under 4.5 pts (vs SA): p=0.478 (raw 0.465) vs DraftKings implied 0.540 EV -0.115 @ DraftKings | career 103/237, season 10/18, last5 2/5, last10 6/10, vs SA 7/12, home 48/117, month 12 past seasons 10/29, rest 2+ days 40/87, opp defence tough 43/89, with Jayson Tatum 9/17, with Paul George 8/15, with Derrick White 10/18"
   },
   {
    "book": "DraftKings",
@@ -4753,11 +5133,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0316,
+   "ev": 0.0261,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -4843,16 +5223,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Mitchell Robinson over 6.5 reb (vs SA): p=0.555 (raw 0.562) vs DraftKings implied 0.538 EV +0.032 @ DraftKings | career 145/237, season 7/18, last5 2/5, last10 4/10, vs SA 5/12, home 78/117, month 12 past seasons 21/29, rest 2+ days 50/87, opp defence middle 40/69, with Jayson Tatum 6/17, with Paul George 6/15, with Derrick White 7/18"
+   "text": "[research] Mitchell Robinson over 6.5 reb (vs SA): p=0.555 (raw 0.562) vs DraftKings implied 0.540 EV +0.026 @ DraftKings | career 145/237, season 7/18, last5 2/5, last10 4/10, vs SA 5/12, home 78/117, month 12 past seasons 21/29, rest 2+ days 50/87, opp defence middle 40/69, with Jayson Tatum 6/17, with Paul George 6/15, with Derrick White 7/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.15,
+   "ev": -0.1545,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 6.5,
    "opp": "SA",
@@ -4938,7 +5318,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Mitchell Robinson under 6.5 reb (vs SA): p=0.457 (raw 0.438) vs DraftKings implied 0.538 EV -0.150 @ DraftKings | career 92/237, season 11/18, last5 3/5, last10 6/10, vs SA 7/12, home 39/117, month 12 past seasons 8/29, rest 2+ days 37/87, opp defence middle 29/69, with Jayson Tatum 11/17, with Paul George 9/15, with Derrick White 11/18"
+   "text": "[research] Mitchell Robinson under 6.5 reb (vs SA): p=0.457 (raw 0.438) vs DraftKings implied 0.540 EV -0.154 @ DraftKings | career 92/237, season 11/18, last5 3/5, last10 6/10, vs SA 7/12, home 39/117, month 12 past seasons 8/29, rest 2+ days 37/87, opp defence middle 29/69, with Jayson Tatum 11/17, with Paul George 9/15, with Derrick White 11/18"
   },
   {
    "book": "DraftKings",
@@ -5703,17 +6083,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0664,
+   "ev": 0.0487,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
    "player": "Devin Vassell",
    "player_id": "4395630",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.5892,
    "prob_raw": 0.6057,
    "side": "over",
@@ -5793,22 +6173,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Devin Vassell over 12.5 pts (@ BOS): p=0.589 (raw 0.606) vs DraftKings implied 0.552 EV +0.066 @ DraftKings | career 188/283, season 10/23, last5 3/5, last10 6/10, vs BOS 4/7, away 96/140, month 12 past seasons 35/52, rest 2+ days 51/74, opp defence tough 63/97, with Victor Wembanyama 116/189, with Stephon Castle 89/162, with Dylan Harper 47/95"
+   "text": "[research] Devin Vassell over 12.5 pts (@ BOS): p=0.589 (raw 0.606) vs DraftKings implied 0.562 EV +0.049 @ DraftKings | career 188/283, season 10/23, last5 3/5, last10 6/10, vs BOS 4/7, away 96/140, month 12 past seasons 35/52, rest 2+ days 51/74, opp defence tough 63/97, with Victor Wembanyama 116/189, with Stephon Castle 89/162, with Dylan Harper 47/95"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2357,
+   "ev": -0.2484,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
    "player": "Devin Vassell",
    "player_id": "4395630",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.4223,
    "prob_raw": 0.3943,
    "side": "under",
@@ -5888,16 +6268,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Devin Vassell under 12.5 pts (@ BOS): p=0.422 (raw 0.394) vs DraftKings implied 0.552 EV -0.236 @ DraftKings | career 95/283, season 13/23, last5 2/5, last10 4/10, vs BOS 3/7, away 44/140, month 12 past seasons 17/52, rest 2+ days 23/74, opp defence tough 34/97, with Victor Wembanyama 73/189, with Stephon Castle 73/162, with Dylan Harper 48/95"
+   "text": "[research] Devin Vassell under 12.5 pts (@ BOS): p=0.422 (raw 0.394) vs DraftKings implied 0.562 EV -0.248 @ DraftKings | career 95/283, season 13/23, last5 2/5, last10 4/10, vs BOS 3/7, away 44/140, month 12 past seasons 17/52, rest 2+ days 23/74, opp defence tough 34/97, with Victor Wembanyama 73/189, with Stephon Castle 73/162, with Dylan Harper 48/95"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0723,
+   "ev": -0.0779,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -5983,16 +6363,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Devin Vassell over 3.5 reb (@ BOS): p=0.555 (raw 0.563) vs DraftKings implied 0.599 EV -0.072 @ DraftKings | career 158/283, season 12/23, last5 1/5, last10 4/10, vs BOS 3/7, away 83/140, month 12 past seasons 31/52, rest 2+ days 41/74, opp defence middle 54/91, with Victor Wembanyama 102/189, with Stephon Castle 91/162, with Dylan Harper 58/95"
+   "text": "[research] Devin Vassell over 3.5 reb (@ BOS): p=0.555 (raw 0.563) vs DraftKings implied 0.602 EV -0.078 @ DraftKings | career 158/283, season 12/23, last5 1/5, last10 4/10, vs BOS 3/7, away 83/140, month 12 past seasons 31/52, rest 2+ days 41/74, opp defence middle 54/91, with Victor Wembanyama 102/189, with Stephon Castle 91/162, with Dylan Harper 58/95"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2383,
+   "ev": -0.2428,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -6078,7 +6458,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Devin Vassell under 3.5 reb (@ BOS): p=0.456 (raw 0.437) vs DraftKings implied 0.599 EV -0.238 @ DraftKings | career 125/283, season 11/23, last5 4/5, last10 6/10, vs BOS 4/7, away 57/140, month 12 past seasons 21/52, rest 2+ days 33/74, opp defence middle 37/91, with Victor Wembanyama 87/189, with Stephon Castle 71/162, with Dylan Harper 37/95"
+   "text": "[research] Devin Vassell under 3.5 reb (@ BOS): p=0.456 (raw 0.437) vs DraftKings implied 0.602 EV -0.243 @ DraftKings | career 125/283, season 11/23, last5 4/5, last10 6/10, vs BOS 4/7, away 57/140, month 12 past seasons 21/52, rest 2+ days 33/74, opp defence middle 37/91, with Victor Wembanyama 87/189, with Stephon Castle 71/162, with Dylan Harper 37/95"
   },
   {
    "book": "DraftKings",
@@ -6269,6 +6649,196 @@
    "stat": "ast",
    "status": "research",
    "text": "[research] Neemias Queta under 1.5 ast (vs SA): p=0.633 (raw 0.660) vs DraftKings implied 0.538 EV +0.177 @ DraftKings | career 144/206, season 9/23, last5 2/5, last10 3/10, vs SA 4/5, home 72/105, month 12 past seasons 28/35, rest 2+ days 55/75, opp defence tough 42/58, with Jayson Tatum 92/123, with Paul George 8/19, with Derrick White 130/188"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.2301,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "SA",
+   "player": "Neemias Queta",
+   "player_id": "4397424",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4184,
+   "prob_raw": 0.3895,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 75,
+     "n": 206,
+     "rate": 0.364,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 23,
+     "rate": 0.609,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "vs SA"
+    },
+    {
+     "hits": 35,
+     "n": 105,
+     "rate": 0.333,
+     "split": "home"
+    },
+    {
+     "hits": 11,
+     "n": 35,
+     "rate": 0.314,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 23,
+     "n": 75,
+     "rate": 0.307,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 23,
+     "n": 56,
+     "rate": 0.411,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 34,
+     "n": 123,
+     "rate": 0.276,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 11,
+     "n": 19,
+     "rate": 0.579,
+     "split": "with Paul George"
+    },
+    {
+     "hits": 69,
+     "n": 188,
+     "rate": 0.367,
+     "split": "with Derrick White"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Neemias Queta over 8.5 pts (vs SA): p=0.418 (raw 0.390) vs DraftKings implied 0.543 EV -0.230 @ DraftKings | career 75/206, season 14/23, last5 4/5, last10 8/10, vs SA 2/5, home 35/105, month 12 past seasons 11/35, rest 2+ days 23/75, opp defence tough 23/56, with Jayson Tatum 34/123, with Paul George 11/19, with Derrick White 69/188"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": 0.0911,
+   "fair": null,
+   "game_id": "401909456",
+   "home": true,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "SA",
+   "player": "Neemias Queta",
+   "player_id": "4397424",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.593,
+   "prob_raw": 0.6105,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 131,
+     "n": 206,
+     "rate": 0.636,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 23,
+     "rate": 0.391,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "vs SA"
+    },
+    {
+     "hits": 70,
+     "n": 105,
+     "rate": 0.667,
+     "split": "home"
+    },
+    {
+     "hits": 24,
+     "n": 35,
+     "rate": 0.686,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 52,
+     "n": 75,
+     "rate": 0.693,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 33,
+     "n": 56,
+     "rate": 0.589,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 89,
+     "n": 123,
+     "rate": 0.724,
+     "split": "with Jayson Tatum"
+    },
+    {
+     "hits": 8,
+     "n": 19,
+     "rate": 0.421,
+     "split": "with Paul George"
+    },
+    {
+     "hits": 119,
+     "n": 188,
+     "rate": 0.633,
+     "split": "with Derrick White"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Neemias Queta under 8.5 pts (vs SA): p=0.593 (raw 0.611) vs DraftKings implied 0.543 EV +0.091 @ DraftKings | career 131/206, season 9/23, last5 1/5, last10 2/10, vs SA 3/5, home 70/105, month 12 past seasons 24/35, rest 2+ days 52/75, opp defence tough 33/56, with Jayson Tatum 89/123, with Paul George 8/19, with Derrick White 119/188"
   },
   {
    "book": "DraftKings",
@@ -6653,6 +7223,576 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
+   "ev": -0.2451,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T22:39:00Z",
+   "prob": 0.4103,
+   "prob_raw": 0.3794,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 108,
+     "n": 303,
+     "rate": 0.356,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 25,
+     "rate": 0.44,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 8,
+     "rate": 0.0,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 60,
+     "n": 155,
+     "rate": 0.387,
+     "split": "away"
+    },
+    {
+     "hits": 14,
+     "n": 43,
+     "rate": 0.326,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 25,
+     "n": 63,
+     "rate": 0.397,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 36,
+     "n": 81,
+     "rate": 0.444,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 79,
+     "n": 218,
+     "rate": 0.362,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 79,
+     "n": 242,
+     "rate": 0.326,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 81,
+     "n": 196,
+     "rate": 0.413,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Julian Champagnie over 2.5 fg3m (@ BOS): p=0.410 (raw 0.379) vs DraftKings implied 0.543 EV -0.245 @ DraftKings | career 108/303, season 11/25, last5 1/5, last10 4/10, vs BOS 0/8, away 60/155, month 12 past seasons 14/43, rest 2+ days 25/63, opp defence middle 36/81, with Victor Wembanyama 79/218, with Devin Vassell 79/242, with Stephon Castle 81/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": 0.106,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T22:39:00Z",
+   "prob": 0.6011,
+   "prob_raw": 0.6206,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 195,
+     "n": 303,
+     "rate": 0.644,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 25,
+     "rate": 0.56,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 8,
+     "rate": 1.0,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 95,
+     "n": 155,
+     "rate": 0.613,
+     "split": "away"
+    },
+    {
+     "hits": 29,
+     "n": 43,
+     "rate": 0.674,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 38,
+     "n": 63,
+     "rate": 0.603,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 45,
+     "n": 81,
+     "rate": 0.556,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 139,
+     "n": 218,
+     "rate": 0.638,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 163,
+     "n": 242,
+     "rate": 0.674,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 115,
+     "n": 196,
+     "rate": 0.587,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Julian Champagnie under 2.5 fg3m (@ BOS): p=0.601 (raw 0.621) vs DraftKings implied 0.543 EV +0.106 @ DraftKings | career 195/303, season 14/25, last5 4/5, last10 6/10, vs BOS 8/8, away 95/155, month 12 past seasons 29/43, rest 2+ days 38/63, opp defence middle 45/81, with Victor Wembanyama 139/218, with Devin Vassell 163/242, with Stephon Castle 115/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.1244,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T23:44:14Z",
+   "prob": 0.4759,
+   "prob_raw": 0.4618,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 140,
+     "n": 303,
+     "rate": 0.462,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 25,
+     "rate": 0.48,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 8,
+     "rate": 0.25,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 75,
+     "n": 155,
+     "rate": 0.484,
+     "split": "away"
+    },
+    {
+     "hits": 18,
+     "n": 43,
+     "rate": 0.419,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 32,
+     "n": 63,
+     "rate": 0.508,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 45,
+     "n": 98,
+     "rate": 0.459,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 96,
+     "n": 218,
+     "rate": 0.44,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 99,
+     "n": 242,
+     "rate": 0.409,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 99,
+     "n": 196,
+     "rate": 0.505,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Julian Champagnie over 9.5 pts (@ BOS): p=0.476 (raw 0.462) vs DraftKings implied 0.543 EV -0.124 @ DraftKings | career 140/303, season 12/25, last5 2/5, last10 5/10, vs BOS 2/8, away 75/155, month 12 past seasons 18/43, rest 2+ days 32/63, opp defence tough 45/98, with Victor Wembanyama 96/218, with Devin Vassell 99/242, with Stephon Castle 99/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0141,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T23:44:14Z",
+   "prob": 0.5358,
+   "prob_raw": 0.5382,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 163,
+     "n": 303,
+     "rate": 0.538,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 25,
+     "rate": 0.52,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 8,
+     "rate": 0.75,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 80,
+     "n": 155,
+     "rate": 0.516,
+     "split": "away"
+    },
+    {
+     "hits": 25,
+     "n": 43,
+     "rate": 0.581,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 31,
+     "n": 63,
+     "rate": 0.492,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 53,
+     "n": 98,
+     "rate": 0.541,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 122,
+     "n": 218,
+     "rate": 0.56,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 143,
+     "n": 242,
+     "rate": 0.591,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 97,
+     "n": 196,
+     "rate": 0.495,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Julian Champagnie under 9.5 pts (@ BOS): p=0.536 (raw 0.538) vs DraftKings implied 0.543 EV -0.014 @ DraftKings | career 163/303, season 13/25, last5 3/5, last10 5/10, vs BOS 6/8, away 80/155, month 12 past seasons 25/43, rest 2+ days 31/63, opp defence tough 53/98, with Victor Wembanyama 122/218, with Devin Vassell 143/242, with Stephon Castle 97/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.111,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T22:40:00Z",
+   "prob": 0.4831,
+   "prob_raw": 0.4711,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 137,
+     "n": 303,
+     "rate": 0.452,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 25,
+     "rate": 0.48,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 72,
+     "n": 155,
+     "rate": 0.465,
+     "split": "away"
+    },
+    {
+     "hits": 20,
+     "n": 43,
+     "rate": 0.465,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 28,
+     "n": 63,
+     "rate": 0.444,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 53,
+     "n": 102,
+     "rate": 0.52,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 102,
+     "n": 218,
+     "rate": 0.468,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 103,
+     "n": 242,
+     "rate": 0.426,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 102,
+     "n": 196,
+     "rate": 0.52,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Julian Champagnie over 4.5 reb (@ BOS): p=0.483 (raw 0.471) vs DraftKings implied 0.543 EV -0.111 @ DraftKings | career 137/303, season 12/25, last5 4/5, last10 5/10, vs BOS 4/8, away 72/155, month 12 past seasons 20/43, rest 2+ days 28/63, opp defence middle 53/102, with Victor Wembanyama 102/218, with Devin Vassell 103/242, with Stephon Castle 102/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.0274,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "BOS",
+   "player": "Julian Champagnie",
+   "player_id": "4592479",
+   "price_observed_at": "2026-12-11T22:40:00Z",
+   "prob": 0.5286,
+   "prob_raw": 0.5289,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 166,
+     "n": 303,
+     "rate": 0.548,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 25,
+     "rate": 0.52,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 83,
+     "n": 155,
+     "rate": 0.535,
+     "split": "away"
+    },
+    {
+     "hits": 23,
+     "n": 43,
+     "rate": 0.535,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 35,
+     "n": 63,
+     "rate": 0.556,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 49,
+     "n": 102,
+     "rate": 0.48,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 116,
+     "n": 218,
+     "rate": 0.532,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 139,
+     "n": 242,
+     "rate": 0.574,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 94,
+     "n": 196,
+     "rate": 0.48,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Julian Champagnie under 4.5 reb (@ BOS): p=0.529 (raw 0.529) vs DraftKings implied 0.543 EV -0.027 @ DraftKings | career 166/303, season 13/25, last5 1/5, last10 5/10, vs BOS 4/8, away 83/155, month 12 past seasons 23/43, rest 2+ days 35/63, opp defence middle 49/102, with Victor Wembanyama 116/218, with Devin Vassell 139/242, with Stephon Castle 94/196"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
    "ev": -0.1043,
    "fair": null,
    "game_id": "401909456",
@@ -6843,11 +7983,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1517,
+   "ev": -0.1284,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
@@ -6933,16 +8073,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baylor Scheierman over 4.5 pts (vs SA): p=0.466 (raw 0.450) vs DraftKings implied 0.549 EV -0.152 @ DraftKings | career 65/143, season 12/24, last5 2/5, last10 3/10, vs SA 4/5, home 30/67, month 12 past seasons 1/13, rest 2+ days 16/43, opp defence tough 21/42, with Jayson Tatum 32/71, with Paul George 9/20, with Derrick White 58/134"
+   "text": "[research] Baylor Scheierman over 4.5 pts (vs SA): p=0.466 (raw 0.450) vs DraftKings implied 0.535 EV -0.128 @ DraftKings | career 65/143, season 12/24, last5 2/5, last10 3/10, vs SA 4/5, home 30/67, month 12 past seasons 1/13, rest 2+ days 16/43, opp defence tough 21/42, with Jayson Tatum 32/71, with Paul George 9/20, with Derrick White 58/134"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0071,
+   "ev": 0.0202,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 4.5,
    "opp": "SA",
@@ -7028,16 +8168,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baylor Scheierman under 4.5 pts (vs SA): p=0.546 (raw 0.550) vs DraftKings implied 0.549 EV -0.007 @ DraftKings | career 78/143, season 12/24, last5 3/5, last10 7/10, vs SA 1/5, home 37/67, month 12 past seasons 12/13, rest 2+ days 27/43, opp defence tough 21/42, with Jayson Tatum 39/71, with Paul George 11/20, with Derrick White 76/134"
+   "text": "[research] Baylor Scheierman under 4.5 pts (vs SA): p=0.546 (raw 0.550) vs DraftKings implied 0.535 EV +0.020 @ DraftKings | career 78/143, season 12/24, last5 3/5, last10 7/10, vs SA 1/5, home 37/67, month 12 past seasons 12/13, rest 2+ days 27/43, opp defence tough 21/42, with Jayson Tatum 39/71, with Paul George 11/20, with Derrick White 76/134"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.097,
+   "ev": -0.0753,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -7123,16 +8263,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baylor Scheierman over 2.5 reb (vs SA): p=0.544 (raw 0.548) vs DraftKings implied 0.602 EV -0.097 @ DraftKings | career 74/143, season 17/24, last5 3/5, last10 7/10, vs SA 1/5, home 36/67, month 12 past seasons 2/13, rest 2+ days 18/43, opp defence middle 21/38, with Jayson Tatum 38/71, with Paul George 13/20, with Derrick White 68/134"
+   "text": "[research] Baylor Scheierman over 2.5 reb (vs SA): p=0.544 (raw 0.548) vs DraftKings implied 0.588 EV -0.075 @ DraftKings | career 74/143, season 17/24, last5 3/5, last10 7/10, vs SA 1/5, home 36/67, month 12 past seasons 2/13, rest 2+ days 18/43, opp defence middle 21/38, with Jayson Tatum 38/71, with Paul George 13/20, with Derrick White 68/134"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2236,
+   "ev": -0.2049,
    "fair": null,
    "game_id": "401909456",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 2.5,
    "opp": "SA",
@@ -7218,16 +8358,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baylor Scheierman under 2.5 reb (vs SA): p=0.468 (raw 0.452) vs DraftKings implied 0.602 EV -0.224 @ DraftKings | career 69/143, season 7/24, last5 2/5, last10 3/10, vs SA 4/5, home 31/67, month 12 past seasons 11/13, rest 2+ days 25/43, opp defence middle 17/38, with Jayson Tatum 33/71, with Paul George 7/20, with Derrick White 66/134"
+   "text": "[research] Baylor Scheierman under 2.5 reb (vs SA): p=0.468 (raw 0.452) vs DraftKings implied 0.588 EV -0.205 @ DraftKings | career 69/143, season 7/24, last5 2/5, last10 3/10, vs SA 4/5, home 31/67, month 12 past seasons 11/13, rest 2+ days 25/43, opp defence middle 17/38, with Jayson Tatum 33/71, with Paul George 7/20, with Derrick White 66/134"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.3014,
+   "ev": -0.2439,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 6.5,
    "opp": "BOS",
@@ -7313,16 +8453,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle over 6.5 ast (@ BOS): p=0.411 (raw 0.380) vs DraftKings implied 0.588 EV -0.301 @ DraftKings | career 69/196, season 12/24, last5 3/5, last10 7/10, vs BOS 2/5, away 36/99, month 12 past seasons 8/25, rest 2+ days 11/44, opp defence tough 23/67, with Victor Wembanyama 53/149, with Devin Vassell 55/162, with Dylan Harper 47/100"
+   "text": "[research] Stephon Castle over 6.5 ast (@ BOS): p=0.411 (raw 0.380) vs DraftKings implied 0.543 EV -0.244 @ DraftKings | career 69/196, season 12/24, last5 3/5, last10 7/10, vs BOS 2/5, away 36/99, month 12 past seasons 8/25, rest 2+ days 11/44, opp defence tough 23/67, with Victor Wembanyama 53/149, with Devin Vassell 55/162, with Dylan Harper 47/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0206,
+   "ev": 0.1047,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 6.5,
    "opp": "BOS",
@@ -7408,16 +8548,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Stephon Castle under 6.5 ast (@ BOS): p=0.600 (raw 0.620) vs DraftKings implied 0.588 EV +0.021 @ DraftKings | career 127/196, season 12/24, last5 2/5, last10 3/10, vs BOS 3/5, away 63/99, month 12 past seasons 17/25, rest 2+ days 33/44, opp defence tough 44/67, with Victor Wembanyama 96/149, with Devin Vassell 107/162, with Dylan Harper 53/100"
+   "text": "[research] Stephon Castle under 6.5 ast (@ BOS): p=0.600 (raw 0.620) vs DraftKings implied 0.543 EV +0.105 @ DraftKings | career 127/196, season 12/24, last5 2/5, last10 3/10, vs BOS 3/5, away 63/99, month 12 past seasons 17/25, rest 2+ days 33/44, opp defence tough 44/67, with Victor Wembanyama 96/149, with Devin Vassell 107/162, with Dylan Harper 53/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.5513,
+   "ev": -0.5568,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -7503,16 +8643,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephon Castle over 2.5 fg3m (@ BOS): p=0.275 (raw 0.221) vs DraftKings implied 0.614 EV -0.551 @ DraftKings | career 34/196, season 11/24, last5 4/5, last10 6/10, vs BOS 2/5, away 15/99, month 12 past seasons 2/25, rest 2+ days 7/44, opp defence middle 11/59, with Victor Wembanyama 25/149, with Devin Vassell 32/162, with Dylan Harper 23/100"
+   "text": "[research] Stephon Castle over 2.5 fg3m (@ BOS): p=0.275 (raw 0.221) vs DraftKings implied 0.621 EV -0.557 @ DraftKings | career 34/196, season 11/24, last5 4/5, last10 6/10, vs BOS 2/5, away 15/99, month 12 past seasons 2/25, rest 2+ days 7/44, opp defence middle 11/59, with Victor Wembanyama 25/149, with Devin Vassell 32/162, with Dylan Harper 23/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.1964,
+   "ev": 0.1817,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -7598,7 +8738,197 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephon Castle under 2.5 fg3m (@ BOS): p=0.734 (raw 0.779) vs DraftKings implied 0.614 EV +0.196 @ DraftKings | career 162/196, season 13/24, last5 1/5, last10 4/10, vs BOS 3/5, away 84/99, month 12 past seasons 23/25, rest 2+ days 37/44, opp defence middle 48/59, with Victor Wembanyama 124/149, with Devin Vassell 130/162, with Dylan Harper 77/100"
+   "text": "[research] Stephon Castle under 2.5 fg3m (@ BOS): p=0.734 (raw 0.779) vs DraftKings implied 0.621 EV +0.182 @ DraftKings | career 162/196, season 13/24, last5 1/5, last10 4/10, vs BOS 3/5, away 84/99, month 12 past seasons 23/25, rest 2+ days 37/44, opp defence middle 48/59, with Victor Wembanyama 124/149, with Devin Vassell 130/162, with Dylan Harper 77/100"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.058,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 16.5,
+   "opp": "BOS",
+   "player": "Stephon Castle",
+   "player_id": "4845367",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.5176,
+   "prob_raw": 0.5149,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 97,
+     "n": 196,
+     "rate": 0.495,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 24,
+     "rate": 0.583,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 48,
+     "n": 99,
+     "rate": 0.485,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 25,
+     "rate": 0.44,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 21,
+     "n": 44,
+     "rate": 0.477,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 33,
+     "n": 67,
+     "rate": 0.493,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 69,
+     "n": 149,
+     "rate": 0.463,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 89,
+     "n": 162,
+     "rate": 0.549,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 54,
+     "n": 100,
+     "rate": 0.54,
+     "split": "with Dylan Harper"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Stephon Castle over 16.5 pts (@ BOS): p=0.518 (raw 0.515) vs DraftKings implied 0.549 EV -0.058 @ DraftKings | career 97/196, season 14/24, last5 4/5, last10 8/10, vs BOS 4/5, away 48/99, month 12 past seasons 11/25, rest 2+ days 21/44, opp defence tough 33/67, with Victor Wembanyama 69/149, with Devin Vassell 89/162, with Dylan Harper 54/100"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.1006,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 16.5,
+   "opp": "BOS",
+   "player": "Stephon Castle",
+   "player_id": "4845367",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4942,
+   "prob_raw": 0.4851,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 99,
+     "n": 196,
+     "rate": 0.505,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 24,
+     "rate": 0.417,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 51,
+     "n": 99,
+     "rate": 0.515,
+     "split": "away"
+    },
+    {
+     "hits": 14,
+     "n": 25,
+     "rate": 0.56,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 23,
+     "n": 44,
+     "rate": 0.523,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 34,
+     "n": 67,
+     "rate": 0.507,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 80,
+     "n": 149,
+     "rate": 0.537,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 73,
+     "n": 162,
+     "rate": 0.451,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 46,
+     "n": 100,
+     "rate": 0.46,
+     "split": "with Dylan Harper"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Stephon Castle under 16.5 pts (@ BOS): p=0.494 (raw 0.485) vs DraftKings implied 0.549 EV -0.101 @ DraftKings | career 99/196, season 10/24, last5 1/5, last10 2/10, vs BOS 1/5, away 51/99, month 12 past seasons 14/25, rest 2+ days 23/44, opp defence tough 34/67, with Victor Wembanyama 80/149, with Devin Vassell 73/162, with Dylan Harper 46/100"
   },
   {
    "book": "DraftKings",
@@ -7793,11 +9123,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2976,
+   "ev": -0.2898,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -7883,16 +9213,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephon Castle over 5.5 reb (@ BOS): p=0.390 (raw 0.355) vs DraftKings implied 0.556 EV -0.298 @ DraftKings | career 65/196, season 11/24, last5 2/5, last10 5/10, vs BOS 1/5, away 35/99, month 12 past seasons 3/25, rest 2+ days 16/44, opp defence middle 23/69, with Victor Wembanyama 47/149, with Devin Vassell 55/162, with Dylan Harper 41/100"
+   "text": "[research] Stephon Castle over 5.5 reb (@ BOS): p=0.390 (raw 0.355) vs DraftKings implied 0.549 EV -0.290 @ DraftKings | career 65/196, season 11/24, last5 2/5, last10 5/10, vs BOS 1/5, away 35/99, month 12 past seasons 3/25, rest 2+ days 16/44, opp defence middle 23/69, with Victor Wembanyama 47/149, with Devin Vassell 55/162, with Dylan Harper 41/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.1177,
+   "ev": 0.1301,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -7978,16 +9308,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephon Castle under 5.5 reb (@ BOS): p=0.621 (raw 0.645) vs DraftKings implied 0.556 EV +0.118 @ DraftKings | career 131/196, season 13/24, last5 3/5, last10 5/10, vs BOS 4/5, away 64/99, month 12 past seasons 22/25, rest 2+ days 28/44, opp defence middle 46/69, with Victor Wembanyama 102/149, with Devin Vassell 107/162, with Dylan Harper 59/100"
+   "text": "[research] Stephon Castle under 5.5 reb (@ BOS): p=0.621 (raw 0.645) vs DraftKings implied 0.549 EV +0.130 @ DraftKings | career 131/196, season 13/24, last5 3/5, last10 5/10, vs BOS 4/5, away 64/99, month 12 past seasons 22/25, rest 2+ days 28/44, opp defence middle 46/69, with Victor Wembanyama 102/149, with Devin Vassell 107/162, with Dylan Harper 59/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1029,
+   "ev": -0.1126,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -8073,16 +9403,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dylan Harper over 3.5 ast (@ BOS): p=0.485 (raw 0.473) vs DraftKings implied 0.540 EV -0.103 @ DraftKings | career 52/112, season 12/20, last5 3/5, last10 7/10, vs BOS 2/3, away 22/58, month 12 past seasons 7/15, rest 2+ days 12/32, opp defence tough 20/46, with Victor Wembanyama 45/97, with Devin Vassell 46/95, with Stephon Castle 44/100"
+   "text": "[research] Dylan Harper over 3.5 ast (@ BOS): p=0.485 (raw 0.473) vs DraftKings implied 0.546 EV -0.113 @ DraftKings | career 52/112, season 12/20, last5 3/5, last10 7/10, vs BOS 2/3, away 22/58, month 12 past seasons 7/15, rest 2+ days 12/32, opp defence tough 20/46, with Victor Wembanyama 45/97, with Devin Vassell 46/95, with Stephon Castle 44/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0254,
+   "ev": -0.0359,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -8168,7 +9498,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dylan Harper under 3.5 ast (@ BOS): p=0.527 (raw 0.527) vs DraftKings implied 0.540 EV -0.025 @ DraftKings | career 60/112, season 8/20, last5 2/5, last10 3/10, vs BOS 1/3, away 36/58, month 12 past seasons 8/15, rest 2+ days 20/32, opp defence tough 26/46, with Victor Wembanyama 52/97, with Devin Vassell 49/95, with Stephon Castle 56/100"
+   "text": "[research] Dylan Harper under 3.5 ast (@ BOS): p=0.527 (raw 0.527) vs DraftKings implied 0.546 EV -0.036 @ DraftKings | career 60/112, season 8/20, last5 2/5, last10 3/10, vs BOS 1/3, away 36/58, month 12 past seasons 8/15, rest 2+ days 20/32, opp defence tough 26/46, with Victor Wembanyama 52/97, with Devin Vassell 49/95, with Stephon Castle 56/100"
   },
   {
    "book": "DraftKings",
@@ -8363,11 +9693,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.4688,
+   "ev": -0.4622,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -8453,16 +9783,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Dylan Harper over 1.5 fg3m (@ BOS): p=0.330 (raw 0.282) vs DraftKings implied 0.621 EV -0.469 @ DraftKings | career 28/112, season 7/20, last5 2/5, last10 4/10, vs BOS 1/3, away 18/58, month 12 past seasons 2/15, rest 2+ days 9/32, opp defence middle 11/28, with Victor Wembanyama 25/97, with Devin Vassell 24/95, with Stephon Castle 28/100"
+   "text": "[research] Dylan Harper over 1.5 fg3m (@ BOS): p=0.330 (raw 0.282) vs DraftKings implied 0.614 EV -0.462 @ DraftKings | career 28/112, season 7/20, last5 2/5, last10 4/10, vs BOS 1/3, away 18/58, month 12 past seasons 2/15, rest 2+ days 9/32, opp defence middle 11/28, with Victor Wembanyama 25/97, with Devin Vassell 24/95, with Stephon Castle 28/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0954,
+   "ev": 0.109,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -8548,7 +9878,197 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Dylan Harper under 1.5 fg3m (@ BOS): p=0.680 (raw 0.718) vs DraftKings implied 0.621 EV +0.095 @ DraftKings | career 84/112, season 13/20, last5 3/5, last10 6/10, vs BOS 2/3, away 40/58, month 12 past seasons 13/15, rest 2+ days 23/32, opp defence middle 17/28, with Victor Wembanyama 72/97, with Devin Vassell 71/95, with Stephon Castle 72/100"
+   "text": "[research] Dylan Harper under 1.5 fg3m (@ BOS): p=0.680 (raw 0.718) vs DraftKings implied 0.614 EV +0.109 @ DraftKings | career 84/112, season 13/20, last5 3/5, last10 6/10, vs BOS 2/3, away 40/58, month 12 past seasons 13/15, rest 2+ days 23/32, opp defence middle 17/28, with Victor Wembanyama 72/97, with Devin Vassell 71/95, with Stephon Castle 72/100"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": -0.2154,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5525,
+   "k": 40.0,
+   "line": 15.5,
+   "opp": "BOS",
+   "player": "Dylan Harper",
+   "player_id": "5037871",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4335,
+   "prob_raw": 0.4084,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 39,
+     "n": 112,
+     "rate": 0.348,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 20,
+     "rate": 0.7,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 3,
+     "rate": 0.333,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 20,
+     "n": 58,
+     "rate": 0.345,
+     "split": "away"
+    },
+    {
+     "hits": 4,
+     "n": 15,
+     "rate": 0.267,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 14,
+     "n": 32,
+     "rate": 0.438,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 14,
+     "n": 39,
+     "rate": 0.359,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 33,
+     "n": 97,
+     "rate": 0.34,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 35,
+     "n": 95,
+     "rate": 0.368,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 35,
+     "n": 100,
+     "rate": 0.35,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Dylan Harper over 15.5 pts (@ BOS): p=0.433 (raw 0.408) vs DraftKings implied 0.552 EV -0.215 @ DraftKings | career 39/112, season 14/20, last5 3/5, last10 7/10, vs BOS 1/3, away 20/58, month 12 past seasons 4/15, rest 2+ days 14/32, opp defence tough 14/39, with Victor Wembanyama 33/97, with Devin Vassell 35/95, with Stephon Castle 35/100"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-11",
+   "ev": 0.0462,
+   "fair": null,
+   "game_id": "401909456",
+   "home": false,
+   "implied": 0.5525,
+   "k": 40.0,
+   "line": 15.5,
+   "opp": "BOS",
+   "player": "Dylan Harper",
+   "player_id": "5037871",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.578,
+   "prob_raw": 0.5916,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 73,
+     "n": 112,
+     "rate": 0.652,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 20,
+     "rate": 0.3,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 3,
+     "rate": 0.667,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 38,
+     "n": 58,
+     "rate": 0.655,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 15,
+     "rate": 0.733,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 18,
+     "n": 32,
+     "rate": 0.562,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 25,
+     "n": 39,
+     "rate": 0.641,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 64,
+     "n": 97,
+     "rate": 0.66,
+     "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 60,
+     "n": 95,
+     "rate": 0.632,
+     "split": "with Devin Vassell"
+    },
+    {
+     "hits": 65,
+     "n": 100,
+     "rate": 0.65,
+     "split": "with Stephon Castle"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Dylan Harper under 15.5 pts (@ BOS): p=0.578 (raw 0.592) vs DraftKings implied 0.552 EV +0.046 @ DraftKings | career 73/112, season 6/20, last5 2/5, last10 3/10, vs BOS 2/3, away 38/58, month 12 past seasons 11/15, rest 2+ days 18/32, opp defence tough 25/39, with Victor Wembanyama 64/97, with Devin Vassell 60/95, with Stephon Castle 65/100"
   },
   {
    "book": "DraftKings",
@@ -8933,11 +10453,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2406,
+   "ev": -0.2451,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 4.5,
    "opp": "BOS",
@@ -9023,16 +10543,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper over 4.5 reb (@ BOS): p=0.447 (raw 0.425) vs DraftKings implied 0.588 EV -0.241 @ DraftKings | career 44/112, season 12/20, last5 1/5, last10 4/10, vs BOS 1/3, away 20/58, month 12 past seasons 4/15, rest 2+ days 12/32, opp defence middle 18/45, with Victor Wembanyama 40/97, with Devin Vassell 42/95, with Stephon Castle 40/100"
+   "text": "[research] Dylan Harper over 4.5 reb (@ BOS): p=0.447 (raw 0.425) vs DraftKings implied 0.592 EV -0.245 @ DraftKings | career 44/112, season 12/20, last5 1/5, last10 4/10, vs BOS 1/3, away 20/58, month 12 past seasons 4/15, rest 2+ days 12/32, opp defence middle 18/45, with Victor Wembanyama 40/97, with Devin Vassell 42/95, with Stephon Castle 40/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0397,
+   "ev": -0.0453,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 4.5,
    "opp": "BOS",
@@ -9118,7 +10638,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Dylan Harper under 4.5 reb (@ BOS): p=0.565 (raw 0.575) vs DraftKings implied 0.588 EV -0.040 @ DraftKings | career 68/112, season 8/20, last5 4/5, last10 6/10, vs BOS 2/3, away 38/58, month 12 past seasons 11/15, rest 2+ days 20/32, opp defence middle 27/45, with Victor Wembanyama 57/97, with Devin Vassell 53/95, with Stephon Castle 60/100"
+   "text": "[research] Dylan Harper under 4.5 reb (@ BOS): p=0.565 (raw 0.575) vs DraftKings implied 0.592 EV -0.045 @ DraftKings | career 68/112, season 8/20, last5 4/5, last10 6/10, vs BOS 2/3, away 38/58, month 12 past seasons 11/15, rest 2+ days 20/32, opp defence middle 27/45, with Victor Wembanyama 57/97, with Devin Vassell 53/95, with Stephon Castle 60/100"
   },
   {
    "book": "DraftKings",
@@ -9313,11 +10833,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.3269,
+   "ev": -0.3393,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.625,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -9403,16 +10923,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 3.5 ast (@ BOS): p=0.413 (raw 0.383) vs DraftKings implied 0.614 EV -0.327 @ DraftKings | career 95/226, season 7/23, last5 1/5, last10 3/10, vs BOS 1/6, away 42/110, month 12 past seasons 16/32, rest 2+ days 30/65, opp defence tough 31/85, with Devin Vassell 82/189, with Stephon Castle 53/149, with Dylan Harper 29/97"
+   "text": "[research] Victor Wembanyama over 3.5 ast (@ BOS): p=0.413 (raw 0.383) vs DraftKings implied 0.625 EV -0.339 @ DraftKings | career 95/226, season 7/23, last5 1/5, last10 3/10, vs BOS 1/6, away 42/110, month 12 past seasons 16/32, rest 2+ days 30/65, opp defence tough 31/85, with Devin Vassell 82/189, with Stephon Castle 53/149, with Dylan Harper 29/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0246,
+   "ev": -0.0426,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6135,
+   "implied": 0.625,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -9498,16 +11018,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 3.5 ast (@ BOS): p=0.598 (raw 0.617) vs DraftKings implied 0.614 EV -0.025 @ DraftKings | career 131/226, season 16/23, last5 4/5, last10 7/10, vs BOS 5/6, away 68/110, month 12 past seasons 16/32, rest 2+ days 35/65, opp defence tough 54/85, with Devin Vassell 107/189, with Stephon Castle 96/149, with Dylan Harper 68/97"
+   "text": "[research] Victor Wembanyama under 3.5 ast (@ BOS): p=0.598 (raw 0.617) vs DraftKings implied 0.625 EV -0.043 @ DraftKings | career 131/226, season 16/23, last5 4/5, last10 7/10, vs BOS 5/6, away 68/110, month 12 past seasons 16/32, rest 2+ days 35/65, opp defence tough 54/85, with Devin Vassell 107/189, with Stephon Castle 96/149, with Dylan Harper 68/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.3657,
+   "ev": -0.358,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -9593,16 +11113,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 2.5 fg3m (@ BOS): p=0.382 (raw 0.345) vs DraftKings implied 0.602 EV -0.366 @ DraftKings | career 75/226, season 10/23, last5 3/5, last10 6/10, vs BOS 2/6, away 32/110, month 12 past seasons 10/32, rest 2+ days 23/65, opp defence middle 20/53, with Devin Vassell 62/189, with Stephon Castle 55/149, with Dylan Harper 26/97"
+   "text": "[research] Victor Wembanyama over 2.5 fg3m (@ BOS): p=0.382 (raw 0.345) vs DraftKings implied 0.595 EV -0.358 @ DraftKings | career 75/226, season 10/23, last5 3/5, last10 6/10, vs BOS 2/6, away 32/110, month 12 past seasons 10/32, rest 2+ days 23/65, opp defence middle 20/53, with Devin Vassell 62/189, with Stephon Castle 55/149, with Dylan Harper 26/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.044,
+   "ev": 0.0566,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -9688,7 +11208,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 2.5 fg3m (@ BOS): p=0.629 (raw 0.655) vs DraftKings implied 0.602 EV +0.044 @ DraftKings | career 151/226, season 13/23, last5 2/5, last10 4/10, vs BOS 4/6, away 78/110, month 12 past seasons 22/32, rest 2+ days 42/65, opp defence middle 33/53, with Devin Vassell 127/189, with Stephon Castle 94/149, with Dylan Harper 71/97"
+   "text": "[research] Victor Wembanyama under 2.5 fg3m (@ BOS): p=0.629 (raw 0.655) vs DraftKings implied 0.595 EV +0.057 @ DraftKings | career 151/226, season 13/23, last5 2/5, last10 4/10, vs BOS 4/6, away 78/110, month 12 past seasons 22/32, rest 2+ days 42/65, opp defence middle 33/53, with Devin Vassell 127/189, with Stephon Castle 94/149, with Dylan Harper 71/97"
   },
   {
    "book": "DraftKings",
@@ -9883,17 +11403,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.4059,
+   "ev": -0.3963,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 30.5,
    "opp": "BOS",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.3229,
    "prob_raw": 0.2742,
    "side": "over",
@@ -9973,22 +11493,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 30.5 pts (@ BOS): p=0.323 (raw 0.274) vs DraftKings implied 0.543 EV -0.406 @ DraftKings | career 51/226, season 12/23, last5 4/5, last10 7/10, vs BOS 2/6, away 21/110, month 12 past seasons 6/32, rest 2+ days 18/65, opp defence tough 18/81, with Devin Vassell 42/189, with Stephon Castle 39/149, with Dylan Harper 27/97"
+   "text": "[research] Victor Wembanyama over 30.5 pts (@ BOS): p=0.323 (raw 0.274) vs DraftKings implied 0.535 EV -0.396 @ DraftKings | career 51/226, season 12/23, last5 4/5, last10 7/10, vs BOS 2/6, away 21/110, month 12 past seasons 6/32, rest 2+ days 18/65, opp defence tough 18/81, with Devin Vassell 42/189, with Stephon Castle 39/149, with Dylan Harper 27/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.2647,
+   "ev": 0.2853,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 30.5,
    "opp": "BOS",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.6873,
    "prob_raw": 0.7258,
    "side": "under",
@@ -10068,22 +11588,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 30.5 pts (@ BOS): p=0.687 (raw 0.726) vs DraftKings implied 0.543 EV +0.265 @ DraftKings | career 175/226, season 11/23, last5 1/5, last10 3/10, vs BOS 4/6, away 89/110, month 12 past seasons 26/32, rest 2+ days 47/65, opp defence tough 63/81, with Devin Vassell 147/189, with Stephon Castle 110/149, with Dylan Harper 70/97"
+   "text": "[research] Victor Wembanyama under 30.5 pts (@ BOS): p=0.687 (raw 0.726) vs DraftKings implied 0.535 EV +0.285 @ DraftKings | career 175/226, season 11/23, last5 1/5, last10 3/10, vs BOS 4/6, away 89/110, month 12 past seasons 26/32, rest 2+ days 47/65, opp defence tough 63/81, with Devin Vassell 147/189, with Stephon Castle 110/149, with Dylan Harper 70/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1899,
+   "ev": -0.1805,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 11.5,
    "opp": "BOS",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.4737,
    "prob_raw": 0.4591,
    "side": "over",
@@ -10163,22 +11683,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Victor Wembanyama over 11.5 reb (@ BOS): p=0.474 (raw 0.459) vs DraftKings implied 0.585 EV -0.190 @ DraftKings | career 103/226, season 11/23, last5 2/5, last10 5/10, vs BOS 1/6, away 42/110, month 12 past seasons 13/32, rest 2+ days 32/65, opp defence middle 38/81, with Devin Vassell 93/189, with Stephon Castle 71/149, with Dylan Harper 44/97"
+   "text": "[research] Victor Wembanyama over 11.5 reb (@ BOS): p=0.474 (raw 0.459) vs DraftKings implied 0.578 EV -0.180 @ DraftKings | career 103/226, season 11/23, last5 2/5, last10 5/10, vs BOS 1/6, away 42/110, month 12 past seasons 13/32, rest 2+ days 32/65, opp defence middle 38/81, with Devin Vassell 93/189, with Stephon Castle 71/149, with Dylan Harper 44/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0801,
+   "ev": -0.0693,
    "fair": null,
    "game_id": "401909456",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 11.5,
    "opp": "BOS",
    "player": "Victor Wembanyama",
    "player_id": "5104157",
-   "price_observed_at": "2026-12-11T23:44:14Z",
+   "price_observed_at": "2026-12-12T00:15:59Z",
    "prob": 0.538,
    "prob_raw": 0.5409,
    "side": "under",
@@ -10258,7 +11778,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Victor Wembanyama under 11.5 reb (@ BOS): p=0.538 (raw 0.541) vs DraftKings implied 0.585 EV -0.080 @ DraftKings | career 123/226, season 12/23, last5 3/5, last10 5/10, vs BOS 5/6, away 68/110, month 12 past seasons 19/32, rest 2+ days 33/65, opp defence middle 43/81, with Devin Vassell 96/189, with Stephon Castle 78/149, with Dylan Harper 53/97"
+   "text": "[research] Victor Wembanyama under 11.5 reb (@ BOS): p=0.538 (raw 0.541) vs DraftKings implied 0.578 EV -0.069 @ DraftKings | career 123/226, season 12/23, last5 3/5, last10 5/10, vs BOS 5/6, away 68/110, month 12 past seasons 19/32, rest 2+ days 33/65, opp defence middle 43/81, with Devin Vassell 96/189, with Stephon Castle 78/149, with Dylan Harper 53/97"
   },
   {
    "book": "DraftKings",
@@ -10453,31 +11973,31 @@
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.2468,
+   "ev": 0.3225,
    "fair": null,
    "game_id": "401909456",
-   "home": true,
+   "home": false,
    "implied": 0.5556,
    "k": 40.0,
-   "line": 8.5,
-   "opp": "SA",
-   "player": "Neemias Queta",
-   "player_id": "4397424",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.4184,
-   "prob_raw": 0.3895,
+   "line": 12.5,
+   "opp": "BOS",
+   "player": "De'Aaron Fox",
+   "player_id": "4066259",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.7347,
+   "prob_raw": 0.7803,
    "side": "over",
    "splits": [
     {
-     "hits": 75,
-     "n": 206,
-     "rate": 0.364,
+     "hits": 291,
+     "n": 333,
+     "rate": 0.874,
      "split": "career"
     },
     {
-     "hits": 14,
-     "n": 23,
-     "rate": 0.609,
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
      "split": "season"
     },
     {
@@ -10487,92 +12007,92 @@
      "split": "last5"
     },
     {
-     "hits": 8,
+     "hits": 4,
      "n": 10,
-     "rate": 0.8,
+     "rate": 0.4,
      "split": "last10"
     },
     {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "vs SA"
+     "hits": 7,
+     "n": 8,
+     "rate": 0.875,
+     "split": "vs BOS"
     },
     {
-     "hits": 35,
-     "n": 105,
-     "rate": 0.333,
-     "split": "home"
+     "hits": 144,
+     "n": 162,
+     "rate": 0.889,
+     "split": "away"
     },
     {
-     "hits": 11,
-     "n": 35,
-     "rate": 0.314,
+     "hits": 49,
+     "n": 52,
+     "rate": 0.942,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 23,
-     "n": 75,
-     "rate": 0.307,
+     "hits": 71,
+     "n": 87,
+     "rate": 0.816,
      "split": "rest 2+ days"
     },
     {
-     "hits": 23,
-     "n": 56,
-     "rate": 0.411,
+     "hits": 91,
+     "n": 107,
+     "rate": 0.85,
      "split": "opp defence tough"
     },
     {
-     "hits": 34,
-     "n": 123,
-     "rate": 0.276,
-     "split": "with Jayson Tatum"
+     "hits": 67,
+     "n": 100,
+     "rate": 0.67,
+     "split": "with Victor Wembanyama"
     },
     {
-     "hits": 11,
-     "n": 19,
-     "rate": 0.579,
-     "split": "with Paul George"
+     "hits": 83,
+     "n": 115,
+     "rate": 0.722,
+     "split": "with Devin Vassell"
     },
     {
-     "hits": 69,
-     "n": 188,
-     "rate": 0.367,
-     "split": "with Derrick White"
+     "hits": 83,
+     "n": 117,
+     "rate": 0.709,
+     "split": "with Stephon Castle"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Neemias Queta over 8.5 pts (vs SA): p=0.418 (raw 0.390) vs DraftKings implied 0.556 EV -0.247 @ DraftKings | career 75/206, season 14/23, last5 4/5, last10 8/10, vs SA 2/5, home 35/105, month 12 past seasons 11/35, rest 2+ days 23/75, opp defence tough 23/56, with Jayson Tatum 34/123, with Paul George 11/19, with Derrick White 69/188"
+   "text": "[research] De'Aaron Fox over 12.5 pts (@ BOS): p=0.735 (raw 0.780) vs DraftKings implied 0.556 EV +0.323 @ DraftKings | career 291/333, season 11/22, last5 4/5, last10 4/10, vs BOS 7/8, away 144/162, month 12 past seasons 49/52, rest 2+ days 71/87, opp defence tough 91/107, with Victor Wembanyama 67/100, with Devin Vassell 83/115, with Stephon Castle 83/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": 0.0673,
+   "ev": -0.5058,
    "fair": null,
    "game_id": "401909456",
-   "home": true,
+   "home": false,
    "implied": 0.5556,
    "k": 40.0,
-   "line": 8.5,
-   "opp": "SA",
-   "player": "Neemias Queta",
-   "player_id": "4397424",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.593,
-   "prob_raw": 0.6105,
+   "line": 12.5,
+   "opp": "BOS",
+   "player": "De'Aaron Fox",
+   "player_id": "4066259",
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.2746,
+   "prob_raw": 0.2197,
    "side": "under",
    "splits": [
     {
-     "hits": 131,
-     "n": 206,
-     "rate": 0.636,
+     "hits": 42,
+     "n": 333,
+     "rate": 0.126,
      "split": "career"
     },
     {
-     "hits": 9,
-     "n": 23,
-     "rate": 0.391,
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
      "split": "season"
     },
     {
@@ -10582,86 +12102,86 @@
      "split": "last5"
     },
     {
-     "hits": 2,
+     "hits": 6,
      "n": 10,
-     "rate": 0.2,
+     "rate": 0.6,
      "split": "last10"
     },
     {
+     "hits": 1,
+     "n": 8,
+     "rate": 0.125,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 18,
+     "n": 162,
+     "rate": 0.111,
+     "split": "away"
+    },
+    {
      "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "vs SA"
-    },
-    {
-     "hits": 70,
-     "n": 105,
-     "rate": 0.667,
-     "split": "home"
-    },
-    {
-     "hits": 24,
-     "n": 35,
-     "rate": 0.686,
+     "n": 52,
+     "rate": 0.058,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 52,
-     "n": 75,
-     "rate": 0.693,
+     "hits": 16,
+     "n": 87,
+     "rate": 0.184,
      "split": "rest 2+ days"
     },
     {
-     "hits": 33,
-     "n": 56,
-     "rate": 0.589,
+     "hits": 16,
+     "n": 107,
+     "rate": 0.15,
      "split": "opp defence tough"
     },
     {
-     "hits": 89,
-     "n": 123,
-     "rate": 0.724,
-     "split": "with Jayson Tatum"
+     "hits": 33,
+     "n": 100,
+     "rate": 0.33,
+     "split": "with Victor Wembanyama"
     },
     {
-     "hits": 8,
-     "n": 19,
-     "rate": 0.421,
-     "split": "with Paul George"
+     "hits": 32,
+     "n": 115,
+     "rate": 0.278,
+     "split": "with Devin Vassell"
     },
     {
-     "hits": 119,
-     "n": 188,
-     "rate": 0.633,
-     "split": "with Derrick White"
+     "hits": 34,
+     "n": 117,
+     "rate": 0.291,
+     "split": "with Stephon Castle"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Neemias Queta under 8.5 pts (vs SA): p=0.593 (raw 0.611) vs DraftKings implied 0.556 EV +0.067 @ DraftKings | career 131/206, season 9/23, last5 1/5, last10 2/10, vs SA 3/5, home 70/105, month 12 past seasons 24/35, rest 2+ days 52/75, opp defence tough 33/56, with Jayson Tatum 89/123, with Paul George 8/19, with Derrick White 119/188"
+   "text": "[research] De'Aaron Fox under 12.5 pts (@ BOS): p=0.275 (raw 0.220) vs DraftKings implied 0.556 EV -0.506 @ DraftKings | career 42/333, season 11/22, last5 1/5, last10 6/10, vs BOS 1/8, away 18/162, month 12 past seasons 3/52, rest 2+ days 16/87, opp defence tough 16/107, with Victor Wembanyama 33/100, with Devin Vassell 32/115, with Stephon Castle 34/117"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.1244,
+   "ev": -0.1744,
    "fair": null,
    "game_id": "401909456",
    "home": false,
    "implied": 0.5435,
    "k": 40.0,
-   "line": 9.5,
+   "line": 10.5,
    "opp": "BOS",
    "player": "Julian Champagnie",
    "player_id": "4592479",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.4759,
-   "prob_raw": 0.4618,
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.4487,
+   "prob_raw": 0.4275,
    "side": "over",
    "splits": [
     {
-     "hits": 140,
+     "hits": 128,
      "n": 303,
-     "rate": 0.462,
+     "rate": 0.422,
      "split": "career"
     },
     {
@@ -10689,9 +12209,9 @@
      "split": "vs BOS"
     },
     {
-     "hits": 75,
+     "hits": 70,
      "n": 155,
-     "rate": 0.484,
+     "rate": 0.452,
      "split": "away"
     },
     {
@@ -10701,62 +12221,62 @@
      "split": "month 12 past seasons"
     },
     {
-     "hits": 32,
+     "hits": 29,
      "n": 63,
-     "rate": 0.508,
+     "rate": 0.46,
      "split": "rest 2+ days"
     },
     {
-     "hits": 45,
+     "hits": 39,
      "n": 98,
-     "rate": 0.459,
+     "rate": 0.398,
      "split": "opp defence tough"
     },
     {
-     "hits": 96,
+     "hits": 86,
      "n": 218,
-     "rate": 0.44,
+     "rate": 0.394,
      "split": "with Victor Wembanyama"
     },
     {
-     "hits": 99,
+     "hits": 89,
      "n": 242,
-     "rate": 0.409,
+     "rate": 0.368,
      "split": "with Devin Vassell"
     },
     {
-     "hits": 99,
+     "hits": 93,
      "n": 196,
-     "rate": 0.505,
+     "rate": 0.474,
      "split": "with Stephon Castle"
     }
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie over 9.5 pts (@ BOS): p=0.476 (raw 0.462) vs DraftKings implied 0.543 EV -0.124 @ DraftKings | career 140/303, season 12/25, last5 2/5, last10 5/10, vs BOS 2/8, away 75/155, month 12 past seasons 18/43, rest 2+ days 32/63, opp defence tough 45/98, with Victor Wembanyama 96/218, with Devin Vassell 99/242, with Stephon Castle 99/196"
+   "text": "[research] Julian Champagnie over 10.5 pts (@ BOS): p=0.449 (raw 0.427) vs DraftKings implied 0.543 EV -0.174 @ DraftKings | career 128/303, season 12/25, last5 2/5, last10 5/10, vs BOS 2/8, away 70/155, month 12 past seasons 18/43, rest 2+ days 29/63, opp defence tough 39/98, with Victor Wembanyama 86/218, with Devin Vassell 89/242, with Stephon Castle 93/196"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-11",
-   "ev": -0.0141,
+   "ev": 0.0357,
    "fair": null,
    "game_id": "401909456",
    "home": false,
    "implied": 0.5435,
    "k": 40.0,
-   "line": 9.5,
+   "line": 10.5,
    "opp": "BOS",
    "player": "Julian Champagnie",
    "player_id": "4592479",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.5358,
-   "prob_raw": 0.5382,
+   "price_observed_at": "2026-12-12T00:15:59Z",
+   "prob": 0.5629,
+   "prob_raw": 0.5725,
    "side": "under",
    "splits": [
     {
-     "hits": 163,
+     "hits": 175,
      "n": 303,
-     "rate": 0.538,
+     "rate": 0.578,
      "split": "career"
     },
     {
@@ -10784,9 +12304,9 @@
      "split": "vs BOS"
     },
     {
-     "hits": 80,
+     "hits": 85,
      "n": 155,
-     "rate": 0.516,
+     "rate": 0.548,
      "split": "away"
     },
     {
@@ -10796,1182 +12316,42 @@
      "split": "month 12 past seasons"
     },
     {
-     "hits": 31,
-     "n": 63,
-     "rate": 0.492,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 53,
-     "n": 98,
-     "rate": 0.541,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 122,
-     "n": 218,
-     "rate": 0.56,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 143,
-     "n": 242,
-     "rate": 0.591,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 97,
-     "n": 196,
-     "rate": 0.495,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Julian Champagnie under 9.5 pts (@ BOS): p=0.536 (raw 0.538) vs DraftKings implied 0.543 EV -0.014 @ DraftKings | career 163/303, season 13/25, last5 3/5, last10 5/10, vs BOS 6/8, away 80/155, month 12 past seasons 25/43, rest 2+ days 31/63, opp defence tough 53/98, with Victor Wembanyama 122/218, with Devin Vassell 143/242, with Stephon Castle 97/196"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.0477,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 16.5,
-   "opp": "BOS",
-   "player": "Stephon Castle",
-   "player_id": "4845367",
-   "price_observed_at": "2026-12-11T22:26:00Z",
-   "prob": 0.5176,
-   "prob_raw": 0.5149,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 97,
-     "n": 196,
-     "rate": 0.495,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 24,
-     "rate": 0.583,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 48,
-     "n": 99,
-     "rate": 0.485,
-     "split": "away"
-    },
-    {
-     "hits": 11,
-     "n": 25,
-     "rate": 0.44,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 21,
-     "n": 44,
-     "rate": 0.477,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 33,
-     "n": 67,
-     "rate": 0.493,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 69,
-     "n": 149,
-     "rate": 0.463,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 89,
-     "n": 162,
-     "rate": 0.549,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 54,
-     "n": 100,
-     "rate": 0.54,
-     "split": "with Dylan Harper"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Stephon Castle over 16.5 pts (@ BOS): p=0.518 (raw 0.515) vs DraftKings implied 0.543 EV -0.048 @ DraftKings | career 97/196, season 14/24, last5 4/5, last10 8/10, vs BOS 4/5, away 48/99, month 12 past seasons 11/25, rest 2+ days 21/44, opp defence tough 33/67, with Victor Wembanyama 69/149, with Devin Vassell 89/162, with Dylan Harper 54/100"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.0907,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 16.5,
-   "opp": "BOS",
-   "player": "Stephon Castle",
-   "player_id": "4845367",
-   "price_observed_at": "2026-12-11T22:26:00Z",
-   "prob": 0.4942,
-   "prob_raw": 0.4851,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 99,
-     "n": 196,
-     "rate": 0.505,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 24,
-     "rate": 0.417,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 51,
-     "n": 99,
-     "rate": 0.515,
-     "split": "away"
-    },
-    {
-     "hits": 14,
-     "n": 25,
-     "rate": 0.56,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 23,
-     "n": 44,
-     "rate": 0.523,
-     "split": "rest 2+ days"
-    },
-    {
      "hits": 34,
-     "n": 67,
-     "rate": 0.507,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 80,
-     "n": 149,
-     "rate": 0.537,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 73,
-     "n": 162,
-     "rate": 0.451,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 46,
-     "n": 100,
-     "rate": 0.46,
-     "split": "with Dylan Harper"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Stephon Castle under 16.5 pts (@ BOS): p=0.494 (raw 0.485) vs DraftKings implied 0.543 EV -0.091 @ DraftKings | career 99/196, season 10/24, last5 1/5, last10 2/10, vs BOS 1/5, away 51/99, month 12 past seasons 14/25, rest 2+ days 23/44, opp defence tough 34/67, with Victor Wembanyama 80/149, with Devin Vassell 73/162, with Dylan Harper 46/100"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.2197,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5556,
-   "k": 40.0,
-   "line": 15.5,
-   "opp": "BOS",
-   "player": "Dylan Harper",
-   "player_id": "5037871",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.4335,
-   "prob_raw": 0.4084,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 39,
-     "n": 112,
-     "rate": 0.348,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 20,
-     "rate": 0.7,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 7,
-     "n": 10,
-     "rate": 0.7,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 3,
-     "rate": 0.333,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 20,
-     "n": 58,
-     "rate": 0.345,
-     "split": "away"
-    },
-    {
-     "hits": 4,
-     "n": 15,
-     "rate": 0.267,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 14,
-     "n": 32,
-     "rate": 0.438,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 14,
-     "n": 39,
-     "rate": 0.359,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 33,
-     "n": 97,
-     "rate": 0.34,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 35,
-     "n": 95,
-     "rate": 0.368,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 35,
-     "n": 100,
-     "rate": 0.35,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Dylan Harper over 15.5 pts (@ BOS): p=0.433 (raw 0.408) vs DraftKings implied 0.556 EV -0.220 @ DraftKings | career 39/112, season 14/20, last5 3/5, last10 7/10, vs BOS 1/3, away 20/58, month 12 past seasons 4/15, rest 2+ days 14/32, opp defence tough 14/39, with Victor Wembanyama 33/97, with Devin Vassell 35/95, with Stephon Castle 35/100"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": 0.0404,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5556,
-   "k": 40.0,
-   "line": 15.5,
-   "opp": "BOS",
-   "player": "Dylan Harper",
-   "player_id": "5037871",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.578,
-   "prob_raw": 0.5916,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 73,
-     "n": 112,
-     "rate": 0.652,
-     "split": "career"
-    },
-    {
-     "hits": 6,
-     "n": 20,
-     "rate": 0.3,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 3,
-     "rate": 0.667,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 38,
-     "n": 58,
-     "rate": 0.655,
-     "split": "away"
-    },
-    {
-     "hits": 11,
-     "n": 15,
-     "rate": 0.733,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 18,
-     "n": 32,
-     "rate": 0.562,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 25,
-     "n": 39,
-     "rate": 0.641,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 64,
-     "n": 97,
-     "rate": 0.66,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 60,
-     "n": 95,
-     "rate": 0.632,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 65,
-     "n": 100,
-     "rate": 0.65,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Dylan Harper under 15.5 pts (@ BOS): p=0.578 (raw 0.592) vs DraftKings implied 0.556 EV +0.040 @ DraftKings | career 73/112, season 6/20, last5 2/5, last10 3/10, vs BOS 2/3, away 38/58, month 12 past seasons 11/15, rest 2+ days 18/32, opp defence tough 25/39, with Victor Wembanyama 64/97, with Devin Vassell 60/95, with Stephon Castle 65/100"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.2588,
-   "fair": null,
-   "game_id": "401909456",
-   "home": true,
-   "implied": 0.6098,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "SA",
-   "player": "Paul George",
-   "player_id": "4251",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.4519,
-   "prob_raw": 0.4315,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 113,
-     "n": 246,
-     "rate": 0.459,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 20,
-     "rate": 0.4,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "vs SA"
-    },
-    {
-     "hits": 56,
-     "n": 114,
-     "rate": 0.491,
-     "split": "home"
-    },
-    {
-     "hits": 21,
-     "n": 44,
-     "rate": 0.477,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 33,
-     "n": 83,
-     "rate": 0.398,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 28,
-     "n": 72,
-     "rate": 0.389,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 7,
-     "n": 18,
-     "rate": 0.389,
-     "split": "with Jayson Tatum"
-    },
-    {
-     "hits": 7,
-     "n": 19,
-     "rate": 0.368,
-     "split": "with Derrick White"
-    },
-    {
-     "hits": 8,
-     "n": 20,
-     "rate": 0.4,
-     "split": "with Payton Pritchard"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Paul George over 5.5 reb (vs SA): p=0.452 (raw 0.431) vs DraftKings implied 0.610 EV -0.259 @ DraftKings | career 113/246, season 8/20, last5 1/5, last10 4/10, vs SA 2/10, home 56/114, month 12 past seasons 21/44, rest 2+ days 33/83, opp defence middle 28/72, with Jayson Tatum 7/18, with Derrick White 7/19, with Payton Pritchard 8/20"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.0821,
-   "fair": null,
-   "game_id": "401909456",
-   "home": true,
-   "implied": 0.6098,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "SA",
-   "player": "Paul George",
-   "player_id": "4251",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.5597,
-   "prob_raw": 0.5685,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 133,
-     "n": 246,
-     "rate": 0.541,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 20,
-     "rate": 0.6,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "vs SA"
-    },
-    {
-     "hits": 58,
-     "n": 114,
-     "rate": 0.509,
-     "split": "home"
-    },
-    {
-     "hits": 23,
-     "n": 44,
-     "rate": 0.523,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 50,
-     "n": 83,
-     "rate": 0.602,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 44,
-     "n": 72,
-     "rate": 0.611,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 11,
-     "n": 18,
-     "rate": 0.611,
-     "split": "with Jayson Tatum"
-    },
-    {
-     "hits": 12,
-     "n": 19,
-     "rate": 0.632,
-     "split": "with Derrick White"
-    },
-    {
-     "hits": 12,
-     "n": 20,
-     "rate": 0.6,
-     "split": "with Payton Pritchard"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Paul George under 5.5 reb (vs SA): p=0.560 (raw 0.569) vs DraftKings implied 0.610 EV -0.082 @ DraftKings | career 133/246, season 12/20, last5 4/5, last10 6/10, vs SA 8/10, home 58/114, month 12 past seasons 23/44, rest 2+ days 50/83, opp defence middle 44/72, with Jayson Tatum 11/18, with Derrick White 12/19, with Payton Pritchard 12/20"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.3465,
-   "fair": null,
-   "game_id": "401909456",
-   "home": true,
-   "implied": 0.6173,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "SA",
-   "player": "Payton Pritchard",
-   "player_id": "4066354",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.4034,
-   "prob_raw": 0.3709,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 139,
-     "n": 358,
-     "rate": 0.388,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 24,
-     "rate": 0.333,
-     "split": "season"
-    },
-    {
-     "hits": 0,
-     "n": 5,
-     "rate": 0.0,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "vs SA"
-    },
-    {
-     "hits": 71,
-     "n": 183,
-     "rate": 0.388,
-     "split": "home"
-    },
-    {
-     "hits": 27,
-     "n": 49,
-     "rate": 0.551,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 31,
-     "n": 96,
-     "rate": 0.323,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 41,
-     "n": 104,
-     "rate": 0.394,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 85,
-     "n": 264,
-     "rate": 0.322,
-     "split": "with Jayson Tatum"
-    },
-    {
-     "hits": 8,
-     "n": 20,
-     "rate": 0.4,
-     "split": "with Paul George"
-    },
-    {
-     "hits": 125,
-     "n": 338,
-     "rate": 0.37,
-     "split": "with Derrick White"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Payton Pritchard over 3.5 reb (vs SA): p=0.403 (raw 0.371) vs DraftKings implied 0.617 EV -0.346 @ DraftKings | career 139/358, season 8/24, last5 0/5, last10 2/10, vs SA 2/5, home 71/183, month 12 past seasons 27/49, rest 2+ days 31/96, opp defence middle 41/104, with Jayson Tatum 85/264, with Paul George 8/20, with Derrick White 125/338"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.0153,
-   "fair": null,
-   "game_id": "401909456",
-   "home": true,
-   "implied": 0.6173,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "SA",
-   "player": "Payton Pritchard",
-   "player_id": "4066354",
-   "price_observed_at": "2026-12-11T23:44:14Z",
-   "prob": 0.6078,
-   "prob_raw": 0.6291,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 219,
-     "n": 358,
-     "rate": 0.612,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 24,
-     "rate": 0.667,
-     "split": "season"
-    },
-    {
-     "hits": 5,
-     "n": 5,
-     "rate": 1.0,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "vs SA"
-    },
-    {
-     "hits": 112,
-     "n": 183,
-     "rate": 0.612,
-     "split": "home"
-    },
-    {
-     "hits": 22,
-     "n": 49,
-     "rate": 0.449,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 65,
-     "n": 96,
-     "rate": 0.677,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 63,
-     "n": 104,
-     "rate": 0.606,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 179,
-     "n": 264,
-     "rate": 0.678,
-     "split": "with Jayson Tatum"
-    },
-    {
-     "hits": 12,
-     "n": 20,
-     "rate": 0.6,
-     "split": "with Paul George"
-    },
-    {
-     "hits": 213,
-     "n": 338,
-     "rate": 0.63,
-     "split": "with Derrick White"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Payton Pritchard under 3.5 reb (vs SA): p=0.608 (raw 0.629) vs DraftKings implied 0.617 EV -0.015 @ DraftKings | career 219/358, season 16/24, last5 5/5, last10 8/10, vs SA 3/5, home 112/183, month 12 past seasons 22/49, rest 2+ days 65/96, opp defence middle 63/104, with Jayson Tatum 179/264, with Paul George 12/20, with Derrick White 213/338"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.1255,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5525,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "BOS",
-   "player": "Julian Champagnie",
-   "player_id": "4592479",
-   "price_observed_at": "2026-12-11T22:40:00Z",
-   "prob": 0.4831,
-   "prob_raw": 0.4711,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 137,
-     "n": 303,
-     "rate": 0.452,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 25,
-     "rate": 0.48,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 8,
-     "rate": 0.5,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 72,
-     "n": 155,
-     "rate": 0.465,
-     "split": "away"
-    },
-    {
-     "hits": 20,
-     "n": 43,
-     "rate": 0.465,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 28,
      "n": 63,
-     "rate": 0.444,
+     "rate": 0.54,
      "split": "rest 2+ days"
     },
     {
-     "hits": 53,
-     "n": 102,
-     "rate": 0.52,
-     "split": "opp defence middle"
+     "hits": 59,
+     "n": 98,
+     "rate": 0.602,
+     "split": "opp defence tough"
     },
     {
-     "hits": 102,
+     "hits": 132,
      "n": 218,
-     "rate": 0.468,
+     "rate": 0.606,
      "split": "with Victor Wembanyama"
+    },
+    {
+     "hits": 153,
+     "n": 242,
+     "rate": 0.632,
+     "split": "with Devin Vassell"
     },
     {
      "hits": 103,
-     "n": 242,
-     "rate": 0.426,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 102,
      "n": 196,
-     "rate": 0.52,
+     "rate": 0.526,
      "split": "with Stephon Castle"
     }
    ],
-   "stat": "reb",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Champagnie over 4.5 reb (@ BOS): p=0.483 (raw 0.471) vs DraftKings implied 0.552 EV -0.126 @ DraftKings | career 137/303, season 12/25, last5 4/5, last10 5/10, vs BOS 4/8, away 72/155, month 12 past seasons 20/43, rest 2+ days 28/63, opp defence middle 53/102, with Victor Wembanyama 102/218, with Devin Vassell 103/242, with Stephon Castle 102/196"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.0433,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5525,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "BOS",
-   "player": "Julian Champagnie",
-   "player_id": "4592479",
-   "price_observed_at": "2026-12-11T22:40:00Z",
-   "prob": 0.5286,
-   "prob_raw": 0.5289,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 166,
-     "n": 303,
-     "rate": 0.548,
-     "split": "career"
-    },
-    {
-     "hits": 13,
-     "n": 25,
-     "rate": 0.52,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 8,
-     "rate": 0.5,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 83,
-     "n": 155,
-     "rate": 0.535,
-     "split": "away"
-    },
-    {
-     "hits": 23,
-     "n": 43,
-     "rate": 0.535,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 35,
-     "n": 63,
-     "rate": 0.556,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 49,
-     "n": 102,
-     "rate": 0.48,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 116,
-     "n": 218,
-     "rate": 0.532,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 139,
-     "n": 242,
-     "rate": 0.574,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 94,
-     "n": 196,
-     "rate": 0.48,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Julian Champagnie under 4.5 reb (@ BOS): p=0.529 (raw 0.529) vs DraftKings implied 0.552 EV -0.043 @ DraftKings | career 166/303, season 13/25, last5 1/5, last10 5/10, vs BOS 4/8, away 83/155, month 12 past seasons 23/43, rest 2+ days 35/63, opp defence middle 49/102, with Victor Wembanyama 116/218, with Devin Vassell 139/242, with Stephon Castle 94/196"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": -0.278,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5682,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "BOS",
-   "player": "Julian Champagnie",
-   "player_id": "4592479",
-   "price_observed_at": "2026-12-11T22:39:00Z",
-   "prob": 0.4103,
-   "prob_raw": 0.3794,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 108,
-     "n": 303,
-     "rate": 0.356,
-     "split": "career"
-    },
-    {
-     "hits": 11,
-     "n": 25,
-     "rate": 0.44,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 0,
-     "n": 8,
-     "rate": 0.0,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 60,
-     "n": 155,
-     "rate": 0.387,
-     "split": "away"
-    },
-    {
-     "hits": 14,
-     "n": 43,
-     "rate": 0.326,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 25,
-     "n": 63,
-     "rate": 0.397,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 36,
-     "n": 81,
-     "rate": 0.444,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 79,
-     "n": 218,
-     "rate": 0.362,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 79,
-     "n": 242,
-     "rate": 0.326,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 81,
-     "n": 196,
-     "rate": 0.413,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Julian Champagnie over 2.5 fg3m (@ BOS): p=0.410 (raw 0.379) vs DraftKings implied 0.568 EV -0.278 @ DraftKings | career 108/303, season 11/25, last5 1/5, last10 4/10, vs BOS 0/8, away 60/155, month 12 past seasons 14/43, rest 2+ days 25/63, opp defence middle 36/81, with Victor Wembanyama 79/218, with Devin Vassell 79/242, with Stephon Castle 81/196"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-11",
-   "ev": 0.0579,
-   "fair": null,
-   "game_id": "401909456",
-   "home": false,
-   "implied": 0.5682,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "BOS",
-   "player": "Julian Champagnie",
-   "player_id": "4592479",
-   "price_observed_at": "2026-12-11T22:39:00Z",
-   "prob": 0.6011,
-   "prob_raw": 0.6206,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 195,
-     "n": 303,
-     "rate": 0.644,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 25,
-     "rate": 0.56,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 8,
-     "rate": 1.0,
-     "split": "vs BOS"
-    },
-    {
-     "hits": 95,
-     "n": 155,
-     "rate": 0.613,
-     "split": "away"
-    },
-    {
-     "hits": 29,
-     "n": 43,
-     "rate": 0.674,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 38,
-     "n": 63,
-     "rate": 0.603,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 45,
-     "n": 81,
-     "rate": 0.556,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 139,
-     "n": 218,
-     "rate": 0.638,
-     "split": "with Victor Wembanyama"
-    },
-    {
-     "hits": 163,
-     "n": 242,
-     "rate": 0.674,
-     "split": "with Devin Vassell"
-    },
-    {
-     "hits": 115,
-     "n": 196,
-     "rate": 0.587,
-     "split": "with Stephon Castle"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Julian Champagnie under 2.5 fg3m (@ BOS): p=0.601 (raw 0.621) vs DraftKings implied 0.568 EV +0.058 @ DraftKings | career 195/303, season 14/25, last5 4/5, last10 6/10, vs BOS 8/8, away 95/155, month 12 past seasons 29/43, rest 2+ days 38/63, opp defence middle 45/81, with Victor Wembanyama 139/218, with Devin Vassell 163/242, with Stephon Castle 115/196"
+   "text": "[research] Julian Champagnie under 10.5 pts (@ BOS): p=0.563 (raw 0.573) vs DraftKings implied 0.543 EV +0.036 @ DraftKings | career 175/303, season 13/25, last5 3/5, last10 5/10, vs BOS 6/8, away 85/155, month 12 past seasons 25/43, rest 2+ days 34/63, opp defence tough 59/98, with Victor Wembanyama 132/218, with Devin Vassell 153/242, with Stephon Castle 103/196"
   }
  ],
- "run_id": "run-2026-12-11T23:44:14Z",
+ "run_id": "run-2026-12-12T00:15:59Z",
  "slate": "2026-12-11",
  "status": "research/watchlist only"
 }
