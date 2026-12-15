@@ -1,35 +1,35 @@
 {
- "at": "2026-12-13T10:23:55Z",
- "commit": "cd21fc4",
+ "at": "2026-12-15T07:10:43Z",
+ "commit": "c7fef4b",
  "diagnostics": {
   "markets": {
    "ml": {
-    "n": 934,
-    "calibration_error": 0.052867293645412095,
-    "logloss": 0.6211988824574352,
-    "market_logloss": 0.6017813381592029,
-    "brier_drift": 0.0219996217718309
+    "n": 958,
+    "calibration_error": 0.05392446902924677,
+    "logloss": 0.6217692836446821,
+    "market_logloss": 0.6019731839523788,
+    "brier_drift": 0.02664842914444207
    },
    "spread": {
-    "n": 1023,
-    "calibration_error": 0.07704540290503208,
-    "logloss": 0.7049001440952831,
-    "market_logloss": 0.692644607279404,
-    "brier_drift": 0.0007181761377447193
+    "n": 1048,
+    "calibration_error": 0.0810473511879854,
+    "logloss": 0.7059663867565507,
+    "market_logloss": 0.6925912994937434,
+    "brier_drift": 0.0019229025514612696
    },
    "total": {
-    "n": 1044,
-    "calibration_error": 0.08725753267982293,
-    "logloss": 0.7099344204410455,
-    "market_logloss": 0.6924175601217216,
-    "brier_drift": 0.013649006663310648
+    "n": 1069,
+    "calibration_error": 0.08345699779761333,
+    "logloss": 0.7087603543735357,
+    "market_logloss": 0.6924926737272963,
+    "brier_drift": 0.012253777033227553
    },
    "prop": {
-    "n": 98963,
-    "calibration_error": 0.02955544067732978,
-    "logloss": 0.4972602885949927,
+    "n": 100135,
+    "calibration_error": 0.029847776862394194,
+    "logloss": 0.49964209287127964,
     "market_logloss": 0.6750090138746553,
-    "brier_drift": 0.043770377464774884
+    "brier_drift": 0.04480225822144493
    }
   },
   "findings": 9,
@@ -37,18 +37,18 @@
   "probation": [
    [
     "spread",
-    "calibration error 0.077"
+    "calibration error 0.081"
    ],
    [
     "total",
-    "calibration error 0.087"
+    "calibration error 0.083"
    ]
   ]
  },
  "forward_prop_check": {
   "model": "props-v0",
   "n": 150,
-  "calibration_error": 0.06379285013862172,
+  "calibration_error": 0.0829548338449399,
   "threshold": 0.06,
   "action": "none"
  },
@@ -60,25 +60,25 @@
    "per_stat": {
     "pts": {
      "n": 4183,
-     "gain": 0.025988,
+     "gain": 0.025984,
      "t": 5.23,
      "ok": true
     },
     "reb": {
      "n": 3468,
-     "gain": 0.027097,
+     "gain": 0.027094,
      "t": 5.76,
      "ok": true
     },
     "ast": {
      "n": 2362,
-     "gain": 0.020239,
+     "gain": 0.020245,
      "t": 3.7,
      "ok": true
     },
     "fg3m": {
      "n": 2592,
-     "gain": 0.02234,
+     "gain": 0.02233,
      "t": 4.97,
      "ok": true
     }
