@@ -42,7 +42,7 @@ Brier: model 0.1828 vs market-implied 0.1792 (n=78458; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 130-75-0, +9.83u, pending 0.
+Record 130-75-0, +9.83u, pending 2.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -256,6 +256,8 @@ Record 130-75-0, +9.83u, pending 0.
 | 2026-12-06 | Brook Lopez o4.5 reb | -145 | 7 | win | +0.69 |
 | 2026-12-06 | Brice Sensabaugh u4.5 reb | -164 | 4 | win | +0.61 |
 | 2026-12-06 | Aaron Gordon u11.5 pts | -132 | 9 | win | +0.76 |
+| 2026-12-15 | Devin Vassell u4.5 reb | -164 | None | pending | +0.00 |
+| 2026-12-15 | Jamal Murray u4.5 reb | -161 | None | pending | +0.00 |
 
 ## Rows
 
