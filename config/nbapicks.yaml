@@ -33,7 +33,9 @@ leans:                           # the daily posted leans (nbapicks/leans.py); f
   per_game: 1                    # EXPERIMENT 2026-11-25 (was 2): shared pace/blowout risk
   # EXPERIMENT 2026-12-07 (price-edge rule, leans._price_edge_leans): posted picks are FanDuel prices that beat
   # the median de-vigged price of other books. min_prob/min_last10 do not apply under it; set rule: model to
-  # return to the 2026-11-25 rule. Falls back to that rule automatically on a day with no FanDuel quotes.
+  # return to the 2026-11-25 rule.
+  # 2026-12-15 (owner): price-edge picks go first, then the card is filled to max_leans with model-rule picks
+  # (ranked by price edge where quotes exist); it is never left empty while a usable prop remains.
   rule: price_edge
   min_edge: 0.03                 # FanDuel price x fair chance - 1
   min_books: 2                   # other books pricing the same line, both sides

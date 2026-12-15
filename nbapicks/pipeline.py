@@ -999,7 +999,7 @@ def post_leans(ctx: Ctx) -> dict:
     quote = price_quote(ctx, slate) if fd_ok is not None else None
     leans = LN.pick_leans(preds, ctx.cfg, slate, iso(ctx.now), fd_ok=fd_ok, quote=quote)
     if quote is None and (ctx.cfg.get("leans") or {}).get("rule") == "price_edge":
-        fd_note = (fd_note + " " if fd_note else "") + "FanDuel prices could not be compared with other books today, so picks fell back to the model rule."
+        fd_note = (fd_note + " " if fd_note else "") + "FanDuel prices could not be compared with other books today, so picks come from the model rule alone."
     _log_fd_prices(ctx, leans, preds, slate)
     _log_price_edges(ctx, preds, quote, slate, leans)
     for l in leans:

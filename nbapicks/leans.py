@@ -59,15 +59,16 @@ def lean_label(p: dict) -> str:
 
 
 def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: bool = False, fd_ok=None,
-               quote=None) -> list[dict]:
+               quote=None, taken=()) -> list[dict]:
     """The posted leans (strict rule), or with pool=True the wider list of clean, not-started props
     ranked by win chance that parlays and the lotto draw from (they must always be built).
 
-    With leans.rule 'price_edge' and a quote function (pipeline.price_quote), posted leans use the
-    price-edge rule instead (see _price_edge_leans)."""
+    With leans.rule 'price_edge', posted leans take the price-edge picks first (see _price_edge_leans),
+    then fill up to max_leans from the model rule, ranked by price edge where quotes exist. The card is
+    never left empty while a usable prop remains."""
     lc = dict(cfg["leans"])
-    if not pool and quote is not None and lc.get("rule") == "price_edge":
-        return _price_edge_leans(preds, cfg, slate, now_iso, fd_ok, quote)
+    if not pool and lc.get("rule") == "price_edge":
+        return _filled_leans(preds, cfg, slate, now_iso, fd_ok, quote)
     if pool:
         lc.update(min_prob=0.50, min_decimal=1.15, min_last10=0, per_game=4, max_leans=18)
     best: dict[tuple, dict] = {}
@@ -98,8 +99,20 @@ def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: boo
         if p["player_id"] not in per_player or p["prob"] > per_player[p["player_id"]]["prob"]:
             per_player[p["player_id"]] = p
     out, per_game = [], {}
+    for t in taken:                       # picks already on the card count toward the per-game and card limits
+        per_game[t["game_id"]] = per_game.get(t["game_id"], 0) + 1
+        per_player.pop(next((k for k in per_player if str(k) == t["player_id"]), None), None)
+    room = lc["max_leans"] - len(taken)
+    if room <= 0:
+        return []
     # experiment 2026-11-25: posted straights rank by edge over the price; the pool (parlays) still ranks by win chance
     rank = (lambda p: -p["prob"]) if pool else (lambda p: -(p["prob"] - 1.0 / p["price_dec"]))
+    if quote is not None and not pool:    # FanDuel-vs-other-books edge first; unpriced lines after, by model edge
+        model_rank = rank
+
+        def rank(p):
+            q = quote(p)
+            return (0, -q["edge"]) if q else (1, model_rank(p))
     for p in sorted(per_player.values(), key=rank):
         if per_game.get(p["game_id"], 0) >= lc["per_game"]:
             continue
@@ -107,8 +120,20 @@ def pick_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, pool: boo
         out.append(dict(game_id=p["game_id"], label=lean_label(p), line=p["line"], market="prop", player_id=str(p["player_id"]),
                         price_american=decimal_to_american(p["price_dec"]), prob=round(p["prob"], 4), selection=p["selection"],
                         slate=slate, source="props_v1", stake=cfg["stakes"]["straight"], stat=p["stat"]))
-        if len(out) >= lc["max_leans"]:
+        if len(out) >= room:
             break
+    return out
+
+
+def _filled_leans(preds: list[dict], cfg: dict, slate: str, now_iso: str, fd_ok, quote) -> list[dict]:
+    """Owner 2026-12-15: a card must be posted when there are games. Price-edge picks, then model-rule picks;
+    if both are empty, the single best-priced clean prop (no win-chance or recent-history floor)."""
+    model = dict(cfg, leans=dict(cfg["leans"], rule="model"))
+    out = _price_edge_leans(preds, cfg, slate, now_iso, fd_ok, quote) if quote is not None else []
+    out += pick_leans(preds, model, slate, now_iso, fd_ok=fd_ok, quote=quote, taken=out)
+    if not out:
+        floor = dict(model, leans=dict(model["leans"], min_prob=0.0, min_last10=0, max_leans=1))
+        out = pick_leans(preds, floor, slate, now_iso, fd_ok=fd_ok, quote=quote)
     return out
 
 
