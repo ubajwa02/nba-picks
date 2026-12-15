@@ -8,34 +8,34 @@
  },
  "espn_injuries": {
   "consecutive_failures": 0,
-  "last_detail": "97 listed",
+  "last_detail": "92 listed",
   "last_error": "2026-12-14T05:33:37Z",
   "last_error_detail": "IncompleteRead(619117 bytes read)",
-  "last_ok": "2026-12-14T17:21:15Z"
+  "last_ok": "2026-12-15T00:43:54Z"
  },
  "espn_odds": {
   "consecutive_failures": 0,
   "last_detail": "",
-  "last_ok": "2026-12-14T17:21:15Z"
+  "last_ok": "2026-12-15T00:43:54Z"
  },
  "espn_props": {
   "consecutive_failures": 0,
   "last_detail": "",
   "last_error": "2026-12-14T05:33:37Z",
   "last_error_detail": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910114/competitions/401910114/odds/100/propBets?limit=1000: 404 Not Found",
-  "last_ok": "2026-12-14T17:21:15Z"
+  "last_ok": "2026-12-15T00:43:54Z"
  },
  "espn_scoreboard": {
   "consecutive_failures": 0,
   "last_detail": "",
   "last_error": "2026-11-29T05:05:23Z",
   "last_error_detail": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261130&limit=100: None URLError(gaierror(8, 'nodename nor servname provided, or not known'))",
-  "last_ok": "2026-12-14T17:21:15Z"
+  "last_ok": "2026-12-15T00:43:54Z"
  },
  "moviodds": {
-  "consecutive_failures": 210,
+  "consecutive_failures": 211,
   "last_detail": "260 quotes; 0 unmapped",
-  "last_error": "2026-12-14T17:21:15Z",
+  "last_error": "2026-12-15T00:43:54Z",
   "last_error_detail": "https://moviodds.com/odds?sport=basketball: 401 Unauthorized",
   "last_ok": "2026-11-16T01:26:14Z"
  },
