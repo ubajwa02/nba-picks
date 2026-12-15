@@ -547,12 +547,49 @@
  },
  "401910111": {
   "event_url": "https://sportsbook.draftkings.com/event/35183913",
-  "observed_at": "2026-12-15T00:43:54Z",
-  "outcomes": []
+  "observed_at": "2026-12-15T01:19:20Z",
+  "outcomes": [
+   {
+    "line": null,
+    "market": "ml",
+    "outcome_id": "0ML87659115_1",
+    "selection": "home"
+   },
+   {
+    "line": null,
+    "market": "ml",
+    "outcome_id": "0ML87659115_3",
+    "selection": "away"
+   },
+   {
+    "line": -1.5,
+    "market": "spread",
+    "outcome_id": "0HC87659115N150_1",
+    "selection": "home"
+   },
+   {
+    "line": 1.5,
+    "market": "spread",
+    "outcome_id": "0HC87659115P150_3",
+    "selection": "away"
+   },
+   {
+    "line": 214.5,
+    "market": "total",
+    "outcome_id": "0OU87659115O21450_1",
+    "selection": "over"
+   },
+   {
+    "line": 214.5,
+    "market": "total",
+    "outcome_id": "0OU87659115U21450_3",
+    "selection": "under"
+   }
+  ]
  },
  "401910112": {
   "event_url": "https://sportsbook.draftkings.com/event/35183916",
-  "observed_at": "2026-12-15T00:43:54Z",
+  "observed_at": "2026-12-15T01:19:20Z",
   "outcomes": [
    {
     "line": null,
@@ -579,22 +616,22 @@
     "selection": "away"
    },
    {
-    "line": 222.5,
+    "line": 221.5,
     "market": "total",
-    "outcome_id": "0OU87659130O22250_1",
+    "outcome_id": "0OU87659130O22150_1",
     "selection": "over"
    },
    {
-    "line": 222.5,
+    "line": 221.5,
     "market": "total",
-    "outcome_id": "0OU87659130U22250_3",
+    "outcome_id": "0OU87659130U22150_3",
     "selection": "under"
    }
   ]
  },
  "401910113": {
   "event_url": "https://sportsbook.draftkings.com/event/35183920",
-  "observed_at": "2026-12-15T00:43:54Z",
+  "observed_at": "2026-12-15T01:19:20Z",
   "outcomes": [
    {
     "line": null,
@@ -636,7 +673,7 @@
  },
  "401910114": {
   "event_url": "https://sportsbook.draftkings.com/event/35183921",
-  "observed_at": "2026-12-15T00:43:54Z",
+  "observed_at": "2026-12-15T01:19:20Z",
   "outcomes": [
    {
     "line": null,
