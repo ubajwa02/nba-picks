@@ -1,13 +1,20 @@
-# Pick review (cumulative, as of 2026-12-15)
+# Pick review (cumulative, as of 2026-12-16)
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 130-75 on 205 graded posted picks, +9.83u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 124-72 (+7.70u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 47-23 (+12.12u); gap<5pts 80-51 (-3.73u); gap>=15pts 3-1 (+1.44u).
+- 132-75 on 207 graded posted picks, +11.06u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 126-72 (+8.93u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 47-23 (+12.12u); gap<5pts 82-51 (-2.50u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 52-33 (+1.38u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=78458): model Brier 0.1828 vs book 0.1792 (lower is better).
+- By prop split sample: fuller splits 54-33 (+2.61u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=78696): model Brier 0.183 vs book 0.1794 (lower is better).
+
+## 2026-12-15
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Jamal Murray u4.5 reb | win | +0.62 | 0.629 | 0.617 | +0.02 |  | career 190/339, season 11/22, last10 6/10 |
+| Devin Vassell u4.5 reb | win | +0.61 | 0.642 | 0.621 | +0.03 |  | career 181/285, season 16/25, last10 6/10 |
 
 ## 2026-12-06
 
