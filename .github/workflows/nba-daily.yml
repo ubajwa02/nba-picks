@@ -26,6 +26,7 @@ on:
     - cron: "0 16 * * 0,6"    # 11:00 EST
     - cron: "20 16 * * 0,6"
     - cron: "50 16 * * 0,6"
+    - cron: "7,27,47 19-23 * * *"   # more chances for a run to land near the picks time (GitHub drops/delays cron)
     - cron: "30 22 * * *"   # ~18:30 ET  pre-tip refresh before 7pm tips: injuries/lineups/prices (no publish)
     - cron: "15 23 * * *"   # ~19:15 ET  pre-tip refresh for later tips (no publish)
     - cron: "30 3 * * *"    # 23:30 EDT  evening grading: early games and bets that are already final
@@ -78,6 +79,9 @@ jobs:
             "") S="${INPUT:-ingest catchup predict settle export}" ;;
             *) S="ingest catchup predict settle export" ;;
           esac
+          # GitHub delivers cron runs hours late, so the clock decides, not which cron fired: any scheduled run
+          # between the picks time and 21:30 New York posts today's card (once per slate, started games excluded).
+          if [ -n "$SCHED" ] && [ "$MIN" -ge "$TARGET" ] && [ "$MIN" -lt 1290 ]; then S="ingest catchup predict publish leans settle export"; fi
           if [ -f ops/trigger ] && [ -z "$SCHED" ] && [ -z "$INPUT" ]; then S="$(head -1 ops/trigger)"; fi
           echo "steps=$S" >> "$GITHUB_OUTPUT"; echo "steps: $S"
       - name: Run
