@@ -42,7 +42,7 @@ Brier: model 0.183 vs market-implied 0.1794 (n=78696; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 132-75-0, +11.06u, pending 0.
+Record 132-75-0, +11.06u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -258,6 +258,10 @@ Record 132-75-0, +11.06u, pending 0.
 | 2026-12-06 | Aaron Gordon u11.5 pts | -132 | 9 | win | +0.76 |
 | 2026-12-15 | Devin Vassell u4.5 reb | -164 | 2 | win | +0.61 |
 | 2026-12-15 | Jamal Murray u4.5 reb | -161 | 2 | win | +0.62 |
+| 2026-12-16 | Julian Champagnie u5.5 reb | -156 | None | pending | +0.00 |
+| 2026-12-16 | Andrew Wiggins o7.5 pts | -132 | None | pending | +0.00 |
+| 2026-12-16 | Kyshawn George o14.5 pts | -125 | None | pending | +0.00 |
+| 2026-12-16 | Desmond Bane o3.5 fg3m | -141 | None | pending | +0.00 |
 
 ## Rows
 
