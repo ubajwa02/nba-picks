@@ -42,7 +42,7 @@ Brier: model 0.1844 vs market-implied 0.1811 (n=80376; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 133-78-0, +8.77u, pending 0.
+Record 133-78-0, +8.77u, pending 2.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -262,6 +262,8 @@ Record 133-78-0, +8.77u, pending 0.
 | 2026-12-16 | Andrew Wiggins o7.5 pts | -132 | 3 | loss | -1.00 |
 | 2026-12-16 | Kyshawn George o14.5 pts | -125 | 9 | loss | -1.00 |
 | 2026-12-16 | Desmond Bane o3.5 fg3m | -141 | 7 | win | +0.71 |
+| 2026-12-17 | Andrew Nembhard o6.5 ast | -145 | None | pending | +0.00 |
+| 2026-12-17 | DeMar DeRozan u11.5 pts | -128 | None | pending | +0.00 |
 
 ## Rows
 
