@@ -2,12 +2,12 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 133-77 on 210 graded posted picks, +9.77u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 127-74 (+7.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 48-24 (+11.82u); gap<5pts 82-52 (-3.50u); gap>=15pts 3-1 (+1.44u).
+- 133-78 on 211 graded posted picks, +8.77u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 127-75 (+6.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 48-25 (+10.82u); gap<5pts 82-52 (-3.50u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 55-35 (+1.32u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=79624): model Brier 0.1838 vs book 0.1803 (lower is better).
+- By prop split sample: fuller splits 55-36 (+0.32u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=80376): model Brier 0.1844 vs book 0.1811 (lower is better).
 
 ## 2026-12-16
 
@@ -16,6 +16,7 @@ Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/pri
 | Kyshawn George o14.5 pts | loss | -1.00 | 0.622 | 0.556 | +0.12 |  | career 49/142, season 14/26, last10 5/10 |
 | Julian Champagnie u5.5 reb | loss | -1.00 | 0.616 | 0.609 | +0.01 |  | career 219/306, season 20/28, last10 8/10 |
 | Desmond Bane o3.5 fg3m | win | +0.71 | 0.646 | 0.585 | +0.10 |  | career 79/295, season 15/23, last10 7/10 |
+| Andrew Wiggins o7.5 pts | loss | -1.00 | 0.649 | 0.569 | +0.14 |  | career 250/282, season 15/25, last10 5/10 |
 
 ## 2026-12-15
 
