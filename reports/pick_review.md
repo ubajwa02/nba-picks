@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 132-75 on 207 graded posted picks, +11.06u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 126-72 (+8.93u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 47-23 (+12.12u); gap<5pts 82-51 (-2.50u); gap>=15pts 3-1 (+1.44u).
+- 133-75 on 208 graded posted picks, +11.77u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 127-72 (+9.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 48-23 (+12.82u); gap<5pts 82-51 (-2.50u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 54-33 (+2.61u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=78696): model Brier 0.183 vs book 0.1794 (lower is better).
+- By prop split sample: fuller splits 55-33 (+3.32u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=79240): model Brier 0.1835 vs book 0.18 (lower is better).
+
+## 2026-12-16
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Desmond Bane o3.5 fg3m | win | +0.71 | 0.646 | 0.585 | +0.10 |  | career 79/295, season 15/23, last10 7/10 |
 
 ## 2026-12-15
 
