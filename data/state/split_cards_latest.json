@@ -13,7 +13,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4796,
    "prob_raw": 0.4666,
    "side": "over",
@@ -108,7 +108,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5321,
    "prob_raw": 0.5334,
    "side": "under",
@@ -203,7 +203,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5619,
    "prob_raw": 0.5712,
    "side": "over",
@@ -298,7 +298,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4497,
    "prob_raw": 0.4288,
    "side": "under",
@@ -393,7 +393,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5557,
    "prob_raw": 0.5634,
    "side": "over",
@@ -488,7 +488,7 @@
    "opp": "LAL",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4559,
    "prob_raw": 0.4366,
    "side": "under",
@@ -583,7 +583,7 @@
    "opp": "LAL",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.423,
    "prob_raw": 0.3952,
    "side": "over",
@@ -678,7 +678,7 @@
    "opp": "LAL",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5884,
    "prob_raw": 0.6048,
    "side": "under",
@@ -773,7 +773,7 @@
    "opp": "LAL",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3977,
    "prob_raw": 0.3639,
    "side": "over",
@@ -868,7 +868,7 @@
    "opp": "LAL",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6135,
    "prob_raw": 0.6361,
    "side": "under",
@@ -963,7 +963,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3693,
    "prob_raw": 0.3292,
    "side": "over",
@@ -1058,7 +1058,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6416,
    "prob_raw": 0.6708,
    "side": "under",
@@ -1153,7 +1153,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4544,
    "prob_raw": 0.4347,
    "side": "over",
@@ -1248,7 +1248,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5572,
    "prob_raw": 0.5653,
    "side": "under",
@@ -1343,7 +1343,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3864,
    "prob_raw": 0.3501,
    "side": "over",
@@ -1438,7 +1438,7 @@
    "opp": "MIN",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6246,
    "prob_raw": 0.6499,
    "side": "under",
@@ -1533,7 +1533,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5615,
    "prob_raw": 0.5708,
    "side": "over",
@@ -1628,7 +1628,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4501,
    "prob_raw": 0.4292,
    "side": "under",
@@ -1723,7 +1723,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5319,
    "prob_raw": 0.5332,
    "side": "over",
@@ -1818,7 +1818,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4798,
    "prob_raw": 0.4668,
    "side": "under",
@@ -1913,7 +1913,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5072,
    "prob_raw": 0.5017,
    "side": "over",
@@ -2008,7 +2008,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5045,
    "prob_raw": 0.4983,
    "side": "under",
@@ -2293,7 +2293,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5229,
    "prob_raw": 0.5217,
    "side": "over",
@@ -2388,7 +2388,7 @@
    "opp": "MIN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4888,
    "prob_raw": 0.4783,
    "side": "under",
@@ -2469,6 +2469,196 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Luka Doncic under 7.5 reb (@ MIN): p=0.489 (raw 0.478) vs DraftKings implied 0.592 EV -0.174 @ DraftKings | career 123/298, season 14/21, last5 3/5, last10 8/10, vs MIN 9/20, away 58/143, month 12 past seasons 21/45, rest 2+ days 37/94, opp defence tough 52/112, with Austin Reaves 42/87, with Walker Kessler 13/20, with Quentin Grimes 13/19"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1156,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5814,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "MIN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5142,
+   "prob_raw": 0.5106,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 171,
+     "n": 324,
+     "rate": 0.528,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 19,
+     "rate": 0.526,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 19,
+     "rate": 0.368,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 77,
+     "n": 158,
+     "rate": 0.487,
+     "split": "away"
+    },
+    {
+     "hits": 20,
+     "n": 44,
+     "rate": 0.455,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 106,
+     "n": 196,
+     "rate": 0.541,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 51,
+     "n": 110,
+     "rate": 0.464,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 127,
+     "n": 237,
+     "rate": 0.536,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 10,
+     "n": 19,
+     "rate": 0.526,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 9,
+     "n": 18,
+     "rate": 0.5,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Austin Reaves over 4.5 ast (@ MIN): p=0.514 (raw 0.511) vs DraftKings implied 0.581 EV -0.116 @ DraftKings | career 171/324, season 10/19, last5 3/5, last10 5/10, vs MIN 7/19, away 77/158, month 12 past seasons 20/44, rest 1 day 106/196, opp defence tough 51/110, without Luka Doncic 127/237, with Walker Kessler 10/19, with Quentin Grimes 9/18"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1442,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5814,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "MIN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4975,
+   "prob_raw": 0.4894,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 153,
+     "n": 324,
+     "rate": 0.472,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 19,
+     "rate": 0.474,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 12,
+     "n": 19,
+     "rate": 0.632,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 81,
+     "n": 158,
+     "rate": 0.513,
+     "split": "away"
+    },
+    {
+     "hits": 24,
+     "n": 44,
+     "rate": 0.545,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 90,
+     "n": 196,
+     "rate": 0.459,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 59,
+     "n": 110,
+     "rate": 0.536,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 110,
+     "n": 237,
+     "rate": 0.464,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 9,
+     "n": 19,
+     "rate": 0.474,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 9,
+     "n": 18,
+     "rate": 0.5,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Austin Reaves under 4.5 ast (@ MIN): p=0.497 (raw 0.489) vs DraftKings implied 0.581 EV -0.144 @ DraftKings | career 153/324, season 9/19, last5 2/5, last10 5/10, vs MIN 12/19, away 81/158, month 12 past seasons 24/44, rest 1 day 90/196, opp defence tough 59/110, without Luka Doncic 110/237, with Walker Kessler 9/19, with Quentin Grimes 9/18"
   },
   {
    "book": "DraftKings",
@@ -2673,7 +2863,7 @@
    "opp": "MIN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5727,
    "prob_raw": 0.585,
    "side": "over",
@@ -2768,7 +2958,7 @@
    "opp": "MIN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4388,
    "prob_raw": 0.415,
    "side": "under",
@@ -3039,6 +3229,196 @@
    "stat": "fg3m",
    "status": "research",
    "text": "[research] Austin Reaves under 2.5 fg3m (@ MIN): p=0.618 (raw 0.641) vs DraftKings implied 0.654 EV -0.055 @ DraftKings | career 211/324, season 11/19, last5 4/5, last10 6/10, vs MIN 12/19, away 101/158, month 12 past seasons 28/44, rest 1 day 127/196, opp defence tough 69/105, without Luka Doncic 161/237, with Walker Kessler 11/19, with Quentin Grimes 10/18"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.3988,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 22.5,
+   "opp": "MIN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.3303,
+   "prob_raw": 0.2829,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 84,
+     "n": 324,
+     "rate": 0.259,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 19,
+     "rate": 0.579,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 19,
+     "rate": 0.211,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 37,
+     "n": 158,
+     "rate": 0.234,
+     "split": "away"
+    },
+    {
+     "hits": 8,
+     "n": 44,
+     "rate": 0.182,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 49,
+     "n": 196,
+     "rate": 0.25,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 24,
+     "n": 111,
+     "rate": 0.216,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 43,
+     "n": 237,
+     "rate": 0.181,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 19,
+     "rate": 0.579,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 11,
+     "n": 18,
+     "rate": 0.611,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Austin Reaves over 22.5 pts (@ MIN): p=0.330 (raw 0.283) vs DraftKings implied 0.549 EV -0.399 @ DraftKings | career 84/324, season 11/19, last5 3/5, last10 6/10, vs MIN 4/19, away 37/158, month 12 past seasons 8/44, rest 1 day 49/196, opp defence tough 24/111, without Luka Doncic 43/237, with Walker Kessler 11/19, with Quentin Grimes 11/18"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": 0.2376,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 22.5,
+   "opp": "MIN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.68,
+   "prob_raw": 0.7171,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 240,
+     "n": 324,
+     "rate": 0.741,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 19,
+     "rate": 0.421,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 15,
+     "n": 19,
+     "rate": 0.789,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 121,
+     "n": 158,
+     "rate": 0.766,
+     "split": "away"
+    },
+    {
+     "hits": 36,
+     "n": 44,
+     "rate": 0.818,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 147,
+     "n": 196,
+     "rate": 0.75,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 87,
+     "n": 111,
+     "rate": 0.784,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 194,
+     "n": 237,
+     "rate": 0.819,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 8,
+     "n": 19,
+     "rate": 0.421,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 7,
+     "n": 18,
+     "rate": 0.389,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Austin Reaves under 22.5 pts (@ MIN): p=0.680 (raw 0.717) vs DraftKings implied 0.549 EV +0.238 @ DraftKings | career 240/324, season 8/19, last5 2/5, last10 4/10, vs MIN 15/19, away 121/158, month 12 past seasons 36/44, rest 1 day 147/196, opp defence tough 87/111, without Luka Doncic 194/237, with Walker Kessler 8/19, with Quentin Grimes 7/18"
   },
   {
    "book": "DraftKings",
@@ -3433,7 +3813,7 @@
    "opp": "MIN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.402,
    "prob_raw": 0.3692,
    "side": "over",
@@ -3528,7 +3908,7 @@
    "opp": "MIN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6093,
    "prob_raw": 0.6308,
    "side": "under",
@@ -3623,7 +4003,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.463,
    "prob_raw": 0.4455,
    "side": "over",
@@ -3718,7 +4098,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5486,
    "prob_raw": 0.5545,
    "side": "under",
@@ -3813,7 +4193,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4786,
    "prob_raw": 0.4653,
    "side": "over",
@@ -3908,7 +4288,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5331,
    "prob_raw": 0.5347,
    "side": "under",
@@ -4193,7 +4573,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3558,
    "prob_raw": 0.313,
    "side": "over",
@@ -4288,7 +4668,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6549,
    "prob_raw": 0.687,
    "side": "under",
@@ -4383,7 +4763,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4413,
    "prob_raw": 0.4182,
    "side": "over",
@@ -4478,7 +4858,7 @@
    "opp": "LAL",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5702,
    "prob_raw": 0.5818,
    "side": "under",
@@ -4563,6 +4943,766 @@
   {
    "book": "DraftKings",
    "date": "2026-12-16",
+   "ev": -0.0558,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6579,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.6212,
+   "prob_raw": 0.6456,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 200,
+     "n": 316,
+     "rate": 0.633,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 23,
+     "rate": 0.696,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 105,
+     "n": 161,
+     "rate": 0.652,
+     "split": "away"
+    },
+    {
+     "hits": 30,
+     "n": 50,
+     "rate": 0.6,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 116,
+     "n": 180,
+     "rate": 0.644,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 70,
+     "n": 118,
+     "rate": 0.593,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 18,
+     "rate": 0.667,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 22,
+     "rate": 0.682,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 1.5 ast (@ MIN): p=0.621 (raw 0.646) vs DraftKings implied 0.658 EV -0.056 @ DraftKings | career 200/316, season 16/23, last5 5/5, last10 8/10, vs MIN 7/10, away 105/161, month 12 past seasons 30/50, rest 1 day 116/180, opp defence tough 70/118, without Luka Doncic 4/4, with Austin Reaves 12/18, with Walker Kessler 15/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.4073,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6579,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.3899,
+   "prob_raw": 0.3544,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 116,
+     "n": 316,
+     "rate": 0.367,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 23,
+     "rate": 0.304,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 56,
+     "n": 161,
+     "rate": 0.348,
+     "split": "away"
+    },
+    {
+     "hits": 20,
+     "n": 50,
+     "rate": 0.4,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 64,
+     "n": 180,
+     "rate": 0.356,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 48,
+     "n": 118,
+     "rate": 0.407,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 6,
+     "n": 18,
+     "rate": 0.333,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 7,
+     "n": 22,
+     "rate": 0.318,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 1.5 ast (@ MIN): p=0.390 (raw 0.354) vs DraftKings implied 0.658 EV -0.407 @ DraftKings | career 116/316, season 7/23, last5 0/5, last10 2/10, vs MIN 3/10, away 56/161, month 12 past seasons 20/50, rest 1 day 64/180, opp defence tough 48/118, without Luka Doncic 0/4, with Austin Reaves 6/18, with Walker Kessler 7/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.2596,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6803,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5037,
+   "prob_raw": 0.4972,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 161,
+     "n": 316,
+     "rate": 0.509,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 23,
+     "rate": 0.435,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 85,
+     "n": 161,
+     "rate": 0.528,
+     "split": "away"
+    },
+    {
+     "hits": 26,
+     "n": 50,
+     "rate": 0.52,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 99,
+     "n": 180,
+     "rate": 0.55,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 45,
+     "n": 102,
+     "rate": 0.441,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 3,
+     "n": 4,
+     "rate": 0.75,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 7,
+     "n": 18,
+     "rate": 0.389,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 9,
+     "n": 22,
+     "rate": 0.409,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 1.5 fg3m (@ MIN): p=0.504 (raw 0.497) vs DraftKings implied 0.680 EV -0.260 @ DraftKings | career 161/316, season 10/23, last5 4/5, last10 6/10, vs MIN 6/10, away 85/161, month 12 past seasons 26/50, rest 1 day 99/180, opp defence tough 45/102, without Luka Doncic 3/4, with Austin Reaves 7/18, with Walker Kessler 9/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.2531,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6803,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5081,
+   "prob_raw": 0.5028,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 155,
+     "n": 316,
+     "rate": 0.491,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 23,
+     "rate": 0.565,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 76,
+     "n": 161,
+     "rate": 0.472,
+     "split": "away"
+    },
+    {
+     "hits": 24,
+     "n": 50,
+     "rate": 0.48,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 81,
+     "n": 180,
+     "rate": 0.45,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 57,
+     "n": 102,
+     "rate": 0.559,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 4,
+     "rate": 0.25,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 18,
+     "rate": 0.611,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 13,
+     "n": 22,
+     "rate": 0.591,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 1.5 fg3m (@ MIN): p=0.508 (raw 0.503) vs DraftKings implied 0.680 EV -0.253 @ DraftKings | career 155/316, season 13/23, last5 1/5, last10 4/10, vs MIN 4/10, away 76/161, month 12 past seasons 24/50, rest 1 day 81/180, opp defence tough 57/102, without Luka Doncic 1/4, with Austin Reaves 11/18, with Walker Kessler 13/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.0618,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5525,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5183,
+   "prob_raw": 0.5159,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 164,
+     "n": 316,
+     "rate": 0.519,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 85,
+     "n": 161,
+     "rate": 0.528,
+     "split": "away"
+    },
+    {
+     "hits": 24,
+     "n": 50,
+     "rate": 0.48,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 96,
+     "n": 180,
+     "rate": 0.533,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 58,
+     "n": 121,
+     "rate": 0.479,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 8,
+     "n": 18,
+     "rate": 0.444,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 9.5 pts (@ MIN): p=0.518 (raw 0.516) vs DraftKings implied 0.552 EV -0.062 @ DraftKings | career 164/316, season 12/23, last5 4/5, last10 6/10, vs MIN 6/10, away 85/161, month 12 past seasons 24/50, rest 1 day 96/180, opp defence tough 58/121, without Luka Doncic 4/4, with Austin Reaves 8/18, with Walker Kessler 11/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1069,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5525,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4934,
+   "prob_raw": 0.4841,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 152,
+     "n": 316,
+     "rate": 0.481,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 76,
+     "n": 161,
+     "rate": 0.472,
+     "split": "away"
+    },
+    {
+     "hits": 26,
+     "n": 50,
+     "rate": 0.52,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 84,
+     "n": 180,
+     "rate": 0.467,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 63,
+     "n": 121,
+     "rate": 0.521,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 10,
+     "n": 18,
+     "rate": 0.556,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 9.5 pts (@ MIN): p=0.493 (raw 0.484) vs DraftKings implied 0.552 EV -0.107 @ DraftKings | career 152/316, season 11/23, last5 1/5, last10 4/10, vs MIN 4/10, away 76/161, month 12 past seasons 26/50, rest 1 day 84/180, opp defence tough 63/121, without Luka Doncic 0/4, with Austin Reaves 10/18, with Walker Kessler 11/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.0721,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5333,
+   "prob_raw": 0.5349,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 182,
+     "n": 316,
+     "rate": 0.576,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 86,
+     "n": 161,
+     "rate": 0.534,
+     "split": "away"
+    },
+    {
+     "hits": 27,
+     "n": 50,
+     "rate": 0.54,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 102,
+     "n": 180,
+     "rate": 0.567,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 57,
+     "n": 106,
+     "rate": 0.538,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 6,
+     "n": 18,
+     "rate": 0.333,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 10,
+     "n": 22,
+     "rate": 0.455,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 2.5 reb (@ MIN): p=0.533 (raw 0.535) vs DraftKings implied 0.575 EV -0.072 @ DraftKings | career 182/316, season 11/23, last5 1/5, last10 4/10, vs MIN 7/10, away 86/161, month 12 past seasons 27/50, rest 1 day 102/180, opp defence tough 57/106, without Luka Doncic 2/4, with Austin Reaves 6/18, with Walker Kessler 10/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1675,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4784,
+   "prob_raw": 0.4651,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 134,
+     "n": 316,
+     "rate": 0.424,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 75,
+     "n": 161,
+     "rate": 0.466,
+     "split": "away"
+    },
+    {
+     "hits": 23,
+     "n": 50,
+     "rate": 0.46,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 78,
+     "n": 180,
+     "rate": 0.433,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 49,
+     "n": 106,
+     "rate": 0.462,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 18,
+     "rate": 0.667,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 12,
+     "n": 22,
+     "rate": 0.545,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 2.5 reb (@ MIN): p=0.478 (raw 0.465) vs DraftKings implied 0.575 EV -0.168 @ DraftKings | career 134/316, season 12/23, last5 4/5, last10 6/10, vs MIN 3/10, away 75/161, month 12 past seasons 23/50, rest 1 day 78/180, opp defence tough 49/106, without Luka Doncic 2/4, with Austin Reaves 12/18, with Walker Kessler 12/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
    "ev": -0.5059,
    "fair": null,
    "game_id": "401910129",
@@ -4573,7 +5713,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.2807,
    "prob_raw": 0.2265,
    "side": "over",
@@ -4668,7 +5808,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.7286,
    "prob_raw": 0.7735,
    "side": "under",
@@ -4763,7 +5903,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.44,
    "prob_raw": 0.4165,
    "side": "over",
@@ -4858,7 +5998,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5716,
    "prob_raw": 0.5835,
    "side": "under",
@@ -5143,7 +6283,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3025,
    "prob_raw": 0.2509,
    "side": "over",
@@ -5238,7 +6378,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.7073,
    "prob_raw": 0.7491,
    "side": "under",
@@ -5333,7 +6473,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4298,
    "prob_raw": 0.4037,
    "side": "over",
@@ -5428,7 +6568,7 @@
    "opp": "LAL",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5817,
    "prob_raw": 0.5963,
    "side": "under",
@@ -5713,7 +6853,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5689,
    "prob_raw": 0.5802,
    "side": "over",
@@ -5808,7 +6948,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4426,
    "prob_raw": 0.4198,
    "side": "under",
@@ -5903,7 +7043,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5492,
    "prob_raw": 0.5552,
    "side": "over",
@@ -5998,7 +7138,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4625,
    "prob_raw": 0.4448,
    "side": "under",
@@ -6473,7 +7613,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5524,
    "prob_raw": 0.5592,
    "side": "over",
@@ -6568,7 +7708,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4592,
    "prob_raw": 0.4408,
    "side": "under",
@@ -6663,7 +7803,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.549,
    "prob_raw": 0.5549,
    "side": "over",
@@ -6758,7 +7898,7 @@
    "opp": "LAL",
    "player": "LaMelo Ball",
    "player_id": "4432816",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4627,
    "prob_raw": 0.4451,
    "side": "under",
@@ -7983,6 +9123,386 @@
   {
    "book": "DraftKings",
    "date": "2026-12-16",
+   "ev": -0.2387,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5556,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.423,
+   "prob_raw": 0.3952,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 77,
+     "n": 225,
+     "rate": 0.342,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 24,
+     "rate": 0.583,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 11,
+     "rate": 0.364,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 37,
+     "n": 110,
+     "rate": 0.336,
+     "split": "away"
+    },
+    {
+     "hits": 10,
+     "n": 40,
+     "rate": 0.25,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 43,
+     "n": 125,
+     "rate": 0.344,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 24,
+     "n": 69,
+     "rate": 0.348,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 3,
+     "n": 4,
+     "rate": 0.75,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 19,
+     "rate": 0.579,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 12,
+     "n": 22,
+     "rate": 0.545,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Walker Kessler over 1.5 ast (@ MIN): p=0.423 (raw 0.395) vs DraftKings implied 0.556 EV -0.239 @ DraftKings | career 77/225, season 14/24, last5 3/5, last10 6/10, vs MIN 4/11, away 37/110, month 12 past seasons 10/40, rest 1 day 43/125, opp defence tough 24/69, without Luka Doncic 3/4, with Austin Reaves 11/19, with Quentin Grimes 12/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": 0.0593,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5556,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5885,
+   "prob_raw": 0.6048,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 148,
+     "n": 225,
+     "rate": 0.658,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 24,
+     "rate": 0.417,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 11,
+     "rate": 0.636,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 73,
+     "n": 110,
+     "rate": 0.664,
+     "split": "away"
+    },
+    {
+     "hits": 30,
+     "n": 40,
+     "rate": 0.75,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 82,
+     "n": 125,
+     "rate": 0.656,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 45,
+     "n": 69,
+     "rate": 0.652,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 4,
+     "rate": 0.25,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 8,
+     "n": 19,
+     "rate": 0.421,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 10,
+     "n": 22,
+     "rate": 0.455,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Walker Kessler under 1.5 ast (@ MIN): p=0.589 (raw 0.605) vs DraftKings implied 0.556 EV +0.059 @ DraftKings | career 148/225, season 10/24, last5 2/5, last10 4/10, vs MIN 7/11, away 73/110, month 12 past seasons 30/40, rest 1 day 82/125, opp defence tough 45/69, without Luka Doncic 1/4, with Austin Reaves 8/19, with Quentin Grimes 10/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.3051,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5376,
+   "k": 40.0,
+   "line": 11.5,
+   "opp": "MIN",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.3736,
+   "prob_raw": 0.3345,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 71,
+     "n": 225,
+     "rate": 0.316,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 24,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 11,
+     "rate": 0.273,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 30,
+     "n": 110,
+     "rate": 0.273,
+     "split": "away"
+    },
+    {
+     "hits": 9,
+     "n": 40,
+     "rate": 0.225,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 38,
+     "n": 125,
+     "rate": 0.304,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 18,
+     "n": 73,
+     "rate": 0.247,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 9,
+     "n": 19,
+     "rate": 0.474,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Walker Kessler over 11.5 pts (@ MIN): p=0.374 (raw 0.335) vs DraftKings implied 0.538 EV -0.305 @ DraftKings | career 71/225, season 12/24, last5 1/5, last10 2/10, vs MIN 3/11, away 30/110, month 12 past seasons 9/40, rest 1 day 38/125, opp defence tough 18/73, without Luka Doncic 2/4, with Austin Reaves 9/19, with Quentin Grimes 11/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": 0.1854,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5376,
+   "k": 40.0,
+   "line": 11.5,
+   "opp": "MIN",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.6373,
+   "prob_raw": 0.6655,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 154,
+     "n": 225,
+     "rate": 0.684,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 24,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 11,
+     "rate": 0.727,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 80,
+     "n": 110,
+     "rate": 0.727,
+     "split": "away"
+    },
+    {
+     "hits": 31,
+     "n": 40,
+     "rate": 0.775,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 87,
+     "n": 125,
+     "rate": 0.696,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 55,
+     "n": 73,
+     "rate": 0.753,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 10,
+     "n": 19,
+     "rate": 0.526,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 22,
+     "rate": 0.5,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Walker Kessler under 11.5 pts (@ MIN): p=0.637 (raw 0.665) vs DraftKings implied 0.538 EV +0.185 @ DraftKings | career 154/225, season 12/24, last5 4/5, last10 8/10, vs MIN 8/11, away 80/110, month 12 past seasons 31/40, rest 1 day 87/125, opp defence tough 55/73, without Luka Doncic 2/4, with Austin Reaves 10/19, with Quentin Grimes 11/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
    "ev": -0.4332,
    "fair": null,
    "game_id": "401910129",
@@ -8183,7 +9703,7 @@
    "opp": "MIN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4416,
    "prob_raw": 0.4185,
    "side": "over",
@@ -8278,7 +9798,7 @@
    "opp": "MIN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.57,
    "prob_raw": 0.5815,
    "side": "under",
@@ -8553,6 +10073,576 @@
   {
    "book": "DraftKings",
    "date": "2026-12-16",
+   "ev": 0.0219,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6849,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.6999,
+   "prob_raw": 0.7406,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 162,
+     "n": 230,
+     "rate": 0.704,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 22,
+     "rate": 0.818,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 82,
+     "n": 116,
+     "rate": 0.707,
+     "split": "away"
+    },
+    {
+     "hits": 17,
+     "n": 33,
+     "rate": 0.515,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 101,
+     "n": 127,
+     "rate": 0.795,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 54,
+     "n": 74,
+     "rate": 0.73,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 3,
+     "rate": 0.667,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 14,
+     "n": 16,
+     "rate": 0.875,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 18,
+     "n": 21,
+     "rate": 0.857,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 0.5 fg3m (@ MIN): p=0.700 (raw 0.741) vs DraftKings implied 0.685 EV +0.022 @ DraftKings | career 162/230, season 18/22, last5 4/5, last10 8/10, vs MIN 4/7, away 82/116, month 12 past seasons 17/33, rest 1 day 101/127, opp defence tough 54/74, without Luka Doncic 2/3, with Austin Reaves 14/16, with Walker Kessler 18/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.5474,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6849,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.31,
+   "prob_raw": 0.2594,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 68,
+     "n": 230,
+     "rate": 0.296,
+     "split": "career"
+    },
+    {
+     "hits": 4,
+     "n": 22,
+     "rate": 0.182,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 34,
+     "n": 116,
+     "rate": 0.293,
+     "split": "away"
+    },
+    {
+     "hits": 16,
+     "n": 33,
+     "rate": 0.485,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 26,
+     "n": 127,
+     "rate": 0.205,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 20,
+     "n": 74,
+     "rate": 0.27,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 3,
+     "rate": 0.333,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 2,
+     "n": 16,
+     "rate": 0.125,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 3,
+     "n": 21,
+     "rate": 0.143,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 0.5 fg3m (@ MIN): p=0.310 (raw 0.259) vs DraftKings implied 0.685 EV -0.547 @ DraftKings | career 68/230, season 4/22, last5 1/5, last10 2/10, vs MIN 3/7, away 34/116, month 12 past seasons 16/33, rest 1 day 26/127, opp defence tough 20/74, without Luka Doncic 1/3, with Austin Reaves 2/16, with Walker Kessler 3/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": 0.0607,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 6.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5993,
+   "prob_raw": 0.6183,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 140,
+     "n": 230,
+     "rate": 0.609,
+     "split": "career"
+    },
+    {
+     "hits": 15,
+     "n": 22,
+     "rate": 0.682,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 74,
+     "n": 116,
+     "rate": 0.638,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 33,
+     "rate": 0.333,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 85,
+     "n": 127,
+     "rate": 0.669,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 36,
+     "n": 66,
+     "rate": 0.545,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 3,
+     "rate": 0.333,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 16,
+     "rate": 0.75,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 21,
+     "rate": 0.714,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 6.5 pts (@ MIN): p=0.599 (raw 0.618) vs DraftKings implied 0.565 EV +0.061 @ DraftKings | career 140/230, season 15/22, last5 3/5, last10 5/10, vs MIN 4/7, away 74/116, month 12 past seasons 11/33, rest 1 day 85/127, opp defence tough 36/66, without Luka Doncic 1/3, with Austin Reaves 12/16, with Walker Kessler 15/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.2706,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 6.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4121,
+   "prob_raw": 0.3817,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 90,
+     "n": 230,
+     "rate": 0.391,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 22,
+     "rate": 0.318,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 42,
+     "n": 116,
+     "rate": 0.362,
+     "split": "away"
+    },
+    {
+     "hits": 22,
+     "n": 33,
+     "rate": 0.667,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 42,
+     "n": 127,
+     "rate": 0.331,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 30,
+     "n": 66,
+     "rate": 0.455,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 3,
+     "rate": 0.667,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 4,
+     "n": 16,
+     "rate": 0.25,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 6,
+     "n": 21,
+     "rate": 0.286,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 6.5 pts (@ MIN): p=0.412 (raw 0.382) vs DraftKings implied 0.565 EV -0.271 @ DraftKings | career 90/230, season 7/22, last5 2/5, last10 5/10, vs MIN 3/7, away 42/116, month 12 past seasons 22/33, rest 1 day 42/127, opp defence tough 30/66, without Luka Doncic 2/3, with Austin Reaves 4/16, with Walker Kessler 6/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.0674,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.536,
+   "prob_raw": 0.5383,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 126,
+     "n": 230,
+     "rate": 0.548,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 22,
+     "rate": 0.455,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 7,
+     "rate": 0.143,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 63,
+     "n": 116,
+     "rate": 0.543,
+     "split": "away"
+    },
+    {
+     "hits": 17,
+     "n": 33,
+     "rate": 0.515,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 76,
+     "n": 127,
+     "rate": 0.598,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 38,
+     "n": 65,
+     "rate": 0.585,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 3,
+     "rate": 0.333,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 9,
+     "n": 16,
+     "rate": 0.562,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 10,
+     "n": 21,
+     "rate": 0.476,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 2.5 reb (@ MIN): p=0.536 (raw 0.538) vs DraftKings implied 0.575 EV -0.067 @ DraftKings | career 126/230, season 10/22, last5 4/5, last10 6/10, vs MIN 1/7, away 63/116, month 12 past seasons 17/33, rest 1 day 76/127, opp defence tough 38/65, without Luka Doncic 1/3, with Austin Reaves 9/16, with Walker Kessler 10/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1722,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4758,
+   "prob_raw": 0.4617,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 104,
+     "n": 230,
+     "rate": 0.452,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 22,
+     "rate": 0.545,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 7,
+     "rate": 0.857,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 53,
+     "n": 116,
+     "rate": 0.457,
+     "split": "away"
+    },
+    {
+     "hits": 16,
+     "n": 33,
+     "rate": 0.485,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 51,
+     "n": 127,
+     "rate": 0.402,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 27,
+     "n": 65,
+     "rate": 0.415,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 2,
+     "n": 3,
+     "rate": 0.667,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 7,
+     "n": 16,
+     "rate": 0.438,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 21,
+     "rate": 0.524,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 2.5 reb (@ MIN): p=0.476 (raw 0.462) vs DraftKings implied 0.575 EV -0.172 @ DraftKings | career 104/230, season 12/22, last5 1/5, last10 4/10, vs MIN 6/7, away 53/116, month 12 past seasons 16/33, rest 1 day 51/127, opp defence tough 27/65, without Luka Doncic 2/3, with Austin Reaves 7/16, with Walker Kessler 11/21"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
    "ev": -0.0097,
    "fair": null,
    "game_id": "401910129",
@@ -8753,7 +10843,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4302,
    "prob_raw": 0.4043,
    "side": "over",
@@ -8848,7 +10938,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5812,
    "prob_raw": 0.5957,
    "side": "under",
@@ -8943,7 +11033,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3401,
    "prob_raw": 0.2944,
    "side": "over",
@@ -9038,7 +11128,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6704,
    "prob_raw": 0.7056,
    "side": "under",
@@ -9323,7 +11413,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.4215,
    "prob_raw": 0.3934,
    "side": "over",
@@ -9418,7 +11508,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.5899,
    "prob_raw": 0.6066,
    "side": "under",
@@ -9513,7 +11603,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.3976,
    "prob_raw": 0.3637,
    "side": "over",
@@ -9608,7 +11698,7 @@
    "opp": "LAL",
    "player": "Jonathan Kuminga",
    "player_id": "4433247",
-   "price_observed_at": "2026-12-17T01:34:08Z",
+   "price_observed_at": "2026-12-17T01:38:50Z",
    "prob": 0.6136,
    "prob_raw": 0.6363,
    "side": "under",
@@ -9689,6 +11779,386 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Jonathan Kuminga under 5.5 reb (vs LAL): p=0.614 (raw 0.636) vs DraftKings implied 0.552 EV +0.111 @ DraftKings | career 186/274, season 14/26, last5 3/5, last10 6/10, vs LAL 9/15, home 95/139, month 12 past seasons 26/45, rest 1 day 101/152, opp defence tough 63/88, with Jaden McDaniels 13/25, with Ayo Dosunmu 14/26, with Rudy Gobert 14/24"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1996,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6452,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5164,
+   "prob_raw": 0.5134,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 121,
+     "n": 250,
+     "rate": 0.484,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 24,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 9,
+     "rate": 0.333,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 57,
+     "n": 125,
+     "rate": 0.456,
+     "split": "away"
+    },
+    {
+     "hits": 14,
+     "n": 34,
+     "rate": 0.412,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 78,
+     "n": 133,
+     "rate": 0.586,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 31,
+     "n": 76,
+     "rate": 0.408,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 13,
+     "n": 30,
+     "rate": 0.433,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 33,
+     "n": 73,
+     "rate": 0.452,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 23,
+     "rate": 0.652,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 1.5 ast (@ MIN): p=0.516 (raw 0.513) vs DraftKings implied 0.645 EV -0.200 @ DraftKings | career 121/250, season 16/24, last5 4/5, last10 6/10, vs MIN 3/9, away 57/125, month 12 past seasons 14/34, rest 1 day 78/133, opp defence tough 31/76, without Luka Doncic 13/30, with Austin Reaves 33/73, with Walker Kessler 15/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.2322,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6452,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4954,
+   "prob_raw": 0.4866,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 129,
+     "n": 250,
+     "rate": 0.516,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 24,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 9,
+     "rate": 0.667,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 68,
+     "n": 125,
+     "rate": 0.544,
+     "split": "away"
+    },
+    {
+     "hits": 20,
+     "n": 34,
+     "rate": 0.588,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 55,
+     "n": 133,
+     "rate": 0.414,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 45,
+     "n": 76,
+     "rate": 0.592,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 17,
+     "n": 30,
+     "rate": 0.567,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 40,
+     "n": 73,
+     "rate": 0.548,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 8,
+     "n": 23,
+     "rate": 0.348,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 1.5 ast (@ MIN): p=0.495 (raw 0.487) vs DraftKings implied 0.645 EV -0.232 @ DraftKings | career 129/250, season 8/24, last5 1/5, last10 4/10, vs MIN 6/9, away 68/125, month 12 past seasons 20/34, rest 1 day 55/133, opp defence tough 45/76, without Luka Doncic 17/30, with Austin Reaves 40/73, with Walker Kessler 8/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.042,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5207,
+   "prob_raw": 0.5188,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 132,
+     "n": 250,
+     "rate": 0.528,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 24,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 9,
+     "rate": 0.444,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 67,
+     "n": 125,
+     "rate": 0.536,
+     "split": "away"
+    },
+    {
+     "hits": 15,
+     "n": 34,
+     "rate": 0.441,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 82,
+     "n": 133,
+     "rate": 0.617,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 34,
+     "n": 76,
+     "rate": 0.447,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 15,
+     "n": 30,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 36,
+     "n": 73,
+     "rate": 0.493,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 5.5 pts (@ MIN): p=0.521 (raw 0.519) vs DraftKings implied 0.543 EV -0.042 @ DraftKings | career 132/250, season 12/24, last5 2/5, last10 5/10, vs MIN 4/9, away 67/125, month 12 past seasons 15/34, rest 1 day 82/133, opp defence tough 34/76, without Luka Doncic 15/30, with Austin Reaves 36/73, with Walker Kessler 12/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.0964,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.4911,
+   "prob_raw": 0.4812,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 118,
+     "n": 250,
+     "rate": 0.472,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 24,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 9,
+     "rate": 0.556,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 58,
+     "n": 125,
+     "rate": 0.464,
+     "split": "away"
+    },
+    {
+     "hits": 19,
+     "n": 34,
+     "rate": 0.559,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 51,
+     "n": 133,
+     "rate": 0.383,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 42,
+     "n": 76,
+     "rate": 0.553,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 15,
+     "n": 30,
+     "rate": 0.5,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 37,
+     "n": 73,
+     "rate": 0.507,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 5.5 pts (@ MIN): p=0.491 (raw 0.481) vs DraftKings implied 0.543 EV -0.096 @ DraftKings | career 118/250, season 12/24, last5 3/5, last10 5/10, vs MIN 5/9, away 58/125, month 12 past seasons 19/34, rest 1 day 51/133, opp defence tough 42/76, without Luka Doncic 15/30, with Austin Reaves 37/73, with Walker Kessler 11/23"
   },
   {
    "book": "DraftKings",
@@ -9883,6 +12353,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-16",
+   "ev": -0.1832,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6135,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5011,
+   "prob_raw": 0.4939,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 118,
+     "n": 250,
+     "rate": 0.472,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 24,
+     "rate": 0.542,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 9,
+     "rate": 0.333,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 62,
+     "n": 125,
+     "rate": 0.496,
+     "split": "away"
+    },
+    {
+     "hits": 13,
+     "n": 34,
+     "rate": 0.382,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 70,
+     "n": 133,
+     "rate": 0.526,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 34,
+     "n": 77,
+     "rate": 0.442,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 17,
+     "n": 30,
+     "rate": 0.567,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 35,
+     "n": 73,
+     "rate": 0.479,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 3.5 reb (@ MIN): p=0.501 (raw 0.494) vs DraftKings implied 0.614 EV -0.183 @ DraftKings | career 118/250, season 13/24, last5 4/5, last10 7/10, vs MIN 3/9, away 62/125, month 12 past seasons 13/34, rest 1 day 70/133, opp defence tough 34/77, without Luka Doncic 17/30, with Austin Reaves 35/73, with Walker Kessler 12/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
+   "ev": -0.1677,
+   "fair": null,
+   "game_id": "401910129",
+   "home": false,
+   "implied": 0.6135,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "MIN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-17T01:38:50Z",
+   "prob": 0.5106,
+   "prob_raw": 0.5061,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 132,
+     "n": 250,
+     "rate": 0.528,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 24,
+     "rate": 0.458,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 9,
+     "rate": 0.667,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 63,
+     "n": 125,
+     "rate": 0.504,
+     "split": "away"
+    },
+    {
+     "hits": 21,
+     "n": 34,
+     "rate": 0.618,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 63,
+     "n": 133,
+     "rate": 0.474,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 43,
+     "n": 77,
+     "rate": 0.558,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 13,
+     "n": 30,
+     "rate": 0.433,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 38,
+     "n": 73,
+     "rate": 0.521,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 3.5 reb (@ MIN): p=0.511 (raw 0.506) vs DraftKings implied 0.614 EV -0.168 @ DraftKings | career 132/250, season 11/24, last5 1/5, last10 3/10, vs MIN 6/9, away 63/125, month 12 past seasons 21/34, rest 1 day 63/133, opp defence tough 43/77, without Luka Doncic 13/30, with Austin Reaves 38/73, with Walker Kessler 11/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-16",
    "ev": -0.3421,
    "fair": null,
    "game_id": "401910129",
@@ -10069,2669 +12729,9 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Jake LaRavia under 4.5 reb (@ MIN): p=0.617 (raw 0.641) vs DraftKings implied 0.599 EV +0.031 @ DraftKings | career 163/250, season 15/24, last5 3/5, last10 5/10, vs MIN 6/9, away 78/125, month 12 past seasons 25/34, rest 1 day 80/133, opp defence tough 53/77, without Luka Doncic 17/30, with Austin Reaves 48/73, with Walker Kessler 15/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.3988,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 22.5,
-   "opp": "MIN",
-   "player": "Austin Reaves",
-   "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.3303,
-   "prob_raw": 0.2829,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 84,
-     "n": 324,
-     "rate": 0.259,
-     "split": "career"
-    },
-    {
-     "hits": 11,
-     "n": 19,
-     "rate": 0.579,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 19,
-     "rate": 0.211,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 37,
-     "n": 158,
-     "rate": 0.234,
-     "split": "away"
-    },
-    {
-     "hits": 8,
-     "n": 44,
-     "rate": 0.182,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 49,
-     "n": 196,
-     "rate": 0.25,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 24,
-     "n": 111,
-     "rate": 0.216,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 43,
-     "n": 237,
-     "rate": 0.181,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 11,
-     "n": 19,
-     "rate": 0.579,
-     "split": "with Walker Kessler"
-    },
-    {
-     "hits": 11,
-     "n": 18,
-     "rate": 0.611,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Austin Reaves over 22.5 pts (@ MIN): p=0.330 (raw 0.283) vs DraftKings implied 0.549 EV -0.399 @ DraftKings | career 84/324, season 11/19, last5 3/5, last10 6/10, vs MIN 4/19, away 37/158, month 12 past seasons 8/44, rest 1 day 49/196, opp defence tough 24/111, without Luka Doncic 43/237, with Walker Kessler 11/19, with Quentin Grimes 11/18"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": 0.2376,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 22.5,
-   "opp": "MIN",
-   "player": "Austin Reaves",
-   "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.68,
-   "prob_raw": 0.7171,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 240,
-     "n": 324,
-     "rate": 0.741,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 19,
-     "rate": 0.421,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 15,
-     "n": 19,
-     "rate": 0.789,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 121,
-     "n": 158,
-     "rate": 0.766,
-     "split": "away"
-    },
-    {
-     "hits": 36,
-     "n": 44,
-     "rate": 0.818,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 147,
-     "n": 196,
-     "rate": 0.75,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 87,
-     "n": 111,
-     "rate": 0.784,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 194,
-     "n": 237,
-     "rate": 0.819,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 8,
-     "n": 19,
-     "rate": 0.421,
-     "split": "with Walker Kessler"
-    },
-    {
-     "hits": 7,
-     "n": 18,
-     "rate": 0.389,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Austin Reaves under 22.5 pts (@ MIN): p=0.680 (raw 0.717) vs DraftKings implied 0.549 EV +0.238 @ DraftKings | career 240/324, season 8/19, last5 2/5, last10 4/10, vs MIN 15/19, away 121/158, month 12 past seasons 36/44, rest 1 day 147/196, opp defence tough 87/111, without Luka Doncic 194/237, with Walker Kessler 8/19, with Quentin Grimes 7/18"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.0618,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5525,
-   "k": 40.0,
-   "line": 9.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5183,
-   "prob_raw": 0.5159,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 164,
-     "n": 316,
-     "rate": 0.519,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 23,
-     "rate": 0.522,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 85,
-     "n": 161,
-     "rate": 0.528,
-     "split": "away"
-    },
-    {
-     "hits": 24,
-     "n": 50,
-     "rate": 0.48,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 96,
-     "n": 180,
-     "rate": 0.533,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 58,
-     "n": 121,
-     "rate": 0.479,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 4,
-     "n": 4,
-     "rate": 1.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 8,
-     "n": 18,
-     "rate": 0.444,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 22,
-     "rate": 0.5,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 9.5 pts (@ MIN): p=0.518 (raw 0.516) vs DraftKings implied 0.552 EV -0.062 @ DraftKings | career 164/316, season 12/23, last5 4/5, last10 6/10, vs MIN 6/10, away 85/161, month 12 past seasons 24/50, rest 1 day 96/180, opp defence tough 58/121, without Luka Doncic 4/4, with Austin Reaves 8/18, with Walker Kessler 11/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1069,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5525,
-   "k": 40.0,
-   "line": 9.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4934,
-   "prob_raw": 0.4841,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 152,
-     "n": 316,
-     "rate": 0.481,
-     "split": "career"
-    },
-    {
-     "hits": 11,
-     "n": 23,
-     "rate": 0.478,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 76,
-     "n": 161,
-     "rate": 0.472,
-     "split": "away"
-    },
-    {
-     "hits": 26,
-     "n": 50,
-     "rate": 0.52,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 84,
-     "n": 180,
-     "rate": 0.467,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 63,
-     "n": 121,
-     "rate": 0.521,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 0,
-     "n": 4,
-     "rate": 0.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 10,
-     "n": 18,
-     "rate": 0.556,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 22,
-     "rate": 0.5,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Quentin Grimes under 9.5 pts (@ MIN): p=0.493 (raw 0.484) vs DraftKings implied 0.552 EV -0.107 @ DraftKings | career 152/316, season 11/23, last5 1/5, last10 4/10, vs MIN 4/10, away 76/161, month 12 past seasons 26/50, rest 1 day 84/180, opp defence tough 63/121, without Luka Doncic 0/4, with Austin Reaves 10/18, with Walker Kessler 11/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.3051,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5376,
-   "k": 40.0,
-   "line": 11.5,
-   "opp": "MIN",
-   "player": "Walker Kessler",
-   "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.3736,
-   "prob_raw": 0.3345,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 71,
-     "n": 225,
-     "rate": 0.316,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 24,
-     "rate": 0.5,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 11,
-     "rate": 0.273,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 30,
-     "n": 110,
-     "rate": 0.273,
-     "split": "away"
-    },
-    {
-     "hits": 9,
-     "n": 40,
-     "rate": 0.225,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 38,
-     "n": 125,
-     "rate": 0.304,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 18,
-     "n": 73,
-     "rate": 0.247,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 4,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 9,
-     "n": 19,
-     "rate": 0.474,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 22,
-     "rate": 0.5,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Walker Kessler over 11.5 pts (@ MIN): p=0.374 (raw 0.335) vs DraftKings implied 0.538 EV -0.305 @ DraftKings | career 71/225, season 12/24, last5 1/5, last10 2/10, vs MIN 3/11, away 30/110, month 12 past seasons 9/40, rest 1 day 38/125, opp defence tough 18/73, without Luka Doncic 2/4, with Austin Reaves 9/19, with Quentin Grimes 11/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": 0.1854,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5376,
-   "k": 40.0,
-   "line": 11.5,
-   "opp": "MIN",
-   "player": "Walker Kessler",
-   "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.6373,
-   "prob_raw": 0.6655,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 154,
-     "n": 225,
-     "rate": 0.684,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 24,
-     "rate": 0.5,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 11,
-     "rate": 0.727,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 80,
-     "n": 110,
-     "rate": 0.727,
-     "split": "away"
-    },
-    {
-     "hits": 31,
-     "n": 40,
-     "rate": 0.775,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 87,
-     "n": 125,
-     "rate": 0.696,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 55,
-     "n": 73,
-     "rate": 0.753,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 4,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 10,
-     "n": 19,
-     "rate": 0.526,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 22,
-     "rate": 0.5,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Walker Kessler under 11.5 pts (@ MIN): p=0.637 (raw 0.665) vs DraftKings implied 0.538 EV +0.185 @ DraftKings | career 154/225, season 12/24, last5 4/5, last10 8/10, vs MIN 8/11, away 80/110, month 12 past seasons 31/40, rest 1 day 87/125, opp defence tough 55/73, without Luka Doncic 2/4, with Austin Reaves 10/19, with Quentin Grimes 11/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": 0.0607,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.565,
-   "k": 40.0,
-   "line": 6.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5993,
-   "prob_raw": 0.6183,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 140,
-     "n": 230,
-     "rate": 0.609,
-     "split": "career"
-    },
-    {
-     "hits": 15,
-     "n": 22,
-     "rate": 0.682,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 7,
-     "rate": 0.571,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 74,
-     "n": 116,
-     "rate": 0.638,
-     "split": "away"
-    },
-    {
-     "hits": 11,
-     "n": 33,
-     "rate": 0.333,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 85,
-     "n": 127,
-     "rate": 0.669,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 36,
-     "n": 66,
-     "rate": 0.545,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 3,
-     "rate": 0.333,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 12,
-     "n": 16,
-     "rate": 0.75,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 15,
-     "n": 21,
-     "rate": 0.714,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Ziaire Williams over 6.5 pts (@ MIN): p=0.599 (raw 0.618) vs DraftKings implied 0.565 EV +0.061 @ DraftKings | career 140/230, season 15/22, last5 3/5, last10 5/10, vs MIN 4/7, away 74/116, month 12 past seasons 11/33, rest 1 day 85/127, opp defence tough 36/66, without Luka Doncic 1/3, with Austin Reaves 12/16, with Walker Kessler 15/21"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.2706,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.565,
-   "k": 40.0,
-   "line": 6.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4121,
-   "prob_raw": 0.3817,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 90,
-     "n": 230,
-     "rate": 0.391,
-     "split": "career"
-    },
-    {
-     "hits": 7,
-     "n": 22,
-     "rate": 0.318,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 7,
-     "rate": 0.429,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 42,
-     "n": 116,
-     "rate": 0.362,
-     "split": "away"
-    },
-    {
-     "hits": 22,
-     "n": 33,
-     "rate": 0.667,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 42,
-     "n": 127,
-     "rate": 0.331,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 30,
-     "n": 66,
-     "rate": 0.455,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 3,
-     "rate": 0.667,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 4,
-     "n": 16,
-     "rate": 0.25,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 6,
-     "n": 21,
-     "rate": 0.286,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Ziaire Williams under 6.5 pts (@ MIN): p=0.412 (raw 0.382) vs DraftKings implied 0.565 EV -0.271 @ DraftKings | career 90/230, season 7/22, last5 2/5, last10 5/10, vs MIN 3/7, away 42/116, month 12 past seasons 22/33, rest 1 day 42/127, opp defence tough 30/66, without Luka Doncic 2/3, with Austin Reaves 4/16, with Walker Kessler 6/21"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.042,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5207,
-   "prob_raw": 0.5188,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 132,
-     "n": 250,
-     "rate": 0.528,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 24,
-     "rate": 0.5,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 9,
-     "rate": 0.444,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 67,
-     "n": 125,
-     "rate": 0.536,
-     "split": "away"
-    },
-    {
-     "hits": 15,
-     "n": 34,
-     "rate": 0.441,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 82,
-     "n": 133,
-     "rate": 0.617,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 34,
-     "n": 76,
-     "rate": 0.447,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 15,
-     "n": 30,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 36,
-     "n": 73,
-     "rate": 0.493,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 12,
-     "n": 23,
-     "rate": 0.522,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Jake LaRavia over 5.5 pts (@ MIN): p=0.521 (raw 0.519) vs DraftKings implied 0.543 EV -0.042 @ DraftKings | career 132/250, season 12/24, last5 2/5, last10 5/10, vs MIN 4/9, away 67/125, month 12 past seasons 15/34, rest 1 day 82/133, opp defence tough 34/76, without Luka Doncic 15/30, with Austin Reaves 36/73, with Walker Kessler 12/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.0964,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4911,
-   "prob_raw": 0.4812,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 118,
-     "n": 250,
-     "rate": 0.472,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 24,
-     "rate": 0.5,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 5,
-     "n": 9,
-     "rate": 0.556,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 58,
-     "n": 125,
-     "rate": 0.464,
-     "split": "away"
-    },
-    {
-     "hits": 19,
-     "n": 34,
-     "rate": 0.559,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 51,
-     "n": 133,
-     "rate": 0.383,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 42,
-     "n": 76,
-     "rate": 0.553,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 15,
-     "n": 30,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 37,
-     "n": 73,
-     "rate": 0.507,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 23,
-     "rate": 0.478,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Jake LaRavia under 5.5 pts (@ MIN): p=0.491 (raw 0.481) vs DraftKings implied 0.543 EV -0.096 @ DraftKings | career 118/250, season 12/24, last5 3/5, last10 5/10, vs MIN 5/9, away 58/125, month 12 past seasons 19/34, rest 1 day 51/133, opp defence tough 42/76, without Luka Doncic 15/30, with Austin Reaves 37/73, with Walker Kessler 11/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1156,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5814,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "MIN",
-   "player": "Austin Reaves",
-   "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5142,
-   "prob_raw": 0.5106,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 171,
-     "n": 324,
-     "rate": 0.528,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 19,
-     "rate": 0.526,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 7,
-     "n": 19,
-     "rate": 0.368,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 77,
-     "n": 158,
-     "rate": 0.487,
-     "split": "away"
-    },
-    {
-     "hits": 20,
-     "n": 44,
-     "rate": 0.455,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 106,
-     "n": 196,
-     "rate": 0.541,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 51,
-     "n": 110,
-     "rate": 0.464,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 127,
-     "n": 237,
-     "rate": 0.536,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 10,
-     "n": 19,
-     "rate": 0.526,
-     "split": "with Walker Kessler"
-    },
-    {
-     "hits": 9,
-     "n": 18,
-     "rate": 0.5,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Austin Reaves over 4.5 ast (@ MIN): p=0.514 (raw 0.511) vs DraftKings implied 0.581 EV -0.116 @ DraftKings | career 171/324, season 10/19, last5 3/5, last10 5/10, vs MIN 7/19, away 77/158, month 12 past seasons 20/44, rest 1 day 106/196, opp defence tough 51/110, without Luka Doncic 127/237, with Walker Kessler 10/19, with Quentin Grimes 9/18"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1442,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5814,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "MIN",
-   "player": "Austin Reaves",
-   "player_id": "4066457",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4975,
-   "prob_raw": 0.4894,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 153,
-     "n": 324,
-     "rate": 0.472,
-     "split": "career"
-    },
-    {
-     "hits": 9,
-     "n": 19,
-     "rate": 0.474,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 12,
-     "n": 19,
-     "rate": 0.632,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 81,
-     "n": 158,
-     "rate": 0.513,
-     "split": "away"
-    },
-    {
-     "hits": 24,
-     "n": 44,
-     "rate": 0.545,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 90,
-     "n": 196,
-     "rate": 0.459,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 59,
-     "n": 110,
-     "rate": 0.536,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 110,
-     "n": 237,
-     "rate": 0.464,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 9,
-     "n": 19,
-     "rate": 0.474,
-     "split": "with Walker Kessler"
-    },
-    {
-     "hits": 9,
-     "n": 18,
-     "rate": 0.5,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Austin Reaves under 4.5 ast (@ MIN): p=0.497 (raw 0.489) vs DraftKings implied 0.581 EV -0.144 @ DraftKings | career 153/324, season 9/19, last5 2/5, last10 5/10, vs MIN 12/19, away 81/158, month 12 past seasons 24/44, rest 1 day 90/196, opp defence tough 59/110, without Luka Doncic 110/237, with Walker Kessler 9/19, with Quentin Grimes 9/18"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.0558,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6579,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.6212,
-   "prob_raw": 0.6456,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 200,
-     "n": 316,
-     "rate": 0.633,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 23,
-     "rate": 0.696,
-     "split": "season"
-    },
-    {
-     "hits": 5,
-     "n": 5,
-     "rate": 1.0,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 7,
-     "n": 10,
-     "rate": 0.7,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 105,
-     "n": 161,
-     "rate": 0.652,
-     "split": "away"
-    },
-    {
-     "hits": 30,
-     "n": 50,
-     "rate": 0.6,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 116,
-     "n": 180,
-     "rate": 0.644,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 70,
-     "n": 118,
-     "rate": 0.593,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 4,
-     "n": 4,
-     "rate": 1.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 12,
-     "n": 18,
-     "rate": 0.667,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 15,
-     "n": 22,
-     "rate": 0.682,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 1.5 ast (@ MIN): p=0.621 (raw 0.646) vs DraftKings implied 0.658 EV -0.056 @ DraftKings | career 200/316, season 16/23, last5 5/5, last10 8/10, vs MIN 7/10, away 105/161, month 12 past seasons 30/50, rest 1 day 116/180, opp defence tough 70/118, without Luka Doncic 4/4, with Austin Reaves 12/18, with Walker Kessler 15/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.4073,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6579,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.3899,
-   "prob_raw": 0.3544,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 116,
-     "n": 316,
-     "rate": 0.367,
-     "split": "career"
-    },
-    {
-     "hits": 7,
-     "n": 23,
-     "rate": 0.304,
-     "split": "season"
-    },
-    {
-     "hits": 0,
-     "n": 5,
-     "rate": 0.0,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 56,
-     "n": 161,
-     "rate": 0.348,
-     "split": "away"
-    },
-    {
-     "hits": 20,
-     "n": 50,
-     "rate": 0.4,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 64,
-     "n": 180,
-     "rate": 0.356,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 48,
-     "n": 118,
-     "rate": 0.407,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 0,
-     "n": 4,
-     "rate": 0.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 6,
-     "n": 18,
-     "rate": 0.333,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 7,
-     "n": 22,
-     "rate": 0.318,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Quentin Grimes under 1.5 ast (@ MIN): p=0.390 (raw 0.354) vs DraftKings implied 0.658 EV -0.407 @ DraftKings | career 116/316, season 7/23, last5 0/5, last10 2/10, vs MIN 3/10, away 56/161, month 12 past seasons 20/50, rest 1 day 64/180, opp defence tough 48/118, without Luka Doncic 0/4, with Austin Reaves 6/18, with Walker Kessler 7/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.2387,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5556,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Walker Kessler",
-   "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.423,
-   "prob_raw": 0.3952,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 77,
-     "n": 225,
-     "rate": 0.342,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 24,
-     "rate": 0.583,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 11,
-     "rate": 0.364,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 37,
-     "n": 110,
-     "rate": 0.336,
-     "split": "away"
-    },
-    {
-     "hits": 10,
-     "n": 40,
-     "rate": 0.25,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 43,
-     "n": 125,
-     "rate": 0.344,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 24,
-     "n": 69,
-     "rate": 0.348,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 3,
-     "n": 4,
-     "rate": 0.75,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 11,
-     "n": 19,
-     "rate": 0.579,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 12,
-     "n": 22,
-     "rate": 0.545,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Walker Kessler over 1.5 ast (@ MIN): p=0.423 (raw 0.395) vs DraftKings implied 0.556 EV -0.239 @ DraftKings | career 77/225, season 14/24, last5 3/5, last10 6/10, vs MIN 4/11, away 37/110, month 12 past seasons 10/40, rest 1 day 43/125, opp defence tough 24/69, without Luka Doncic 3/4, with Austin Reaves 11/19, with Quentin Grimes 12/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": 0.0593,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5556,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Walker Kessler",
-   "player_id": "4433136",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5885,
-   "prob_raw": 0.6048,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 148,
-     "n": 225,
-     "rate": 0.658,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 24,
-     "rate": 0.417,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 7,
-     "n": 11,
-     "rate": 0.636,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 73,
-     "n": 110,
-     "rate": 0.664,
-     "split": "away"
-    },
-    {
-     "hits": 30,
-     "n": 40,
-     "rate": 0.75,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 82,
-     "n": 125,
-     "rate": 0.656,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 45,
-     "n": 69,
-     "rate": 0.652,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 4,
-     "rate": 0.25,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 8,
-     "n": 19,
-     "rate": 0.421,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 10,
-     "n": 22,
-     "rate": 0.455,
-     "split": "with Quentin Grimes"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Walker Kessler under 1.5 ast (@ MIN): p=0.589 (raw 0.605) vs DraftKings implied 0.556 EV +0.059 @ DraftKings | career 148/225, season 10/24, last5 2/5, last10 4/10, vs MIN 7/11, away 73/110, month 12 past seasons 30/40, rest 1 day 82/125, opp defence tough 45/69, without Luka Doncic 1/4, with Austin Reaves 8/19, with Quentin Grimes 10/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1996,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6452,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5164,
-   "prob_raw": 0.5134,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 121,
-     "n": 250,
-     "rate": 0.484,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 24,
-     "rate": 0.667,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 9,
-     "rate": 0.333,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 57,
-     "n": 125,
-     "rate": 0.456,
-     "split": "away"
-    },
-    {
-     "hits": 14,
-     "n": 34,
-     "rate": 0.412,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 78,
-     "n": 133,
-     "rate": 0.586,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 31,
-     "n": 76,
-     "rate": 0.408,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 13,
-     "n": 30,
-     "rate": 0.433,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 33,
-     "n": 73,
-     "rate": 0.452,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 15,
-     "n": 23,
-     "rate": 0.652,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Jake LaRavia over 1.5 ast (@ MIN): p=0.516 (raw 0.513) vs DraftKings implied 0.645 EV -0.200 @ DraftKings | career 121/250, season 16/24, last5 4/5, last10 6/10, vs MIN 3/9, away 57/125, month 12 past seasons 14/34, rest 1 day 78/133, opp defence tough 31/76, without Luka Doncic 13/30, with Austin Reaves 33/73, with Walker Kessler 15/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.2322,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6452,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4954,
-   "prob_raw": 0.4866,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 129,
-     "n": 250,
-     "rate": 0.516,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 24,
-     "rate": 0.333,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 9,
-     "rate": 0.667,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 68,
-     "n": 125,
-     "rate": 0.544,
-     "split": "away"
-    },
-    {
-     "hits": 20,
-     "n": 34,
-     "rate": 0.588,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 55,
-     "n": 133,
-     "rate": 0.414,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 45,
-     "n": 76,
-     "rate": 0.592,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 17,
-     "n": 30,
-     "rate": 0.567,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 40,
-     "n": 73,
-     "rate": 0.548,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 8,
-     "n": 23,
-     "rate": 0.348,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Jake LaRavia under 1.5 ast (@ MIN): p=0.495 (raw 0.487) vs DraftKings implied 0.645 EV -0.232 @ DraftKings | career 129/250, season 8/24, last5 1/5, last10 4/10, vs MIN 6/9, away 68/125, month 12 past seasons 20/34, rest 1 day 55/133, opp defence tough 45/76, without Luka Doncic 17/30, with Austin Reaves 40/73, with Walker Kessler 8/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.0721,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5747,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5333,
-   "prob_raw": 0.5349,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 182,
-     "n": 316,
-     "rate": 0.576,
-     "split": "career"
-    },
-    {
-     "hits": 11,
-     "n": 23,
-     "rate": 0.478,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 7,
-     "n": 10,
-     "rate": 0.7,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 86,
-     "n": 161,
-     "rate": 0.534,
-     "split": "away"
-    },
-    {
-     "hits": 27,
-     "n": 50,
-     "rate": 0.54,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 102,
-     "n": 180,
-     "rate": 0.567,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 57,
-     "n": 106,
-     "rate": 0.538,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 4,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 6,
-     "n": 18,
-     "rate": 0.333,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 10,
-     "n": 22,
-     "rate": 0.455,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 2.5 reb (@ MIN): p=0.533 (raw 0.535) vs DraftKings implied 0.575 EV -0.072 @ DraftKings | career 182/316, season 11/23, last5 1/5, last10 4/10, vs MIN 7/10, away 86/161, month 12 past seasons 27/50, rest 1 day 102/180, opp defence tough 57/106, without Luka Doncic 2/4, with Austin Reaves 6/18, with Walker Kessler 10/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1675,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5747,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4784,
-   "prob_raw": 0.4651,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 134,
-     "n": 316,
-     "rate": 0.424,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 23,
-     "rate": 0.522,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 75,
-     "n": 161,
-     "rate": 0.466,
-     "split": "away"
-    },
-    {
-     "hits": 23,
-     "n": 50,
-     "rate": 0.46,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 78,
-     "n": 180,
-     "rate": 0.433,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 49,
-     "n": 106,
-     "rate": 0.462,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 4,
-     "rate": 0.5,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 12,
-     "n": 18,
-     "rate": 0.667,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 12,
-     "n": 22,
-     "rate": 0.545,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Quentin Grimes under 2.5 reb (@ MIN): p=0.478 (raw 0.465) vs DraftKings implied 0.575 EV -0.168 @ DraftKings | career 134/316, season 12/23, last5 4/5, last10 6/10, vs MIN 3/10, away 75/161, month 12 past seasons 23/50, rest 1 day 78/180, opp defence tough 49/106, without Luka Doncic 2/4, with Austin Reaves 12/18, with Walker Kessler 12/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.0674,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5747,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.536,
-   "prob_raw": 0.5383,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 126,
-     "n": 230,
-     "rate": 0.548,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 22,
-     "rate": 0.455,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 7,
-     "rate": 0.143,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 63,
-     "n": 116,
-     "rate": 0.543,
-     "split": "away"
-    },
-    {
-     "hits": 17,
-     "n": 33,
-     "rate": 0.515,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 76,
-     "n": 127,
-     "rate": 0.598,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 38,
-     "n": 65,
-     "rate": 0.585,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 3,
-     "rate": 0.333,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 9,
-     "n": 16,
-     "rate": 0.562,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 10,
-     "n": 21,
-     "rate": 0.476,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Ziaire Williams over 2.5 reb (@ MIN): p=0.536 (raw 0.538) vs DraftKings implied 0.575 EV -0.067 @ DraftKings | career 126/230, season 10/22, last5 4/5, last10 6/10, vs MIN 1/7, away 63/116, month 12 past seasons 17/33, rest 1 day 76/127, opp defence tough 38/65, without Luka Doncic 1/3, with Austin Reaves 9/16, with Walker Kessler 10/21"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1722,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.5747,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.4758,
-   "prob_raw": 0.4617,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 104,
-     "n": 230,
-     "rate": 0.452,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 22,
-     "rate": 0.545,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 7,
-     "rate": 0.857,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 53,
-     "n": 116,
-     "rate": 0.457,
-     "split": "away"
-    },
-    {
-     "hits": 16,
-     "n": 33,
-     "rate": 0.485,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 51,
-     "n": 127,
-     "rate": 0.402,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 27,
-     "n": 65,
-     "rate": 0.415,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 3,
-     "rate": 0.667,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 7,
-     "n": 16,
-     "rate": 0.438,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 21,
-     "rate": 0.524,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Ziaire Williams under 2.5 reb (@ MIN): p=0.476 (raw 0.462) vs DraftKings implied 0.575 EV -0.172 @ DraftKings | career 104/230, season 12/22, last5 1/5, last10 4/10, vs MIN 6/7, away 53/116, month 12 past seasons 16/33, rest 1 day 51/127, opp defence tough 27/65, without Luka Doncic 2/3, with Austin Reaves 7/16, with Walker Kessler 11/21"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1832,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6135,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5011,
-   "prob_raw": 0.4939,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 118,
-     "n": 250,
-     "rate": 0.472,
-     "split": "career"
-    },
-    {
-     "hits": 13,
-     "n": 24,
-     "rate": 0.542,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 7,
-     "n": 10,
-     "rate": 0.7,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 9,
-     "rate": 0.333,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 62,
-     "n": 125,
-     "rate": 0.496,
-     "split": "away"
-    },
-    {
-     "hits": 13,
-     "n": 34,
-     "rate": 0.382,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 70,
-     "n": 133,
-     "rate": 0.526,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 34,
-     "n": 77,
-     "rate": 0.442,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 17,
-     "n": 30,
-     "rate": 0.567,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 35,
-     "n": 73,
-     "rate": 0.479,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 12,
-     "n": 23,
-     "rate": 0.522,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Jake LaRavia over 3.5 reb (@ MIN): p=0.501 (raw 0.494) vs DraftKings implied 0.614 EV -0.183 @ DraftKings | career 118/250, season 13/24, last5 4/5, last10 7/10, vs MIN 3/9, away 62/125, month 12 past seasons 13/34, rest 1 day 70/133, opp defence tough 34/77, without Luka Doncic 17/30, with Austin Reaves 35/73, with Walker Kessler 12/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.1677,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6135,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "MIN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5106,
-   "prob_raw": 0.5061,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 132,
-     "n": 250,
-     "rate": 0.528,
-     "split": "career"
-    },
-    {
-     "hits": 11,
-     "n": 24,
-     "rate": 0.458,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 9,
-     "rate": 0.667,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 63,
-     "n": 125,
-     "rate": 0.504,
-     "split": "away"
-    },
-    {
-     "hits": 21,
-     "n": 34,
-     "rate": 0.618,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 63,
-     "n": 133,
-     "rate": 0.474,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 43,
-     "n": 77,
-     "rate": 0.558,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 13,
-     "n": 30,
-     "rate": 0.433,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 38,
-     "n": 73,
-     "rate": 0.521,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 11,
-     "n": 23,
-     "rate": 0.478,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Jake LaRavia under 3.5 reb (@ MIN): p=0.511 (raw 0.506) vs DraftKings implied 0.614 EV -0.168 @ DraftKings | career 132/250, season 11/24, last5 1/5, last10 3/10, vs MIN 6/9, away 63/125, month 12 past seasons 21/34, rest 1 day 63/133, opp defence tough 43/77, without Luka Doncic 13/30, with Austin Reaves 38/73, with Walker Kessler 11/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.2596,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6803,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5037,
-   "prob_raw": 0.4972,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 161,
-     "n": 316,
-     "rate": 0.509,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 23,
-     "rate": 0.435,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 85,
-     "n": 161,
-     "rate": 0.528,
-     "split": "away"
-    },
-    {
-     "hits": 26,
-     "n": 50,
-     "rate": 0.52,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 99,
-     "n": 180,
-     "rate": 0.55,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 45,
-     "n": 102,
-     "rate": 0.441,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 3,
-     "n": 4,
-     "rate": 0.75,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 7,
-     "n": 18,
-     "rate": 0.389,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 9,
-     "n": 22,
-     "rate": 0.409,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 1.5 fg3m (@ MIN): p=0.504 (raw 0.497) vs DraftKings implied 0.680 EV -0.260 @ DraftKings | career 161/316, season 10/23, last5 4/5, last10 6/10, vs MIN 6/10, away 85/161, month 12 past seasons 26/50, rest 1 day 99/180, opp defence tough 45/102, without Luka Doncic 3/4, with Austin Reaves 7/18, with Walker Kessler 9/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.2531,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6803,
-   "k": 40.0,
-   "line": 1.5,
-   "opp": "MIN",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.5081,
-   "prob_raw": 0.5028,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 155,
-     "n": 316,
-     "rate": 0.491,
-     "split": "career"
-    },
-    {
-     "hits": 13,
-     "n": 23,
-     "rate": 0.565,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 76,
-     "n": 161,
-     "rate": 0.472,
-     "split": "away"
-    },
-    {
-     "hits": 24,
-     "n": 50,
-     "rate": 0.48,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 81,
-     "n": 180,
-     "rate": 0.45,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 57,
-     "n": 102,
-     "rate": 0.559,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 4,
-     "rate": 0.25,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 11,
-     "n": 18,
-     "rate": 0.611,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 13,
-     "n": 22,
-     "rate": 0.591,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Quentin Grimes under 1.5 fg3m (@ MIN): p=0.508 (raw 0.503) vs DraftKings implied 0.680 EV -0.253 @ DraftKings | career 155/316, season 13/23, last5 1/5, last10 4/10, vs MIN 4/10, away 76/161, month 12 past seasons 24/50, rest 1 day 81/180, opp defence tough 57/102, without Luka Doncic 1/4, with Austin Reaves 11/18, with Walker Kessler 13/22"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": 0.0219,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6849,
-   "k": 40.0,
-   "line": 0.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.6999,
-   "prob_raw": 0.7406,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 162,
-     "n": 230,
-     "rate": 0.704,
-     "split": "career"
-    },
-    {
-     "hits": 18,
-     "n": 22,
-     "rate": 0.818,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 7,
-     "rate": 0.571,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 82,
-     "n": 116,
-     "rate": 0.707,
-     "split": "away"
-    },
-    {
-     "hits": 17,
-     "n": 33,
-     "rate": 0.515,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 101,
-     "n": 127,
-     "rate": 0.795,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 54,
-     "n": 74,
-     "rate": 0.73,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 2,
-     "n": 3,
-     "rate": 0.667,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 14,
-     "n": 16,
-     "rate": 0.875,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 18,
-     "n": 21,
-     "rate": 0.857,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Ziaire Williams over 0.5 fg3m (@ MIN): p=0.700 (raw 0.741) vs DraftKings implied 0.685 EV +0.022 @ DraftKings | career 162/230, season 18/22, last5 4/5, last10 8/10, vs MIN 4/7, away 82/116, month 12 past seasons 17/33, rest 1 day 101/127, opp defence tough 54/74, without Luka Doncic 2/3, with Austin Reaves 14/16, with Walker Kessler 18/21"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-16",
-   "ev": -0.5474,
-   "fair": null,
-   "game_id": "401910129",
-   "home": false,
-   "implied": 0.6849,
-   "k": 40.0,
-   "line": 0.5,
-   "opp": "MIN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-17T01:34:08Z",
-   "prob": 0.31,
-   "prob_raw": 0.2594,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 68,
-     "n": 230,
-     "rate": 0.296,
-     "split": "career"
-    },
-    {
-     "hits": 4,
-     "n": 22,
-     "rate": 0.182,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 7,
-     "rate": 0.429,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 34,
-     "n": 116,
-     "rate": 0.293,
-     "split": "away"
-    },
-    {
-     "hits": 16,
-     "n": 33,
-     "rate": 0.485,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 26,
-     "n": 127,
-     "rate": 0.205,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 20,
-     "n": 74,
-     "rate": 0.27,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 3,
-     "rate": 0.333,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 2,
-     "n": 16,
-     "rate": 0.125,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 3,
-     "n": 21,
-     "rate": 0.143,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Ziaire Williams under 0.5 fg3m (@ MIN): p=0.310 (raw 0.259) vs DraftKings implied 0.685 EV -0.547 @ DraftKings | career 68/230, season 4/22, last5 1/5, last10 2/10, vs MIN 3/7, away 34/116, month 12 past seasons 16/33, rest 1 day 26/127, opp defence tough 20/74, without Luka Doncic 1/3, with Austin Reaves 2/16, with Walker Kessler 3/21"
   }
  ],
- "run_id": "run-2026-12-17T01:34:08Z",
+ "run_id": "run-2026-12-17T01:38:50Z",
  "slate": "2026-12-16",
  "status": "research/watchlist only"
 }
