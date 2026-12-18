@@ -4,8 +4,8 @@
   "ml:hold": 1,
   "ml:reject": 1,
   "prop:hold": 7,
-  "prop:reject": 127,
-  "prop:watch": 6,
+  "prop:reject": 128,
+  "prop:watch": 5,
   "spread:hold": 1,
   "spread:reject": 1,
   "total:reject": 1,
@@ -13,7 +13,7 @@
  },
  "eligible": 0,
  "games": 1,
- "injuries_observed_at": "2026-12-18T01:03:05Z",
+ "injuries_observed_at": "2026-12-18T01:06:20Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -30,7 +30,7 @@
   "f490234974150e47",
   "582866dc5e7d69b7",
   "b0e4045a6149ef60",
-  "b0d948722665ca39",
+  "00c33270bdf6bff8",
   "6b5a002339d9fd5c",
   "7318a7c7f958a72d",
   "d27ed1267c415999",
@@ -178,8 +178,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2026-12-18T01:03:05Z",
+ "run_id": "run-2026-12-18T01:06:20Z",
  "slate": "2026-12-17",
  "split_cards": 140,
- "written": 6
+ "written": 1
 }
