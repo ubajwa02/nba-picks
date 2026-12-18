@@ -42,7 +42,7 @@ Brier: model 0.1849 vs market-implied 0.1815 (n=80848; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 134-79-0, +8.46u, pending 0.
+Record 134-79-0, +8.46u, pending 3.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -264,6 +264,9 @@ Record 134-79-0, +8.46u, pending 0.
 | 2026-12-16 | Desmond Bane o3.5 fg3m | -141 | 7 | win | +0.71 |
 | 2026-12-17 | Andrew Nembhard o6.5 ast | -145 | 9 | win | +0.69 |
 | 2026-12-17 | DeMar DeRozan u11.5 pts | -128 | 12 | loss | -1.00 |
+| 2026-12-18 | Jayson Tatum u28.5 pts | -123 | None | pending | +0.00 |
+| 2026-12-18 | Jeremiah Fears u1.5 fg3m | -149 | None | pending | +0.00 |
+| 2026-12-18 | Brandon Ingram u4.5 ast | -149 | None | pending | +0.00 |
 
 ## Rows
 
