@@ -383,11 +383,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.3005,
+   "ev": -0.3135,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "ATL",
@@ -473,16 +473,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic over 1.5 fg3m (vs ATL): p=0.432 (raw 0.406) vs DraftKings implied 0.617 EV -0.300 @ DraftKings | career 145/358, season 9/24, last5 2/5, last10 4/10, vs ATL 3/7, home 65/182, month 12 past seasons 24/56, rest 1 day 84/210, opp defence tough 60/135, with Jamal Murray 129/312, with Christian Braun 128/325, with Cameron Johnson 38/80"
+   "text": "[research] Nikola Jokic over 1.5 fg3m (vs ATL): p=0.432 (raw 0.406) vs DraftKings implied 0.629 EV -0.314 @ DraftKings | career 145/358, season 9/24, last5 2/5, last10 4/10, vs ATL 3/7, home 65/182, month 12 past seasons 24/56, rest 1 day 84/210, opp defence tough 60/135, with Jamal Murray 129/312, with Christian Braun 128/325, with Cameron Johnson 38/80"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.0609,
+   "ev": -0.0783,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "ATL",
@@ -568,7 +568,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic under 1.5 fg3m (vs ATL): p=0.580 (raw 0.594) vs DraftKings implied 0.617 EV -0.061 @ DraftKings | career 213/358, season 15/24, last5 3/5, last10 6/10, vs ATL 4/7, home 117/182, month 12 past seasons 32/56, rest 1 day 126/210, opp defence tough 75/135, with Jamal Murray 183/312, with Christian Braun 197/325, with Cameron Johnson 42/80"
+   "text": "[research] Nikola Jokic under 1.5 fg3m (vs ATL): p=0.580 (raw 0.594) vs DraftKings implied 0.629 EV -0.078 @ DraftKings | career 213/358, season 15/24, last5 3/5, last10 6/10, vs ATL 4/7, home 117/182, month 12 past seasons 32/56, rest 1 day 126/210, opp defence tough 75/135, with Jamal Murray 183/312, with Christian Braun 197/325, with Cameron Johnson 42/80"
   },
   {
    "book": "DraftKings",
@@ -1723,7 +1723,7 @@
    "opp": "ATL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:29:00Z",
    "prob": 0.5593,
    "prob_raw": 0.568,
    "side": "over",
@@ -1818,7 +1818,7 @@
    "opp": "ATL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:29:00Z",
    "prob": 0.4523,
    "prob_raw": 0.432,
    "side": "under",
@@ -2093,11 +2093,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.087,
+   "ev": -0.0922,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "ATL",
@@ -2183,16 +2183,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cameron Johnson over 3.5 reb (vs ATL): p=0.522 (raw 0.520) vs DraftKings implied 0.571 EV -0.087 @ DraftKings | career 136/241, season 8/21, last5 1/5, last10 2/10, vs ATL 7/10, home 69/122, month 12 past seasons 19/34, rest 1 day 80/131, opp defence middle 44/76, with Nikola Jokic 38/80, with Jamal Murray 38/78, with Christian Braun 27/62"
+   "text": "[research] Cameron Johnson over 3.5 reb (vs ATL): p=0.522 (raw 0.520) vs DraftKings implied 0.575 EV -0.092 @ DraftKings | career 136/241, season 8/21, last5 1/5, last10 2/10, vs ATL 7/10, home 69/122, month 12 past seasons 19/34, rest 1 day 80/131, opp defence middle 44/76, with Nikola Jokic 38/80, with Jamal Murray 38/78, with Christian Braun 27/62"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1425,
+   "ev": -0.1474,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "ATL",
@@ -2278,16 +2278,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cameron Johnson under 3.5 reb (vs ATL): p=0.490 (raw 0.480) vs DraftKings implied 0.571 EV -0.142 @ DraftKings | career 105/241, season 13/21, last5 4/5, last10 8/10, vs ATL 3/10, home 53/122, month 12 past seasons 15/34, rest 1 day 51/131, opp defence middle 32/76, with Nikola Jokic 42/80, with Jamal Murray 40/78, with Christian Braun 35/62"
+   "text": "[research] Cameron Johnson under 3.5 reb (vs ATL): p=0.490 (raw 0.480) vs DraftKings implied 0.575 EV -0.147 @ DraftKings | career 105/241, season 13/21, last5 4/5, last10 8/10, vs ATL 3/10, home 53/122, month 12 past seasons 15/34, rest 1 day 51/131, opp defence middle 32/76, with Nikola Jokic 42/80, with Jamal Murray 40/78, with Christian Braun 35/62"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.0387,
+   "ev": 0.0212,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 5.5,
    "opp": "ATL",
@@ -2373,16 +2373,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jamal Murray over 5.5 ast (vs ATL): p=0.584 (raw 0.599) vs DraftKings implied 0.562 EV +0.039 @ DraftKings | career 206/340, season 12/23, last5 2/5, last10 4/10, vs ATL 4/6, home 109/173, month 12 past seasons 29/49, rest 1 day 121/194, opp defence middle 61/94, with Nikola Jokic 186/312, with Christian Braun 179/298, with Cameron Johnson 44/78"
+   "text": "[research] Jamal Murray over 5.5 ast (vs ATL): p=0.584 (raw 0.599) vs DraftKings implied 0.571 EV +0.021 @ DraftKings | career 206/340, season 12/23, last5 2/5, last10 4/10, vs ATL 4/6, home 109/173, month 12 past seasons 29/49, rest 1 day 121/194, opp defence middle 61/94, with Nikola Jokic 186/312, with Christian Braun 179/298, with Cameron Johnson 44/78"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.2383,
+   "ev": -0.2512,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 5.5,
    "opp": "ATL",
@@ -2468,16 +2468,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jamal Murray under 5.5 ast (vs ATL): p=0.428 (raw 0.401) vs DraftKings implied 0.562 EV -0.238 @ DraftKings | career 134/340, season 11/23, last5 3/5, last10 6/10, vs ATL 2/6, home 64/173, month 12 past seasons 20/49, rest 1 day 73/194, opp defence middle 33/94, with Nikola Jokic 126/312, with Christian Braun 119/298, with Cameron Johnson 34/78"
+   "text": "[research] Jamal Murray under 5.5 ast (vs ATL): p=0.428 (raw 0.401) vs DraftKings implied 0.571 EV -0.251 @ DraftKings | career 134/340, season 11/23, last5 3/5, last10 6/10, vs ATL 2/6, home 64/173, month 12 past seasons 20/49, rest 1 day 73/194, opp defence middle 33/94, with Nikola Jokic 126/312, with Christian Braun 119/298, with Cameron Johnson 34/78"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.165,
+   "ev": -0.1554,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "ATL",
@@ -2563,16 +2563,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray over 2.5 fg3m (vs ATL): p=0.480 (raw 0.467) vs DraftKings implied 0.575 EV -0.165 @ DraftKings | career 158/340, season 11/23, last5 2/5, last10 4/10, vs ATL 3/6, home 88/173, month 12 past seasons 23/49, rest 1 day 82/194, opp defence tough 59/127, with Nikola Jokic 144/312, with Christian Braun 134/298, with Cameron Johnson 40/78"
+   "text": "[research] Jamal Murray over 2.5 fg3m (vs ATL): p=0.480 (raw 0.467) vs DraftKings implied 0.568 EV -0.155 @ DraftKings | career 158/340, season 11/23, last5 2/5, last10 4/10, vs ATL 3/6, home 88/173, month 12 past seasons 23/49, rest 1 day 82/194, opp defence tough 59/127, with Nikola Jokic 144/312, with Christian Braun 134/298, with Cameron Johnson 40/78"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.0746,
+   "ev": -0.064,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "ATL",
@@ -2658,7 +2658,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray under 2.5 fg3m (vs ATL): p=0.532 (raw 0.533) vs DraftKings implied 0.575 EV -0.075 @ DraftKings | career 182/340, season 12/23, last5 3/5, last10 6/10, vs ATL 3/6, home 85/173, month 12 past seasons 26/49, rest 1 day 112/194, opp defence tough 68/127, with Nikola Jokic 168/312, with Christian Braun 164/298, with Cameron Johnson 38/78"
+   "text": "[research] Jamal Murray under 2.5 fg3m (vs ATL): p=0.532 (raw 0.533) vs DraftKings implied 0.568 EV -0.064 @ DraftKings | career 182/340, season 12/23, last5 3/5, last10 6/10, vs ATL 3/6, home 85/173, month 12 past seasons 26/49, rest 1 day 112/194, opp defence tough 68/127, with Nikola Jokic 168/312, with Christian Braun 164/298, with Cameron Johnson 38/78"
   },
   {
    "book": "DraftKings",
@@ -2853,17 +2853,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1871,
+   "ev": -0.2001,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 23.5,
    "opp": "ATL",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:10:00Z",
    "prob": 0.4324,
    "prob_raw": 0.407,
    "side": "over",
@@ -2943,22 +2943,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jamal Murray over 23.5 pts (vs ATL): p=0.432 (raw 0.407) vs DraftKings implied 0.532 EV -0.187 @ DraftKings | career 138/340, season 10/23, last5 2/5, last10 4/10, vs ATL 2/6, home 67/173, month 12 past seasons 20/49, rest 1 day 74/194, opp defence middle 46/102, with Nikola Jokic 123/312, with Christian Braun 112/298, with Cameron Johnson 37/78"
+   "text": "[research] Jamal Murray over 23.5 pts (vs ATL): p=0.432 (raw 0.407) vs DraftKings implied 0.540 EV -0.200 @ DraftKings | career 138/340, season 10/23, last5 2/5, last10 4/10, vs ATL 2/6, home 67/173, month 12 past seasons 20/49, rest 1 day 74/194, opp defence middle 46/102, with Nikola Jokic 123/312, with Christian Braun 112/298, with Cameron Johnson 37/78"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.0887,
+   "ev": 0.0713,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 23.5,
    "opp": "ATL",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:10:00Z",
    "prob": 0.5791,
    "prob_raw": 0.593,
    "side": "under",
@@ -3038,7 +3038,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jamal Murray under 23.5 pts (vs ATL): p=0.579 (raw 0.593) vs DraftKings implied 0.532 EV +0.089 @ DraftKings | career 202/340, season 13/23, last5 3/5, last10 6/10, vs ATL 4/6, home 106/173, month 12 past seasons 29/49, rest 1 day 120/194, opp defence middle 56/102, with Nikola Jokic 189/312, with Christian Braun 186/298, with Cameron Johnson 41/78"
+   "text": "[research] Jamal Murray under 23.5 pts (vs ATL): p=0.579 (raw 0.593) vs DraftKings implied 0.540 EV +0.071 @ DraftKings | career 202/340, season 13/23, last5 3/5, last10 6/10, vs ATL 4/6, home 106/173, month 12 past seasons 29/49, rest 1 day 120/194, opp defence middle 56/102, with Nikola Jokic 189/312, with Christian Braun 186/298, with Cameron Johnson 41/78"
   },
   {
    "book": "DraftKings",
@@ -3433,7 +3433,7 @@
    "opp": "ATL",
    "player": "DeMar DeRozan",
    "player_id": "3978",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.7098,
    "prob_raw": 0.752,
    "side": "over",
@@ -3528,7 +3528,7 @@
    "opp": "ATL",
    "player": "DeMar DeRozan",
    "player_id": "3978",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.3,
    "prob_raw": 0.248,
    "side": "under",
@@ -3613,11 +3613,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.0985,
+   "ev": -0.0873,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6173,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -3703,16 +3703,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Nickeil Alexander-Walker over 2.5 ast (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.617 EV -0.099 @ DraftKings | career 186/369, season 15/25, last5 3/5, last10 6/10, vs DEN 9/25, away 102/189, month 12 past seasons 26/52, rest 2+ days 42/91, opp defence soft 67/114, without Jalen Johnson 6/11, with Dyson Daniels 73/103, with Onyeka Okongwu 70/101"
+   "text": "[research] Nickeil Alexander-Walker over 2.5 ast (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.610 EV -0.087 @ DraftKings | career 186/369, season 15/25, last5 3/5, last10 6/10, vs DEN 9/25, away 102/189, month 12 past seasons 26/52, rest 2+ days 42/91, opp defence soft 67/114, without Jalen Johnson 6/11, with Dyson Daniels 73/103, with Onyeka Okongwu 70/101"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.2627,
+   "ev": -0.2536,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6173,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -3798,7 +3798,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Nickeil Alexander-Walker under 2.5 ast (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.617 EV -0.263 @ DraftKings | career 183/369, season 10/25, last5 2/5, last10 4/10, vs DEN 16/25, away 87/189, month 12 past seasons 26/52, rest 2+ days 49/91, opp defence soft 47/114, without Jalen Johnson 5/11, with Dyson Daniels 30/103, with Onyeka Okongwu 31/101"
+   "text": "[research] Nickeil Alexander-Walker under 2.5 ast (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.610 EV -0.254 @ DraftKings | career 183/369, season 10/25, last5 2/5, last10 4/10, vs DEN 16/25, away 87/189, month 12 past seasons 26/52, rest 2+ days 49/91, opp defence soft 47/114, without Jalen Johnson 5/11, with Dyson Daniels 30/103, with Onyeka Okongwu 31/101"
   },
   {
    "book": "DraftKings",
@@ -3993,11 +3993,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.525,
+   "ev": -0.5279,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
@@ -4083,16 +4083,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nickeil Alexander-Walker over 3.5 fg3m (@ DEN): p=0.290 (raw 0.236) vs DraftKings implied 0.610 EV -0.525 @ DraftKings | career 67/369, season 9/25, last5 0/5, last10 1/10, vs DEN 5/25, away 35/189, month 12 past seasons 10/52, rest 2+ days 14/91, opp defence soft 18/115, without Jalen Johnson 6/11, with Dyson Daniels 36/103, with Onyeka Okongwu 38/101"
+   "text": "[research] Nickeil Alexander-Walker over 3.5 fg3m (@ DEN): p=0.290 (raw 0.236) vs DraftKings implied 0.614 EV -0.528 @ DraftKings | career 67/369, season 9/25, last5 0/5, last10 1/10, vs DEN 5/25, away 35/189, month 12 past seasons 10/52, rest 2+ days 14/91, opp defence soft 18/115, without Jalen Johnson 6/11, with Dyson Daniels 36/103, with Onyeka Okongwu 38/101"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.1807,
+   "ev": 0.1735,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
@@ -4178,7 +4178,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nickeil Alexander-Walker under 3.5 fg3m (@ DEN): p=0.720 (raw 0.764) vs DraftKings implied 0.610 EV +0.181 @ DraftKings | career 302/369, season 16/25, last5 5/5, last10 9/10, vs DEN 20/25, away 154/189, month 12 past seasons 42/52, rest 2+ days 77/91, opp defence soft 97/115, without Jalen Johnson 5/11, with Dyson Daniels 67/103, with Onyeka Okongwu 63/101"
+   "text": "[research] Nickeil Alexander-Walker under 3.5 fg3m (@ DEN): p=0.720 (raw 0.764) vs DraftKings implied 0.614 EV +0.173 @ DraftKings | career 302/369, season 16/25, last5 5/5, last10 9/10, vs DEN 20/25, away 154/189, month 12 past seasons 42/52, rest 2+ days 77/91, opp defence soft 97/115, without Jalen Johnson 5/11, with Dyson Daniels 67/103, with Onyeka Okongwu 63/101"
   },
   {
    "book": "DraftKings",
@@ -4383,7 +4383,7 @@
    "opp": "DEN",
    "player": "Nickeil Alexander-Walker",
    "player_id": "4278039",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.2344,
    "prob_raw": 0.1769,
    "side": "over",
@@ -4478,7 +4478,7 @@
    "opp": "DEN",
    "player": "Nickeil Alexander-Walker",
    "player_id": "4278039",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.774,
    "prob_raw": 0.8231,
    "side": "under",
@@ -4753,11 +4753,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1473,
+   "ev": -0.1421,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -4843,16 +4843,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Corey Kispert over 1.5 fg3m (@ DEN): p=0.517 (raw 0.514) vs DraftKings implied 0.606 EV -0.147 @ DraftKings | career 163/295, season 8/18, last5 2/5, last10 4/10, vs DEN 2/5, away 86/152, month 12 past seasons 23/37, rest 2+ days 33/70, opp defence soft 56/95, without Jalen Johnson 5/10, with Dyson Daniels 23/56, with Nickeil Alexander-Walker 23/59"
+   "text": "[research] Corey Kispert over 1.5 fg3m (@ DEN): p=0.517 (raw 0.514) vs DraftKings implied 0.602 EV -0.142 @ DraftKings | career 163/295, season 8/18, last5 2/5, last10 4/10, vs DEN 2/5, away 86/152, month 12 past seasons 23/37, rest 2+ days 33/70, opp defence soft 56/95, without Jalen Johnson 5/10, with Dyson Daniels 23/56, with Nickeil Alexander-Walker 23/59"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1833,
+   "ev": -0.1784,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -4938,22 +4938,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Corey Kispert under 1.5 fg3m (@ DEN): p=0.495 (raw 0.486) vs DraftKings implied 0.606 EV -0.183 @ DraftKings | career 132/295, season 10/18, last5 3/5, last10 6/10, vs DEN 3/5, away 66/152, month 12 past seasons 14/37, rest 2+ days 37/70, opp defence soft 39/95, without Jalen Johnson 5/10, with Dyson Daniels 33/56, with Nickeil Alexander-Walker 36/59"
+   "text": "[research] Corey Kispert under 1.5 fg3m (@ DEN): p=0.495 (raw 0.486) vs DraftKings implied 0.602 EV -0.178 @ DraftKings | career 132/295, season 10/18, last5 3/5, last10 6/10, vs DEN 3/5, away 66/152, month 12 past seasons 14/37, rest 2+ days 37/70, opp defence soft 39/95, without Jalen Johnson 5/10, with Dyson Daniels 33/56, with Nickeil Alexander-Walker 36/59"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1564,
+   "ev": -0.1658,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 10.5,
    "opp": "DEN",
    "player": "Corey Kispert",
    "player_id": "4280151",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.4687,
    "prob_raw": 0.4527,
    "side": "over",
@@ -5033,22 +5033,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Corey Kispert over 10.5 pts (@ DEN): p=0.469 (raw 0.453) vs DraftKings implied 0.556 EV -0.156 @ DraftKings | career 150/295, season 7/18, last5 2/5, last10 4/10, vs DEN 2/5, away 72/152, month 12 past seasons 19/37, rest 2+ days 31/70, opp defence soft 45/86, without Jalen Johnson 6/10, with Dyson Daniels 18/56, with Nickeil Alexander-Walker 19/59"
+   "text": "[research] Corey Kispert over 10.5 pts (@ DEN): p=0.469 (raw 0.453) vs DraftKings implied 0.562 EV -0.166 @ DraftKings | career 150/295, season 7/18, last5 2/5, last10 4/10, vs DEN 2/5, away 72/152, month 12 past seasons 19/37, rest 2+ days 31/70, opp defence soft 45/86, without Jalen Johnson 6/10, with Dyson Daniels 18/56, with Nickeil Alexander-Walker 19/59"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.0226,
+   "ev": -0.0334,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 10.5,
    "opp": "DEN",
    "player": "Corey Kispert",
    "player_id": "4280151",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.543,
    "prob_raw": 0.5473,
    "side": "under",
@@ -5128,7 +5128,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Corey Kispert under 10.5 pts (@ DEN): p=0.543 (raw 0.547) vs DraftKings implied 0.556 EV -0.023 @ DraftKings | career 145/295, season 11/18, last5 3/5, last10 6/10, vs DEN 3/5, away 80/152, month 12 past seasons 18/37, rest 2+ days 39/70, opp defence soft 41/86, without Jalen Johnson 4/10, with Dyson Daniels 38/56, with Nickeil Alexander-Walker 40/59"
+   "text": "[research] Corey Kispert under 10.5 pts (@ DEN): p=0.543 (raw 0.547) vs DraftKings implied 0.562 EV -0.033 @ DraftKings | career 145/295, season 11/18, last5 3/5, last10 6/10, vs DEN 3/5, away 80/152, month 12 past seasons 18/37, rest 2+ days 39/70, opp defence soft 41/86, without Jalen Johnson 4/10, with Dyson Daniels 38/56, with Nickeil Alexander-Walker 40/59"
   },
   {
    "book": "DraftKings",
@@ -5323,11 +5323,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.208,
+   "ev": -0.2217,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -5413,16 +5413,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Corey Kispert over 2.5 reb (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.575 EV -0.208 @ DraftKings | career 142/295, season 7/18, last5 3/5, last10 6/10, vs DEN 2/5, away 71/152, month 12 past seasons 15/37, rest 2+ days 30/70, opp defence middle 46/94, without Jalen Johnson 4/10, with Dyson Daniels 18/56, with Nickeil Alexander-Walker 20/59"
+   "text": "[research] Corey Kispert over 2.5 reb (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.585 EV -0.222 @ DraftKings | career 142/295, season 7/18, last5 3/5, last10 6/10, vs DEN 2/5, away 71/152, month 12 past seasons 15/37, rest 2+ days 30/70, opp defence middle 46/94, without Jalen Johnson 4/10, with Dyson Daniels 18/56, with Nickeil Alexander-Walker 20/59"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.0317,
+   "ev": -0.0484,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -5508,7 +5508,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Corey Kispert under 2.5 reb (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.575 EV -0.032 @ DraftKings | career 153/295, season 11/18, last5 2/5, last10 4/10, vs DEN 3/5, away 81/152, month 12 past seasons 22/37, rest 2+ days 40/70, opp defence middle 48/94, without Jalen Johnson 6/10, with Dyson Daniels 38/56, with Nickeil Alexander-Walker 39/59"
+   "text": "[research] Corey Kispert under 2.5 reb (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.585 EV -0.048 @ DraftKings | career 153/295, season 11/18, last5 2/5, last10 4/10, vs DEN 3/5, away 81/152, month 12 past seasons 22/37, rest 2+ days 40/70, opp defence middle 48/94, without Jalen Johnson 6/10, with Dyson Daniels 38/56, with Nickeil Alexander-Walker 39/59"
   },
   {
    "book": "DraftKings",
@@ -6093,7 +6093,7 @@
    "opp": "DEN",
    "player": "Luguentz Dort",
    "player_id": "4397020",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.4124,
    "prob_raw": 0.382,
    "side": "over",
@@ -6188,7 +6188,7 @@
    "opp": "DEN",
    "player": "Luguentz Dort",
    "player_id": "4397020",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.599,
    "prob_raw": 0.618,
    "side": "under",
@@ -6463,11 +6463,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.5082,
+   "ev": -0.5025,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -6553,16 +6553,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Wiggins over 2.5 ast (@ DEN): p=0.284 (raw 0.231) vs DraftKings implied 0.578 EV -0.508 @ DraftKings | career 70/359, season 11/25, last5 1/5, last10 3/10, vs DEN 2/21, away 29/176, month 12 past seasons 5/49, rest 2+ days 15/104, opp defence soft 23/109, without Jalen Johnson 1/4, with Dyson Daniels 11/25, with Nickeil Alexander-Walker 11/25"
+   "text": "[research] Aaron Wiggins over 2.5 ast (@ DEN): p=0.284 (raw 0.231) vs DraftKings implied 0.571 EV -0.502 @ DraftKings | career 70/359, season 11/25, last5 1/5, last10 3/10, vs DEN 2/21, away 29/176, month 12 past seasons 5/49, rest 2+ days 15/104, opp defence soft 23/109, without Jalen Johnson 1/4, with Dyson Daniels 11/25, with Nickeil Alexander-Walker 11/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.2545,
+   "ev": 0.269,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -6648,7 +6648,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Wiggins under 2.5 ast (@ DEN): p=0.725 (raw 0.769) vs DraftKings implied 0.578 EV +0.255 @ DraftKings | career 289/359, season 14/25, last5 4/5, last10 7/10, vs DEN 19/21, away 147/176, month 12 past seasons 44/49, rest 2+ days 89/104, opp defence soft 86/109, without Jalen Johnson 3/4, with Dyson Daniels 14/25, with Nickeil Alexander-Walker 14/25"
+   "text": "[research] Aaron Wiggins under 2.5 ast (@ DEN): p=0.725 (raw 0.769) vs DraftKings implied 0.571 EV +0.269 @ DraftKings | career 289/359, season 14/25, last5 4/5, last10 7/10, vs DEN 19/21, away 147/176, month 12 past seasons 44/49, rest 2+ days 89/104, opp defence soft 86/109, without Jalen Johnson 3/4, with Dyson Daniels 14/25, with Nickeil Alexander-Walker 14/25"
   },
   {
    "book": "DraftKings",
@@ -7033,17 +7033,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.6191,
+   "ev": -0.6252,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 16.5,
    "opp": "DEN",
    "player": "Aaron Wiggins",
    "player_id": "4397183",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.2037,
    "prob_raw": 0.146,
    "side": "over",
@@ -7123,22 +7123,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Wiggins over 16.5 pts (@ DEN): p=0.204 (raw 0.146) vs DraftKings implied 0.535 EV -0.619 @ DraftKings | career 45/359, season 7/25, last5 2/5, last10 3/10, vs DEN 0/21, away 22/176, month 12 past seasons 2/49, rest 2+ days 6/104, opp defence soft 17/104, without Jalen Johnson 2/4, with Dyson Daniels 7/25, with Nickeil Alexander-Walker 7/25"
+   "text": "[research] Aaron Wiggins over 16.5 pts (@ DEN): p=0.204 (raw 0.146) vs DraftKings implied 0.543 EV -0.625 @ DraftKings | career 45/359, season 7/25, last5 2/5, last10 3/10, vs DEN 0/21, away 22/176, month 12 past seasons 2/49, rest 2+ days 6/104, opp defence soft 17/104, without Jalen Johnson 2/4, with Dyson Daniels 7/25, with Nickeil Alexander-Walker 7/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.5032,
+   "ev": 0.4791,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 16.5,
    "opp": "DEN",
    "player": "Aaron Wiggins",
    "player_id": "4397183",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.8038,
    "prob_raw": 0.854,
    "side": "under",
@@ -7218,7 +7218,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Wiggins under 16.5 pts (@ DEN): p=0.804 (raw 0.854) vs DraftKings implied 0.535 EV +0.503 @ DraftKings | career 314/359, season 18/25, last5 3/5, last10 7/10, vs DEN 21/21, away 154/176, month 12 past seasons 47/49, rest 2+ days 98/104, opp defence soft 87/104, without Jalen Johnson 2/4, with Dyson Daniels 18/25, with Nickeil Alexander-Walker 18/25"
+   "text": "[research] Aaron Wiggins under 16.5 pts (@ DEN): p=0.804 (raw 0.854) vs DraftKings implied 0.543 EV +0.479 @ DraftKings | career 314/359, season 18/25, last5 3/5, last10 7/10, vs DEN 21/21, away 154/176, month 12 past seasons 47/49, rest 2+ days 98/104, opp defence soft 87/104, without Jalen Johnson 2/4, with Dyson Daniels 18/25, with Nickeil Alexander-Walker 18/25"
   },
   {
    "book": "DraftKings",
@@ -7983,11 +7983,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.2332,
+   "ev": -0.2162,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 14.5,
    "opp": "DEN",
@@ -8073,16 +8073,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Onyeka Okongwu over 14.5 pts (@ DEN): p=0.424 (raw 0.396) vs DraftKings implied 0.552 EV -0.233 @ DraftKings | career 109/322, season 12/25, last5 3/5, last10 5/10, vs DEN 1/7, away 56/165, month 12 past seasons 15/48, rest 2+ days 29/78, opp defence soft 27/75, without Jalen Johnson 30/87, with Dyson Daniels 81/172, with Nickeil Alexander-Walker 54/101"
+   "text": "[research] Onyeka Okongwu over 14.5 pts (@ DEN): p=0.424 (raw 0.396) vs DraftKings implied 0.540 EV -0.216 @ DraftKings | career 109/322, season 12/25, last5 3/5, last10 5/10, vs DEN 1/7, away 56/165, month 12 past seasons 15/48, rest 2+ days 29/78, opp defence soft 27/75, without Jalen Johnson 30/87, with Dyson Daniels 81/172, with Nickeil Alexander-Walker 54/101"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.0639,
+   "ev": 0.0874,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 14.5,
    "opp": "DEN",
@@ -8168,7 +8168,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Onyeka Okongwu under 14.5 pts (@ DEN): p=0.588 (raw 0.604) vs DraftKings implied 0.552 EV +0.064 @ DraftKings | career 213/322, season 13/25, last5 2/5, last10 5/10, vs DEN 6/7, away 109/165, month 12 past seasons 33/48, rest 2+ days 49/78, opp defence soft 48/75, without Jalen Johnson 57/87, with Dyson Daniels 91/172, with Nickeil Alexander-Walker 47/101"
+   "text": "[research] Onyeka Okongwu under 14.5 pts (@ DEN): p=0.588 (raw 0.604) vs DraftKings implied 0.540 EV +0.087 @ DraftKings | career 213/322, season 13/25, last5 2/5, last10 5/10, vs DEN 6/7, away 109/165, month 12 past seasons 33/48, rest 2+ days 49/78, opp defence soft 48/75, without Jalen Johnson 57/87, with Dyson Daniels 91/172, with Nickeil Alexander-Walker 47/101"
   },
   {
    "book": "DraftKings",
@@ -9123,17 +9123,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.3573,
+   "ev": -0.3464,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.565,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 12.5,
    "opp": "ATL",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.3631,
    "prob_raw": 0.3218,
    "side": "over",
@@ -9213,22 +9213,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Christian Braun over 12.5 pts (vs ATL): p=0.363 (raw 0.322) vs DraftKings implied 0.565 EV -0.357 @ DraftKings | career 105/353, season 11/23, last5 1/5, last10 5/10, vs ATL 2/6, home 51/179, month 12 past seasons 8/40, rest 1 day 69/210, opp defence middle 34/104, with Nikola Jokic 95/325, with Jamal Murray 84/298, with Cameron Johnson 26/62"
+   "text": "[research] Christian Braun over 12.5 pts (vs ATL): p=0.363 (raw 0.322) vs DraftKings implied 0.556 EV -0.346 @ DraftKings | career 105/353, season 11/23, last5 1/5, last10 5/10, vs ATL 2/6, home 51/179, month 12 past seasons 8/40, rest 1 day 69/210, opp defence middle 34/104, with Nikola Jokic 95/325, with Jamal Murray 84/298, with Cameron Johnson 26/62"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.1464,
+   "ev": 0.1659,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.565,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 12.5,
    "opp": "ATL",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.6477,
    "prob_raw": 0.6782,
    "side": "under",
@@ -9308,7 +9308,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Christian Braun under 12.5 pts (vs ATL): p=0.648 (raw 0.678) vs DraftKings implied 0.565 EV +0.146 @ DraftKings | career 248/353, season 12/23, last5 4/5, last10 5/10, vs ATL 4/6, home 128/179, month 12 past seasons 32/40, rest 1 day 141/210, opp defence middle 70/104, with Nikola Jokic 230/325, with Jamal Murray 214/298, with Cameron Johnson 36/62"
+   "text": "[research] Christian Braun under 12.5 pts (vs ATL): p=0.648 (raw 0.678) vs DraftKings implied 0.556 EV +0.166 @ DraftKings | career 248/353, season 12/23, last5 4/5, last10 5/10, vs ATL 4/6, home 128/179, month 12 past seasons 32/40, rest 1 day 141/210, opp defence middle 70/104, with Nikola Jokic 230/325, with Jamal Murray 214/298, with Cameron Johnson 36/62"
   },
   {
    "book": "DraftKings",
@@ -9693,11 +9693,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.1668,
+   "ev": -0.1776,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6536,
    "k": 40.0,
    "line": 0.5,
    "opp": "ATL",
@@ -9771,16 +9771,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Trevon Brazile over 0.5 fg3m (vs ATL): p=0.537 (raw 0.540) vs DraftKings implied 0.645 EV -0.167 @ DraftKings | career 13/24, season 13/24, last5 4/5, last10 6/10, home 4/9, rest 1 day 9/15, opp defence tough 4/8, with Nikola Jokic 13/24, with Jamal Murray 12/23, with Christian Braun 12/23"
+   "text": "[research] Trevon Brazile over 0.5 fg3m (vs ATL): p=0.537 (raw 0.540) vs DraftKings implied 0.654 EV -0.178 @ DraftKings | career 13/24, season 13/24, last5 4/5, last10 6/10, home 4/9, rest 1 day 9/15, opp defence tough 4/8, with Nikola Jokic 13/24, with Jamal Murray 12/23, with Christian Braun 12/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.265,
+   "ev": -0.2745,
    "fair": null,
    "game_id": "401910132",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6536,
    "k": 40.0,
    "line": 0.5,
    "opp": "ATL",
@@ -9854,7 +9854,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Trevon Brazile under 0.5 fg3m (vs ATL): p=0.474 (raw 0.460) vs DraftKings implied 0.645 EV -0.265 @ DraftKings | career 11/24, season 11/24, last5 1/5, last10 4/10, home 5/9, rest 1 day 6/15, opp defence tough 4/8, with Nikola Jokic 11/24, with Jamal Murray 11/23, with Christian Braun 11/23"
+   "text": "[research] Trevon Brazile under 0.5 fg3m (vs ATL): p=0.474 (raw 0.460) vs DraftKings implied 0.654 EV -0.275 @ DraftKings | career 11/24, season 11/24, last5 1/5, last10 4/10, home 5/9, rest 1 day 6/15, opp defence tough 4/8, with Nikola Jokic 11/24, with Jamal Murray 11/23, with Christian Braun 11/23"
   },
   {
    "book": "DraftKings",
@@ -10713,11 +10713,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.6383,
+   "ev": -0.6426,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 7.5,
    "opp": "DEN",
@@ -10803,16 +10803,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dyson Daniels over 7.5 ast (@ DEN): p=0.214 (raw 0.156) vs DraftKings implied 0.592 EV -0.638 @ DraftKings | career 38/308, season 6/25, last5 1/5, last10 3/10, vs DEN 2/10, away 16/158, month 12 past seasons 5/51, rest 2+ days 7/75, opp defence soft 11/94, without Jalen Johnson 10/58, with Nickeil Alexander-Walker 27/103, with Onyeka Okongwu 34/172"
+   "text": "[research] Dyson Daniels over 7.5 ast (@ DEN): p=0.214 (raw 0.156) vs DraftKings implied 0.599 EV -0.643 @ DraftKings | career 38/308, season 6/25, last5 1/5, last10 3/10, vs DEN 2/10, away 16/158, month 12 past seasons 5/51, rest 2+ days 7/75, opp defence soft 11/94, without Jalen Johnson 10/58, with Nickeil Alexander-Walker 27/103, with Onyeka Okongwu 34/172"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.3415,
+   "ev": 0.3257,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 7.5,
    "opp": "DEN",
@@ -10898,7 +10898,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Dyson Daniels under 7.5 ast (@ DEN): p=0.794 (raw 0.844) vs DraftKings implied 0.592 EV +0.342 @ DraftKings | career 270/308, season 19/25, last5 4/5, last10 7/10, vs DEN 8/10, away 142/158, month 12 past seasons 46/51, rest 2+ days 68/75, opp defence soft 83/94, without Jalen Johnson 48/58, with Nickeil Alexander-Walker 76/103, with Onyeka Okongwu 138/172"
+   "text": "[research] Dyson Daniels under 7.5 ast (@ DEN): p=0.794 (raw 0.844) vs DraftKings implied 0.599 EV +0.326 @ DraftKings | career 270/308, season 19/25, last5 4/5, last10 7/10, vs DEN 8/10, away 142/158, month 12 past seasons 46/51, rest 2+ days 68/75, opp defence soft 83/94, without Jalen Johnson 48/58, with Nickeil Alexander-Walker 76/103, with Onyeka Okongwu 138/172"
   },
   {
    "book": "DraftKings",
@@ -11663,17 +11663,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.2842,
+   "ev": -0.2883,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 6.5,
    "opp": "DEN",
    "player": "Zuby Ejiofor",
    "player_id": "5106262",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.4067,
    "prob_raw": 0.375,
    "side": "over",
@@ -11741,22 +11741,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Zuby Ejiofor over 6.5 pts (@ DEN): p=0.407 (raw 0.375) vs DraftKings implied 0.568 EV -0.284 @ DraftKings | career 7/19, season 7/19, last5 3/5, last10 4/10, away 4/11, rest 2+ days 1/7, opp defence soft 0/3, without Jalen Johnson 3/4, with Dyson Daniels 7/19, with Nickeil Alexander-Walker 7/19"
+   "text": "[research] Zuby Ejiofor over 6.5 pts (@ DEN): p=0.407 (raw 0.375) vs DraftKings implied 0.571 EV -0.288 @ DraftKings | career 7/19, season 7/19, last5 3/5, last10 4/10, away 4/11, rest 2+ days 1/7, opp defence soft 0/3, without Jalen Johnson 3/4, with Dyson Daniels 7/19, with Nickeil Alexander-Walker 7/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.0641,
+   "ev": 0.058,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 6.5,
    "opp": "DEN",
    "player": "Zuby Ejiofor",
    "player_id": "5106262",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.6046,
    "prob_raw": 0.625,
    "side": "under",
@@ -11824,7 +11824,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Zuby Ejiofor under 6.5 pts (@ DEN): p=0.605 (raw 0.625) vs DraftKings implied 0.568 EV +0.064 @ DraftKings | career 12/19, season 12/19, last5 2/5, last10 6/10, away 7/11, rest 2+ days 6/7, opp defence soft 3/3, without Jalen Johnson 1/4, with Dyson Daniels 12/19, with Nickeil Alexander-Walker 12/19"
+   "text": "[research] Zuby Ejiofor under 6.5 pts (@ DEN): p=0.605 (raw 0.625) vs DraftKings implied 0.571 EV +0.058 @ DraftKings | career 12/19, season 12/19, last5 2/5, last10 6/10, away 7/11, rest 2+ days 6/7, opp defence soft 3/3, without Jalen Johnson 1/4, with Dyson Daniels 12/19, with Nickeil Alexander-Walker 12/19"
   },
   {
    "book": "DraftKings",
@@ -11995,17 +11995,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": -0.3158,
+   "ev": -0.3199,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DEN",
    "player": "Zuby Ejiofor",
    "player_id": "5106262",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.4072,
    "prob_raw": 0.3757,
    "side": "over",
@@ -12073,22 +12073,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Zuby Ejiofor over 4.5 reb (@ DEN): p=0.407 (raw 0.376) vs DraftKings implied 0.595 EV -0.316 @ DraftKings | career 7/19, season 7/19, last5 2/5, last10 4/10, away 4/11, rest 2+ days 2/7, opp defence middle 2/5, without Jalen Johnson 2/4, with Dyson Daniels 7/19, with Nickeil Alexander-Walker 7/19"
+   "text": "[research] Zuby Ejiofor over 4.5 reb (@ DEN): p=0.407 (raw 0.376) vs DraftKings implied 0.599 EV -0.320 @ DraftKings | career 7/19, season 7/19, last5 2/5, last10 4/10, away 4/11, rest 2+ days 2/7, opp defence middle 2/5, without Jalen Johnson 2/4, with Dyson Daniels 7/19, with Nickeil Alexander-Walker 7/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-17",
-   "ev": 0.0148,
+   "ev": 0.0088,
    "fair": null,
    "game_id": "401910132",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DEN",
    "player": "Zuby Ejiofor",
    "player_id": "5106262",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.6041,
    "prob_raw": 0.6243,
    "side": "under",
@@ -12156,7 +12156,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Zuby Ejiofor under 4.5 reb (@ DEN): p=0.604 (raw 0.624) vs DraftKings implied 0.595 EV +0.015 @ DraftKings | career 12/19, season 12/19, last5 3/5, last10 6/10, away 7/11, rest 2+ days 5/7, opp defence middle 3/5, without Jalen Johnson 2/4, with Dyson Daniels 12/19, with Nickeil Alexander-Walker 12/19"
+   "text": "[research] Zuby Ejiofor under 4.5 reb (@ DEN): p=0.604 (raw 0.624) vs DraftKings implied 0.599 EV +0.009 @ DraftKings | career 12/19, season 12/19, last5 3/5, last10 6/10, away 7/11, rest 2+ days 5/7, opp defence middle 3/5, without Jalen Johnson 2/4, with Dyson Daniels 12/19, with Nickeil Alexander-Walker 12/19"
   },
   {
    "book": "DraftKings",
@@ -12337,7 +12337,7 @@
    "opp": "DEN",
    "player": "Kingston Flemings",
    "player_id": "5149077",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.22,
    "prob_raw": 0.1623,
    "side": "over",
@@ -12420,7 +12420,7 @@
    "opp": "DEN",
    "player": "Kingston Flemings",
    "player_id": "5149077",
-   "price_observed_at": "2026-12-18T01:06:20Z",
+   "price_observed_at": "2026-12-18T01:33:59Z",
    "prob": 0.7879,
    "prob_raw": 0.8377,
    "side": "under",
@@ -12989,7 +12989,7 @@
    "text": "[research] Kingston Flemings under 3.5 reb (@ DEN): p=0.592 (raw 0.609) vs DraftKings implied 0.571 EV +0.036 @ DraftKings | career 13/21, season 13/21, last5 2/5, last10 5/10, away 7/11, rest 2+ days 4/6, opp defence middle 1/4, without Jalen Johnson 3/3, with Dyson Daniels 13/21, with Nickeil Alexander-Walker 13/21"
   }
  ],
- "run_id": "run-2026-12-18T01:06:20Z",
+ "run_id": "run-2026-12-18T01:33:59Z",
  "slate": "2026-12-17",
  "status": "research/watchlist only"
 }
