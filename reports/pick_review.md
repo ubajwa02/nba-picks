@@ -2,12 +2,19 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 133-78 on 211 graded posted picks, +8.77u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 127-75 (+6.64u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 48-25 (+10.82u); gap<5pts 82-52 (-3.50u); gap>=15pts 3-1 (+1.44u).
+- 134-79 on 213 graded posted picks, +8.46u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 128-76 (+6.33u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 48-26 (+9.82u); gap<5pts 83-52 (-2.81u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 55-36 (+0.32u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=80376): model Brier 0.1844 vs book 0.1811 (lower is better).
+- By prop split sample: fuller splits 56-37 (+0.01u); small-sample splits 56-25 (+9.07u).
+- Wider settled predictions (n=80848): model Brier 0.1849 vs book 0.1815 (lower is better).
+
+## 2026-12-17
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| DeMar DeRozan u11.5 pts | loss | -1.00 | 0.643 | 0.561 | +0.15 |  | career 46/334, season 14/22, last10 6/10 |
+| Andrew Nembhard o6.5 ast | win | +0.69 | 0.621 | 0.592 | +0.05 |  | career 103/326, season 11/22, last10 4/10 |
 
 ## 2026-12-16
 
