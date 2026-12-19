@@ -629,9 +629,51 @@
    }
   ]
  },
+ "401910146": {
+  "event_url": "https://sportsbook.draftkings.com/event/35217237",
+  "observed_at": "2026-12-19T02:15:23Z",
+  "outcomes": [
+   {
+    "line": null,
+    "market": "ml",
+    "outcome_id": "0ML87739732_1",
+    "selection": "home"
+   },
+   {
+    "line": null,
+    "market": "ml",
+    "outcome_id": "0ML87739732_3",
+    "selection": "away"
+   },
+   {
+    "line": -4.5,
+    "market": "spread",
+    "outcome_id": "0HC87739732N450_1",
+    "selection": "home"
+   },
+   {
+    "line": 4.5,
+    "market": "spread",
+    "outcome_id": "0HC87739732P450_3",
+    "selection": "away"
+   },
+   {
+    "line": 219.5,
+    "market": "total",
+    "outcome_id": "0OU87739732O21950_1",
+    "selection": "over"
+   },
+   {
+    "line": 219.5,
+    "market": "total",
+    "outcome_id": "0OU87739732U21950_3",
+    "selection": "under"
+   }
+  ]
+ },
  "401910147": {
   "event_url": "https://sportsbook.draftkings.com/event/35217263",
-  "observed_at": "2026-12-19T01:42:17Z",
+  "observed_at": "2026-12-19T02:15:23Z",
   "outcomes": [
    {
     "line": null,
@@ -658,15 +700,15 @@
     "selection": "away"
    },
    {
-    "line": 228.5,
+    "line": 227.5,
     "market": "total",
-    "outcome_id": "0OU87739776O22850_1",
+    "outcome_id": "0OU87739776O22750_1",
     "selection": "over"
    },
    {
-    "line": 228.5,
+    "line": 227.5,
     "market": "total",
-    "outcome_id": "0OU87739776U22850_3",
+    "outcome_id": "0OU87739776U22750_3",
     "selection": "under"
    }
   ]
