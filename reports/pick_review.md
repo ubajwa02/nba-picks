@@ -2,12 +2,20 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 134-79 on 213 graded posted picks, +8.46u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 128-76 (+6.33u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 48-26 (+9.82u); gap<5pts 83-52 (-2.81u); gap>=15pts 3-1 (+1.44u).
+- 136-80 on 216 graded posted picks, +8.80u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 130-77 (+6.67u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 49-27 (+9.49u); gap<5pts 84-52 (-2.14u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 56-37 (+0.01u); small-sample splits 56-25 (+9.07u).
-- Wider settled predictions (n=80848): model Brier 0.1849 vs book 0.1815 (lower is better).
+- By prop split sample: fuller splits 57-38 (-0.32u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=82552): model Brier 0.1864 vs book 0.1831 (lower is better).
+
+## 2026-12-18
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Jeremiah Fears u1.5 fg3m | win | +0.67 | 0.688 | 0.598 | +0.15 |  | career 74/110, season 19/28, last10 7/10 |
+| Jayson Tatum u28.5 pts | loss | -1.00 | 0.624 | 0.552 | +0.13 |  | career 175/314, season 16/25, last10 6/10 |
+| Brandon Ingram u4.5 ast | win | +0.67 | 0.605 | 0.598 | +0.01 |  | career 105/224, season 6/9, last10 7/10 |
 
 ## 2026-12-17
 

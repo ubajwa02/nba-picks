@@ -1,21 +1,22 @@
-# Live diagnostics (2026-12-18T18:02:38Z)
+# Live diagnostics (2026-12-19T09:31:48Z)
 
-- **ml**: 1000 settled, calibration error 0.058, log loss 0.6223 (market 0.6011), Brier drift +0.0267
-- **spread**: 1091 settled, calibration error 0.088, log loss 0.7071 (market 0.6927), Brier drift +0.0012
-- **total**: 1116 settled, calibration error 0.083, log loss 0.7089 (market 0.6926), Brier drift +0.0140
-- **prop**: 102528 settled, calibration error 0.031, log loss 0.5045 (market 0.6750), Brier drift +0.0494
+- **ml**: 1026 settled, calibration error 0.061, log loss 0.6262 (market 0.6059), Brier drift +0.0309
+- **spread**: 1120 settled, calibration error 0.086, log loss 0.7060 (market 0.6927), Brier drift -0.0018
+- **total**: 1156 settled, calibration error 0.083, log loss 0.7100 (market 0.6926), Brier drift +0.0131
+- **prop**: 104400 settled, calibration error 0.032, log loss 0.5082 (market 0.6750), Brier drift +0.0530
 
 ## Findings
 - overconfident (ml): live log loss is worse than the de-vigged market
-- slow_adapt (ml): Brier worsened by 0.027 between halves
+- slow_adapt (ml): Brier worsened by 0.031 between halves
 - overconfident (spread): 62% of populated bins are more extreme than outcomes
 - overconfident (spread): live log loss is worse than the de-vigged market
 - overconfident (total): 86% of populated bins are more extreme than outcomes
 - overconfident (total): live log loss is worse than the de-vigged market
-- slow_adapt (total): Brier worsened by 0.014 between halves
+- slow_adapt (total): Brier worsened by 0.013 between halves
 - overconfident (prop): 100% of populated bins are more extreme than outcomes
-- slow_adapt (prop): Brier worsened by 0.049 between halves
+- slow_adapt (prop): Brier worsened by 0.053 between halves
 
 ## Probation
-- spread: calibration error 0.088
+- ml: calibration error 0.061
+- spread: calibration error 0.086
 - total: calibration error 0.083
