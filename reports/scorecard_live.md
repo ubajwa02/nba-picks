@@ -42,7 +42,7 @@ Brier: model 0.1864 vs market-implied 0.1831 (n=82552; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 136-80-0, +8.80u, pending 0.
+Record 136-80-0, +8.80u, pending 1.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -267,6 +267,7 @@ Record 136-80-0, +8.80u, pending 0.
 | 2026-12-18 | Jayson Tatum u28.5 pts | -123 | 35 | loss | -1.00 |
 | 2026-12-18 | Jeremiah Fears u1.5 fg3m | -149 | 0 | win | +0.67 |
 | 2026-12-18 | Brandon Ingram u4.5 ast | -149 | 3 | win | +0.67 |
+| 2026-12-19 | Dyson Daniels u6.5 ast | -139 | None | pending | +0.00 |
 
 ## Rows
 
