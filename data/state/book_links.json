@@ -1,335 +1,1421 @@
 {
- "401910146": {
+ "401910154": {
   "books": {
    "draftkings": [
     {
-     "line": 6.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755873%232410043611_13L42648Q1388897612Q20",
+     "line": 11.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996855%232411794099_13L42648Q1-1455563980Q20",
      "market": "prop",
-     "player": "dyson daniels",
-     "price": -142,
-     "selection": "over",
-     "sid": "0QA398755873#2410043611_13L42648Q1388897612Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 6.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755873%232410043635_13L42648Q1366225196Q20",
-     "market": "prop",
-     "player": "dyson daniels",
-     "price": 108,
-     "selection": "under",
-     "sid": "0QA398755873#2410043635_13L42648Q1366225196Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 6.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755786%232410043209_13L42648Q1388897612Q20",
-     "market": "prop",
-     "player": "kingston flemings",
+     "player": "isaiah hartenstein",
      "price": -101,
      "selection": "over",
-     "sid": "0QA398755786#2410043209_13L42648Q1388897612Q20",
-     "stat": "ast"
+     "sid": "0QA398996855#2411794099_13L42648Q1-1455563980Q20",
+     "stat": "reb"
     },
     {
-     "line": 6.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755786%232410043219_13L42648Q1366225196Q20",
+     "line": 11.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996855%232411794100_13L42648Q11950259446Q20",
      "market": "prop",
-     "player": "kingston flemings",
-     "price": -131,
-     "selection": "under",
-     "sid": "0QA398755786#2410043219_13L42648Q1366225196Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 5.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755440%232410041834_13L42648Q1-1820894743Q20",
-     "market": "prop",
-     "player": "jalen suggs",
-     "price": -103,
-     "selection": "over",
-     "sid": "0QA398755440#2410041834_13L42648Q1-1820894743Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 5.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755440%232410041848_13L42648Q1-557215984Q20",
-     "market": "prop",
-     "player": "jalen suggs",
-     "price": -127,
-     "selection": "under",
-     "sid": "0QA398755440#2410041848_13L42648Q1-557215984Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 4.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755416%232410233645_13L42648Q1738743730Q20",
-     "market": "prop",
-     "player": "anthony black",
-     "price": -123,
-     "selection": "over",
-     "sid": "0QA398755416#2410233645_13L42648Q1738743730Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 4.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755416%232410233646_13L42648Q1871198532Q20",
-     "market": "prop",
-     "player": "anthony black",
-     "price": -107,
-     "selection": "under",
-     "sid": "0QA398755416#2410233646_13L42648Q1871198532Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755907%232410043973_13L42648Q1-1851975937Q20",
-     "market": "prop",
-     "player": "desmond bane",
-     "price": -133,
-     "selection": "over",
-     "sid": "0QA398755907#2410043973_13L42648Q1-1851975937Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755907%232410043983_13L42648Q11701984101Q20",
-     "market": "prop",
-     "player": "desmond bane",
-     "price": 101,
-     "selection": "under",
-     "sid": "0QA398755907#2410043983_13L42648Q11701984101Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755499%232410041786_13L42648Q1-1851975937Q20",
-     "market": "prop",
-     "player": "nickeil alexander walker",
-     "price": -102,
-     "selection": "over",
-     "sid": "0QA398755499#2410041786_13L42648Q1-1851975937Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755499%232410041800_13L42648Q11701984101Q20",
-     "market": "prop",
-     "player": "nickeil alexander walker",
+     "player": "isaiah hartenstein",
      "price": -130,
      "selection": "under",
-     "sid": "0QA398755499#2410041800_13L42648Q11701984101Q20",
-     "stat": "ast"
+     "sid": "0QA398996855#2411794100_13L42648Q11950259446Q20",
+     "stat": "reb"
     },
     {
-     "line": 2.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755982%232410043397_13L42648Q1672130158Q20",
+     "line": 8.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997282%232411779165_13L42648Q1-1060930342Q20",
      "market": "prop",
-     "player": "onyeka okongwu",
-     "price": -158,
+     "player": "dyson daniels",
+     "price": -128,
      "selection": "over",
-     "sid": "0QA398755982#2410043397_13L42648Q1672130158Q20",
-     "stat": "ast"
+     "sid": "0QA398997282#2411779165_13L42648Q1-1060930342Q20",
+     "stat": "reb"
     },
     {
-     "line": 2.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755982%232410043429_13L42648Q1-600373536Q20",
+     "line": 8.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997282%232411779166_13L42648Q1-1958042016Q20",
      "market": "prop",
-     "player": "onyeka okongwu",
-     "price": 120,
+     "player": "dyson daniels",
+     "price": -103,
      "selection": "under",
-     "sid": "0QA398755982#2410043429_13L42648Q1-600373536Q20",
-     "stat": "ast"
+     "sid": "0QA398997282#2411779166_13L42648Q1-1958042016Q20",
+     "stat": "reb"
     },
     {
-     "line": 2.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755299%232410535932_13L42648Q1672130158Q20",
+     "line": 8.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996757%232411350275_13L42648Q1-1060930342Q20",
      "market": "prop",
-     "player": "kevin porter",
-     "price": -139,
-     "selection": "over",
-     "sid": "0QA398755299#2410535932_13L42648Q1672130158Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 2.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755299%232410535933_13L42648Q1-600373536Q20",
-     "market": "prop",
-     "player": "kevin porter",
+     "player": "aday mara",
      "price": 106,
-     "selection": "under",
-     "sid": "0QA398755299#2410535933_13L42648Q1-600373536Q20",
-     "stat": "ast"
-    },
-    {
-     "line": 1.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755725%232410042582_13L42648Q11503704237Q20",
-     "market": "prop",
-     "player": "goga bitadze",
-     "price": -142,
      "selection": "over",
-     "sid": "0QA398755725#2410042582_13L42648Q11503704237Q20",
-     "stat": "ast"
+     "sid": "0QA398996757#2411350275_13L42648Q1-1060930342Q20",
+     "stat": "reb"
     },
     {
-     "line": 1.5,
-     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398755725%232410042664_13L42648Q1601919945Q20",
+     "line": 8.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996757%232411350276_13L42648Q1-1958042016Q20",
      "market": "prop",
-     "player": "goga bitadze",
-     "price": 108,
+     "player": "aday mara",
+     "price": -139,
      "selection": "under",
-     "sid": "0QA398755725#2410042664_13L42648Q1601919945Q20",
-     "stat": "ast"
+     "sid": "0QA398996757#2411350276_13L42648Q1-1958042016Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997224%232411509157_13L42648Q1-25326551Q20",
+     "market": "prop",
+     "player": "onyeka okongwu",
+     "price": -124,
+     "selection": "over",
+     "sid": "0QA398997224#2411509157_13L42648Q1-25326551Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997224%232411509158_13L42648Q1-877137389Q20",
+     "market": "prop",
+     "player": "onyeka okongwu",
+     "price": -106,
+     "selection": "under",
+     "sid": "0QA398997224#2411509158_13L42648Q1-877137389Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996753%232411794554_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "kenrich williams",
+     "price": -129,
+     "selection": "over",
+     "sid": "0QA398996753#2411794554_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996753%232411794555_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "kenrich williams",
+     "price": -102,
+     "selection": "under",
+     "sid": "0QA398996753#2411794555_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997081%232411356924_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "shai gilgeous alexander",
+     "price": 110,
+     "selection": "over",
+     "sid": "0QA398997081#2411356924_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997081%232411356925_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "shai gilgeous alexander",
+     "price": -145,
+     "selection": "under",
+     "sid": "0QA398997081#2411356925_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997054%232411322299_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "zuby ejiofor",
+     "price": 124,
+     "selection": "over",
+     "sid": "0QA398997054#2411322299_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997054%232411322322_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "zuby ejiofor",
+     "price": -163,
+     "selection": "under",
+     "sid": "0QA398997054#2411322322_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996530%232411321296_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "kingston flemings",
+     "price": -138,
+     "selection": "over",
+     "sid": "0QA398996530#2411321296_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996530%232411321302_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "kingston flemings",
+     "price": 105,
+     "selection": "under",
+     "sid": "0QA398996530#2411321302_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996545%232411321371_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "nickeil alexander walker",
+     "price": -120,
+     "selection": "over",
+     "sid": "0QA398996545#2411321371_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996545%232411321400_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "nickeil alexander walker",
+     "price": -109,
+     "selection": "under",
+     "sid": "0QA398996545#2411321400_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996861%232411322133_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "luguentz dort",
+     "price": 100,
+     "selection": "over",
+     "sid": "0QA398996861#2411322133_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996861%232411322188_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "luguentz dort",
+     "price": -131,
+     "selection": "under",
+     "sid": "0QA398996861#2411322188_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997264%232411323980_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "corey kispert",
+     "price": 101,
+     "selection": "over",
+     "sid": "0QA398997264#2411323980_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398997264%232411323981_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "corey kispert",
+     "price": -133,
+     "selection": "under",
+     "sid": "0QA398997264#2411323981_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996609%232411321318_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "jared mccain",
+     "price": 130,
+     "selection": "over",
+     "sid": "0QA398996609#2411321318_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398996609%232411321324_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "jared mccain",
+     "price": -172,
+     "selection": "under",
+     "sid": "0QA398996609#2411321324_13L42648Q1647990913Q20",
+     "stat": "reb"
     }
    ],
    "fanduel": [
     {
      "line": 3.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442047&selectionId=38310472",
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773456&selectionId=38310472",
      "market": "prop",
      "player": "nickeil alexander walker",
-     "price": 106,
-     "selection": "over",
-     "sid": "38310472",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442047&selectionId=38310473",
-     "market": "prop",
-     "player": "nickeil alexander walker",
-     "price": -140,
-     "selection": "under",
-     "sid": "38310473",
-     "stat": "ast"
-    },
-    {
-     "line": 4.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446970&selectionId=50378078",
-     "market": "prop",
-     "player": "anthony black",
-     "price": -122,
-     "selection": "over",
-     "sid": "50378078",
-     "stat": "ast"
-    },
-    {
-     "line": 4.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446970&selectionId=50378080",
-     "market": "prop",
-     "player": "anthony black",
-     "price": -108,
-     "selection": "under",
-     "sid": "50378080",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446965&selectionId=38187360",
-     "market": "prop",
-     "player": "desmond bane",
-     "price": -136,
-     "selection": "over",
-     "sid": "38187360",
-     "stat": "ast"
-    },
-    {
-     "line": 3.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446965&selectionId=38187370",
-     "market": "prop",
-     "player": "desmond bane",
-     "price": 102,
-     "selection": "under",
-     "sid": "38187370",
-     "stat": "ast"
-    },
-    {
-     "line": 5.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446966&selectionId=40196848",
-     "market": "prop",
-     "player": "jalen suggs",
      "price": -102,
      "selection": "over",
-     "sid": "40196848",
-     "stat": "ast"
+     "sid": "38310472",
+     "stat": "reb"
     },
     {
-     "line": 5.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635446966&selectionId=40196849",
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773456&selectionId=38310473",
      "market": "prop",
-     "player": "jalen suggs",
+     "player": "nickeil alexander walker",
      "price": -130,
      "selection": "under",
-     "sid": "40196849",
-     "stat": "ast"
+     "sid": "38310473",
+     "stat": "reb"
     },
     {
-     "line": 6.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442052&selectionId=50686100",
+     "line": 8.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773598&selectionId=50686100",
      "market": "prop",
      "player": "dyson daniels",
      "price": -128,
      "selection": "over",
      "sid": "50686100",
-     "stat": "ast"
+     "stat": "reb"
     },
     {
-     "line": 6.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442052&selectionId=50686102",
+     "line": 8.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773598&selectionId=50686102",
      "market": "prop",
      "player": "dyson daniels",
      "price": -104,
      "selection": "under",
      "sid": "50686102",
-     "stat": "ast"
+     "stat": "reb"
     },
     {
-     "line": 2.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442048&selectionId=42160899",
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773559&selectionId=63496225",
+     "market": "prop",
+     "player": "jared mccain",
+     "price": 140,
+     "selection": "over",
+     "sid": "63496225",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773559&selectionId=63496226",
+     "market": "prop",
+     "player": "jared mccain",
+     "price": -188,
+     "selection": "under",
+     "sid": "63496226",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773700&selectionId=42160899",
      "market": "prop",
      "player": "onyeka okongwu",
-     "price": -154,
+     "price": -114,
      "selection": "over",
      "sid": "42160899",
-     "stat": "ast"
+     "stat": "reb"
     },
     {
-     "line": 2.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442048&selectionId=42160900",
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773700&selectionId=42160900",
      "market": "prop",
      "player": "onyeka okongwu",
-     "price": 116,
+     "price": -114,
      "selection": "under",
      "sid": "42160900",
-     "stat": "ast"
+     "stat": "reb"
     },
     {
-     "line": 6.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442049&selectionId=91126163",
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774485&selectionId=91219507",
      "market": "prop",
-     "player": "kingston flemings",
+     "player": "aday mara",
+     "price": -154,
+     "selection": "over",
+     "sid": "91219507",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774485&selectionId=91219508",
+     "market": "prop",
+     "player": "aday mara",
+     "price": 116,
+     "selection": "under",
+     "sid": "91219508",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773942&selectionId=26962656",
+     "market": "prop",
+     "player": "kenrich williams",
+     "price": -130,
+     "selection": "over",
+     "sid": "26962656",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773942&selectionId=26962657",
+     "market": "prop",
+     "player": "kenrich williams",
+     "price": -102,
+     "selection": "under",
+     "sid": "26962657",
+     "stat": "reb"
+    },
+    {
+     "line": 11.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773651&selectionId=41500697",
+     "market": "prop",
+     "player": "isaiah hartenstein",
+     "price": -106,
+     "selection": "over",
+     "sid": "41500697",
+     "stat": "reb"
+    },
+    {
+     "line": 11.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773651&selectionId=41500698",
+     "market": "prop",
+     "player": "isaiah hartenstein",
+     "price": -125,
+     "selection": "under",
+     "sid": "41500698",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773927&selectionId=35489576",
+     "market": "prop",
+     "player": "luguentz dort",
      "price": -102,
      "selection": "over",
-     "sid": "91126163",
-     "stat": "ast"
+     "sid": "35489576",
+     "stat": "reb"
     },
     {
-     "line": 6.5,
-     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635442049&selectionId=91126164",
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773927&selectionId=35489577",
      "market": "prop",
-     "player": "kingston flemings",
+     "player": "luguentz dort",
      "price": -130,
      "selection": "under",
+     "sid": "35489577",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773259&selectionId=21662973",
+     "market": "prop",
+     "player": "shai gilgeous alexander",
+     "price": -162,
+     "selection": "over",
+     "sid": "21662973",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773259&selectionId=21662974",
+     "market": "prop",
+     "player": "shai gilgeous alexander",
+     "price": 122,
+     "selection": "under",
+     "sid": "21662974",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773753&selectionId=91126163",
+     "market": "prop",
+     "player": "kingston flemings",
+     "price": -138,
+     "selection": "over",
+     "sid": "91126163",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635773753&selectionId=91126164",
+     "market": "prop",
+     "player": "kingston flemings",
+     "price": 104,
+     "selection": "under",
      "sid": "91126164",
-     "stat": "ast"
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774212&selectionId=40196857",
+     "market": "prop",
+     "player": "corey kispert",
+     "price": -108,
+     "selection": "over",
+     "sid": "40196857",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774212&selectionId=40196856",
+     "market": "prop",
+     "player": "corey kispert",
+     "price": -122,
+     "selection": "under",
+     "sid": "40196856",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774213&selectionId=77248725",
+     "market": "prop",
+     "player": "zuby ejiofor",
+     "price": 124,
+     "selection": "over",
+     "sid": "77248725",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635774213&selectionId=77248727",
+     "market": "prop",
+     "player": "zuby ejiofor",
+     "price": -166,
+     "selection": "under",
+     "sid": "77248727",
+     "stat": "reb"
     }
    ]
   },
   "markets": [
-   "player_assists"
+   "player_rebounds"
   ],
-  "observed_at": "2026-12-19T17:31:34Z",
-  "slate": "2026-12-19"
+  "observed_at": "2026-12-20T17:40:33Z",
+  "slate": "2026-12-20"
+ },
+ "401910155": {
+  "books": {
+   "draftkings": [
+    {
+     "line": 12.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002648%232411691357_13L42648Q1583108280Q20",
+     "market": "prop",
+     "player": "victor wembanyama",
+     "price": -128,
+     "selection": "over",
+     "sid": "0QA399002648#2411691357_13L42648Q1583108280Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 12.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002648%232411691358_13L42648Q1-479317108Q20",
+     "market": "prop",
+     "player": "victor wembanyama",
+     "price": -103,
+     "selection": "under",
+     "sid": "0QA399002648#2411691358_13L42648Q1-479317108Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002667%232411352007_13L42648Q1-732303018Q20",
+     "market": "prop",
+     "player": "derik queen",
+     "price": -130,
+     "selection": "over",
+     "sid": "0QA399002667#2411352007_13L42648Q1-732303018Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002667%232411352060_13L42648Q1-1595150841Q20",
+     "market": "prop",
+     "player": "derik queen",
+     "price": -101,
+     "selection": "under",
+     "sid": "0QA399002667#2411352060_13L42648Q1-1595150841Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002132%232411351481_13L42648Q1-732303018Q20",
+     "market": "prop",
+     "player": "michael porter",
+     "price": 104,
+     "selection": "over",
+     "sid": "0QA399002132#2411351481_13L42648Q1-732303018Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002132%232411351500_13L42648Q1-1595150841Q20",
+     "market": "prop",
+     "player": "michael porter",
+     "price": -136,
+     "selection": "under",
+     "sid": "0QA399002132#2411351500_13L42648Q1-1595150841Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002311%232411352601_13L42648Q1-732303018Q20",
+     "market": "prop",
+     "player": "yves missi",
+     "price": 105,
+     "selection": "over",
+     "sid": "0QA399002311#2411352601_13L42648Q1-732303018Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002311%232411352614_13L42648Q1-1595150841Q20",
+     "market": "prop",
+     "player": "yves missi",
+     "price": -139,
+     "selection": "under",
+     "sid": "0QA399002311#2411352614_13L42648Q1-1595150841Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002237%232411351728_13L42648Q1210220610Q20",
+     "market": "prop",
+     "player": "stephon castle",
+     "price": -118,
+     "selection": "over",
+     "sid": "0QA399002237#2411351728_13L42648Q1210220610Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002237%232411351780_13L42648Q1-459759634Q20",
+     "market": "prop",
+     "player": "stephon castle",
+     "price": -111,
+     "selection": "under",
+     "sid": "0QA399002237#2411351780_13L42648Q1-459759634Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002629%232411353579_13L42648Q1210220610Q20",
+     "market": "prop",
+     "player": "julian champagnie",
+     "price": -111,
+     "selection": "over",
+     "sid": "0QA399002629#2411353579_13L42648Q1210220610Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002629%232411353616_13L42648Q1-459759634Q20",
+     "market": "prop",
+     "player": "julian champagnie",
+     "price": -119,
+     "selection": "under",
+     "sid": "0QA399002629#2411353616_13L42648Q1-459759634Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002349%232411482336_13L42648Q1210220610Q20",
+     "market": "prop",
+     "player": "zion williamson",
+     "price": -109,
+     "selection": "over",
+     "sid": "0QA399002349#2411482336_13L42648Q1210220610Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002349%232411482337_13L42648Q1-459759634Q20",
+     "market": "prop",
+     "player": "zion williamson",
+     "price": -120,
+     "selection": "under",
+     "sid": "0QA399002349#2411482337_13L42648Q1-459759634Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002201%232411688794_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "dylan harper",
+     "price": -128,
+     "selection": "over",
+     "sid": "0QA399002201#2411688794_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002201%232411688795_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "dylan harper",
+     "price": -103,
+     "selection": "under",
+     "sid": "0QA399002201#2411688795_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002492%232411690072_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "carter bryant",
+     "price": 115,
+     "selection": "over",
+     "sid": "0QA399002492#2411690072_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002492%232411690073_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "carter bryant",
+     "price": -152,
+     "selection": "under",
+     "sid": "0QA399002492#2411690073_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002415%232411352271_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "devin vassell",
+     "price": 127,
+     "selection": "over",
+     "sid": "0QA399002415#2411352271_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002415%232411352364_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "devin vassell",
+     "price": -168,
+     "selection": "under",
+     "sid": "0QA399002415#2411352364_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002792%232411353479_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "jeremiah fears",
+     "price": -155,
+     "selection": "over",
+     "sid": "0QA399002792#2411353479_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002792%232411353508_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "jeremiah fears",
+     "price": 117,
+     "selection": "under",
+     "sid": "0QA399002792#2411353508_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002586%232411686092_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "jalen green",
+     "price": -143,
+     "selection": "over",
+     "sid": "0QA399002586#2411686092_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002586%232411686093_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "jalen green",
+     "price": 108,
+     "selection": "under",
+     "sid": "0QA399002586#2411686093_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002763%232411353343_13L42648Q12005697320Q20",
+     "market": "prop",
+     "player": "herb jones",
+     "price": 106,
+     "selection": "over",
+     "sid": "0QA399002763#2411353343_13L42648Q12005697320Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA399002763%232411353365_13L42648Q1-9439206Q20",
+     "market": "prop",
+     "player": "herb jones",
+     "price": -139,
+     "selection": "under",
+     "sid": "0QA399002763#2411353365_13L42648Q1-9439206Q20",
+     "stat": "reb"
+    }
+   ],
+   "fanduel": [
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717560&selectionId=77055416",
+     "market": "prop",
+     "player": "jeremiah fears",
+     "price": 120,
+     "selection": "over",
+     "sid": "77055416",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717560&selectionId=77055417",
+     "market": "prop",
+     "player": "jeremiah fears",
+     "price": -160,
+     "selection": "under",
+     "sid": "77055417",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635716931&selectionId=24729467",
+     "market": "prop",
+     "player": "zion williamson",
+     "price": 102,
+     "selection": "over",
+     "sid": "24729467",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635716931&selectionId=24729466",
+     "market": "prop",
+     "player": "zion williamson",
+     "price": -136,
+     "selection": "under",
+     "sid": "24729466",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717523&selectionId=41386184",
+     "market": "prop",
+     "player": "jalen green",
+     "price": -148,
+     "selection": "over",
+     "sid": "41386184",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717523&selectionId=41386185",
+     "market": "prop",
+     "player": "jalen green",
+     "price": 112,
+     "selection": "under",
+     "sid": "41386185",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717387&selectionId=64780942",
+     "market": "prop",
+     "player": "stephon castle",
+     "price": -102,
+     "selection": "over",
+     "sid": "64780942",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717387&selectionId=64780943",
+     "market": "prop",
+     "player": "stephon castle",
+     "price": -130,
+     "selection": "under",
+     "sid": "64780943",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715637&selectionId=27559094",
+     "market": "prop",
+     "player": "michael porter",
+     "price": 116,
+     "selection": "over",
+     "sid": "27559094",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715637&selectionId=27559095",
+     "market": "prop",
+     "player": "michael porter",
+     "price": -154,
+     "selection": "under",
+     "sid": "27559095",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717608&selectionId=38295529",
+     "market": "prop",
+     "player": "devin vassell",
+     "price": 124,
+     "selection": "over",
+     "sid": "38295529",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717608&selectionId=38295528",
+     "market": "prop",
+     "player": "devin vassell",
+     "price": -166,
+     "selection": "under",
+     "sid": "38295528",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715473&selectionId=76027865",
+     "market": "prop",
+     "player": "dylan harper",
+     "price": -120,
+     "selection": "over",
+     "sid": "76027865",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715473&selectionId=76027863",
+     "market": "prop",
+     "player": "dylan harper",
+     "price": -110,
+     "selection": "under",
+     "sid": "76027863",
+     "stat": "reb"
+    },
+    {
+     "line": 12.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715285&selectionId=61967224",
+     "market": "prop",
+     "player": "victor wembanyama",
+     "price": -108,
+     "selection": "over",
+     "sid": "61967224",
+     "stat": "reb"
+    },
+    {
+     "line": 12.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635715285&selectionId=61967225",
+     "market": "prop",
+     "player": "victor wembanyama",
+     "price": -122,
+     "selection": "under",
+     "sid": "61967225",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635718174&selectionId=76134713",
+     "market": "prop",
+     "player": "derik queen",
+     "price": -120,
+     "selection": "over",
+     "sid": "76134713",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635718174&selectionId=76134712",
+     "market": "prop",
+     "player": "derik queen",
+     "price": -110,
+     "selection": "under",
+     "sid": "76134712",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717687&selectionId=43049038",
+     "market": "prop",
+     "player": "julian champagnie",
+     "price": -106,
+     "selection": "over",
+     "sid": "43049038",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635717687&selectionId=43049039",
+     "market": "prop",
+     "player": "julian champagnie",
+     "price": -125,
+     "selection": "under",
+     "sid": "43049039",
+     "stat": "reb"
+    }
+   ]
+  },
+  "markets": [
+   "player_rebounds"
+  ],
+  "observed_at": "2026-12-20T17:40:33Z",
+  "slate": "2026-12-20"
+ },
+ "401910156": {
+  "books": {
+   "draftkings": [
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993780%232411304538_13L42648Q1-25326551Q20",
+     "market": "prop",
+     "player": "ausar thompson",
+     "price": -141,
+     "selection": "over",
+     "sid": "0QA398993780#2411304538_13L42648Q1-25326551Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993780%232411304561_13L42648Q1-877137389Q20",
+     "market": "prop",
+     "player": "ausar thompson",
+     "price": 107,
+     "selection": "under",
+     "sid": "0QA398993780#2411304561_13L42648Q1-877137389Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993769%232411303250_13L42648Q1-25326551Q20",
+     "market": "prop",
+     "player": "jayson tatum",
+     "price": -126,
+     "selection": "over",
+     "sid": "0QA398993769#2411303250_13L42648Q1-25326551Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993769%232411303257_13L42648Q1-877137389Q20",
+     "market": "prop",
+     "player": "jayson tatum",
+     "price": -104,
+     "selection": "under",
+     "sid": "0QA398993769#2411303257_13L42648Q1-877137389Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993561%232412086737_13L42648Q1-732303018Q20",
+     "market": "prop",
+     "player": "neemias queta",
+     "price": -126,
+     "selection": "over",
+     "sid": "0QA398993561#2412086737_13L42648Q1-732303018Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993561%232412086738_13L42648Q1-1595150841Q20",
+     "market": "prop",
+     "player": "neemias queta",
+     "price": -104,
+     "selection": "under",
+     "sid": "0QA398993561#2412086738_13L42648Q1-1595150841Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993325%232411945516_13L42648Q1-732303018Q20",
+     "market": "prop",
+     "player": "jalen duren",
+     "price": 101,
+     "selection": "over",
+     "sid": "0QA398993325#2411945516_13L42648Q1-732303018Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993325%232411945517_13L42648Q1-1595150841Q20",
+     "market": "prop",
+     "player": "jalen duren",
+     "price": -133,
+     "selection": "under",
+     "sid": "0QA398993325#2411945517_13L42648Q1-1595150841Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993573%232411304112_13L42648Q1210220610Q20",
+     "market": "prop",
+     "player": "john collins",
+     "price": 110,
+     "selection": "over",
+     "sid": "0QA398993573#2411304112_13L42648Q1210220610Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993573%232411304170_13L42648Q1-459759634Q20",
+     "market": "prop",
+     "player": "john collins",
+     "price": -145,
+     "selection": "under",
+     "sid": "0QA398993573#2411304170_13L42648Q1-459759634Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993479%232411760562_13L42648Q1-150170292Q20",
+     "market": "prop",
+     "player": "paul george",
+     "price": -129,
+     "selection": "over",
+     "sid": "0QA398993479#2411760562_13L42648Q1-150170292Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993479%232411760563_13L42648Q1-1659398539Q20",
+     "market": "prop",
+     "player": "paul george",
+     "price": -102,
+     "selection": "under",
+     "sid": "0QA398993479#2411760563_13L42648Q1-1659398539Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993785%232411304279_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "derrick white",
+     "price": -111,
+     "selection": "over",
+     "sid": "0QA398993785#2411304279_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993785%232411304341_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "derrick white",
+     "price": -118,
+     "selection": "under",
+     "sid": "0QA398993785#2411304341_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993100%232411301957_13L42648Q11299195355Q20",
+     "market": "prop",
+     "player": "daniss jenkins",
+     "price": 109,
+     "selection": "over",
+     "sid": "0QA398993100#2411301957_13L42648Q11299195355Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993100%232411301982_13L42648Q1647990913Q20",
+     "market": "prop",
+     "player": "daniss jenkins",
+     "price": -144,
+     "selection": "under",
+     "sid": "0QA398993100#2411301982_13L42648Q1647990913Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993933%232411304096_13L42648Q12005697320Q20",
+     "market": "prop",
+     "player": "isaiah joe",
+     "price": -144,
+     "selection": "over",
+     "sid": "0QA398993933#2411304096_13L42648Q12005697320Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993933%232411304127_13L42648Q1-9439206Q20",
+     "market": "prop",
+     "player": "isaiah joe",
+     "price": 109,
+     "selection": "under",
+     "sid": "0QA398993933#2411304127_13L42648Q1-9439206Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993766%232411760568_13L42648Q12005697320Q20",
+     "market": "prop",
+     "player": "payton pritchard",
+     "price": -136,
+     "selection": "over",
+     "sid": "0QA398993766#2411760568_13L42648Q12005697320Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993766%232411760569_13L42648Q1-9439206Q20",
+     "market": "prop",
+     "player": "payton pritchard",
+     "price": 103,
+     "selection": "under",
+     "sid": "0QA398993766#2411760569_13L42648Q1-9439206Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993577%232411304691_13L42648Q12005697320Q20",
+     "market": "prop",
+     "player": "duncan robinson",
+     "price": 117,
+     "selection": "over",
+     "sid": "0QA398993577#2411304691_13L42648Q12005697320Q20",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.draftkings.com/?outcomes=0QA398993577%232411304699_13L42648Q1-9439206Q20",
+     "market": "prop",
+     "player": "duncan robinson",
+     "price": -154,
+     "selection": "under",
+     "sid": "0QA398993577#2411304699_13L42648Q1-9439206Q20",
+     "stat": "reb"
+    }
+   ],
+   "fanduel": [
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777615&selectionId=15742045",
+     "market": "prop",
+     "player": "john collins",
+     "price": -104,
+     "selection": "over",
+     "sid": "15742045",
+     "stat": "reb"
+    },
+    {
+     "line": 5.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777615&selectionId=15742046",
+     "market": "prop",
+     "player": "john collins",
+     "price": -128,
+     "selection": "under",
+     "sid": "15742046",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781138&selectionId=64163654",
+     "market": "prop",
+     "player": "neemias queta",
+     "price": 104,
+     "selection": "over",
+     "sid": "64163654",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781138&selectionId=64163656",
+     "market": "prop",
+     "player": "neemias queta",
+     "price": -138,
+     "selection": "under",
+     "sid": "64163656",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777541&selectionId=41819633",
+     "market": "prop",
+     "player": "isaiah joe",
+     "price": -140,
+     "selection": "over",
+     "sid": "41819633",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777541&selectionId=41819634",
+     "market": "prop",
+     "player": "isaiah joe",
+     "price": 106,
+     "selection": "under",
+     "sid": "41819634",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781080&selectionId=12234250",
+     "market": "prop",
+     "player": "paul george",
+     "price": -138,
+     "selection": "over",
+     "sid": "12234250",
+     "stat": "reb"
+    },
+    {
+     "line": 4.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781080&selectionId=12234251",
+     "market": "prop",
+     "player": "paul george",
+     "price": 104,
+     "selection": "under",
+     "sid": "12234251",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635776551&selectionId=43524646",
+     "market": "prop",
+     "player": "jalen duren",
+     "price": -104,
+     "selection": "over",
+     "sid": "43524646",
+     "stat": "reb"
+    },
+    {
+     "line": 6.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635776551&selectionId=43524645",
+     "market": "prop",
+     "player": "jalen duren",
+     "price": -128,
+     "selection": "under",
+     "sid": "43524645",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635775636&selectionId=53560520",
+     "market": "prop",
+     "player": "daniss jenkins",
+     "price": 102,
+     "selection": "over",
+     "sid": "53560520",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635775636&selectionId=53560519",
+     "market": "prop",
+     "player": "daniss jenkins",
+     "price": -136,
+     "selection": "under",
+     "sid": "53560519",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635780782&selectionId=22613511",
+     "market": "prop",
+     "player": "derrick white",
+     "price": -104,
+     "selection": "over",
+     "sid": "22613511",
+     "stat": "reb"
+    },
+    {
+     "line": 3.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635780782&selectionId=22613512",
+     "market": "prop",
+     "player": "derrick white",
+     "price": -128,
+     "selection": "under",
+     "sid": "22613512",
+     "stat": "reb"
+    },
+    {
+     "line": 8.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635776521&selectionId=61967199",
+     "market": "prop",
+     "player": "ausar thompson",
+     "price": 116,
+     "selection": "over",
+     "sid": "61967199",
+     "stat": "reb"
+    },
+    {
+     "line": 8.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635776521&selectionId=61967200",
+     "market": "prop",
+     "player": "ausar thompson",
+     "price": -154,
+     "selection": "under",
+     "sid": "61967200",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635780698&selectionId=15552473",
+     "market": "prop",
+     "player": "jayson tatum",
+     "price": -138,
+     "selection": "over",
+     "sid": "15552473",
+     "stat": "reb"
+    },
+    {
+     "line": 7.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635780698&selectionId=15552474",
+     "market": "prop",
+     "player": "jayson tatum",
+     "price": 104,
+     "selection": "under",
+     "sid": "15552474",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781410&selectionId=38225629",
+     "market": "prop",
+     "player": "payton pritchard",
+     "price": -120,
+     "selection": "over",
+     "sid": "38225629",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635781410&selectionId=38225623",
+     "market": "prop",
+     "player": "payton pritchard",
+     "price": -110,
+     "selection": "under",
+     "sid": "38225623",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777370&selectionId=27003846",
+     "market": "prop",
+     "player": "duncan robinson",
+     "price": 120,
+     "selection": "over",
+     "sid": "27003846",
+     "stat": "reb"
+    },
+    {
+     "line": 2.5,
+     "link": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.635777370&selectionId=27003847",
+     "market": "prop",
+     "player": "duncan robinson",
+     "price": -160,
+     "selection": "under",
+     "sid": "27003847",
+     "stat": "reb"
+    }
+   ]
+  },
+  "markets": [
+   "player_rebounds"
+  ],
+  "observed_at": "2026-12-20T17:40:33Z",
+  "slate": "2026-12-20"
  }
 }
