@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 136-80 on 216 graded posted picks, +8.80u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 130-77 (+6.67u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 49-27 (+9.49u); gap<5pts 84-52 (-2.14u); gap>=15pts 3-1 (+1.44u).
+- 136-81 on 217 graded posted picks, +7.80u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 130-78 (+5.67u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 49-27 (+9.49u); gap<5pts 84-53 (-3.14u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 57-38 (-0.32u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=82724): model Brier 0.1866 vs book 0.1832 (lower is better).
+- By prop split sample: fuller splits 57-39 (-1.32u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=83172): model Brier 0.187 vs book 0.1836 (lower is better).
+
+## 2026-12-19
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Dyson Daniels u6.5 ast | loss | -1.00 | 0.606 | 0.582 | +0.04 |  | career 250/309, season 17/26, last10 7/10 |
 
 ## 2026-12-18
 
