@@ -193,17 +193,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.1227,
+   "ev": -0.1124,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5882,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAL",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5161,
    "prob_raw": 0.513,
    "side": "over",
@@ -283,22 +283,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Nikola Jokic over 9.5 ast (vs LAL): p=0.516 (raw 0.513) vs DraftKings implied 0.588 EV -0.123 @ DraftKings | career 183/359, season 12/25, last5 2/5, last10 4/10, vs LAL 10/21, home 106/183, month 12 past seasons 28/56, rest 1 day 107/211, opp defence soft 46/93, with Jamal Murray 160/313, with Christian Braun 164/326, without Aaron Gordon 45/82"
+   "text": "[research] Nikola Jokic over 9.5 ast (vs LAL): p=0.516 (raw 0.513) vs DraftKings implied 0.581 EV -0.112 @ DraftKings | career 183/359, season 12/25, last5 2/5, last10 4/10, vs LAL 10/21, home 106/183, month 12 past seasons 28/56, rest 1 day 107/211, opp defence soft 46/93, with Jamal Murray 160/313, with Christian Braun 164/326, without Aaron Gordon 45/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.1573,
+   "ev": -0.1474,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5882,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAL",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4957,
    "prob_raw": 0.487,
    "side": "under",
@@ -378,16 +378,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Nikola Jokic under 9.5 ast (vs LAL): p=0.496 (raw 0.487) vs DraftKings implied 0.588 EV -0.157 @ DraftKings | career 176/359, season 13/25, last5 3/5, last10 6/10, vs LAL 11/21, home 77/183, month 12 past seasons 28/56, rest 1 day 104/211, opp defence soft 47/93, with Jamal Murray 153/313, with Christian Braun 162/326, without Aaron Gordon 37/82"
+   "text": "[research] Nikola Jokic under 9.5 ast (vs LAL): p=0.496 (raw 0.487) vs DraftKings implied 0.581 EV -0.147 @ DraftKings | career 176/359, season 13/25, last5 3/5, last10 6/10, vs LAL 11/21, home 77/183, month 12 past seasons 28/56, rest 1 day 104/211, opp defence soft 47/93, with Jamal Murray 153/313, with Christian Braun 162/326, without Aaron Gordon 37/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2921,
+   "ev": -0.2878,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -473,16 +473,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic over 1.5 fg3m (vs LAL): p=0.432 (raw 0.406) vs DraftKings implied 0.610 EV -0.292 @ DraftKings | career 146/359, season 10/25, last5 3/5, last10 5/10, vs LAL 9/21, home 66/183, month 12 past seasons 24/56, rest 1 day 85/211, opp defence middle 36/91, with Jamal Murray 130/313, with Christian Braun 129/326, without Aaron Gordon 38/82"
+   "text": "[research] Nikola Jokic over 1.5 fg3m (vs LAL): p=0.432 (raw 0.406) vs DraftKings implied 0.606 EV -0.288 @ DraftKings | career 146/359, season 10/25, last5 3/5, last10 5/10, vs LAL 9/21, home 66/183, month 12 past seasons 24/56, rest 1 day 85/211, opp defence middle 36/91, with Jamal Murray 130/313, with Christian Braun 129/326, without Aaron Gordon 38/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0491,
+   "ev": -0.0433,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -568,22 +568,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic under 1.5 fg3m (vs LAL): p=0.580 (raw 0.594) vs DraftKings implied 0.610 EV -0.049 @ DraftKings | career 213/359, season 15/25, last5 2/5, last10 5/10, vs LAL 12/21, home 117/183, month 12 past seasons 32/56, rest 1 day 126/211, opp defence middle 55/91, with Jamal Murray 183/313, with Christian Braun 197/326, without Aaron Gordon 44/82"
+   "text": "[research] Nikola Jokic under 1.5 fg3m (vs LAL): p=0.580 (raw 0.594) vs DraftKings implied 0.606 EV -0.043 @ DraftKings | career 213/359, season 15/25, last5 2/5, last10 5/10, vs LAL 12/21, home 117/183, month 12 past seasons 32/56, rest 1 day 126/211, opp defence middle 55/91, with Jamal Murray 183/313, with Christian Braun 197/326, without Aaron Gordon 44/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0076,
+   "ev": 0.0299,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 25.5,
    "opp": "LAL",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5567,
    "prob_raw": 0.5647,
    "side": "over",
@@ -663,22 +663,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Jokic over 25.5 pts (vs LAL): p=0.557 (raw 0.565) vs DraftKings implied 0.552 EV +0.008 @ DraftKings | career 205/359, season 12/25, last5 3/5, last10 4/10, vs LAL 11/21, home 114/183, month 12 past seasons 33/56, rest 1 day 115/211, opp defence middle 63/109, with Jamal Murray 171/313, with Christian Braun 186/326, without Aaron Gordon 51/82"
+   "text": "[research] Nikola Jokic over 25.5 pts (vs LAL): p=0.557 (raw 0.565) vs DraftKings implied 0.540 EV +0.030 @ DraftKings | career 205/359, season 12/25, last5 3/5, last10 4/10, vs LAL 11/21, home 114/183, month 12 past seasons 33/56, rest 1 day 115/211, opp defence middle 63/109, with Jamal Murray 171/313, with Christian Braun 186/326, without Aaron Gordon 51/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.1766,
+   "ev": -0.1584,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 25.5,
    "opp": "LAL",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4549,
    "prob_raw": 0.4353,
    "side": "under",
@@ -758,7 +758,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Jokic under 25.5 pts (vs LAL): p=0.455 (raw 0.435) vs DraftKings implied 0.552 EV -0.177 @ DraftKings | career 154/359, season 13/25, last5 2/5, last10 6/10, vs LAL 10/21, home 69/183, month 12 past seasons 23/56, rest 1 day 96/211, opp defence middle 46/109, with Jamal Murray 142/313, with Christian Braun 140/326, without Aaron Gordon 31/82"
+   "text": "[research] Nikola Jokic under 25.5 pts (vs LAL): p=0.455 (raw 0.435) vs DraftKings implied 0.540 EV -0.158 @ DraftKings | career 154/359, season 13/25, last5 2/5, last10 6/10, vs LAL 10/21, home 69/183, month 12 past seasons 23/56, rest 1 day 96/211, opp defence middle 46/109, with Jamal Murray 142/313, with Christian Braun 140/326, without Aaron Gordon 31/82"
   },
   {
    "book": "DraftKings",
@@ -1143,11 +1143,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0236,
+   "ev": -0.004,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAL",
@@ -1233,16 +1233,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Jokic over 11.5 reb (vs LAL): p=0.553 (raw 0.560) vs DraftKings implied 0.540 EV +0.024 @ DraftKings | career 211/359, season 9/25, last5 1/5, last10 3/10, vs LAL 16/21, home 114/183, month 12 past seasons 29/56, rest 1 day 125/211, opp defence tough 51/110, with Jamal Murray 180/313, with Christian Braun 196/326, without Aaron Gordon 54/82"
+   "text": "[research] Nikola Jokic over 11.5 reb (vs LAL): p=0.553 (raw 0.560) vs DraftKings implied 0.556 EV -0.004 @ DraftKings | career 211/359, season 9/25, last5 1/5, last10 3/10, vs LAL 16/21, home 114/183, month 12 past seasons 29/56, rest 1 day 125/211, opp defence tough 51/110, with Jamal Murray 180/313, with Christian Braun 196/326, without Aaron Gordon 54/82"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.1521,
+   "ev": -0.175,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAL",
@@ -1328,7 +1328,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Jokic under 11.5 reb (vs LAL): p=0.458 (raw 0.440) vs DraftKings implied 0.540 EV -0.152 @ DraftKings | career 148/359, season 16/25, last5 4/5, last10 7/10, vs LAL 5/21, home 69/183, month 12 past seasons 27/56, rest 1 day 86/211, opp defence tough 59/110, with Jamal Murray 133/313, with Christian Braun 130/326, without Aaron Gordon 28/82"
+   "text": "[research] Nikola Jokic under 11.5 reb (vs LAL): p=0.458 (raw 0.440) vs DraftKings implied 0.556 EV -0.175 @ DraftKings | career 148/359, season 16/25, last5 4/5, last10 7/10, vs LAL 5/21, home 69/183, month 12 past seasons 27/56, rest 1 day 86/211, opp defence tough 59/110, with Jamal Murray 133/313, with Christian Braun 130/326, without Aaron Gordon 28/82"
   },
   {
    "book": "DraftKings",
@@ -1523,17 +1523,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2932,
+   "ev": -0.2885,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6623,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4681,
    "prob_raw": 0.452,
    "side": "over",
@@ -1613,22 +1613,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cameron Johnson over 2.5 ast (vs LAL): p=0.468 (raw 0.452) vs DraftKings implied 0.662 EV -0.293 @ DraftKings | career 111/242, season 9/22, last5 1/5, last10 5/10, vs LAL 3/4, home 60/123, month 12 past seasons 17/34, rest 1 day 67/132, opp defence soft 29/66, with Nikola Jokic 35/81, with Jamal Murray 34/79, with Christian Braun 25/63"
+   "text": "[research] Cameron Johnson over 2.5 ast (vs LAL): p=0.468 (raw 0.452) vs DraftKings implied 0.658 EV -0.288 @ DraftKings | career 111/242, season 9/22, last5 1/5, last10 5/10, vs LAL 3/4, home 60/123, month 12 past seasons 17/34, rest 1 day 67/132, opp defence soft 29/66, with Nikola Jokic 35/81, with Jamal Murray 34/79, with Christian Braun 25/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.1792,
+   "ev": -0.1738,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6623,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5436,
    "prob_raw": 0.548,
    "side": "under",
@@ -1708,16 +1708,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cameron Johnson under 2.5 ast (vs LAL): p=0.544 (raw 0.548) vs DraftKings implied 0.662 EV -0.179 @ DraftKings | career 131/242, season 13/22, last5 4/5, last10 5/10, vs LAL 1/4, home 63/123, month 12 past seasons 17/34, rest 1 day 65/132, opp defence soft 37/66, with Nikola Jokic 46/81, with Jamal Murray 45/79, with Christian Braun 38/63"
+   "text": "[research] Cameron Johnson under 2.5 ast (vs LAL): p=0.544 (raw 0.548) vs DraftKings implied 0.658 EV -0.174 @ DraftKings | career 131/242, season 13/22, last5 4/5, last10 5/10, vs LAL 1/4, home 63/123, month 12 past seasons 17/34, rest 1 day 65/132, opp defence soft 37/66, with Nikola Jokic 46/81, with Jamal Murray 45/79, with Christian Braun 38/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.017,
+   "ev": -0.0018,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -1803,16 +1803,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cameron Johnson over 1.5 fg3m (vs LAL): p=0.628 (raw 0.654) vs DraftKings implied 0.617 EV +0.017 @ DraftKings | career 164/242, season 14/22, last5 3/5, last10 7/10, vs LAL 3/4, home 81/123, month 12 past seasons 28/34, rest 1 day 91/132, opp defence middle 47/66, with Nikola Jokic 46/81, with Jamal Murray 46/79, with Christian Braun 35/63"
+   "text": "[research] Cameron Johnson over 1.5 fg3m (vs LAL): p=0.628 (raw 0.654) vs DraftKings implied 0.629 EV -0.002 @ DraftKings | career 164/242, season 14/22, last5 3/5, last10 7/10, vs LAL 3/4, home 81/123, month 12 past seasons 28/34, rest 1 day 91/132, opp defence middle 47/66, with Nikola Jokic 46/81, with Jamal Murray 46/79, with Christian Braun 35/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3791,
+   "ev": -0.3906,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -1898,16 +1898,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cameron Johnson under 1.5 fg3m (vs LAL): p=0.383 (raw 0.346) vs DraftKings implied 0.617 EV -0.379 @ DraftKings | career 78/242, season 8/22, last5 2/5, last10 3/10, vs LAL 1/4, home 42/123, month 12 past seasons 6/34, rest 1 day 41/132, opp defence middle 19/66, with Nikola Jokic 35/81, with Jamal Murray 33/79, with Christian Braun 28/63"
+   "text": "[research] Cameron Johnson under 1.5 fg3m (vs LAL): p=0.383 (raw 0.346) vs DraftKings implied 0.629 EV -0.391 @ DraftKings | career 78/242, season 8/22, last5 2/5, last10 3/10, vs LAL 1/4, home 42/123, month 12 past seasons 6/34, rest 1 day 41/132, opp defence middle 19/66, with Nikola Jokic 35/81, with Jamal Murray 33/79, with Christian Braun 28/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.1255,
+   "ev": 0.1316,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAL",
@@ -1993,16 +1993,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Johnson over 11.5 pts (vs LAL): p=0.605 (raw 0.626) vs DraftKings implied 0.538 EV +0.126 @ DraftKings | career 165/242, season 12/22, last5 2/5, last10 5/10, vs LAL 2/4, home 84/123, month 12 past seasons 25/34, rest 1 day 87/132, opp defence middle 54/76, with Nikola Jokic 44/81, with Jamal Murray 42/79, with Christian Braun 32/63"
+   "text": "[research] Cameron Johnson over 11.5 pts (vs LAL): p=0.605 (raw 0.626) vs DraftKings implied 0.535 EV +0.132 @ DraftKings | career 165/242, season 12/22, last5 2/5, last10 5/10, vs LAL 2/4, home 84/123, month 12 past seasons 25/34, rest 1 day 87/132, opp defence middle 54/76, with Nikola Jokic 44/81, with Jamal Murray 42/79, with Christian Braun 32/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2445,
+   "ev": -0.2405,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAL",
@@ -2088,7 +2088,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Johnson under 11.5 pts (vs LAL): p=0.406 (raw 0.374) vs DraftKings implied 0.538 EV -0.244 @ DraftKings | career 77/242, season 10/22, last5 3/5, last10 5/10, vs LAL 2/4, home 39/123, month 12 past seasons 9/34, rest 1 day 45/132, opp defence middle 22/76, with Nikola Jokic 37/81, with Jamal Murray 37/79, with Christian Braun 31/63"
+   "text": "[research] Cameron Johnson under 11.5 pts (vs LAL): p=0.406 (raw 0.374) vs DraftKings implied 0.535 EV -0.240 @ DraftKings | career 77/242, season 10/22, last5 3/5, last10 5/10, vs LAL 2/4, home 39/123, month 12 past seasons 9/34, rest 1 day 45/132, opp defence middle 22/76, with Nikola Jokic 37/81, with Jamal Murray 37/79, with Christian Braun 31/63"
   },
   {
    "book": "DraftKings",
@@ -2293,7 +2293,7 @@
    "opp": "LAL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-19T23:19:00Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6963,
    "prob_raw": 0.7363,
    "side": "over",
@@ -2388,7 +2388,7 @@
    "opp": "LAL",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-19T23:19:00Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3137,
    "prob_raw": 0.2637,
    "side": "under",
@@ -3233,11 +3233,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0172,
+   "ev": 0.0113,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAL",
@@ -3323,16 +3323,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jamal Murray over 5.5 ast (vs LAL): p=0.595 (raw 0.613) vs DraftKings implied 0.585 EV +0.017 @ DraftKings | career 207/341, season 13/24, last5 3/5, last10 4/10, vs LAL 13/22, home 110/174, month 12 past seasons 29/49, rest 1 day 122/195, opp defence soft 58/90, with Nikola Jokic 187/313, with Christian Braun 180/299, without Aaron Gordon 60/83"
+   "text": "[research] Jamal Murray over 5.5 ast (vs LAL): p=0.595 (raw 0.613) vs DraftKings implied 0.588 EV +0.011 @ DraftKings | career 207/341, season 13/24, last5 3/5, last10 4/10, vs LAL 13/22, home 110/174, month 12 past seasons 29/49, rest 1 day 122/195, opp defence soft 58/90, with Nikola Jokic 187/313, with Christian Braun 180/299, without Aaron Gordon 60/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2878,
+   "ev": -0.2919,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAL",
@@ -3418,16 +3418,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jamal Murray under 5.5 ast (vs LAL): p=0.416 (raw 0.387) vs DraftKings implied 0.585 EV -0.288 @ DraftKings | career 134/341, season 11/24, last5 2/5, last10 6/10, vs LAL 9/22, home 64/174, month 12 past seasons 20/49, rest 1 day 73/195, opp defence soft 32/90, with Nikola Jokic 126/313, with Christian Braun 119/299, without Aaron Gordon 23/83"
+   "text": "[research] Jamal Murray under 5.5 ast (vs LAL): p=0.416 (raw 0.387) vs DraftKings implied 0.588 EV -0.292 @ DraftKings | career 134/341, season 11/24, last5 2/5, last10 6/10, vs LAL 9/22, home 64/174, month 12 past seasons 20/49, rest 1 day 73/195, opp defence soft 32/90, with Nikola Jokic 126/313, with Christian Braun 119/299, without Aaron Gordon 23/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0944,
+   "ev": -0.0993,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
@@ -3513,16 +3513,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray over 2.5 fg3m (vs LAL): p=0.487 (raw 0.476) vs DraftKings implied 0.538 EV -0.094 @ DraftKings | career 159/341, season 12/24, last5 2/5, last10 5/10, vs LAL 13/22, home 89/174, month 12 past seasons 23/49, rest 1 day 83/195, opp defence middle 42/85, with Nikola Jokic 145/313, with Christian Braun 135/299, without Aaron Gordon 42/83"
+   "text": "[research] Jamal Murray over 2.5 fg3m (vs LAL): p=0.487 (raw 0.476) vs DraftKings implied 0.540 EV -0.099 @ DraftKings | career 159/341, season 12/24, last5 2/5, last10 5/10, vs LAL 13/22, home 89/174, month 12 past seasons 23/49, rest 1 day 83/195, opp defence middle 42/85, with Nikola Jokic 145/313, with Christian Braun 135/299, without Aaron Gordon 42/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0238,
+   "ev": -0.029,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
@@ -3608,7 +3608,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray under 2.5 fg3m (vs LAL): p=0.525 (raw 0.524) vs DraftKings implied 0.538 EV -0.024 @ DraftKings | career 182/341, season 12/24, last5 3/5, last10 5/10, vs LAL 9/22, home 85/174, month 12 past seasons 26/49, rest 1 day 112/195, opp defence middle 43/85, with Nikola Jokic 168/313, with Christian Braun 164/299, without Aaron Gordon 41/83"
+   "text": "[research] Jamal Murray under 2.5 fg3m (vs LAL): p=0.525 (raw 0.524) vs DraftKings implied 0.540 EV -0.029 @ DraftKings | career 182/341, season 12/24, last5 3/5, last10 5/10, vs LAL 9/22, home 85/174, month 12 past seasons 26/49, rest 1 day 112/195, opp defence middle 43/85, with Nikola Jokic 168/313, with Christian Braun 164/299, without Aaron Gordon 41/83"
   },
   {
    "book": "DraftKings",
@@ -3993,11 +3993,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.008,
+   "ev": 0.0099,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAL",
@@ -4083,16 +4083,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jamal Murray over 3.5 reb (vs LAL): p=0.598 (raw 0.616) vs DraftKings implied 0.602 EV -0.008 @ DraftKings | career 209/341, season 14/24, last5 2/5, last10 4/10, vs LAL 16/22, home 108/174, month 12 past seasons 30/49, rest 1 day 127/195, opp defence tough 61/104, with Nikola Jokic 189/313, with Christian Braun 186/299, without Aaron Gordon 54/83"
+   "text": "[research] Jamal Murray over 3.5 reb (vs LAL): p=0.598 (raw 0.616) vs DraftKings implied 0.592 EV +0.010 @ DraftKings | career 209/341, season 14/24, last5 2/5, last10 4/10, vs LAL 16/22, home 108/174, month 12 past seasons 30/49, rest 1 day 127/195, opp defence tough 61/104, with Nikola Jokic 189/313, with Christian Braun 186/299, without Aaron Gordon 54/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3132,
+   "ev": -0.3008,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAL",
@@ -4178,7 +4178,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jamal Murray under 3.5 reb (vs LAL): p=0.414 (raw 0.384) vs DraftKings implied 0.602 EV -0.313 @ DraftKings | career 132/341, season 10/24, last5 3/5, last10 6/10, vs LAL 6/22, home 66/174, month 12 past seasons 19/49, rest 1 day 68/195, opp defence tough 43/104, with Nikola Jokic 124/313, with Christian Braun 113/299, without Aaron Gordon 29/83"
+   "text": "[research] Jamal Murray under 3.5 reb (vs LAL): p=0.414 (raw 0.384) vs DraftKings implied 0.592 EV -0.301 @ DraftKings | career 132/341, season 10/24, last5 3/5, last10 6/10, vs LAL 6/22, home 66/174, month 12 past seasons 19/49, rest 1 day 68/195, opp defence tough 43/104, with Nikola Jokic 124/313, with Christian Braun 113/299, without Aaron Gordon 29/83"
   },
   {
    "book": "DraftKings",
@@ -6083,17 +6083,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.3579,
+   "ev": 0.3731,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5587,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAL",
    "player": "DeMar DeRozan",
    "player_id": "3978",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.7586,
    "prob_raw": 0.8066,
    "side": "over",
@@ -6173,22 +6173,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] DeMar DeRozan over 9.5 pts (vs LAL): p=0.759 (raw 0.807) vs DraftKings implied 0.559 EV +0.358 @ DraftKings | career 300/335, season 11/23, last5 4/5, last10 5/10, vs LAL 11/12, home 149/165, month 12 past seasons 51/54, rest 1 day 174/195, opp defence middle 87/100, with Nikola Jokic 11/23, with Jamal Murray 11/23, with Christian Braun 11/23"
+   "text": "[research] DeMar DeRozan over 9.5 pts (vs LAL): p=0.759 (raw 0.807) vs DraftKings implied 0.552 EV +0.373 @ DraftKings | career 300/335, season 11/23, last5 4/5, last10 5/10, vs LAL 11/12, home 149/165, month 12 past seasons 51/54, rest 1 day 174/195, opp defence middle 87/100, with Nikola Jokic 11/23, with Jamal Murray 11/23, with Christian Braun 11/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.5523,
+   "ev": -0.5473,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.5587,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAL",
    "player": "DeMar DeRozan",
    "player_id": "3978",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.2501,
    "prob_raw": 0.1934,
    "side": "under",
@@ -6268,7 +6268,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] DeMar DeRozan under 9.5 pts (vs LAL): p=0.250 (raw 0.193) vs DraftKings implied 0.559 EV -0.552 @ DraftKings | career 35/335, season 12/23, last5 1/5, last10 5/10, vs LAL 1/12, home 16/165, month 12 past seasons 3/54, rest 1 day 21/195, opp defence middle 13/100, with Nikola Jokic 12/23, with Jamal Murray 12/23, with Christian Braun 12/23"
+   "text": "[research] DeMar DeRozan under 9.5 pts (vs LAL): p=0.250 (raw 0.193) vs DraftKings implied 0.552 EV -0.547 @ DraftKings | career 35/335, season 12/23, last5 1/5, last10 5/10, vs LAL 1/12, home 16/165, month 12 past seasons 3/54, rest 1 day 21/195, opp defence middle 13/100, with Nikola Jokic 12/23, with Jamal Murray 12/23, with Christian Braun 12/23"
   },
   {
    "book": "DraftKings",
@@ -6653,17 +6653,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3044,
+   "ev": -0.3339,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4216,
    "prob_raw": 0.3935,
    "side": "over",
@@ -6743,22 +6743,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Austin Reaves over 2.5 fg3m (@ DEN): p=0.422 (raw 0.394) vs DraftKings implied 0.606 EV -0.304 @ DraftKings | career 115/326, season 10/21, last5 2/5, last10 5/10, vs DEN 8/21, away 59/160, month 12 past seasons 16/44, rest b2b 17/45, opp defence soft 39/110, with Luka Doncic 39/89, with Walker Kessler 10/21, with Quentin Grimes 10/20"
+   "text": "[research] Austin Reaves over 2.5 fg3m (@ DEN): p=0.422 (raw 0.394) vs DraftKings implied 0.633 EV -0.334 @ DraftKings | career 115/326, season 10/21, last5 2/5, last10 5/10, vs DEN 8/21, away 59/160, month 12 past seasons 16/44, rest b2b 17/45, opp defence soft 39/110, with Luka Doncic 39/89, with Walker Kessler 10/21, with Quentin Grimes 10/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0268,
+   "ev": -0.0681,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5898,
    "prob_raw": 0.6065,
    "side": "under",
@@ -6838,7 +6838,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Austin Reaves under 2.5 fg3m (@ DEN): p=0.590 (raw 0.607) vs DraftKings implied 0.606 EV -0.027 @ DraftKings | career 211/326, season 11/21, last5 3/5, last10 5/10, vs DEN 13/21, away 101/160, month 12 past seasons 28/44, rest b2b 28/45, opp defence soft 71/110, with Luka Doncic 50/89, with Walker Kessler 11/21, with Quentin Grimes 10/20"
+   "text": "[research] Austin Reaves under 2.5 fg3m (@ DEN): p=0.590 (raw 0.607) vs DraftKings implied 0.633 EV -0.068 @ DraftKings | career 211/326, season 11/21, last5 3/5, last10 5/10, vs DEN 13/21, away 101/160, month 12 past seasons 28/44, rest b2b 28/45, opp defence soft 71/110, with Luka Doncic 50/89, with Walker Kessler 11/21, with Quentin Grimes 10/20"
   },
   {
    "book": "DraftKings",
@@ -7413,17 +7413,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.6073,
+   "ev": -0.6178,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 28.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.2112,
    "prob_raw": 0.1534,
    "side": "over",
@@ -7503,22 +7503,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Austin Reaves over 28.5 pts (@ DEN): p=0.211 (raw 0.153) vs DraftKings implied 0.538 EV -0.607 @ DraftKings | career 33/326, season 6/21, last5 4/5, last10 4/10, vs DEN 2/21, away 15/160, month 12 past seasons 3/44, rest b2b 7/45, opp defence soft 12/89, with Luka Doncic 17/89, with Walker Kessler 6/21, with Quentin Grimes 6/20"
+   "text": "[research] Austin Reaves over 28.5 pts (@ DEN): p=0.211 (raw 0.153) vs DraftKings implied 0.552 EV -0.618 @ DraftKings | career 33/326, season 6/21, last5 4/5, last10 4/10, vs DEN 2/21, away 15/160, month 12 past seasons 3/44, rest b2b 7/45, opp defence soft 12/89, with Luka Doncic 17/89, with Walker Kessler 6/21, with Quentin Grimes 6/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.4816,
+   "ev": 0.4418,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 28.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.7966,
    "prob_raw": 0.8466,
    "side": "under",
@@ -7598,22 +7598,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Austin Reaves under 28.5 pts (@ DEN): p=0.797 (raw 0.847) vs DraftKings implied 0.538 EV +0.482 @ DraftKings | career 293/326, season 15/21, last5 1/5, last10 6/10, vs DEN 19/21, away 145/160, month 12 past seasons 41/44, rest b2b 38/45, opp defence soft 77/89, with Luka Doncic 72/89, with Walker Kessler 15/21, with Quentin Grimes 14/20"
+   "text": "[research] Austin Reaves under 28.5 pts (@ DEN): p=0.797 (raw 0.847) vs DraftKings implied 0.552 EV +0.442 @ DraftKings | career 293/326, season 15/21, last5 1/5, last10 6/10, vs DEN 19/21, away 145/160, month 12 past seasons 41/44, rest b2b 38/45, opp defence soft 77/89, with Luka Doncic 72/89, with Walker Kessler 15/21, with Quentin Grimes 14/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.239,
+   "ev": -0.2308,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4136,
    "prob_raw": 0.3835,
    "side": "over",
@@ -7693,22 +7693,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Austin Reaves over 4.5 reb (@ DEN): p=0.414 (raw 0.384) vs DraftKings implied 0.543 EV -0.239 @ DraftKings | career 131/326, season 7/21, last5 3/5, last10 5/10, vs DEN 8/21, away 59/160, month 12 past seasons 14/44, rest b2b 14/45, opp defence middle 36/94, with Luka Doncic 46/89, with Walker Kessler 7/21, with Quentin Grimes 7/20"
+   "text": "[research] Austin Reaves over 4.5 reb (@ DEN): p=0.414 (raw 0.384) vs DraftKings implied 0.538 EV -0.231 @ DraftKings | career 131/326, season 7/21, last5 3/5, last10 5/10, vs DEN 8/21, away 59/160, month 12 past seasons 14/44, rest b2b 14/45, opp defence middle 36/94, with Luka Doncic 46/89, with Walker Kessler 7/21, with Quentin Grimes 7/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0999,
+   "ev": 0.1119,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "DEN",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5978,
    "prob_raw": 0.6165,
    "side": "under",
@@ -7788,22 +7788,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Austin Reaves under 4.5 reb (@ DEN): p=0.598 (raw 0.617) vs DraftKings implied 0.543 EV +0.100 @ DraftKings | career 195/326, season 14/21, last5 2/5, last10 5/10, vs DEN 13/21, away 101/160, month 12 past seasons 30/44, rest b2b 31/45, opp defence middle 58/94, with Luka Doncic 43/89, with Walker Kessler 14/21, with Quentin Grimes 13/20"
+   "text": "[research] Austin Reaves under 4.5 reb (@ DEN): p=0.598 (raw 0.617) vs DraftKings implied 0.538 EV +0.112 @ DraftKings | career 195/326, season 14/21, last5 2/5, last10 5/10, vs DEN 13/21, away 101/160, month 12 past seasons 30/44, rest b2b 31/45, opp defence middle 58/94, with Luka Doncic 43/89, with Walker Kessler 14/21, with Quentin Grimes 13/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0878,
+   "ev": -0.0936,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6329,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Collin Sexton",
    "player_id": "4277811",
-   "price_observed_at": "2026-12-19T21:59:58Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5773,
    "prob_raw": 0.5908,
    "side": "over",
@@ -7883,22 +7883,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Collin Sexton over 2.5 ast (@ DEN): p=0.577 (raw 0.591) vs DraftKings implied 0.633 EV -0.088 @ DraftKings | career 188/283, season 10/26, last5 1/5, last10 2/10, vs DEN 7/11, away 92/143, month 12 past seasons 27/40, rest b2b 33/48, opp defence soft 69/87, with Luka Doncic 9/22, with Austin Reaves 5/20, with Walker Kessler 9/25"
+   "text": "[research] Collin Sexton over 2.5 ast (@ DEN): p=0.577 (raw 0.591) vs DraftKings implied 0.637 EV -0.094 @ DraftKings | career 188/283, season 10/26, last5 1/5, last10 2/10, vs DEN 7/11, away 92/143, month 12 past seasons 27/40, rest b2b 33/48, opp defence soft 69/87, with Luka Doncic 9/22, with Austin Reaves 5/20, with Walker Kessler 9/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.314,
+   "ev": -0.3184,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6329,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Collin Sexton",
    "player_id": "4277811",
-   "price_observed_at": "2026-12-19T21:59:58Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4342,
    "prob_raw": 0.4092,
    "side": "under",
@@ -7978,22 +7978,212 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Collin Sexton under 2.5 ast (@ DEN): p=0.434 (raw 0.409) vs DraftKings implied 0.633 EV -0.314 @ DraftKings | career 95/283, season 16/26, last5 4/5, last10 8/10, vs DEN 4/11, away 51/143, month 12 past seasons 13/40, rest b2b 15/48, opp defence soft 18/87, with Luka Doncic 13/22, with Austin Reaves 15/20, with Walker Kessler 16/25"
+   "text": "[research] Collin Sexton under 2.5 ast (@ DEN): p=0.434 (raw 0.409) vs DraftKings implied 0.637 EV -0.318 @ DraftKings | career 95/283, season 16/26, last5 4/5, last10 8/10, vs DEN 4/11, away 51/143, month 12 past seasons 13/40, rest b2b 15/48, opp defence soft 18/87, with Luka Doncic 13/22, with Austin Reaves 15/20, with Walker Kessler 16/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3507,
+   "ev": -0.2491,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.6061,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Collin Sexton",
+   "player_id": "4277811",
+   "price_observed_at": "2026-12-20T01:16:11Z",
+   "prob": 0.4551,
+   "prob_raw": 0.4356,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 142,
+     "n": 283,
+     "rate": 0.502,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 26,
+     "rate": 0.231,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 11,
+     "rate": 0.636,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 72,
+     "n": 143,
+     "rate": 0.503,
+     "split": "away"
+    },
+    {
+     "hits": 22,
+     "n": 40,
+     "rate": 0.55,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 27,
+     "n": 48,
+     "rate": 0.562,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 51,
+     "n": 87,
+     "rate": 0.586,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 5,
+     "n": 22,
+     "rate": 0.227,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 3,
+     "n": 20,
+     "rate": 0.15,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 6,
+     "n": 25,
+     "rate": 0.24,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Collin Sexton over 3.5 ast (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.606 EV -0.249 @ DraftKings | career 142/283, season 6/26, last5 1/5, last10 2/10, vs DEN 7/11, away 72/143, month 12 past seasons 22/40, rest b2b 27/48, opp defence soft 51/87, with Luka Doncic 5/22, with Austin Reaves 3/20, with Walker Kessler 6/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.0817,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6061,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Collin Sexton",
+   "player_id": "4277811",
+   "price_observed_at": "2026-12-20T01:16:11Z",
+   "prob": 0.5565,
+   "prob_raw": 0.5644,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 141,
+     "n": 283,
+     "rate": 0.498,
+     "split": "career"
+    },
+    {
+     "hits": 20,
+     "n": 26,
+     "rate": 0.769,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 11,
+     "rate": 0.364,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 71,
+     "n": 143,
+     "rate": 0.497,
+     "split": "away"
+    },
+    {
+     "hits": 18,
+     "n": 40,
+     "rate": 0.45,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 21,
+     "n": 48,
+     "rate": 0.438,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 36,
+     "n": 87,
+     "rate": 0.414,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 17,
+     "n": 22,
+     "rate": 0.773,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 17,
+     "n": 20,
+     "rate": 0.85,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 19,
+     "n": 25,
+     "rate": 0.76,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Collin Sexton under 3.5 ast (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.606 EV -0.082 @ DraftKings | career 141/283, season 20/26, last5 4/5, last10 8/10, vs DEN 4/11, away 71/143, month 12 past seasons 18/40, rest b2b 21/48, opp defence soft 36/87, with Luka Doncic 17/22, with Austin Reaves 17/20, with Walker Kessler 19/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.3393,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Collin Sexton",
    "player_id": "4277811",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3797,
    "prob_raw": 0.3418,
    "side": "over",
@@ -8073,22 +8263,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Collin Sexton over 1.5 fg3m (@ DEN): p=0.380 (raw 0.342) vs DraftKings implied 0.585 EV -0.351 @ DraftKings | career 120/283, season 5/26, last5 1/5, last10 2/10, vs DEN 3/11, away 57/143, month 12 past seasons 19/40, rest b2b 18/48, opp defence soft 34/82, with Luka Doncic 3/22, with Austin Reaves 2/20, with Walker Kessler 5/25"
+   "text": "[research] Collin Sexton over 1.5 fg3m (@ DEN): p=0.380 (raw 0.342) vs DraftKings implied 0.575 EV -0.339 @ DraftKings | career 120/283, season 5/26, last5 1/5, last10 2/10, vs DEN 3/11, away 57/143, month 12 past seasons 19/40, rest b2b 18/48, opp defence soft 34/82, with Luka Doncic 3/22, with Austin Reaves 2/20, with Walker Kessler 5/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0795,
+   "ev": 0.0985,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Collin Sexton",
    "player_id": "4277811",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6313,
    "prob_raw": 0.6582,
    "side": "under",
@@ -8168,7 +8358,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Collin Sexton under 1.5 fg3m (@ DEN): p=0.631 (raw 0.658) vs DraftKings implied 0.585 EV +0.080 @ DraftKings | career 163/283, season 21/26, last5 4/5, last10 8/10, vs DEN 8/11, away 86/143, month 12 past seasons 21/40, rest b2b 30/48, opp defence soft 48/82, with Luka Doncic 19/22, with Austin Reaves 18/20, with Walker Kessler 20/25"
+   "text": "[research] Collin Sexton under 1.5 fg3m (@ DEN): p=0.631 (raw 0.658) vs DraftKings implied 0.575 EV +0.099 @ DraftKings | career 163/283, season 21/26, last5 4/5, last10 8/10, vs DEN 8/11, away 86/143, month 12 past seasons 21/40, rest b2b 30/48, opp defence soft 48/82, with Luka Doncic 19/22, with Austin Reaves 18/20, with Walker Kessler 20/25"
   },
   {
    "book": "DraftKings",
@@ -8553,17 +8743,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3593,
+   "ev": -0.3701,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.36,
    "prob_raw": 0.318,
    "side": "over",
@@ -8643,22 +8833,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Quentin Grimes over 3.5 ast (@ DEN): p=0.360 (raw 0.318) vs DraftKings implied 0.562 EV -0.359 @ DraftKings | career 87/318, season 11/25, last5 1/5, last10 4/10, vs DEN 1/7, away 42/163, month 12 past seasons 9/50, rest b2b 15/49, opp defence soft 31/87, with Luka Doncic 8/21, with Austin Reaves 8/20, with Walker Kessler 11/24"
+   "text": "[research] Quentin Grimes over 3.5 ast (@ DEN): p=0.360 (raw 0.318) vs DraftKings implied 0.571 EV -0.370 @ DraftKings | career 87/318, season 11/25, last5 1/5, last10 4/10, vs DEN 1/7, away 42/163, month 12 past seasons 9/50, rest b2b 15/49, opp defence soft 31/87, with Luka Doncic 8/21, with Austin Reaves 8/20, with Walker Kessler 11/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.1584,
+   "ev": 0.1389,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6508,
    "prob_raw": 0.682,
    "side": "under",
@@ -8738,7 +8928,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Quentin Grimes under 3.5 ast (@ DEN): p=0.651 (raw 0.682) vs DraftKings implied 0.562 EV +0.158 @ DraftKings | career 231/318, season 14/25, last5 4/5, last10 6/10, vs DEN 6/7, away 121/163, month 12 past seasons 41/50, rest b2b 34/49, opp defence soft 56/87, with Luka Doncic 13/21, with Austin Reaves 12/20, with Walker Kessler 13/24"
+   "text": "[research] Quentin Grimes under 3.5 ast (@ DEN): p=0.651 (raw 0.682) vs DraftKings implied 0.571 EV +0.139 @ DraftKings | career 231/318, season 14/25, last5 4/5, last10 6/10, vs DEN 6/7, away 121/163, month 12 past seasons 41/50, rest b2b 34/49, opp defence soft 56/87, with Luka Doncic 13/21, with Austin Reaves 12/20, with Walker Kessler 13/24"
   },
   {
    "book": "DraftKings",
@@ -8753,7 +8943,7 @@
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3467,
    "prob_raw": 0.3022,
    "side": "over",
@@ -8848,7 +9038,7 @@
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6639,
    "prob_raw": 0.6978,
    "side": "under",
@@ -9123,17 +9313,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.4822,
+   "ev": -0.4932,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 17.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.2754,
    "prob_raw": 0.2207,
    "side": "over",
@@ -9213,22 +9403,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Quentin Grimes over 17.5 pts (@ DEN): p=0.275 (raw 0.221) vs DraftKings implied 0.532 EV -0.482 @ DraftKings | career 67/318, season 6/25, last5 2/5, last10 2/10, vs DEN 1/7, away 35/163, month 12 past seasons 9/50, rest b2b 15/49, opp defence soft 23/97, with Luka Doncic 3/21, with Austin Reaves 3/20, with Walker Kessler 5/24"
+   "text": "[research] Quentin Grimes over 17.5 pts (@ DEN): p=0.275 (raw 0.221) vs DraftKings implied 0.543 EV -0.493 @ DraftKings | career 67/318, season 6/25, last5 2/5, last10 2/10, vs DEN 1/7, away 35/163, month 12 past seasons 9/50, rest b2b 15/49, opp defence soft 23/97, with Luka Doncic 3/21, with Austin Reaves 3/20, with Walker Kessler 5/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.3796,
+   "ev": 0.3503,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 17.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.7338,
    "prob_raw": 0.7793,
    "side": "under",
@@ -9308,22 +9498,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Quentin Grimes under 17.5 pts (@ DEN): p=0.734 (raw 0.779) vs DraftKings implied 0.532 EV +0.380 @ DraftKings | career 251/318, season 19/25, last5 3/5, last10 8/10, vs DEN 6/7, away 128/163, month 12 past seasons 41/50, rest b2b 34/49, opp defence soft 74/97, with Luka Doncic 18/21, with Austin Reaves 17/20, with Walker Kessler 19/24"
+   "text": "[research] Quentin Grimes under 17.5 pts (@ DEN): p=0.734 (raw 0.779) vs DraftKings implied 0.543 EV +0.350 @ DraftKings | career 251/318, season 19/25, last5 3/5, last10 8/10, vs DEN 6/7, away 128/163, month 12 past seasons 41/50, rest b2b 34/49, opp defence soft 74/97, with Luka Doncic 18/21, with Austin Reaves 17/20, with Walker Kessler 19/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2814,
+   "ev": -0.2772,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4252,
    "prob_raw": 0.398,
    "side": "over",
@@ -9403,22 +9593,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Quentin Grimes over 3.5 reb (@ DEN): p=0.425 (raw 0.398) vs DraftKings implied 0.592 EV -0.281 @ DraftKings | career 130/318, season 9/25, last5 2/5, last10 2/10, vs DEN 4/7, away 63/163, month 12 past seasons 20/50, rest b2b 23/49, opp defence middle 45/97, with Luka Doncic 8/21, with Austin Reaves 5/20, with Walker Kessler 8/24"
+   "text": "[research] Quentin Grimes over 3.5 reb (@ DEN): p=0.425 (raw 0.398) vs DraftKings implied 0.588 EV -0.277 @ DraftKings | career 130/318, season 9/25, last5 2/5, last10 2/10, vs DEN 4/7, away 63/163, month 12 past seasons 20/50, rest b2b 23/49, opp defence middle 45/97, with Luka Doncic 8/21, with Austin Reaves 5/20, with Walker Kessler 8/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0092,
+   "ev": -0.0034,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 3.5,
    "opp": "DEN",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.5863,
    "prob_raw": 0.602,
    "side": "under",
@@ -9498,16 +9688,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Quentin Grimes under 3.5 reb (@ DEN): p=0.586 (raw 0.602) vs DraftKings implied 0.592 EV -0.009 @ DraftKings | career 188/318, season 16/25, last5 3/5, last10 8/10, vs DEN 3/7, away 100/163, month 12 past seasons 30/50, rest b2b 26/49, opp defence middle 52/97, with Luka Doncic 13/21, with Austin Reaves 15/20, with Walker Kessler 16/24"
+   "text": "[research] Quentin Grimes under 3.5 reb (@ DEN): p=0.586 (raw 0.602) vs DraftKings implied 0.588 EV -0.003 @ DraftKings | career 188/318, season 16/25, last5 3/5, last10 8/10, vs DEN 3/7, away 100/163, month 12 past seasons 30/50, rest b2b 26/49, opp defence middle 52/97, with Luka Doncic 13/21, with Austin Reaves 15/20, with Walker Kessler 16/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3897,
+   "ev": -0.3786,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6061,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
@@ -9593,16 +9783,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Christian Braun over 2.5 ast (vs LAL): p=0.370 (raw 0.330) vs DraftKings implied 0.606 EV -0.390 @ DraftKings | career 102/354, season 14/24, last5 2/5, last10 6/10, vs LAL 6/21, home 52/180, month 12 past seasons 7/40, rest 1 day 59/211, opp defence soft 33/93, with Nikola Jokic 95/326, with Jamal Murray 83/299, without Aaron Gordon 33/74"
+   "text": "[research] Christian Braun over 2.5 ast (vs LAL): p=0.370 (raw 0.330) vs DraftKings implied 0.595 EV -0.379 @ DraftKings | career 102/354, season 14/24, last5 2/5, last10 6/10, vs LAL 6/21, home 52/180, month 12 past seasons 7/40, rest 1 day 59/211, opp defence soft 33/93, with Nikola Jokic 95/326, with Jamal Murray 83/299, without Aaron Gordon 33/74"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0577,
+   "ev": 0.0769,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6061,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
@@ -9688,16 +9878,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Christian Braun under 2.5 ast (vs LAL): p=0.641 (raw 0.670) vs DraftKings implied 0.606 EV +0.058 @ DraftKings | career 252/354, season 10/24, last5 3/5, last10 4/10, vs LAL 15/21, home 128/180, month 12 past seasons 33/40, rest 1 day 152/211, opp defence soft 60/93, with Nikola Jokic 231/326, with Jamal Murray 216/299, without Aaron Gordon 41/74"
+   "text": "[research] Christian Braun under 2.5 ast (vs LAL): p=0.641 (raw 0.670) vs DraftKings implied 0.595 EV +0.077 @ DraftKings | career 252/354, season 10/24, last5 3/5, last10 4/10, vs LAL 15/21, home 128/180, month 12 past seasons 33/40, rest 1 day 152/211, opp defence soft 60/93, with Nikola Jokic 231/326, with Jamal Murray 216/299, without Aaron Gordon 41/74"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.5319,
+   "ev": -0.5259,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6494,
+   "implied": 0.641,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -9783,16 +9973,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Christian Braun over 1.5 fg3m (vs LAL): p=0.304 (raw 0.253) vs DraftKings implied 0.649 EV -0.532 @ DraftKings | career 81/354, season 9/24, last5 1/5, last10 4/10, vs LAL 3/21, home 39/180, month 12 past seasons 7/40, rest 1 day 47/211, opp defence middle 28/89, with Nikola Jokic 73/326, with Jamal Murray 66/299, without Aaron Gordon 27/74"
+   "text": "[research] Christian Braun over 1.5 fg3m (vs LAL): p=0.304 (raw 0.253) vs DraftKings implied 0.641 EV -0.526 @ DraftKings | career 81/354, season 9/24, last5 1/5, last10 4/10, vs LAL 3/21, home 39/180, month 12 past seasons 7/40, rest 1 day 47/211, opp defence middle 28/89, with Nikola Jokic 73/326, with Jamal Murray 66/299, without Aaron Gordon 27/74"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0871,
+   "ev": 0.1012,
    "fair": null,
    "game_id": "401910148",
    "home": true,
-   "implied": 0.6494,
+   "implied": 0.641,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
@@ -9878,7 +10068,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Christian Braun under 1.5 fg3m (vs LAL): p=0.706 (raw 0.748) vs DraftKings implied 0.649 EV +0.087 @ DraftKings | career 273/354, season 15/24, last5 4/5, last10 6/10, vs LAL 18/21, home 141/180, month 12 past seasons 33/40, rest 1 day 164/211, opp defence middle 61/89, with Nikola Jokic 253/326, with Jamal Murray 233/299, without Aaron Gordon 47/74"
+   "text": "[research] Christian Braun under 1.5 fg3m (vs LAL): p=0.706 (raw 0.748) vs DraftKings implied 0.641 EV +0.101 @ DraftKings | career 273/354, season 15/24, last5 4/5, last10 6/10, vs LAL 18/21, home 141/180, month 12 past seasons 33/40, rest 1 day 164/211, opp defence middle 61/89, with Nikola Jokic 253/326, with Jamal Murray 233/299, without Aaron Gordon 47/74"
   },
   {
    "book": "DraftKings",
@@ -10453,17 +10643,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.5322,
+   "ev": -0.5654,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.2768,
    "prob_raw": 0.2222,
    "side": "over",
@@ -10543,22 +10733,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Walker Kessler over 2.5 ast (@ DEN): p=0.277 (raw 0.222) vs DraftKings implied 0.592 EV -0.532 @ DraftKings | career 34/227, season 10/26, last5 4/5, last10 5/10, vs DEN 2/8, away 19/112, month 12 past seasons 6/40, rest b2b 4/34, opp defence soft 11/76, with Luka Doncic 8/22, with Austin Reaves 8/21, with Quentin Grimes 8/24"
+   "text": "[research] Walker Kessler over 2.5 ast (@ DEN): p=0.277 (raw 0.222) vs DraftKings implied 0.637 EV -0.565 @ DraftKings | career 34/227, season 10/26, last5 4/5, last10 5/10, vs DEN 2/8, away 19/112, month 12 past seasons 6/40, rest b2b 4/34, opp defence soft 11/76, with Luka Doncic 8/22, with Austin Reaves 8/21, with Quentin Grimes 8/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.238,
+   "ev": 0.1501,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.7325,
    "prob_raw": 0.7778,
    "side": "under",
@@ -10638,7 +10828,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Walker Kessler under 2.5 ast (@ DEN): p=0.733 (raw 0.778) vs DraftKings implied 0.592 EV +0.238 @ DraftKings | career 193/227, season 16/26, last5 1/5, last10 5/10, vs DEN 6/8, away 93/112, month 12 past seasons 34/40, rest b2b 30/34, opp defence soft 65/76, with Luka Doncic 14/22, with Austin Reaves 13/21, with Quentin Grimes 16/24"
+   "text": "[research] Walker Kessler under 2.5 ast (@ DEN): p=0.733 (raw 0.778) vs DraftKings implied 0.637 EV +0.150 @ DraftKings | career 193/227, season 16/26, last5 1/5, last10 5/10, vs DEN 6/8, away 93/112, month 12 past seasons 34/40, rest b2b 30/34, opp defence soft 65/76, with Luka Doncic 14/22, with Austin Reaves 13/21, with Quentin Grimes 16/24"
   },
   {
    "book": "DraftKings",
@@ -11213,17 +11403,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2967,
+   "ev": -0.3083,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 11.5,
    "opp": "DEN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3886,
    "prob_raw": 0.3527,
    "side": "over",
@@ -11303,22 +11493,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Walker Kessler over 11.5 reb (@ DEN): p=0.389 (raw 0.353) vs DraftKings implied 0.552 EV -0.297 @ DraftKings | career 65/227, season 12/26, last5 2/5, last10 6/10, vs DEN 4/8, away 33/112, month 12 past seasons 12/40, rest b2b 9/34, opp defence middle 23/67, with Luka Doncic 10/22, with Austin Reaves 10/21, with Quentin Grimes 12/24"
+   "text": "[research] Walker Kessler over 11.5 reb (@ DEN): p=0.389 (raw 0.353) vs DraftKings implied 0.562 EV -0.308 @ DraftKings | career 65/227, season 12/26, last5 2/5, last10 6/10, vs DEN 4/8, away 33/112, month 12 past seasons 12/40, rest b2b 9/34, opp defence middle 23/67, with Luka Doncic 10/22, with Austin Reaves 10/21, with Quentin Grimes 12/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.1268,
+   "ev": 0.1081,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 11.5,
    "opp": "DEN",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6225,
    "prob_raw": 0.6473,
    "side": "under",
@@ -11398,22 +11588,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Walker Kessler under 11.5 reb (@ DEN): p=0.623 (raw 0.647) vs DraftKings implied 0.552 EV +0.127 @ DraftKings | career 162/227, season 14/26, last5 3/5, last10 4/10, vs DEN 4/8, away 79/112, month 12 past seasons 28/40, rest b2b 25/34, opp defence middle 44/67, with Luka Doncic 12/22, with Austin Reaves 11/21, with Quentin Grimes 12/24"
+   "text": "[research] Walker Kessler under 11.5 reb (@ DEN): p=0.623 (raw 0.647) vs DraftKings implied 0.562 EV +0.108 @ DraftKings | career 162/227, season 14/26, last5 3/5, last10 4/10, vs DEN 4/8, away 79/112, month 12 past seasons 28/40, rest b2b 25/34, opp defence middle 44/67, with Luka Doncic 12/22, with Austin Reaves 11/21, with Quentin Grimes 12/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3427,
+   "ev": -0.3351,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3844,
    "prob_raw": 0.3475,
    "side": "over",
@@ -11493,22 +11683,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Ziaire Williams over 1.5 ast (@ DEN): p=0.384 (raw 0.347) vs DraftKings implied 0.585 EV -0.343 @ DraftKings | career 76/232, season 9/24, last5 2/5, last10 3/10, vs DEN 4/7, away 39/118, month 12 past seasons 12/33, rest b2b 9/30, opp defence soft 23/66, with Luka Doncic 8/21, with Austin Reaves 7/18, with Walker Kessler 9/23"
+   "text": "[research] Ziaire Williams over 1.5 ast (@ DEN): p=0.384 (raw 0.347) vs DraftKings implied 0.578 EV -0.335 @ DraftKings | career 76/232, season 9/24, last5 2/5, last10 3/10, vs DEN 4/7, away 39/118, month 12 past seasons 12/33, rest b2b 9/30, opp defence soft 23/66, with Luka Doncic 8/21, with Austin Reaves 7/18, with Walker Kessler 9/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0717,
+   "ev": 0.0842,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6267,
    "prob_raw": 0.6525,
    "side": "under",
@@ -11588,22 +11778,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Ziaire Williams under 1.5 ast (@ DEN): p=0.627 (raw 0.652) vs DraftKings implied 0.585 EV +0.072 @ DraftKings | career 156/232, season 15/24, last5 3/5, last10 7/10, vs DEN 3/7, away 79/118, month 12 past seasons 21/33, rest b2b 21/30, opp defence soft 43/66, with Luka Doncic 13/21, with Austin Reaves 11/18, with Walker Kessler 14/23"
+   "text": "[research] Ziaire Williams under 1.5 ast (@ DEN): p=0.627 (raw 0.652) vs DraftKings implied 0.578 EV +0.084 @ DraftKings | career 156/232, season 15/24, last5 3/5, last10 7/10, vs DEN 3/7, away 79/118, month 12 past seasons 21/33, rest b2b 21/30, opp defence soft 43/66, with Luka Doncic 13/21, with Austin Reaves 11/18, with Walker Kessler 14/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3198,
+   "ev": -0.3315,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.3909,
    "prob_raw": 0.3556,
    "side": "over",
@@ -11683,22 +11873,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Ziaire Williams over 1.5 fg3m (@ DEN): p=0.391 (raw 0.356) vs DraftKings implied 0.575 EV -0.320 @ DraftKings | career 83/232, season 9/24, last5 1/5, last10 3/10, vs DEN 3/7, away 46/118, month 12 past seasons 5/33, rest b2b 10/30, opp defence soft 24/66, with Luka Doncic 8/21, with Austin Reaves 7/18, with Walker Kessler 9/23"
+   "text": "[research] Ziaire Williams over 1.5 fg3m (@ DEN): p=0.391 (raw 0.356) vs DraftKings implied 0.585 EV -0.332 @ DraftKings | career 83/232, season 9/24, last5 1/5, last10 3/10, vs DEN 3/7, away 46/118, month 12 past seasons 5/33, rest b2b 10/30, opp defence soft 24/66, with Luka Doncic 8/21, with Austin Reaves 7/18, with Walker Kessler 9/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.0791,
+   "ev": 0.0605,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6202,
    "prob_raw": 0.6444,
    "side": "under",
@@ -11778,7 +11968,197 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Ziaire Williams under 1.5 fg3m (@ DEN): p=0.620 (raw 0.644) vs DraftKings implied 0.575 EV +0.079 @ DraftKings | career 149/232, season 15/24, last5 4/5, last10 7/10, vs DEN 4/7, away 72/118, month 12 past seasons 28/33, rest b2b 20/30, opp defence soft 42/66, with Luka Doncic 13/21, with Austin Reaves 11/18, with Walker Kessler 14/23"
+   "text": "[research] Ziaire Williams under 1.5 fg3m (@ DEN): p=0.620 (raw 0.644) vs DraftKings implied 0.585 EV +0.060 @ DraftKings | career 149/232, season 15/24, last5 4/5, last10 7/10, vs DEN 4/7, away 72/118, month 12 past seasons 28/33, rest b2b 20/30, opp defence soft 42/66, with Luka Doncic 13/21, with Austin Reaves 11/18, with Walker Kessler 14/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.3188,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5464,
+   "k": 40.0,
+   "line": 10.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:16:11Z",
+   "prob": 0.3722,
+   "prob_raw": 0.3328,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 83,
+     "n": 232,
+     "rate": 0.358,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 24,
+     "rate": 0.292,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 48,
+     "n": 118,
+     "rate": 0.407,
+     "split": "away"
+    },
+    {
+     "hits": 4,
+     "n": 33,
+     "rate": 0.121,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 13,
+     "n": 30,
+     "rate": 0.433,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 23,
+     "n": 68,
+     "rate": 0.338,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 6,
+     "n": 21,
+     "rate": 0.286,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 6,
+     "n": 18,
+     "rate": 0.333,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 7,
+     "n": 23,
+     "rate": 0.304,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 10.5 pts (@ DEN): p=0.372 (raw 0.333) vs DraftKings implied 0.546 EV -0.319 @ DraftKings | career 83/232, season 7/24, last5 1/5, last10 2/10, vs DEN 3/7, away 48/118, month 12 past seasons 4/33, rest b2b 13/30, opp defence soft 23/68, with Luka Doncic 6/21, with Austin Reaves 6/18, with Walker Kessler 7/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.1688,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5464,
+   "k": 40.0,
+   "line": 10.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:16:11Z",
+   "prob": 0.6387,
+   "prob_raw": 0.6672,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 149,
+     "n": 232,
+     "rate": 0.642,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 24,
+     "rate": 0.708,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 70,
+     "n": 118,
+     "rate": 0.593,
+     "split": "away"
+    },
+    {
+     "hits": 29,
+     "n": 33,
+     "rate": 0.879,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 17,
+     "n": 30,
+     "rate": 0.567,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 45,
+     "n": 68,
+     "rate": 0.662,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 15,
+     "n": 21,
+     "rate": 0.714,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 18,
+     "rate": 0.667,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 16,
+     "n": 23,
+     "rate": 0.696,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 10.5 pts (@ DEN): p=0.639 (raw 0.667) vs DraftKings implied 0.546 EV +0.169 @ DraftKings | career 149/232, season 17/24, last5 4/5, last10 8/10, vs DEN 4/7, away 70/118, month 12 past seasons 29/33, rest b2b 17/30, opp defence soft 45/68, with Luka Doncic 15/21, with Austin Reaves 12/18, with Walker Kessler 16/23"
   },
   {
    "book": "DraftKings",
@@ -12163,6 +12543,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
+   "ev": -0.3845,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6135,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.3776,
+   "prob_raw": 0.3393,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 88,
+     "n": 232,
+     "rate": 0.379,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 24,
+     "rate": 0.25,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 44,
+     "n": 118,
+     "rate": 0.373,
+     "split": "away"
+    },
+    {
+     "hits": 10,
+     "n": 33,
+     "rate": 0.303,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 11,
+     "n": 30,
+     "rate": 0.367,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 31,
+     "n": 79,
+     "rate": 0.392,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 6,
+     "n": 21,
+     "rate": 0.286,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 5,
+     "n": 18,
+     "rate": 0.278,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 6,
+     "n": 23,
+     "rate": 0.261,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 3.5 reb (@ DEN): p=0.378 (raw 0.339) vs DraftKings implied 0.614 EV -0.385 @ DraftKings | career 88/232, season 6/24, last5 0/5, last10 4/10, vs DEN 3/7, away 44/118, month 12 past seasons 10/33, rest b2b 11/30, opp defence middle 31/79, with Luka Doncic 6/21, with Austin Reaves 5/18, with Walker Kessler 6/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.0324,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6135,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.6334,
+   "prob_raw": 0.6607,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 144,
+     "n": 232,
+     "rate": 0.621,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 24,
+     "rate": 0.75,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 74,
+     "n": 118,
+     "rate": 0.627,
+     "split": "away"
+    },
+    {
+     "hits": 23,
+     "n": 33,
+     "rate": 0.697,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 19,
+     "n": 30,
+     "rate": 0.633,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 48,
+     "n": 79,
+     "rate": 0.608,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 15,
+     "n": 21,
+     "rate": 0.714,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 13,
+     "n": 18,
+     "rate": 0.722,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 17,
+     "n": 23,
+     "rate": 0.739,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 3.5 reb (@ DEN): p=0.633 (raw 0.661) vs DraftKings implied 0.614 EV +0.032 @ DraftKings | career 144/232, season 18/24, last5 5/5, last10 6/10, vs DEN 4/7, away 74/118, month 12 past seasons 23/33, rest b2b 19/30, opp defence middle 48/79, with Luka Doncic 15/21, with Austin Reaves 13/18, with Walker Kessler 17/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
    "ev": -0.1997,
    "fair": null,
    "game_id": "401910148",
@@ -12353,17 +12923,207 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2376,
+   "ev": -0.5118,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.6944,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "DEN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.339,
+   "prob_raw": 0.2932,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 68,
+     "n": 252,
+     "rate": 0.27,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 26,
+     "rate": 0.385,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 12,
+     "rate": 0.167,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 36,
+     "n": 127,
+     "rate": 0.283,
+     "split": "away"
+    },
+    {
+     "hits": 6,
+     "n": 34,
+     "rate": 0.176,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 7,
+     "n": 36,
+     "rate": 0.194,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 23,
+     "n": 69,
+     "rate": 0.333,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 24,
+     "n": 86,
+     "rate": 0.279,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 19,
+     "n": 75,
+     "rate": 0.253,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 10,
+     "n": 25,
+     "rate": 0.4,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 1.5 fg3m (@ DEN): p=0.339 (raw 0.293) vs DraftKings implied 0.694 EV -0.512 @ DraftKings | career 68/252, season 10/26, last5 3/5, last10 4/10, vs DEN 2/12, away 36/127, month 12 past seasons 6/34, rest b2b 7/36, opp defence soft 23/69, with Luka Doncic 24/86, with Austin Reaves 19/75, with Walker Kessler 10/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.0332,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6944,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "DEN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.6714,
+   "prob_raw": 0.7068,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 184,
+     "n": 252,
+     "rate": 0.73,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 26,
+     "rate": 0.615,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 10,
+     "n": 12,
+     "rate": 0.833,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 91,
+     "n": 127,
+     "rate": 0.717,
+     "split": "away"
+    },
+    {
+     "hits": 28,
+     "n": 34,
+     "rate": 0.824,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 29,
+     "n": 36,
+     "rate": 0.806,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 46,
+     "n": 69,
+     "rate": 0.667,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 62,
+     "n": 86,
+     "rate": 0.721,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 56,
+     "n": 75,
+     "rate": 0.747,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 25,
+     "rate": 0.6,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 1.5 fg3m (@ DEN): p=0.671 (raw 0.707) vs DraftKings implied 0.694 EV -0.033 @ DraftKings | career 184/252, season 16/26, last5 2/5, last10 6/10, vs DEN 10/12, away 91/127, month 12 past seasons 28/34, rest b2b 29/36, opp defence soft 46/69, with Luka Doncic 62/86, with Austin Reaves 56/75, with Walker Kessler 15/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.2704,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 7.5,
    "opp": "DEN",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-19T21:59:58Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.4099,
    "prob_raw": 0.3789,
    "side": "over",
@@ -12443,22 +13203,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jake LaRavia over 7.5 pts (@ DEN): p=0.410 (raw 0.379) vs DraftKings implied 0.538 EV -0.238 @ DraftKings | career 95/252, season 10/26, last5 3/5, last10 5/10, vs DEN 3/12, away 46/127, month 12 past seasons 13/34, rest b2b 11/36, opp defence soft 34/75, with Luka Doncic 34/86, with Austin Reaves 25/75, with Walker Kessler 10/25"
+   "text": "[research] Jake LaRavia over 7.5 pts (@ DEN): p=0.410 (raw 0.379) vs DraftKings implied 0.562 EV -0.270 @ DraftKings | career 95/252, season 10/26, last5 3/5, last10 5/10, vs DEN 3/12, away 46/127, month 12 past seasons 13/34, rest b2b 11/36, opp defence soft 34/75, with Luka Doncic 34/86, with Austin Reaves 25/75, with Walker Kessler 10/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": 0.1187,
+   "ev": 0.0706,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 7.5,
    "opp": "DEN",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-19T21:59:58Z",
+   "price_observed_at": "2026-12-20T01:57:10Z",
    "prob": 0.6014,
    "prob_raw": 0.6211,
    "side": "under",
@@ -12538,387 +13298,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jake LaRavia under 7.5 pts (@ DEN): p=0.601 (raw 0.621) vs DraftKings implied 0.538 EV +0.119 @ DraftKings | career 157/252, season 16/26, last5 2/5, last10 5/10, vs DEN 9/12, away 81/127, month 12 past seasons 21/34, rest b2b 25/36, opp defence soft 41/75, with Luka Doncic 52/86, with Austin Reaves 50/75, with Walker Kessler 15/25"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-19",
-   "ev": -0.3658,
-   "fair": null,
-   "game_id": "401910148",
-   "home": false,
-   "implied": 0.6098,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "DEN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.3867,
-   "prob_raw": 0.3504,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 87,
-     "n": 252,
-     "rate": 0.345,
-     "split": "career"
-    },
-    {
-     "hits": 9,
-     "n": 26,
-     "rate": 0.346,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 12,
-     "rate": 0.333,
-     "split": "vs DEN"
-    },
-    {
-     "hits": 47,
-     "n": 127,
-     "rate": 0.37,
-     "split": "away"
-    },
-    {
-     "hits": 9,
-     "n": 34,
-     "rate": 0.265,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 16,
-     "n": 36,
-     "rate": 0.444,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 23,
-     "n": 72,
-     "rate": 0.319,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 34,
-     "n": 86,
-     "rate": 0.395,
-     "split": "with Luka Doncic"
-    },
-    {
-     "hits": 25,
-     "n": 75,
-     "rate": 0.333,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 8,
-     "n": 25,
-     "rate": 0.32,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Jake LaRavia over 4.5 reb (@ DEN): p=0.387 (raw 0.350) vs DraftKings implied 0.610 EV -0.366 @ DraftKings | career 87/252, season 9/26, last5 1/5, last10 4/10, vs DEN 4/12, away 47/127, month 12 past seasons 9/34, rest b2b 16/36, opp defence middle 23/72, with Luka Doncic 34/86, with Austin Reaves 25/75, with Walker Kessler 8/25"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-19",
-   "ev": 0.024,
-   "fair": null,
-   "game_id": "401910148",
-   "home": false,
-   "implied": 0.6098,
-   "k": 40.0,
-   "line": 4.5,
-   "opp": "DEN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.6244,
-   "prob_raw": 0.6496,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 165,
-     "n": 252,
-     "rate": 0.655,
-     "split": "career"
-    },
-    {
-     "hits": 17,
-     "n": 26,
-     "rate": 0.654,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 12,
-     "rate": 0.667,
-     "split": "vs DEN"
-    },
-    {
-     "hits": 80,
-     "n": 127,
-     "rate": 0.63,
-     "split": "away"
-    },
-    {
-     "hits": 25,
-     "n": 34,
-     "rate": 0.735,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 20,
-     "n": 36,
-     "rate": 0.556,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 49,
-     "n": 72,
-     "rate": 0.681,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 52,
-     "n": 86,
-     "rate": 0.605,
-     "split": "with Luka Doncic"
-    },
-    {
-     "hits": 50,
-     "n": 75,
-     "rate": 0.667,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 17,
-     "n": 25,
-     "rate": 0.68,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Jake LaRavia under 4.5 reb (@ DEN): p=0.624 (raw 0.650) vs DraftKings implied 0.610 EV +0.024 @ DraftKings | career 165/252, season 17/26, last5 4/5, last10 6/10, vs DEN 8/12, away 80/127, month 12 past seasons 25/34, rest b2b 20/36, opp defence middle 49/72, with Luka Doncic 52/86, with Austin Reaves 50/75, with Walker Kessler 17/25"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-19",
-   "ev": -0.3188,
-   "fair": null,
-   "game_id": "401910148",
-   "home": false,
-   "implied": 0.5464,
-   "k": 40.0,
-   "line": 10.5,
-   "opp": "DEN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.3722,
-   "prob_raw": 0.3328,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 83,
-     "n": 232,
-     "rate": 0.358,
-     "split": "career"
-    },
-    {
-     "hits": 7,
-     "n": 24,
-     "rate": 0.292,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 2,
-     "n": 10,
-     "rate": 0.2,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 7,
-     "rate": 0.429,
-     "split": "vs DEN"
-    },
-    {
-     "hits": 48,
-     "n": 118,
-     "rate": 0.407,
-     "split": "away"
-    },
-    {
-     "hits": 4,
-     "n": 33,
-     "rate": 0.121,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 13,
-     "n": 30,
-     "rate": 0.433,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 23,
-     "n": 68,
-     "rate": 0.338,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 6,
-     "n": 21,
-     "rate": 0.286,
-     "split": "with Luka Doncic"
-    },
-    {
-     "hits": 6,
-     "n": 18,
-     "rate": 0.333,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 7,
-     "n": 23,
-     "rate": 0.304,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Ziaire Williams over 10.5 pts (@ DEN): p=0.372 (raw 0.333) vs DraftKings implied 0.546 EV -0.319 @ DraftKings | career 83/232, season 7/24, last5 1/5, last10 2/10, vs DEN 3/7, away 48/118, month 12 past seasons 4/33, rest b2b 13/30, opp defence soft 23/68, with Luka Doncic 6/21, with Austin Reaves 6/18, with Walker Kessler 7/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-19",
-   "ev": 0.1688,
-   "fair": null,
-   "game_id": "401910148",
-   "home": false,
-   "implied": 0.5464,
-   "k": 40.0,
-   "line": 10.5,
-   "opp": "DEN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.6387,
-   "prob_raw": 0.6672,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 149,
-     "n": 232,
-     "rate": 0.642,
-     "split": "career"
-    },
-    {
-     "hits": 17,
-     "n": 24,
-     "rate": 0.708,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 8,
-     "n": 10,
-     "rate": 0.8,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 7,
-     "rate": 0.571,
-     "split": "vs DEN"
-    },
-    {
-     "hits": 70,
-     "n": 118,
-     "rate": 0.593,
-     "split": "away"
-    },
-    {
-     "hits": 29,
-     "n": 33,
-     "rate": 0.879,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 17,
-     "n": 30,
-     "rate": 0.567,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 45,
-     "n": 68,
-     "rate": 0.662,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 15,
-     "n": 21,
-     "rate": 0.714,
-     "split": "with Luka Doncic"
-    },
-    {
-     "hits": 12,
-     "n": 18,
-     "rate": 0.667,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 16,
-     "n": 23,
-     "rate": 0.696,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Ziaire Williams under 10.5 pts (@ DEN): p=0.639 (raw 0.667) vs DraftKings implied 0.546 EV +0.169 @ DraftKings | career 149/232, season 17/24, last5 4/5, last10 8/10, vs DEN 4/7, away 70/118, month 12 past seasons 29/33, rest b2b 17/30, opp defence soft 45/68, with Luka Doncic 15/21, with Austin Reaves 12/18, with Walker Kessler 16/23"
+   "text": "[research] Jake LaRavia under 7.5 pts (@ DEN): p=0.601 (raw 0.621) vs DraftKings implied 0.562 EV +0.071 @ DraftKings | career 157/252, season 16/26, last5 2/5, last10 5/10, vs DEN 9/12, away 81/127, month 12 past seasons 21/34, rest b2b 25/36, opp defence soft 41/75, with Luka Doncic 52/86, with Austin Reaves 50/75, with Walker Kessler 15/25"
   },
   {
    "book": "DraftKings",
@@ -13113,25 +13493,215 @@
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.2491,
+   "ev": -0.3272,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5747,
    "k": 40.0,
-   "line": 3.5,
+   "line": 4.5,
    "opp": "DEN",
-   "player": "Collin Sexton",
-   "player_id": "4277811",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.4551,
-   "prob_raw": 0.4356,
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.3867,
+   "prob_raw": 0.3504,
    "side": "over",
    "splits": [
     {
-     "hits": 142,
+     "hits": 87,
+     "n": 252,
+     "rate": 0.345,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 26,
+     "rate": 0.346,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 12,
+     "rate": 0.333,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 47,
+     "n": 127,
+     "rate": 0.37,
+     "split": "away"
+    },
+    {
+     "hits": 9,
+     "n": 34,
+     "rate": 0.265,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 16,
+     "n": 36,
+     "rate": 0.444,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 23,
+     "n": 72,
+     "rate": 0.319,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 34,
+     "n": 86,
+     "rate": 0.395,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 25,
+     "n": 75,
+     "rate": 0.333,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 8,
+     "n": 25,
+     "rate": 0.32,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 4.5 reb (@ DEN): p=0.387 (raw 0.350) vs DraftKings implied 0.575 EV -0.327 @ DraftKings | career 87/252, season 9/26, last5 1/5, last10 4/10, vs DEN 4/12, away 47/127, month 12 past seasons 9/34, rest b2b 16/36, opp defence middle 23/72, with Luka Doncic 34/86, with Austin Reaves 25/75, with Walker Kessler 8/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.0865,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "DEN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.6244,
+   "prob_raw": 0.6496,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 165,
+     "n": 252,
+     "rate": 0.655,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 26,
+     "rate": 0.654,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 12,
+     "rate": 0.667,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 80,
+     "n": 127,
+     "rate": 0.63,
+     "split": "away"
+    },
+    {
+     "hits": 25,
+     "n": 34,
+     "rate": 0.735,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 20,
+     "n": 36,
+     "rate": 0.556,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 49,
+     "n": 72,
+     "rate": 0.681,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 52,
+     "n": 86,
+     "rate": 0.605,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 50,
+     "n": 75,
+     "rate": 0.667,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 17,
+     "n": 25,
+     "rate": 0.68,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 4.5 reb (@ DEN): p=0.624 (raw 0.650) vs DraftKings implied 0.575 EV +0.086 @ DraftKings | career 165/252, season 17/26, last5 4/5, last10 6/10, vs DEN 8/12, away 80/127, month 12 past seasons 25/34, rest b2b 20/36, opp defence middle 49/72, with Luka Doncic 52/86, with Austin Reaves 50/75, with Walker Kessler 17/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.0491,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 13.5,
+   "opp": "DEN",
+   "player": "Collin Sexton",
+   "player_id": "4277811",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5342,
+   "prob_raw": 0.5361,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 188,
      "n": 283,
-     "rate": 0.502,
+     "rate": 0.664,
      "split": "career"
     },
     {
@@ -13147,51 +13717,51 @@
      "split": "last5"
     },
     {
-     "hits": 2,
+     "hits": 1,
      "n": 10,
-     "rate": 0.2,
+     "rate": 0.1,
      "split": "last10"
     },
     {
-     "hits": 7,
+     "hits": 8,
      "n": 11,
-     "rate": 0.636,
+     "rate": 0.727,
      "split": "vs DEN"
     },
     {
-     "hits": 72,
+     "hits": 99,
      "n": 143,
-     "rate": 0.503,
+     "rate": 0.692,
      "split": "away"
     },
     {
-     "hits": 22,
+     "hits": 31,
      "n": 40,
-     "rate": 0.55,
+     "rate": 0.775,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 27,
+     "hits": 31,
      "n": 48,
-     "rate": 0.562,
+     "rate": 0.646,
      "split": "rest b2b"
     },
     {
-     "hits": 51,
+     "hits": 54,
      "n": 87,
-     "rate": 0.586,
+     "rate": 0.621,
      "split": "opp defence soft"
     },
     {
-     "hits": 5,
+     "hits": 3,
      "n": 22,
-     "rate": 0.227,
+     "rate": 0.136,
      "split": "with Luka Doncic"
     },
     {
-     "hits": 3,
+     "hits": 4,
      "n": 20,
-     "rate": 0.15,
+     "rate": 0.2,
      "split": "with Austin Reaves"
     },
     {
@@ -13201,32 +13771,32 @@
      "split": "with Walker Kessler"
     }
    ],
-   "stat": "ast",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Collin Sexton over 3.5 ast (@ DEN): p=0.455 (raw 0.436) vs DraftKings implied 0.606 EV -0.249 @ DraftKings | career 142/283, season 6/26, last5 1/5, last10 2/10, vs DEN 7/11, away 72/143, month 12 past seasons 22/40, rest b2b 27/48, opp defence soft 51/87, with Luka Doncic 5/22, with Austin Reaves 3/20, with Walker Kessler 6/25"
+   "text": "[research] Collin Sexton over 13.5 pts (@ DEN): p=0.534 (raw 0.536) vs DraftKings implied 0.562 EV -0.049 @ DraftKings | career 188/283, season 6/26, last5 1/5, last10 1/10, vs DEN 8/11, away 99/143, month 12 past seasons 31/40, rest b2b 31/48, opp defence soft 54/87, with Luka Doncic 3/22, with Austin Reaves 4/20, with Walker Kessler 6/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0817,
+   "ev": -0.1501,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5618,
    "k": 40.0,
-   "line": 3.5,
+   "line": 13.5,
    "opp": "DEN",
    "player": "Collin Sexton",
    "player_id": "4277811",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.5565,
-   "prob_raw": 0.5644,
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4775,
+   "prob_raw": 0.4639,
    "side": "under",
    "splits": [
     {
-     "hits": 141,
+     "hits": 95,
      "n": 283,
-     "rate": 0.498,
+     "rate": 0.336,
      "split": "career"
     },
     {
@@ -13242,51 +13812,51 @@
      "split": "last5"
     },
     {
-     "hits": 8,
+     "hits": 9,
      "n": 10,
-     "rate": 0.8,
+     "rate": 0.9,
      "split": "last10"
     },
     {
-     "hits": 4,
+     "hits": 3,
      "n": 11,
-     "rate": 0.364,
+     "rate": 0.273,
      "split": "vs DEN"
     },
     {
-     "hits": 71,
+     "hits": 44,
      "n": 143,
-     "rate": 0.497,
+     "rate": 0.308,
      "split": "away"
     },
     {
-     "hits": 18,
+     "hits": 9,
      "n": 40,
-     "rate": 0.45,
+     "rate": 0.225,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 21,
+     "hits": 17,
      "n": 48,
-     "rate": 0.438,
+     "rate": 0.354,
      "split": "rest b2b"
     },
     {
-     "hits": 36,
+     "hits": 33,
      "n": 87,
-     "rate": 0.414,
+     "rate": 0.379,
      "split": "opp defence soft"
     },
     {
-     "hits": 17,
+     "hits": 19,
      "n": 22,
-     "rate": 0.773,
+     "rate": 0.864,
      "split": "with Luka Doncic"
     },
     {
-     "hits": 17,
+     "hits": 16,
      "n": 20,
-     "rate": 0.85,
+     "rate": 0.8,
      "split": "with Austin Reaves"
     },
     {
@@ -13296,145 +13866,50 @@
      "split": "with Walker Kessler"
     }
    ],
-   "stat": "ast",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Collin Sexton under 3.5 ast (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.606 EV -0.082 @ DraftKings | career 141/283, season 20/26, last5 4/5, last10 8/10, vs DEN 4/11, away 71/143, month 12 past seasons 18/40, rest b2b 21/48, opp defence soft 36/87, with Luka Doncic 17/22, with Austin Reaves 17/20, with Walker Kessler 19/25"
+   "text": "[research] Collin Sexton under 13.5 pts (@ DEN): p=0.477 (raw 0.464) vs DraftKings implied 0.562 EV -0.150 @ DraftKings | career 95/283, season 20/26, last5 4/5, last10 9/10, vs DEN 3/11, away 44/143, month 12 past seasons 9/40, rest b2b 17/48, opp defence soft 33/87, with Luka Doncic 19/22, with Austin Reaves 16/20, with Walker Kessler 19/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.3694,
+   "ev": -0.1616,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.5525,
    "k": 40.0,
-   "line": 3.5,
+   "line": 7.5,
    "opp": "DEN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.3776,
-   "prob_raw": 0.3393,
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4632,
+   "prob_raw": 0.4458,
    "side": "over",
    "splits": [
     {
-     "hits": 88,
-     "n": 232,
-     "rate": 0.379,
+     "hits": 116,
+     "n": 261,
+     "rate": 0.444,
      "split": "career"
-    },
-    {
-     "hits": 6,
-     "n": 24,
-     "rate": 0.25,
-     "split": "season"
-    },
-    {
-     "hits": 0,
-     "n": 5,
-     "rate": 0.0,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 7,
-     "rate": 0.429,
-     "split": "vs DEN"
-    },
-    {
-     "hits": 44,
-     "n": 118,
-     "rate": 0.373,
-     "split": "away"
-    },
-    {
-     "hits": 10,
-     "n": 33,
-     "rate": 0.303,
-     "split": "month 12 past seasons"
     },
     {
      "hits": 11,
-     "n": 30,
-     "rate": 0.367,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 31,
-     "n": 79,
-     "rate": 0.392,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 6,
-     "n": 21,
-     "rate": 0.286,
-     "split": "with Luka Doncic"
-    },
-    {
-     "hits": 5,
-     "n": 18,
-     "rate": 0.278,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 6,
-     "n": 23,
-     "rate": 0.261,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Ziaire Williams over 3.5 reb (@ DEN): p=0.378 (raw 0.339) vs DraftKings implied 0.599 EV -0.369 @ DraftKings | career 88/232, season 6/24, last5 0/5, last10 4/10, vs DEN 3/7, away 44/118, month 12 past seasons 10/33, rest b2b 11/30, opp defence middle 31/79, with Luka Doncic 6/21, with Austin Reaves 5/18, with Walker Kessler 6/23"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-19",
-   "ev": 0.0577,
-   "fair": null,
-   "game_id": "401910148",
-   "home": false,
-   "implied": 0.5988,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "DEN",
-   "player": "Ziaire Williams",
-   "player_id": "4433137",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.6334,
-   "prob_raw": 0.6607,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 144,
-     "n": 232,
-     "rate": 0.621,
-     "split": "career"
-    },
-    {
-     "hits": 18,
-     "n": 24,
-     "rate": 0.75,
+     "n": 27,
+     "rate": 0.407,
      "split": "season"
     },
     {
-     "hits": 5,
+     "hits": 2,
      "n": 5,
-     "rate": 1.0,
+     "rate": 0.4,
      "split": "last5"
     },
     {
-     "hits": 6,
+     "hits": 3,
      "n": 10,
-     "rate": 0.6,
+     "rate": 0.3,
      "split": "last10"
     },
     {
@@ -13444,80 +13919,80 @@
      "split": "vs DEN"
     },
     {
-     "hits": 74,
-     "n": 118,
-     "rate": 0.627,
+     "hits": 65,
+     "n": 135,
+     "rate": 0.481,
      "split": "away"
     },
     {
-     "hits": 23,
-     "n": 33,
-     "rate": 0.697,
+     "hits": 12,
+     "n": 37,
+     "rate": 0.324,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 19,
-     "n": 30,
-     "rate": 0.633,
+     "hits": 28,
+     "n": 42,
+     "rate": 0.667,
      "split": "rest b2b"
     },
     {
-     "hits": 48,
-     "n": 79,
-     "rate": 0.608,
-     "split": "opp defence middle"
+     "hits": 40,
+     "n": 88,
+     "rate": 0.455,
+     "split": "opp defence soft"
     },
     {
-     "hits": 15,
-     "n": 21,
-     "rate": 0.714,
+     "hits": 8,
+     "n": 23,
+     "rate": 0.348,
      "split": "with Luka Doncic"
     },
     {
-     "hits": 13,
-     "n": 18,
-     "rate": 0.722,
+     "hits": 9,
+     "n": 21,
+     "rate": 0.429,
      "split": "with Austin Reaves"
     },
     {
-     "hits": 17,
-     "n": 23,
-     "rate": 0.739,
+     "hits": 11,
+     "n": 26,
+     "rate": 0.423,
      "split": "with Walker Kessler"
     }
    ],
-   "stat": "reb",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Ziaire Williams under 3.5 reb (@ DEN): p=0.633 (raw 0.661) vs DraftKings implied 0.599 EV +0.058 @ DraftKings | career 144/232, season 18/24, last5 5/5, last10 6/10, vs DEN 4/7, away 74/118, month 12 past seasons 23/33, rest b2b 19/30, opp defence middle 48/79, with Luka Doncic 15/21, with Austin Reaves 13/18, with Walker Kessler 17/23"
+   "text": "[research] Sandro Mamukelashvili over 7.5 pts (@ DEN): p=0.463 (raw 0.446) vs DraftKings implied 0.552 EV -0.162 @ DraftKings | career 116/261, season 11/27, last5 2/5, last10 3/10, vs DEN 4/7, away 65/135, month 12 past seasons 12/37, rest b2b 28/42, opp defence soft 40/88, with Luka Doncic 8/23, with Austin Reaves 9/21, with Walker Kessler 11/26"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.5186,
+   "ev": -0.0072,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.7042,
+   "implied": 0.5525,
    "k": 40.0,
-   "line": 1.5,
+   "line": 7.5,
    "opp": "DEN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.339,
-   "prob_raw": 0.2932,
-   "side": "over",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5485,
+   "prob_raw": 0.5542,
+   "side": "under",
    "splits": [
     {
-     "hits": 68,
-     "n": 252,
-     "rate": 0.27,
+     "hits": 145,
+     "n": 261,
+     "rate": 0.556,
      "split": "career"
     },
     {
-     "hits": 10,
-     "n": 26,
-     "rate": 0.385,
+     "hits": 16,
+     "n": 27,
+     "rate": 0.593,
      "split": "season"
     },
     {
@@ -13527,92 +14002,472 @@
      "split": "last5"
     },
     {
-     "hits": 4,
+     "hits": 7,
      "n": 10,
-     "rate": 0.4,
+     "rate": 0.7,
      "split": "last10"
     },
     {
-     "hits": 2,
-     "n": 12,
-     "rate": 0.167,
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
      "split": "vs DEN"
     },
     {
-     "hits": 36,
-     "n": 127,
-     "rate": 0.283,
+     "hits": 70,
+     "n": 135,
+     "rate": 0.519,
      "split": "away"
+    },
+    {
+     "hits": 25,
+     "n": 37,
+     "rate": 0.676,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 14,
+     "n": 42,
+     "rate": 0.333,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 48,
+     "n": 88,
+     "rate": 0.545,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 15,
+     "n": 23,
+     "rate": 0.652,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 21,
+     "rate": 0.571,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 26,
+     "rate": 0.577,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili under 7.5 pts (@ DEN): p=0.548 (raw 0.554) vs DraftKings implied 0.552 EV -0.007 @ DraftKings | career 145/261, season 16/27, last5 3/5, last10 7/10, vs DEN 3/7, away 70/135, month 12 past seasons 25/37, rest b2b 14/42, opp defence soft 48/88, with Luka Doncic 15/23, with Austin Reaves 12/21, with Walker Kessler 15/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.4789,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5587,
+   "k": 40.0,
+   "line": 13.5,
+   "opp": "DEN",
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.2911,
+   "prob_raw": 0.2381,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 48,
+     "n": 227,
+     "rate": 0.211,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 26,
+     "rate": 0.346,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 0,
+     "n": 10,
+     "rate": 0.0,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 8,
+     "rate": 0.375,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 22,
+     "n": 112,
+     "rate": 0.196,
+     "split": "away"
+    },
+    {
+     "hits": 4,
+     "n": 40,
+     "rate": 0.1,
+     "split": "month 12 past seasons"
     },
     {
      "hits": 6,
      "n": 34,
      "rate": 0.176,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 7,
-     "n": 36,
-     "rate": 0.194,
      "split": "rest b2b"
     },
     {
-     "hits": 23,
-     "n": 69,
-     "rate": 0.333,
+     "hits": 15,
+     "n": 70,
+     "rate": 0.214,
      "split": "opp defence soft"
     },
     {
-     "hits": 24,
-     "n": 86,
-     "rate": 0.279,
+     "hits": 9,
+     "n": 22,
+     "rate": 0.409,
      "split": "with Luka Doncic"
     },
     {
-     "hits": 19,
-     "n": 75,
-     "rate": 0.253,
+     "hits": 6,
+     "n": 21,
+     "rate": 0.286,
      "split": "with Austin Reaves"
     },
     {
-     "hits": 10,
-     "n": 25,
-     "rate": 0.4,
-     "split": "with Walker Kessler"
+     "hits": 8,
+     "n": 24,
+     "rate": 0.333,
+     "split": "with Quentin Grimes"
     }
    ],
-   "stat": "fg3m",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Jake LaRavia over 1.5 fg3m (@ DEN): p=0.339 (raw 0.293) vs DraftKings implied 0.704 EV -0.519 @ DraftKings | career 68/252, season 10/26, last5 3/5, last10 4/10, vs DEN 2/12, away 36/127, month 12 past seasons 6/34, rest b2b 7/36, opp defence soft 23/69, with Luka Doncic 24/86, with Austin Reaves 19/75, with Walker Kessler 10/25"
+   "text": "[research] Walker Kessler over 13.5 pts (@ DEN): p=0.291 (raw 0.238) vs DraftKings implied 0.559 EV -0.479 @ DraftKings | career 48/227, season 9/26, last5 0/5, last10 0/10, vs DEN 3/8, away 22/112, month 12 past seasons 4/40, rest b2b 6/34, opp defence soft 15/70, with Luka Doncic 9/22, with Austin Reaves 6/21, with Quentin Grimes 8/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-19",
-   "ev": -0.0466,
+   "ev": 0.2861,
    "fair": null,
    "game_id": "401910148",
    "home": false,
-   "implied": 0.7042,
+   "implied": 0.5587,
    "k": 40.0,
-   "line": 1.5,
+   "line": 13.5,
    "opp": "DEN",
-   "player": "Jake LaRavia",
-   "player_id": "4592691",
-   "price_observed_at": "2026-12-20T01:16:11Z",
-   "prob": 0.6714,
-   "prob_raw": 0.7068,
+   "player": "Walker Kessler",
+   "player_id": "4433136",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.7185,
+   "prob_raw": 0.7619,
    "side": "under",
    "splits": [
     {
-     "hits": 184,
-     "n": 252,
-     "rate": 0.73,
+     "hits": 179,
+     "n": 227,
+     "rate": 0.789,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 26,
+     "rate": 0.654,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 10,
+     "n": 10,
+     "rate": 1.0,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 8,
+     "rate": 0.625,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 90,
+     "n": 112,
+     "rate": 0.804,
+     "split": "away"
+    },
+    {
+     "hits": 36,
+     "n": 40,
+     "rate": 0.9,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 28,
+     "n": 34,
+     "rate": 0.824,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 55,
+     "n": 70,
+     "rate": 0.786,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 13,
+     "n": 22,
+     "rate": 0.591,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 15,
+     "n": 21,
+     "rate": 0.714,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 16,
+     "n": 24,
+     "rate": 0.667,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Walker Kessler under 13.5 pts (@ DEN): p=0.719 (raw 0.762) vs DraftKings implied 0.559 EV +0.286 @ DraftKings | career 179/227, season 17/26, last5 5/5, last10 10/10, vs DEN 5/8, away 90/112, month 12 past seasons 36/40, rest b2b 28/34, opp defence soft 55/70, with Luka Doncic 13/22, with Austin Reaves 15/21, with Quentin Grimes 16/24"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.2194,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5319,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4152,
+   "prob_raw": 0.3855,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 97,
+     "n": 232,
+     "rate": 0.418,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 24,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 53,
+     "n": 118,
+     "rate": 0.449,
+     "split": "away"
+    },
+    {
+     "hits": 5,
+     "n": 33,
+     "rate": 0.152,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 15,
+     "n": 30,
+     "rate": 0.5,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 28,
+     "n": 68,
+     "rate": 0.412,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 7,
+     "n": 21,
+     "rate": 0.333,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 7,
+     "n": 18,
+     "rate": 0.389,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 8,
+     "n": 23,
+     "rate": 0.348,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams over 9.5 pts (@ DEN): p=0.415 (raw 0.386) vs DraftKings implied 0.532 EV -0.219 @ DraftKings | career 97/232, season 8/24, last5 1/5, last10 2/10, vs DEN 4/7, away 53/118, month 12 past seasons 5/33, rest b2b 15/30, opp defence soft 28/68, with Luka Doncic 7/21, with Austin Reaves 7/18, with Walker Kessler 8/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.1208,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5319,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "DEN",
+   "player": "Ziaire Williams",
+   "player_id": "4433137",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5962,
+   "prob_raw": 0.6145,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 135,
+     "n": 232,
+     "rate": 0.582,
      "split": "career"
     },
     {
      "hits": 16,
-     "n": 26,
-     "rate": 0.615,
+     "n": 24,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 65,
+     "n": 118,
+     "rate": 0.551,
+     "split": "away"
+    },
+    {
+     "hits": 28,
+     "n": 33,
+     "rate": 0.848,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 15,
+     "n": 30,
+     "rate": 0.5,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 40,
+     "n": 68,
+     "rate": 0.588,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 14,
+     "n": 21,
+     "rate": 0.667,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 18,
+     "rate": 0.611,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 23,
+     "rate": 0.652,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Ziaire Williams under 9.5 pts (@ DEN): p=0.596 (raw 0.615) vs DraftKings implied 0.532 EV +0.121 @ DraftKings | career 135/232, season 16/24, last5 4/5, last10 8/10, vs DEN 3/7, away 65/118, month 12 past seasons 28/33, rest b2b 15/30, opp defence soft 40/68, with Luka Doncic 14/21, with Austin Reaves 11/18, with Walker Kessler 15/23"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.591,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 7.5,
+   "opp": "DEN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.2351,
+   "prob_raw": 0.1776,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 58,
+     "n": 326,
+     "rate": 0.178,
+     "split": "career"
+    },
+    {
+     "hits": 3,
+     "n": 21,
+     "rate": 0.143,
      "split": "season"
     },
     {
@@ -13622,66 +14477,921 @@
      "split": "last5"
     },
     {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 21,
+     "rate": 0.238,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 27,
+     "n": 160,
+     "rate": 0.169,
+     "split": "away"
+    },
+    {
+     "hits": 10,
+     "n": 44,
+     "rate": 0.227,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 9,
+     "n": 45,
+     "rate": 0.2,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 20,
+     "n": 96,
+     "rate": 0.208,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 14,
+     "n": 89,
+     "rate": 0.157,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 3,
+     "n": 21,
+     "rate": 0.143,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 3,
+     "n": 20,
+     "rate": 0.15,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Austin Reaves over 7.5 ast (@ DEN): p=0.235 (raw 0.178) vs DraftKings implied 0.575 EV -0.591 @ DraftKings | career 58/326, season 3/21, last5 2/5, last10 2/10, vs DEN 5/21, away 27/160, month 12 past seasons 10/44, rest b2b 9/45, opp defence soft 20/96, with Luka Doncic 14/89, with Walker Kessler 3/21, with Quentin Grimes 3/20"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.3455,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 7.5,
+   "opp": "DEN",
+   "player": "Austin Reaves",
+   "player_id": "4066457",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.7733,
+   "prob_raw": 0.8224,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 268,
+     "n": 326,
+     "rate": 0.822,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 21,
+     "rate": 0.857,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 16,
+     "n": 21,
+     "rate": 0.762,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 133,
+     "n": 160,
+     "rate": 0.831,
+     "split": "away"
+    },
+    {
+     "hits": 34,
+     "n": 44,
+     "rate": 0.773,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 36,
+     "n": 45,
+     "rate": 0.8,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 76,
+     "n": 96,
+     "rate": 0.792,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 75,
+     "n": 89,
+     "rate": 0.843,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 18,
+     "n": 21,
+     "rate": 0.857,
+     "split": "with Walker Kessler"
+    },
+    {
+     "hits": 17,
+     "n": 20,
+     "rate": 0.85,
+     "split": "with Quentin Grimes"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Austin Reaves under 7.5 ast (@ DEN): p=0.773 (raw 0.822) vs DraftKings implied 0.575 EV +0.345 @ DraftKings | career 268/326, season 18/21, last5 3/5, last10 8/10, vs DEN 16/21, away 133/160, month 12 past seasons 34/44, rest b2b 36/45, opp defence soft 76/96, with Luka Doncic 75/89, with Walker Kessler 18/21, with Quentin Grimes 17/20"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.3122,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6623,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4555,
+   "prob_raw": 0.4361,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 105,
+     "n": 261,
+     "rate": 0.402,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 27,
+     "rate": 0.519,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 60,
+     "n": 135,
+     "rate": 0.444,
+     "split": "away"
+    },
+    {
+     "hits": 12,
+     "n": 37,
+     "rate": 0.324,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 22,
+     "n": 42,
+     "rate": 0.524,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 26,
+     "n": 81,
+     "rate": 0.321,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 13,
+     "n": 23,
+     "rate": 0.565,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 9,
+     "n": 21,
+     "rate": 0.429,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili over 1.5 ast (@ DEN): p=0.456 (raw 0.436) vs DraftKings implied 0.662 EV -0.312 @ DraftKings | career 105/261, season 14/27, last5 1/5, last10 4/10, vs DEN 4/7, away 60/135, month 12 past seasons 12/37, rest b2b 22/42, opp defence soft 26/81, with Luka Doncic 13/23, with Austin Reaves 9/21, with Walker Kessler 13/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.1603,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6623,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5561,
+   "prob_raw": 0.5639,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 156,
+     "n": 261,
+     "rate": 0.598,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 27,
+     "rate": 0.481,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
      "hits": 6,
      "n": 10,
      "rate": 0.6,
      "split": "last10"
     },
     {
-     "hits": 10,
-     "n": 12,
-     "rate": 0.833,
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
      "split": "vs DEN"
     },
     {
-     "hits": 91,
-     "n": 127,
-     "rate": 0.717,
+     "hits": 75,
+     "n": 135,
+     "rate": 0.556,
      "split": "away"
     },
     {
-     "hits": 28,
-     "n": 34,
-     "rate": 0.824,
+     "hits": 25,
+     "n": 37,
+     "rate": 0.676,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 29,
+     "hits": 20,
+     "n": 42,
+     "rate": 0.476,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 55,
+     "n": 81,
+     "rate": 0.679,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 10,
+     "n": 23,
+     "rate": 0.435,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 21,
+     "rate": 0.571,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili under 1.5 ast (@ DEN): p=0.556 (raw 0.564) vs DraftKings implied 0.662 EV -0.160 @ DraftKings | career 156/261, season 13/27, last5 4/5, last10 6/10, vs DEN 3/7, away 75/135, month 12 past seasons 25/37, rest b2b 20/42, opp defence soft 55/81, with Luka Doncic 10/23, with Austin Reaves 12/21, with Walker Kessler 13/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.4483,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5988,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "DEN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.3304,
+   "prob_raw": 0.283,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 68,
+     "n": 252,
+     "rate": 0.27,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 26,
+     "rate": 0.346,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 12,
+     "rate": 0.25,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 31,
+     "n": 127,
+     "rate": 0.244,
+     "split": "away"
+    },
+    {
+     "hits": 8,
+     "n": 34,
+     "rate": 0.235,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 9,
      "n": 36,
-     "rate": 0.806,
+     "rate": 0.25,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 25,
+     "n": 66,
+     "rate": 0.379,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 22,
+     "n": 86,
+     "rate": 0.256,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 15,
+     "n": 75,
+     "rate": 0.2,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 9,
+     "n": 25,
+     "rate": 0.36,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Jake LaRavia over 2.5 ast (@ DEN): p=0.330 (raw 0.283) vs DraftKings implied 0.599 EV -0.448 @ DraftKings | career 68/252, season 9/26, last5 4/5, last10 4/10, vs DEN 3/12, away 31/127, month 12 past seasons 8/34, rest b2b 9/36, opp defence soft 25/66, with Luka Doncic 22/86, with Austin Reaves 15/75, with Walker Kessler 9/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": 0.1355,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5988,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "DEN",
+   "player": "Jake LaRavia",
+   "player_id": "4592691",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.6799,
+   "prob_raw": 0.717,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 184,
+     "n": 252,
+     "rate": 0.73,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 26,
+     "rate": 0.654,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 9,
+     "n": 12,
+     "rate": 0.75,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 96,
+     "n": 127,
+     "rate": 0.756,
+     "split": "away"
+    },
+    {
+     "hits": 26,
+     "n": 34,
+     "rate": 0.765,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 27,
+     "n": 36,
+     "rate": 0.75,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 41,
+     "n": 66,
+     "rate": 0.621,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 64,
+     "n": 86,
+     "rate": 0.744,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 60,
+     "n": 75,
+     "rate": 0.8,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 16,
+     "n": 25,
+     "rate": 0.64,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Jake LaRavia under 2.5 ast (@ DEN): p=0.680 (raw 0.717) vs DraftKings implied 0.599 EV +0.136 @ DraftKings | career 184/252, season 17/26, last5 1/5, last10 6/10, vs DEN 9/12, away 96/127, month 12 past seasons 26/34, rest b2b 27/36, opp defence soft 41/66, with Luka Doncic 64/86, with Austin Reaves 60/75, with Walker Kessler 16/25"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.0462,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5405,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5156,
+   "prob_raw": 0.5124,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 132,
+     "n": 261,
+     "rate": 0.506,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 27,
+     "rate": 0.444,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 7,
+     "rate": 0.714,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 68,
+     "n": 135,
+     "rate": 0.504,
+     "split": "away"
+    },
+    {
+     "hits": 21,
+     "n": 37,
+     "rate": 0.568,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 28,
+     "n": 42,
+     "rate": 0.667,
      "split": "rest b2b"
     },
     {
      "hits": 46,
-     "n": 69,
-     "rate": 0.667,
-     "split": "opp defence soft"
+     "n": 76,
+     "rate": 0.605,
+     "split": "opp defence middle"
     },
     {
-     "hits": 62,
-     "n": 86,
-     "rate": 0.721,
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
      "split": "with Luka Doncic"
     },
     {
-     "hits": 56,
-     "n": 75,
-     "rate": 0.747,
+     "hits": 9,
+     "n": 21,
+     "rate": 0.429,
      "split": "with Austin Reaves"
     },
     {
+     "hits": 12,
+     "n": 26,
+     "rate": 0.462,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili over 3.5 reb (@ DEN): p=0.516 (raw 0.512) vs DraftKings implied 0.540 EV -0.046 @ DraftKings | career 132/261, season 12/27, last5 1/5, last10 4/10, vs DEN 5/7, away 68/135, month 12 past seasons 21/37, rest b2b 28/42, opp defence middle 46/76, with Luka Doncic 11/23, with Austin Reaves 9/21, with Walker Kessler 12/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.0821,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.5405,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4962,
+   "prob_raw": 0.4876,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 129,
+     "n": 261,
+     "rate": 0.494,
+     "split": "career"
+    },
+    {
      "hits": 15,
-     "n": 25,
+     "n": 27,
+     "rate": 0.556,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
      "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 7,
+     "rate": 0.286,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 67,
+     "n": 135,
+     "rate": 0.496,
+     "split": "away"
+    },
+    {
+     "hits": 16,
+     "n": 37,
+     "rate": 0.432,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 14,
+     "n": 42,
+     "rate": 0.333,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 30,
+     "n": 76,
+     "rate": 0.395,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 21,
+     "rate": 0.571,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 14,
+     "n": 26,
+     "rate": 0.538,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili under 3.5 reb (@ DEN): p=0.496 (raw 0.488) vs DraftKings implied 0.540 EV -0.082 @ DraftKings | career 129/261, season 15/27, last5 4/5, last10 6/10, vs DEN 2/7, away 67/135, month 12 past seasons 16/37, rest b2b 14/42, opp defence middle 30/76, with Luka Doncic 12/23, with Austin Reaves 12/21, with Walker Kessler 14/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.1846,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6803,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.5547,
+   "prob_raw": 0.5622,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 144,
+     "n": 261,
+     "rate": 0.552,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 27,
+     "rate": 0.519,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 77,
+     "n": 135,
+     "rate": 0.57,
+     "split": "away"
+    },
+    {
+     "hits": 20,
+     "n": 37,
+     "rate": 0.541,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 29,
+     "n": 42,
+     "rate": 0.69,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 56,
+     "n": 93,
+     "rate": 0.602,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 12,
+     "n": 23,
+     "rate": 0.522,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 13,
+     "n": 21,
+     "rate": 0.619,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 14,
+     "n": 26,
+     "rate": 0.538,
      "split": "with Walker Kessler"
     }
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jake LaRavia under 1.5 fg3m (@ DEN): p=0.671 (raw 0.707) vs DraftKings implied 0.704 EV -0.047 @ DraftKings | career 184/252, season 16/26, last5 2/5, last10 6/10, vs DEN 10/12, away 91/127, month 12 past seasons 28/34, rest b2b 29/36, opp defence soft 46/69, with Luka Doncic 62/86, with Austin Reaves 56/75, with Walker Kessler 15/25"
+   "text": "[research] Sandro Mamukelashvili over 0.5 fg3m (@ DEN): p=0.555 (raw 0.562) vs DraftKings implied 0.680 EV -0.185 @ DraftKings | career 144/261, season 14/27, last5 2/5, last10 5/10, vs DEN 4/7, away 77/135, month 12 past seasons 20/37, rest b2b 29/42, opp defence soft 56/93, with Luka Doncic 12/23, with Austin Reaves 13/21, with Walker Kessler 14/26"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-19",
+   "ev": -0.3283,
+   "fair": null,
+   "game_id": "401910148",
+   "home": false,
+   "implied": 0.6803,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "DEN",
+   "player": "Sandro Mamukelashvili",
+   "player_id": "4278580",
+   "price_observed_at": "2026-12-20T01:57:10Z",
+   "prob": 0.4569,
+   "prob_raw": 0.4378,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 117,
+     "n": 261,
+     "rate": 0.448,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 27,
+     "rate": 0.481,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs DEN"
+    },
+    {
+     "hits": 58,
+     "n": 135,
+     "rate": 0.43,
+     "split": "away"
+    },
+    {
+     "hits": 17,
+     "n": 37,
+     "rate": 0.459,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 13,
+     "n": 42,
+     "rate": 0.31,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 37,
+     "n": 93,
+     "rate": 0.398,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 11,
+     "n": 23,
+     "rate": 0.478,
+     "split": "with Luka Doncic"
+    },
+    {
+     "hits": 8,
+     "n": 21,
+     "rate": 0.381,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 12,
+     "n": 26,
+     "rate": 0.462,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Sandro Mamukelashvili under 0.5 fg3m (@ DEN): p=0.457 (raw 0.438) vs DraftKings implied 0.680 EV -0.328 @ DraftKings | career 117/261, season 13/27, last5 3/5, last10 5/10, vs DEN 3/7, away 58/135, month 12 past seasons 17/37, rest b2b 13/42, opp defence soft 37/93, with Luka Doncic 11/23, with Austin Reaves 8/21, with Walker Kessler 12/26"
   }
  ],
- "run_id": "run-2026-12-20T01:16:11Z",
+ "run_id": "run-2026-12-20T01:57:10Z",
  "slate": "2026-12-19",
  "status": "research/watchlist only"
 }
