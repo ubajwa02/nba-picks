@@ -1,54 +1,58 @@
 {
- "at": "2026-12-15T07:10:43Z",
- "commit": "c7fef4b",
+ "at": "2026-12-21T19:36:40Z",
+ "commit": "9ce01e2",
  "diagnostics": {
   "markets": {
    "ml": {
-    "n": 958,
-    "calibration_error": 0.05392446902924677,
-    "logloss": 0.6217692836446821,
-    "market_logloss": 0.6019731839523788,
-    "brier_drift": 0.02664842914444207
+    "n": 1066,
+    "calibration_error": 0.060846820932111426,
+    "logloss": 0.6226849610316716,
+    "market_logloss": 0.6046741610767343,
+    "brier_drift": 0.025508548339099657
    },
    "spread": {
-    "n": 1048,
-    "calibration_error": 0.0810473511879854,
-    "logloss": 0.7059663867565507,
-    "market_logloss": 0.6925912994937434,
-    "brier_drift": 0.0019229025514612696
+    "n": 1168,
+    "calibration_error": 0.08435887196733567,
+    "logloss": 0.7039890356094638,
+    "market_logloss": 0.6928509156008852,
+    "brier_drift": -0.007629527463413999
    },
    "total": {
-    "n": 1069,
-    "calibration_error": 0.08345699779761333,
-    "logloss": 0.7087603543735357,
-    "market_logloss": 0.6924926737272963,
-    "brier_drift": 0.012253777033227553
+    "n": 1204,
+    "calibration_error": 0.0876260665320253,
+    "logloss": 0.7113523847649313,
+    "market_logloss": 0.6925449555118234,
+    "brier_drift": 0.018381213561286996
    },
    "prop": {
-    "n": 100135,
-    "calibration_error": 0.029847776862394194,
-    "logloss": 0.49964209287127964,
+    "n": 106647,
+    "calibration_error": 0.03271348666020572,
+    "logloss": 0.5127174130238662,
     "market_logloss": 0.6750090138746553,
-    "brier_drift": 0.04480225822144493
+    "brier_drift": 0.05730774158455787
    }
   },
   "findings": 9,
   "queued": 2,
   "probation": [
    [
+    "ml",
+    "calibration error 0.061"
+   ],
+   [
     "spread",
-    "calibration error 0.081"
+    "calibration error 0.084"
    ],
    [
     "total",
-    "calibration error 0.083"
+    "calibration error 0.088"
    ]
   ]
  },
  "forward_prop_check": {
   "model": "props-v0",
   "n": 150,
-  "calibration_error": 0.0829548338449399,
+  "calibration_error": 0.17840673065957202,
   "threshold": 0.06,
   "action": "none"
  },
