@@ -2,12 +2,20 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 136-81 on 217 graded posted picks, +7.80u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 130-78 (+5.67u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 49-27 (+9.49u); gap<5pts 84-53 (-3.14u); gap>=15pts 3-1 (+1.44u).
+- 137-83 on 220 graded posted picks, +6.41u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 131-80 (+4.28u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-28 (+9.11u); gap<5pts 84-54 (-4.14u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 57-39 (-1.32u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=83876): model Brier 0.1876 vs book 0.1843 (lower is better).
+- By prop split sample: fuller splits 58-41 (-2.71u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=84476): model Brier 0.1883 vs book 0.1848 (lower is better).
+
+## 2026-12-20
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Zuby Ejiofor u4.5 reb | win | +0.61 | 0.675 | 0.621 | +0.09 |  | career 13/21, season 13/21, last10 5/10 |
+| John Collins u5.5 reb | loss | -1.00 | 0.604 | 0.595 | +0.02 |  | career 116/283, season 15/27, last10 7/10 |
+| Devin Vassell u4.5 reb | loss | -1.00 | 0.717 | 0.628 | +0.14 |  | career 184/288, season 19/28, last10 8/10 |
 
 ## 2026-12-19
 
