@@ -42,7 +42,7 @@ Brier: model 0.1883 vs market-implied 0.1848 (n=84476; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 137-83-0, +6.41u, pending 0.
+Record 137-83-0, +6.41u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -271,6 +271,10 @@ Record 137-83-0, +6.41u, pending 0.
 | 2026-12-20 | John Collins u5.5 reb | -147 | 10 | loss | -1.00 |
 | 2026-12-20 | Devin Vassell u4.5 reb | -169 | 6 | loss | -1.00 |
 | 2026-12-20 | Zuby Ejiofor u4.5 reb | -164 | 1 | win | +0.61 |
+| 2026-12-21 | Devin Booker u3.5 reb | -169 | None | pending | +0.00 |
+| 2026-12-21 | De'Andre Hunter o1.5 fg3m | -154 | None | pending | +0.00 |
+| 2026-12-21 | Aaron Gordon u5.5 reb | -143 | None | pending | +0.00 |
+| 2026-12-21 | Brayden Burries u1.5 fg3m | -169 | None | pending | +0.00 |
 
 ## Rows
 
