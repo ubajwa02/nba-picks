@@ -193,17 +193,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0502,
+   "ev": 0.0383,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 7.5,
    "opp": "LAC",
    "player": "T.J. McConnell",
    "player_id": "2530530",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5933,
    "prob_raw": 0.6109,
    "side": "over",
@@ -283,22 +283,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] T.J. McConnell over 7.5 pts (@ LAC): p=0.593 (raw 0.611) vs DraftKings implied 0.565 EV +0.050 @ DraftKings | career 211/335, season 6/14, last5 2/5, last10 6/10, vs LAC 5/8, away 109/164, month 12 past seasons 28/53, rest 2+ days 60/91, opp defence middle 63/102, with Andrew Nembhard 173/287, with Pascal Siakam 141/214, with Aaron Nesmith 155/259"
+   "text": "[research] T.J. McConnell over 7.5 pts (@ LAC): p=0.593 (raw 0.611) vs DraftKings implied 0.571 EV +0.038 @ DraftKings | career 211/335, season 6/14, last5 2/5, last10 6/10, vs LAC 5/8, away 109/164, month 12 past seasons 28/53, rest 2+ days 60/91, opp defence middle 63/102, with Andrew Nembhard 173/287, with Pascal Siakam 141/214, with Aaron Nesmith 155/259"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.26,
+   "ev": -0.2684,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 7.5,
    "opp": "LAC",
    "player": "T.J. McConnell",
    "player_id": "2530530",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4181,
    "prob_raw": 0.3891,
    "side": "under",
@@ -378,7 +378,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] T.J. McConnell under 7.5 pts (@ LAC): p=0.418 (raw 0.389) vs DraftKings implied 0.565 EV -0.260 @ DraftKings | career 124/335, season 8/14, last5 3/5, last10 4/10, vs LAC 3/8, away 55/164, month 12 past seasons 25/53, rest 2+ days 31/91, opp defence middle 39/102, with Andrew Nembhard 114/287, with Pascal Siakam 73/214, with Aaron Nesmith 104/259"
+   "text": "[research] T.J. McConnell under 7.5 pts (@ LAC): p=0.418 (raw 0.389) vs DraftKings implied 0.571 EV -0.268 @ DraftKings | career 124/335, season 8/14, last5 3/5, last10 4/10, vs LAC 3/8, away 55/164, month 12 past seasons 25/53, rest 2+ days 31/91, opp defence middle 39/102, with Andrew Nembhard 114/287, with Pascal Siakam 73/214, with Aaron Nesmith 104/259"
   },
   {
    "book": "DraftKings",
@@ -573,17 +573,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1348,
+   "ev": -0.1254,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4702,
    "prob_raw": 0.4547,
    "side": "over",
@@ -663,22 +663,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. over 1.5 fg3m (@ LAC): p=0.470 (raw 0.455) vs DraftKings implied 0.543 EV -0.135 @ DraftKings | career 120/270, season 11/25, last5 4/5, last10 7/10, vs LAC 3/7, away 62/134, month 12 past seasons 19/39, rest 2+ days 31/69, opp defence middle 45/95, with Andrew Nembhard 9/22, with Pascal Siakam 11/25, with Aaron Nesmith 10/23"
+   "text": "[research] Kelly Oubre Jr. over 1.5 fg3m (@ LAC): p=0.470 (raw 0.455) vs DraftKings implied 0.538 EV -0.125 @ DraftKings | career 120/270, season 11/25, last5 4/5, last10 7/10, vs LAC 3/7, away 62/134, month 12 past seasons 19/39, rest 2+ days 31/69, opp defence middle 45/95, with Andrew Nembhard 9/22, with Pascal Siakam 11/25, with Aaron Nesmith 10/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0037,
+   "ev": 0.0072,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5415,
    "prob_raw": 0.5453,
    "side": "under",
@@ -758,22 +758,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. under 1.5 fg3m (@ LAC): p=0.541 (raw 0.545) vs DraftKings implied 0.543 EV -0.004 @ DraftKings | career 150/270, season 14/25, last5 1/5, last10 3/10, vs LAC 4/7, away 72/134, month 12 past seasons 20/39, rest 2+ days 38/69, opp defence middle 50/95, with Andrew Nembhard 13/22, with Pascal Siakam 14/25, with Aaron Nesmith 13/23"
+   "text": "[research] Kelly Oubre Jr. under 1.5 fg3m (@ LAC): p=0.541 (raw 0.545) vs DraftKings implied 0.538 EV +0.007 @ DraftKings | career 150/270, season 14/25, last5 1/5, last10 3/10, vs LAC 4/7, away 72/134, month 12 past seasons 20/39, rest 2+ days 38/69, opp defence middle 50/95, with Andrew Nembhard 13/22, with Pascal Siakam 14/25, with Aaron Nesmith 13/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0921,
+   "ev": 0.0861,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6,
    "prob_raw": 0.6193,
    "side": "over",
@@ -853,22 +853,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. over 13.5 pts (@ LAC): p=0.600 (raw 0.619) vs DraftKings implied 0.549 EV +0.092 @ DraftKings | career 166/270, season 16/25, last5 3/5, last10 7/10, vs LAC 4/7, away 80/134, month 12 past seasons 19/39, rest 2+ days 45/69, opp defence middle 42/65, with Andrew Nembhard 14/22, with Pascal Siakam 16/25, with Aaron Nesmith 15/23"
+   "text": "[research] Kelly Oubre Jr. over 13.5 pts (@ LAC): p=0.600 (raw 0.619) vs DraftKings implied 0.552 EV +0.086 @ DraftKings | career 166/270, season 16/25, last5 3/5, last10 7/10, vs LAC 4/7, away 80/134, month 12 past seasons 19/39, rest 2+ days 45/69, opp defence middle 42/65, with Andrew Nembhard 14/22, with Pascal Siakam 16/25, with Aaron Nesmith 15/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2515,
+   "ev": -0.2556,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4113,
    "prob_raw": 0.3807,
    "side": "under",
@@ -948,22 +948,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. under 13.5 pts (@ LAC): p=0.411 (raw 0.381) vs DraftKings implied 0.549 EV -0.252 @ DraftKings | career 104/270, season 9/25, last5 2/5, last10 3/10, vs LAC 3/7, away 54/134, month 12 past seasons 20/39, rest 2+ days 24/69, opp defence middle 23/65, with Andrew Nembhard 8/22, with Pascal Siakam 9/25, with Aaron Nesmith 8/23"
+   "text": "[research] Kelly Oubre Jr. under 13.5 pts (@ LAC): p=0.411 (raw 0.381) vs DraftKings implied 0.552 EV -0.256 @ DraftKings | career 104/270, season 9/25, last5 2/5, last10 3/10, vs LAC 3/7, away 54/134, month 12 past seasons 20/39, rest 2+ days 24/69, opp defence middle 23/65, with Andrew Nembhard 8/22, with Pascal Siakam 9/25, with Aaron Nesmith 8/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2262,
+   "ev": -0.2309,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4662,
    "prob_raw": 0.4495,
    "side": "over",
@@ -1043,22 +1043,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. over 4.5 reb (@ LAC): p=0.466 (raw 0.450) vs DraftKings implied 0.602 EV -0.226 @ DraftKings | career 147/270, season 6/25, last5 2/5, last10 2/10, vs LAC 3/7, away 72/134, month 12 past seasons 20/39, rest 2+ days 34/69, opp defence soft 42/73, with Andrew Nembhard 6/22, with Pascal Siakam 6/25, with Aaron Nesmith 6/23"
+   "text": "[research] Kelly Oubre Jr. over 4.5 reb (@ LAC): p=0.466 (raw 0.450) vs DraftKings implied 0.606 EV -0.231 @ DraftKings | career 147/270, season 6/25, last5 2/5, last10 2/10, vs LAC 3/7, away 72/134, month 12 past seasons 20/39, rest 2+ days 34/69, opp defence soft 42/73, with Andrew Nembhard 6/22, with Pascal Siakam 6/25, with Aaron Nesmith 6/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0944,
+   "ev": -0.0999,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Kelly Oubre Jr.",
    "player_id": "3133603",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5455,
    "prob_raw": 0.5505,
    "side": "under",
@@ -1138,22 +1138,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kelly Oubre Jr. under 4.5 reb (@ LAC): p=0.545 (raw 0.550) vs DraftKings implied 0.602 EV -0.094 @ DraftKings | career 123/270, season 19/25, last5 3/5, last10 8/10, vs LAC 4/7, away 62/134, month 12 past seasons 19/39, rest 2+ days 35/69, opp defence soft 31/73, with Andrew Nembhard 16/22, with Pascal Siakam 19/25, with Aaron Nesmith 17/23"
+   "text": "[research] Kelly Oubre Jr. under 4.5 reb (@ LAC): p=0.545 (raw 0.550) vs DraftKings implied 0.606 EV -0.100 @ DraftKings | career 123/270, season 19/25, last5 3/5, last10 8/10, vs LAC 4/7, away 62/134, month 12 past seasons 19/39, rest 2+ days 35/69, opp defence soft 31/73, with Andrew Nembhard 16/22, with Pascal Siakam 19/25, with Aaron Nesmith 17/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0805,
+   "ev": -0.086,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5409,
    "prob_raw": 0.5445,
    "side": "over",
@@ -1233,22 +1233,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Pascal Siakam over 3.5 ast (@ LAC): p=0.541 (raw 0.544) vs DraftKings implied 0.588 EV -0.081 @ DraftKings | career 210/358, season 11/26, last5 1/5, last10 4/10, vs LAC 2/7, away 105/180, month 12 past seasons 35/56, rest 2+ days 46/84, opp defence middle 65/105, with Andrew Nembhard 106/215, with Aaron Nesmith 96/182, without Tyrese Haliburton 52/93"
+   "text": "[research] Pascal Siakam over 3.5 ast (@ LAC): p=0.541 (raw 0.544) vs DraftKings implied 0.592 EV -0.086 @ DraftKings | career 210/358, season 11/26, last5 1/5, last10 4/10, vs LAC 2/7, away 105/180, month 12 past seasons 35/56, rest 2+ days 46/84, opp defence middle 65/105, with Andrew Nembhard 106/215, with Aaron Nesmith 96/182, without Tyrese Haliburton 52/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1996,
+   "ev": -0.2043,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4708,
    "prob_raw": 0.4555,
    "side": "under",
@@ -1328,22 +1328,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Pascal Siakam under 3.5 ast (@ LAC): p=0.471 (raw 0.456) vs DraftKings implied 0.588 EV -0.200 @ DraftKings | career 148/358, season 15/26, last5 4/5, last10 6/10, vs LAC 5/7, away 75/180, month 12 past seasons 21/56, rest 2+ days 38/84, opp defence middle 40/105, with Andrew Nembhard 109/215, with Aaron Nesmith 86/182, without Tyrese Haliburton 41/93"
+   "text": "[research] Pascal Siakam under 3.5 ast (@ LAC): p=0.471 (raw 0.456) vs DraftKings implied 0.592 EV -0.204 @ DraftKings | career 148/358, season 15/26, last5 4/5, last10 6/10, vs LAC 5/7, away 75/180, month 12 past seasons 21/56, rest 2+ days 38/84, opp defence middle 40/105, with Andrew Nembhard 109/215, with Aaron Nesmith 86/182, without Tyrese Haliburton 41/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2382,
+   "ev": -0.2064,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4535,
    "prob_raw": 0.4335,
    "side": "over",
@@ -1423,22 +1423,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Pascal Siakam over 1.5 fg3m (@ LAC): p=0.454 (raw 0.433) vs DraftKings implied 0.595 EV -0.238 @ DraftKings | career 140/358, season 16/26, last5 3/5, last10 6/10, vs LAC 1/7, away 71/180, month 12 past seasons 27/56, rest 2+ days 35/84, opp defence middle 57/154, with Andrew Nembhard 87/215, with Aaron Nesmith 71/182, without Tyrese Haliburton 46/93"
+   "text": "[research] Pascal Siakam over 1.5 fg3m (@ LAC): p=0.454 (raw 0.433) vs DraftKings implied 0.571 EV -0.206 @ DraftKings | career 140/358, season 16/26, last5 3/5, last10 6/10, vs LAC 1/7, away 71/180, month 12 past seasons 27/56, rest 2+ days 35/84, opp defence middle 57/154, with Andrew Nembhard 87/215, with Aaron Nesmith 71/182, without Tyrese Haliburton 46/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0623,
+   "ev": -0.0232,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5582,
    "prob_raw": 0.5665,
    "side": "under",
@@ -1518,7 +1518,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Pascal Siakam under 1.5 fg3m (@ LAC): p=0.558 (raw 0.567) vs DraftKings implied 0.595 EV -0.062 @ DraftKings | career 218/358, season 10/26, last5 2/5, last10 4/10, vs LAC 6/7, away 109/180, month 12 past seasons 29/56, rest 2+ days 49/84, opp defence middle 97/154, with Andrew Nembhard 128/215, with Aaron Nesmith 111/182, without Tyrese Haliburton 47/93"
+   "text": "[research] Pascal Siakam under 1.5 fg3m (@ LAC): p=0.558 (raw 0.567) vs DraftKings implied 0.571 EV -0.023 @ DraftKings | career 218/358, season 10/26, last5 2/5, last10 4/10, vs LAC 6/7, away 109/180, month 12 past seasons 29/56, rest 2+ days 49/84, opp defence middle 97/154, with Andrew Nembhard 128/215, with Aaron Nesmith 111/182, without Tyrese Haliburton 47/93"
   },
   {
    "book": "DraftKings",
@@ -1713,17 +1713,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0957,
+   "ev": -0.1247,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 22.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4836,
    "prob_raw": 0.4716,
    "side": "over",
@@ -1803,22 +1803,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Pascal Siakam over 22.5 pts (@ LAC): p=0.484 (raw 0.472) vs DraftKings implied 0.535 EV -0.096 @ DraftKings | career 170/358, season 11/26, last5 0/5, last10 2/10, vs LAC 4/7, away 85/180, month 12 past seasons 30/56, rest 2+ days 42/84, opp defence middle 57/111, with Andrew Nembhard 91/215, with Aaron Nesmith 77/182, without Tyrese Haliburton 54/93"
+   "text": "[research] Pascal Siakam over 22.5 pts (@ LAC): p=0.484 (raw 0.472) vs DraftKings implied 0.552 EV -0.125 @ DraftKings | career 170/358, season 11/26, last5 0/5, last10 2/10, vs LAC 4/7, away 85/180, month 12 past seasons 30/56, rest 2+ days 42/84, opp defence middle 57/111, with Andrew Nembhard 91/215, with Aaron Nesmith 77/182, without Tyrese Haliburton 54/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0124,
+   "ev": -0.044,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 22.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5282,
    "prob_raw": 0.5284,
    "side": "under",
@@ -1898,22 +1898,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Pascal Siakam under 22.5 pts (@ LAC): p=0.528 (raw 0.528) vs DraftKings implied 0.535 EV -0.012 @ DraftKings | career 188/358, season 15/26, last5 5/5, last10 8/10, vs LAC 3/7, away 95/180, month 12 past seasons 26/56, rest 2+ days 42/84, opp defence middle 54/111, with Andrew Nembhard 124/215, with Aaron Nesmith 105/182, without Tyrese Haliburton 39/93"
+   "text": "[research] Pascal Siakam under 22.5 pts (@ LAC): p=0.528 (raw 0.528) vs DraftKings implied 0.552 EV -0.044 @ DraftKings | career 188/358, season 15/26, last5 5/5, last10 8/10, vs LAC 3/7, away 95/180, month 12 past seasons 26/56, rest 2+ days 42/84, opp defence middle 54/111, with Andrew Nembhard 124/215, with Aaron Nesmith 105/182, without Tyrese Haliburton 39/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.1183,
+   "ev": 0.0819,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6078,
    "prob_raw": 0.629,
    "side": "over",
@@ -1993,22 +1993,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Pascal Siakam over 5.5 reb (@ LAC): p=0.608 (raw 0.629) vs DraftKings implied 0.543 EV +0.118 @ DraftKings | career 242/358, season 11/26, last5 1/5, last10 3/10, vs LAC 5/7, away 125/180, month 12 past seasons 35/56, rest 2+ days 54/84, opp defence soft 78/111, with Andrew Nembhard 142/215, with Aaron Nesmith 117/182, without Tyrese Haliburton 55/93"
+   "text": "[research] Pascal Siakam over 5.5 reb (@ LAC): p=0.608 (raw 0.629) vs DraftKings implied 0.562 EV +0.082 @ DraftKings | career 242/358, season 11/26, last5 1/5, last10 3/10, vs LAC 5/7, away 125/180, month 12 past seasons 35/56, rest 2+ days 54/84, opp defence soft 78/111, with Andrew Nembhard 142/215, with Aaron Nesmith 117/182, without Tyrese Haliburton 55/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2576,
+   "ev": -0.2818,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Pascal Siakam",
    "player_id": "3149673",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4035,
    "prob_raw": 0.371,
    "side": "under",
@@ -2088,22 +2088,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Pascal Siakam under 5.5 reb (@ LAC): p=0.404 (raw 0.371) vs DraftKings implied 0.543 EV -0.258 @ DraftKings | career 116/358, season 15/26, last5 4/5, last10 7/10, vs LAC 2/7, away 55/180, month 12 past seasons 21/56, rest 2+ days 30/84, opp defence soft 33/111, with Andrew Nembhard 73/215, with Aaron Nesmith 65/182, without Tyrese Haliburton 38/93"
+   "text": "[research] Pascal Siakam under 5.5 reb (@ LAC): p=0.404 (raw 0.371) vs DraftKings implied 0.562 EV -0.282 @ DraftKings | career 116/358, season 15/26, last5 4/5, last10 7/10, vs LAC 2/7, away 55/180, month 12 past seasons 21/56, rest 2+ days 30/84, opp defence soft 33/111, with Andrew Nembhard 73/215, with Aaron Nesmith 65/182, without Tyrese Haliburton 38/93"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.245,
+   "ev": -0.1852,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.565,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4604,
    "prob_raw": 0.4422,
    "side": "over",
@@ -2183,22 +2183,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez over 1.5 fg3m (vs IND): p=0.460 (raw 0.442) vs DraftKings implied 0.610 EV -0.245 @ DraftKings | career 163/356, season 10/26, last5 1/5, last10 4/10, vs IND 11/25, home 90/180, month 12 past seasons 21/48, rest 1 day 105/215, opp defence soft 48/101, with Darius Garland 17/46, with Brandon Ingram 3/10, without Rui Hachimura 30/80"
+   "text": "[research] Brook Lopez over 1.5 fg3m (vs IND): p=0.460 (raw 0.442) vs DraftKings implied 0.565 EV -0.185 @ DraftKings | career 163/356, season 10/26, last5 1/5, last10 4/10, vs IND 11/25, home 90/180, month 12 past seasons 21/48, rest 1 day 105/215, opp defence soft 48/101, with Darius Garland 17/46, with Brandon Ingram 3/10, without Rui Hachimura 30/80"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0959,
+   "ev": -0.0242,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.565,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5513,
    "prob_raw": 0.5578,
    "side": "under",
@@ -2278,22 +2278,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez under 1.5 fg3m (vs IND): p=0.551 (raw 0.558) vs DraftKings implied 0.610 EV -0.096 @ DraftKings | career 193/356, season 16/26, last5 4/5, last10 6/10, vs IND 14/25, home 90/180, month 12 past seasons 27/48, rest 1 day 110/215, opp defence soft 53/101, with Darius Garland 29/46, with Brandon Ingram 7/10, without Rui Hachimura 50/80"
+   "text": "[research] Brook Lopez under 1.5 fg3m (vs IND): p=0.551 (raw 0.558) vs DraftKings implied 0.565 EV -0.024 @ DraftKings | career 193/356, season 16/26, last5 4/5, last10 6/10, vs IND 14/25, home 90/180, month 12 past seasons 27/48, rest 1 day 110/215, opp defence soft 53/101, with Darius Garland 29/46, with Brandon Ingram 7/10, without Rui Hachimura 50/80"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0128,
+   "ev": 0.0034,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5395,
    "prob_raw": 0.5428,
    "side": "over",
@@ -2373,22 +2373,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez over 10.5 pts (vs IND): p=0.539 (raw 0.543) vs DraftKings implied 0.546 EV -0.013 @ DraftKings | career 206/356, season 14/26, last5 0/5, last10 3/10, vs IND 17/25, home 105/180, month 12 past seasons 26/48, rest 1 day 129/215, opp defence middle 58/102, with Darius Garland 23/46, with Brandon Ingram 2/10, without Rui Hachimura 26/80"
+   "text": "[research] Brook Lopez over 10.5 pts (vs IND): p=0.539 (raw 0.543) vs DraftKings implied 0.538 EV +0.003 @ DraftKings | career 206/356, season 14/26, last5 0/5, last10 3/10, vs IND 17/25, home 105/180, month 12 past seasons 26/48, rest 1 day 129/215, opp defence middle 58/102, with Darius Garland 23/46, with Brandon Ingram 2/10, without Rui Hachimura 26/80"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1358,
+   "ev": -0.1216,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4722,
    "prob_raw": 0.4572,
    "side": "under",
@@ -2468,7 +2468,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez under 10.5 pts (vs IND): p=0.472 (raw 0.457) vs DraftKings implied 0.546 EV -0.136 @ DraftKings | career 150/356, season 12/26, last5 5/5, last10 7/10, vs IND 8/25, home 75/180, month 12 past seasons 22/48, rest 1 day 86/215, opp defence middle 44/102, with Darius Garland 23/46, with Brandon Ingram 8/10, without Rui Hachimura 54/80"
+   "text": "[research] Brook Lopez under 10.5 pts (vs IND): p=0.472 (raw 0.457) vs DraftKings implied 0.538 EV -0.122 @ DraftKings | career 150/356, season 12/26, last5 5/5, last10 7/10, vs IND 8/25, home 75/180, month 12 past seasons 22/48, rest 1 day 86/215, opp defence middle 44/102, with Darius Garland 23/46, with Brandon Ingram 8/10, without Rui Hachimura 54/80"
   },
   {
    "book": "DraftKings",
@@ -2663,17 +2663,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0363,
+   "ev": -0.0041,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5354,
    "prob_raw": 0.5376,
    "side": "over",
@@ -2753,22 +2753,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez over 4.5 reb (vs IND): p=0.535 (raw 0.538) vs DraftKings implied 0.556 EV -0.036 @ DraftKings | career 193/356, season 13/26, last5 1/5, last10 4/10, vs IND 12/25, home 107/180, month 12 past seasons 35/48, rest 1 day 123/215, opp defence soft 57/104, with Darius Garland 24/46, with Brandon Ingram 3/10, without Rui Hachimura 30/80"
+   "text": "[research] Brook Lopez over 4.5 reb (vs IND): p=0.535 (raw 0.538) vs DraftKings implied 0.538 EV -0.004 @ DraftKings | career 193/356, season 13/26, last5 1/5, last10 4/10, vs IND 12/25, home 107/180, month 12 past seasons 35/48, rest 1 day 123/215, opp defence soft 57/104, with Darius Garland 24/46, with Brandon Ingram 3/10, without Rui Hachimura 30/80"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1427,
+   "ev": -0.1141,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4763,
    "prob_raw": 0.4624,
    "side": "under",
@@ -2848,7 +2848,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez under 4.5 reb (vs IND): p=0.476 (raw 0.462) vs DraftKings implied 0.556 EV -0.143 @ DraftKings | career 163/356, season 13/26, last5 4/5, last10 6/10, vs IND 13/25, home 73/180, month 12 past seasons 13/48, rest 1 day 92/215, opp defence soft 47/104, with Darius Garland 22/46, with Brandon Ingram 7/10, without Rui Hachimura 50/80"
+   "text": "[research] Brook Lopez under 4.5 reb (vs IND): p=0.476 (raw 0.462) vs DraftKings implied 0.538 EV -0.114 @ DraftKings | career 163/356, season 13/26, last5 4/5, last10 6/10, vs IND 13/25, home 73/180, month 12 past seasons 13/48, rest 1 day 92/215, opp defence soft 47/104, with Darius Garland 22/46, with Brandon Ingram 7/10, without Rui Hachimura 50/80"
   },
   {
    "book": "DraftKings",
@@ -3043,17 +3043,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1789,
+   "ev": -0.189,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.625,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5069,
    "prob_raw": 0.5013,
    "side": "over",
@@ -3133,22 +3133,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Ingram over 4.5 ast (vs IND): p=0.507 (raw 0.501) vs DraftKings implied 0.617 EV -0.179 @ DraftKings | career 119/225, season 3/10, last5 2/5, last10 3/10, vs IND 2/8, home 59/109, month 12 past seasons 17/30, rest 1 day 65/124, opp defence middle 32/62, with Darius Garland 3/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
+   "text": "[research] Brandon Ingram over 4.5 ast (vs IND): p=0.507 (raw 0.501) vs DraftKings implied 0.625 EV -0.189 @ DraftKings | career 119/225, season 3/10, last5 2/5, last10 3/10, vs IND 2/8, home 59/109, month 12 past seasons 17/30, rest 1 day 65/124, opp defence middle 32/62, with Darius Garland 3/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1821,
+   "ev": -0.1922,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.625,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5049,
    "prob_raw": 0.4987,
    "side": "under",
@@ -3228,22 +3228,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Ingram under 4.5 ast (vs IND): p=0.505 (raw 0.499) vs DraftKings implied 0.617 EV -0.182 @ DraftKings | career 106/225, season 7/10, last5 3/5, last10 7/10, vs IND 6/8, home 50/109, month 12 past seasons 13/30, rest 1 day 59/124, opp defence middle 30/62, with Darius Garland 7/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
+   "text": "[research] Brandon Ingram under 4.5 ast (vs IND): p=0.505 (raw 0.499) vs DraftKings implied 0.625 EV -0.192 @ DraftKings | career 106/225, season 7/10, last5 3/5, last10 7/10, vs IND 6/8, home 50/109, month 12 past seasons 13/30, rest 1 day 59/124, opp defence middle 30/62, with Darius Garland 7/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.189,
+   "ev": -0.1757,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4432,
    "prob_raw": 0.4205,
    "side": "over",
@@ -3323,22 +3323,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram over 1.5 fg3m (vs IND): p=0.443 (raw 0.420) vs DraftKings implied 0.546 EV -0.189 @ DraftKings | career 95/225, season 4/10, last5 2/5, last10 4/10, vs IND 3/8, home 52/109, month 12 past seasons 14/30, rest 1 day 50/124, opp defence soft 31/83, with Darius Garland 4/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
+   "text": "[research] Brandon Ingram over 1.5 fg3m (vs IND): p=0.443 (raw 0.420) vs DraftKings implied 0.538 EV -0.176 @ DraftKings | career 95/225, season 4/10, last5 2/5, last10 4/10, vs IND 3/8, home 52/109, month 12 past seasons 14/30, rest 1 day 50/124, opp defence soft 31/83, with Darius Garland 4/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0402,
+   "ev": 0.0572,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5684,
    "prob_raw": 0.5795,
    "side": "under",
@@ -3418,7 +3418,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram under 1.5 fg3m (vs IND): p=0.568 (raw 0.580) vs DraftKings implied 0.546 EV +0.040 @ DraftKings | career 130/225, season 6/10, last5 3/5, last10 6/10, vs IND 5/8, home 57/109, month 12 past seasons 16/30, rest 1 day 74/124, opp defence soft 52/83, with Darius Garland 6/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
+   "text": "[research] Brandon Ingram under 1.5 fg3m (vs IND): p=0.568 (raw 0.580) vs DraftKings implied 0.538 EV +0.057 @ DraftKings | career 130/225, season 6/10, last5 3/5, last10 6/10, vs IND 5/8, home 57/109, month 12 past seasons 16/30, rest 1 day 74/124, opp defence soft 52/83, with Darius Garland 6/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
   },
   {
    "book": "DraftKings",
@@ -3433,7 +3433,7 @@
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5244,
    "prob_raw": 0.5236,
    "side": "over",
@@ -3528,7 +3528,7 @@
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4873,
    "prob_raw": 0.4764,
    "side": "under",
@@ -3803,17 +3803,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1051,
+   "ev": -0.1196,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 5.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4811,
    "prob_raw": 0.4685,
    "side": "over",
@@ -3893,22 +3893,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandon Ingram over 5.5 reb (vs IND): p=0.481 (raw 0.469) vs DraftKings implied 0.538 EV -0.105 @ DraftKings | career 105/225, season 4/10, last5 1/5, last10 4/10, vs IND 6/8, home 55/109, month 12 past seasons 14/30, rest 1 day 58/124, opp defence soft 36/75, with Darius Garland 4/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
+   "text": "[research] Brandon Ingram over 5.5 reb (vs IND): p=0.481 (raw 0.469) vs DraftKings implied 0.546 EV -0.120 @ DraftKings | career 105/225, season 4/10, last5 1/5, last10 4/10, vs IND 6/8, home 55/109, month 12 past seasons 14/30, rest 1 day 58/124, opp defence soft 36/75, with Darius Garland 4/10, without Rui Hachimura 0/1, without Derrick Jones Jr. 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0131,
+   "ev": -0.029,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 5.5,
    "opp": "IND",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5306,
    "prob_raw": 0.5315,
    "side": "under",
@@ -3988,22 +3988,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandon Ingram under 5.5 reb (vs IND): p=0.531 (raw 0.531) vs DraftKings implied 0.538 EV -0.013 @ DraftKings | career 120/225, season 6/10, last5 4/5, last10 6/10, vs IND 2/8, home 54/109, month 12 past seasons 16/30, rest 1 day 66/124, opp defence soft 39/75, with Darius Garland 6/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
+   "text": "[research] Brandon Ingram under 5.5 reb (vs IND): p=0.531 (raw 0.531) vs DraftKings implied 0.546 EV -0.029 @ DraftKings | career 120/225, season 6/10, last5 4/5, last10 6/10, vs IND 2/8, home 54/109, month 12 past seasons 16/30, rest 1 day 66/124, opp defence soft 39/75, with Darius Garland 6/10, without Rui Hachimura 1/1, without Derrick Jones Jr. 1/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.4861,
+   "ev": -0.5156,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.2954,
    "prob_raw": 0.2428,
    "side": "over",
@@ -4077,22 +4077,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Ivica Zubac over 2.5 ast (@ LAC): p=0.295 (raw 0.243) vs DraftKings implied 0.575 EV -0.486 @ DraftKings | career 79/312, season 5/22, last5 2/5, last10 3/10, away 39/161, month 12 past seasons 12/46, rest 2+ days 17/78, opp defence middle 19/73, with Andrew Nembhard 4/22, with Pascal Siakam 5/22, with Aaron Nesmith 6/24"
+   "text": "[research] Ivica Zubac over 2.5 ast (@ LAC): p=0.295 (raw 0.243) vs DraftKings implied 0.610 EV -0.516 @ DraftKings | career 79/312, season 5/22, last5 2/5, last10 3/10, away 39/161, month 12 past seasons 12/46, rest 2+ days 17/78, opp defence middle 19/73, with Andrew Nembhard 4/22, with Pascal Siakam 5/22, with Aaron Nesmith 6/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.2429,
+   "ev": 0.1715,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.7143,
    "prob_raw": 0.7572,
    "side": "under",
@@ -4166,7 +4166,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Ivica Zubac under 2.5 ast (@ LAC): p=0.714 (raw 0.757) vs DraftKings implied 0.575 EV +0.243 @ DraftKings | career 233/312, season 17/22, last5 3/5, last10 7/10, away 122/161, month 12 past seasons 34/46, rest 2+ days 61/78, opp defence middle 54/73, with Andrew Nembhard 18/22, with Pascal Siakam 17/22, with Aaron Nesmith 18/24"
+   "text": "[research] Ivica Zubac under 2.5 ast (@ LAC): p=0.714 (raw 0.757) vs DraftKings implied 0.610 EV +0.172 @ DraftKings | career 233/312, season 17/22, last5 3/5, last10 7/10, away 122/161, month 12 past seasons 34/46, rest 2+ days 61/78, opp defence middle 54/73, with Andrew Nembhard 18/22, with Pascal Siakam 17/22, with Aaron Nesmith 18/24"
   },
   {
    "book": "DraftKings",
@@ -4349,17 +4349,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2834,
+   "ev": -0.2713,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 14.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4026,
    "prob_raw": 0.3699,
    "side": "over",
@@ -4433,22 +4433,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Ivica Zubac over 14.5 pts (@ LAC): p=0.403 (raw 0.370) vs DraftKings implied 0.562 EV -0.283 @ DraftKings | career 120/312, season 7/22, last5 3/5, last10 3/10, away 62/161, month 12 past seasons 17/46, rest 2+ days 33/78, opp defence middle 41/107, with Andrew Nembhard 7/22, with Pascal Siakam 7/22, with Aaron Nesmith 7/24"
+   "text": "[research] Ivica Zubac over 14.5 pts (@ LAC): p=0.403 (raw 0.370) vs DraftKings implied 0.552 EV -0.271 @ DraftKings | career 120/312, season 7/22, last5 3/5, last10 3/10, away 62/161, month 12 past seasons 17/46, rest 2+ days 33/78, opp defence middle 41/107, with Andrew Nembhard 7/22, with Pascal Siakam 7/22, with Aaron Nesmith 7/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0834,
+   "ev": 0.1017,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 14.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6087,
    "prob_raw": 0.6301,
    "side": "under",
@@ -4522,22 +4522,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Ivica Zubac under 14.5 pts (@ LAC): p=0.609 (raw 0.630) vs DraftKings implied 0.562 EV +0.083 @ DraftKings | career 192/312, season 15/22, last5 2/5, last10 7/10, away 99/161, month 12 past seasons 29/46, rest 2+ days 45/78, opp defence middle 66/107, with Andrew Nembhard 15/22, with Pascal Siakam 15/22, with Aaron Nesmith 17/24"
+   "text": "[research] Ivica Zubac under 14.5 pts (@ LAC): p=0.609 (raw 0.630) vs DraftKings implied 0.552 EV +0.102 @ DraftKings | career 192/312, season 15/22, last5 2/5, last10 7/10, away 99/161, month 12 past seasons 29/46, rest 2+ days 45/78, opp defence middle 66/107, with Andrew Nembhard 15/22, with Pascal Siakam 15/22, with Aaron Nesmith 17/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1543,
+   "ev": -0.1725,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4547,
    "prob_raw": 0.435,
    "side": "over",
@@ -4611,22 +4611,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Ivica Zubac over 11.5 reb (@ LAC): p=0.455 (raw 0.435) vs DraftKings implied 0.538 EV -0.154 @ DraftKings | career 122/312, season 11/22, last5 3/5, last10 6/10, away 67/161, month 12 past seasons 20/46, rest 2+ days 36/78, opp defence soft 43/102, with Andrew Nembhard 11/22, with Pascal Siakam 11/22, with Aaron Nesmith 9/24"
+   "text": "[research] Ivica Zubac over 11.5 reb (@ LAC): p=0.455 (raw 0.435) vs DraftKings implied 0.549 EV -0.172 @ DraftKings | career 122/312, season 11/22, last5 3/5, last10 6/10, away 67/161, month 12 past seasons 20/46, rest 2+ days 36/78, opp defence soft 43/102, with Andrew Nembhard 11/22, with Pascal Siakam 11/22, with Aaron Nesmith 9/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0359,
+   "ev": 0.0136,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 11.5,
    "opp": "LAC",
    "player": "Ivica Zubac",
    "player_id": "4017837",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5569,
    "prob_raw": 0.565,
    "side": "under",
@@ -4700,22 +4700,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Ivica Zubac under 11.5 reb (@ LAC): p=0.557 (raw 0.565) vs DraftKings implied 0.538 EV +0.036 @ DraftKings | career 190/312, season 11/22, last5 2/5, last10 4/10, away 94/161, month 12 past seasons 26/46, rest 2+ days 42/78, opp defence soft 59/102, with Andrew Nembhard 11/22, with Pascal Siakam 11/22, with Aaron Nesmith 15/24"
+   "text": "[research] Ivica Zubac under 11.5 reb (@ LAC): p=0.557 (raw 0.565) vs DraftKings implied 0.549 EV +0.014 @ DraftKings | career 190/312, season 11/22, last5 2/5, last10 4/10, away 94/161, month 12 past seasons 26/46, rest 2+ days 42/78, opp defence soft 59/102, with Andrew Nembhard 11/22, with Pascal Siakam 11/22, with Aaron Nesmith 15/24"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1039,
+   "ev": -0.0777,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.524,
    "prob_raw": 0.5231,
    "side": "over",
@@ -4795,22 +4795,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Max Strus over 2.5 ast (vs IND): p=0.524 (raw 0.523) vs DraftKings implied 0.585 EV -0.104 @ DraftKings | career 146/292, season 12/20, last5 1/5, last10 5/10, vs IND 9/15, home 74/143, month 12 past seasons 14/33, rest 1 day 86/168, opp defence middle 46/85, with Darius Garland 12/20, with Brandon Ingram 4/10, without Rui Hachimura 2/3"
+   "text": "[research] Max Strus over 2.5 ast (vs IND): p=0.524 (raw 0.523) vs DraftKings implied 0.568 EV -0.078 @ DraftKings | career 146/292, season 12/20, last5 1/5, last10 5/10, vs IND 9/15, home 74/143, month 12 past seasons 14/33, rest 1 day 86/168, opp defence middle 46/85, with Darius Garland 12/20, with Brandon Ingram 4/10, without Rui Hachimura 2/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.166,
+   "ev": -0.1416,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4877,
    "prob_raw": 0.4769,
    "side": "under",
@@ -4890,7 +4890,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Max Strus under 2.5 ast (vs IND): p=0.488 (raw 0.477) vs DraftKings implied 0.585 EV -0.166 @ DraftKings | career 146/292, season 8/20, last5 4/5, last10 5/10, vs IND 6/15, home 69/143, month 12 past seasons 19/33, rest 1 day 82/168, opp defence middle 39/85, with Darius Garland 8/20, with Brandon Ingram 6/10, without Rui Hachimura 1/3"
+   "text": "[research] Max Strus under 2.5 ast (vs IND): p=0.488 (raw 0.477) vs DraftKings implied 0.568 EV -0.142 @ DraftKings | career 146/292, season 8/20, last5 4/5, last10 5/10, vs IND 6/15, home 69/143, month 12 past seasons 19/33, rest 1 day 82/168, opp defence middle 39/85, with Darius Garland 8/20, with Brandon Ingram 6/10, without Rui Hachimura 1/3"
   },
   {
    "book": "DraftKings",
@@ -5085,17 +5085,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.3835,
+   "ev": -0.3754,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6579,
+   "implied": 0.6494,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4056,
    "prob_raw": 0.3736,
    "side": "over",
@@ -5175,22 +5175,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Max Strus over 2.5 fg3m (vs IND): p=0.406 (raw 0.374) vs DraftKings implied 0.658 EV -0.384 @ DraftKings | career 114/292, season 6/20, last5 0/5, last10 2/10, vs IND 7/15, home 57/143, month 12 past seasons 13/33, rest 1 day 60/168, opp defence soft 37/82, with Darius Garland 6/20, with Brandon Ingram 2/10, without Rui Hachimura 1/3"
+   "text": "[research] Max Strus over 2.5 fg3m (vs IND): p=0.406 (raw 0.374) vs DraftKings implied 0.649 EV -0.375 @ DraftKings | career 114/292, season 6/20, last5 0/5, last10 2/10, vs IND 7/15, home 57/143, month 12 past seasons 13/33, rest 1 day 60/168, opp defence soft 37/82, with Darius Garland 6/20, with Brandon Ingram 2/10, without Rui Hachimura 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0794,
+   "ev": -0.0672,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6579,
+   "implied": 0.6494,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6057,
    "prob_raw": 0.6264,
    "side": "under",
@@ -5270,7 +5270,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Max Strus under 2.5 fg3m (vs IND): p=0.606 (raw 0.626) vs DraftKings implied 0.658 EV -0.079 @ DraftKings | career 178/292, season 14/20, last5 5/5, last10 8/10, vs IND 8/15, home 86/143, month 12 past seasons 20/33, rest 1 day 108/168, opp defence soft 45/82, with Darius Garland 14/20, with Brandon Ingram 8/10, without Rui Hachimura 2/3"
+   "text": "[research] Max Strus under 2.5 fg3m (vs IND): p=0.606 (raw 0.626) vs DraftKings implied 0.649 EV -0.067 @ DraftKings | career 178/292, season 14/20, last5 5/5, last10 8/10, vs IND 8/15, home 86/143, month 12 past seasons 20/33, rest 1 day 108/168, opp defence soft 45/82, with Darius Garland 14/20, with Brandon Ingram 8/10, without Rui Hachimura 2/3"
   },
   {
    "book": "DraftKings",
@@ -5465,17 +5465,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0064,
+   "ev": 0.0232,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 8.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5591,
    "prob_raw": 0.5677,
    "side": "over",
@@ -5555,22 +5555,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Strus over 8.5 pts (vs IND): p=0.559 (raw 0.568) vs DraftKings implied 0.556 EV +0.006 @ DraftKings | career 177/292, season 8/20, last5 1/5, last10 3/10, vs IND 8/15, home 88/143, month 12 past seasons 20/33, rest 1 day 103/168, opp defence middle 53/83, with Darius Garland 8/20, with Brandon Ingram 3/10, without Rui Hachimura 1/3"
+   "text": "[research] Max Strus over 8.5 pts (vs IND): p=0.559 (raw 0.568) vs DraftKings implied 0.546 EV +0.023 @ DraftKings | career 177/292, season 8/20, last5 1/5, last10 3/10, vs IND 8/15, home 88/143, month 12 past seasons 20/33, rest 1 day 103/168, opp defence middle 53/83, with Darius Garland 8/20, with Brandon Ingram 3/10, without Rui Hachimura 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1855,
+   "ev": -0.1719,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 8.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4525,
    "prob_raw": 0.4323,
    "side": "under",
@@ -5650,7 +5650,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Strus under 8.5 pts (vs IND): p=0.453 (raw 0.432) vs DraftKings implied 0.556 EV -0.185 @ DraftKings | career 115/292, season 12/20, last5 4/5, last10 7/10, vs IND 7/15, home 55/143, month 12 past seasons 13/33, rest 1 day 65/168, opp defence middle 30/83, with Darius Garland 12/20, with Brandon Ingram 7/10, without Rui Hachimura 2/3"
+   "text": "[research] Max Strus under 8.5 pts (vs IND): p=0.453 (raw 0.432) vs DraftKings implied 0.546 EV -0.172 @ DraftKings | career 115/292, season 12/20, last5 4/5, last10 7/10, vs IND 7/15, home 55/143, month 12 past seasons 13/33, rest 1 day 65/168, opp defence middle 30/83, with Darius Garland 12/20, with Brandon Ingram 7/10, without Rui Hachimura 2/3"
   },
   {
    "book": "DraftKings",
@@ -5845,17 +5845,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2279,
+   "ev": -0.2856,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4438,
    "prob_raw": 0.4212,
    "side": "over",
@@ -5935,22 +5935,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Max Strus over 4.5 reb (vs IND): p=0.444 (raw 0.421) vs DraftKings implied 0.575 EV -0.228 @ DraftKings | career 124/292, season 8/20, last5 1/5, last10 5/10, vs IND 11/15, home 65/143, month 12 past seasons 9/33, rest 1 day 73/168, opp defence soft 32/80, with Darius Garland 8/20, with Brandon Ingram 4/10, without Rui Hachimura 1/3"
+   "text": "[research] Max Strus over 4.5 reb (vs IND): p=0.444 (raw 0.421) vs DraftKings implied 0.621 EV -0.286 @ DraftKings | career 124/292, season 8/20, last5 1/5, last10 5/10, vs IND 11/15, home 65/143, month 12 past seasons 9/33, rest 1 day 73/168, opp defence soft 32/80, with Darius Garland 8/20, with Brandon Ingram 4/10, without Rui Hachimura 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.012,
+   "ev": -0.0858,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 4.5,
    "opp": "IND",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5678,
    "prob_raw": 0.5788,
    "side": "under",
@@ -6030,7 +6030,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Max Strus under 4.5 reb (vs IND): p=0.568 (raw 0.579) vs DraftKings implied 0.575 EV -0.012 @ DraftKings | career 168/292, season 12/20, last5 4/5, last10 5/10, vs IND 4/15, home 78/143, month 12 past seasons 24/33, rest 1 day 95/168, opp defence soft 48/80, with Darius Garland 12/20, with Brandon Ingram 6/10, without Rui Hachimura 2/3"
+   "text": "[research] Max Strus under 4.5 reb (vs IND): p=0.568 (raw 0.579) vs DraftKings implied 0.621 EV -0.086 @ DraftKings | career 168/292, season 12/20, last5 4/5, last10 5/10, vs IND 4/15, home 78/143, month 12 past seasons 24/33, rest 1 day 95/168, opp defence soft 48/80, with Darius Garland 12/20, with Brandon Ingram 6/10, without Rui Hachimura 2/3"
   },
   {
    "book": "DraftKings",
@@ -6415,17 +6415,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2741,
+   "ev": -0.2822,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4033,
    "prob_raw": 0.3708,
    "side": "over",
@@ -6505,22 +6505,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Obi Toppin over 1.5 fg3m (@ LAC): p=0.403 (raw 0.371) vs DraftKings implied 0.556 EV -0.274 @ DraftKings | career 118/328, season 12/24, last5 3/5, last10 6/10, vs LAC 3/8, away 61/167, month 12 past seasons 12/30, rest 2+ days 22/75, opp defence middle 51/148, with Andrew Nembhard 74/203, with Pascal Siakam 67/193, with Aaron Nesmith 69/194"
+   "text": "[research] Obi Toppin over 1.5 fg3m (@ LAC): p=0.403 (raw 0.371) vs DraftKings implied 0.562 EV -0.282 @ DraftKings | career 118/328, season 12/24, last5 3/5, last10 6/10, vs LAC 3/8, away 61/167, month 12 past seasons 12/30, rest 2+ days 22/75, opp defence middle 51/148, with Andrew Nembhard 74/203, with Pascal Siakam 67/193, with Aaron Nesmith 69/194"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0944,
+   "ev": 0.0822,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.608,
    "prob_raw": 0.6292,
    "side": "under",
@@ -6600,22 +6600,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Obi Toppin under 1.5 fg3m (@ LAC): p=0.608 (raw 0.629) vs DraftKings implied 0.556 EV +0.094 @ DraftKings | career 210/328, season 12/24, last5 2/5, last10 4/10, vs LAC 5/8, away 106/167, month 12 past seasons 18/30, rest 2+ days 53/75, opp defence middle 97/148, with Andrew Nembhard 129/203, with Pascal Siakam 126/193, with Aaron Nesmith 125/194"
+   "text": "[research] Obi Toppin under 1.5 fg3m (@ LAC): p=0.608 (raw 0.629) vs DraftKings implied 0.562 EV +0.082 @ DraftKings | career 210/328, season 12/24, last5 2/5, last10 4/10, vs LAC 5/8, away 106/167, month 12 past seasons 18/30, rest 2+ days 53/75, opp defence middle 97/148, with Andrew Nembhard 129/203, with Pascal Siakam 126/193, with Aaron Nesmith 125/194"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1793,
+   "ev": -0.1519,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.456,
    "prob_raw": 0.4366,
    "side": "over",
@@ -6695,22 +6695,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Obi Toppin over 10.5 pts (@ LAC): p=0.456 (raw 0.437) vs DraftKings implied 0.556 EV -0.179 @ DraftKings | career 136/328, season 11/24, last5 2/5, last10 4/10, vs LAC 2/8, away 75/167, month 12 past seasons 16/30, rest 2+ days 28/75, opp defence middle 33/97, with Andrew Nembhard 100/203, with Pascal Siakam 88/193, with Aaron Nesmith 89/194"
+   "text": "[research] Obi Toppin over 10.5 pts (@ LAC): p=0.456 (raw 0.437) vs DraftKings implied 0.538 EV -0.152 @ DraftKings | career 136/328, season 11/24, last5 2/5, last10 4/10, vs LAC 2/8, away 75/167, month 12 past seasons 16/30, rest 2+ days 28/75, opp defence middle 33/97, with Andrew Nembhard 100/203, with Pascal Siakam 88/193, with Aaron Nesmith 89/194"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0002,
+   "ev": 0.0335,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5557,
    "prob_raw": 0.5634,
    "side": "under",
@@ -6790,7 +6790,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Obi Toppin under 10.5 pts (@ LAC): p=0.556 (raw 0.563) vs DraftKings implied 0.556 EV +0.000 @ DraftKings | career 192/328, season 13/24, last5 3/5, last10 6/10, vs LAC 6/8, away 92/167, month 12 past seasons 14/30, rest 2+ days 47/75, opp defence middle 64/97, with Andrew Nembhard 103/203, with Pascal Siakam 105/193, with Aaron Nesmith 105/194"
+   "text": "[research] Obi Toppin under 10.5 pts (@ LAC): p=0.556 (raw 0.563) vs DraftKings implied 0.538 EV +0.034 @ DraftKings | career 192/328, season 13/24, last5 3/5, last10 6/10, vs LAC 6/8, away 92/167, month 12 past seasons 14/30, rest 2+ days 47/75, opp defence middle 64/97, with Andrew Nembhard 103/203, with Pascal Siakam 105/193, with Aaron Nesmith 105/194"
   },
   {
    "book": "DraftKings",
@@ -6985,17 +6985,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1326,
+   "ev": -0.1124,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5043,
    "prob_raw": 0.498,
    "side": "over",
@@ -7075,22 +7075,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Obi Toppin over 3.5 reb (@ LAC): p=0.504 (raw 0.498) vs DraftKings implied 0.581 EV -0.133 @ DraftKings | career 151/328, season 12/24, last5 4/5, last10 5/10, vs LAC 5/8, away 75/167, month 12 past seasons 19/30, rest 2+ days 39/75, opp defence soft 50/98, with Andrew Nembhard 104/203, with Pascal Siakam 96/193, with Aaron Nesmith 100/194"
+   "text": "[research] Obi Toppin over 3.5 reb (@ LAC): p=0.504 (raw 0.498) vs DraftKings implied 0.568 EV -0.112 @ DraftKings | career 151/328, season 12/24, last5 4/5, last10 5/10, vs LAC 5/8, away 75/167, month 12 past seasons 19/30, rest 2+ days 39/75, opp defence soft 50/98, with Andrew Nembhard 104/203, with Pascal Siakam 96/193, with Aaron Nesmith 100/194"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1272,
+   "ev": -0.1069,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Obi Toppin",
    "player_id": "4278355",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5074,
    "prob_raw": 0.502,
    "side": "under",
@@ -7170,7 +7170,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Obi Toppin under 3.5 reb (@ LAC): p=0.507 (raw 0.502) vs DraftKings implied 0.581 EV -0.127 @ DraftKings | career 177/328, season 12/24, last5 1/5, last10 5/10, vs LAC 3/8, away 92/167, month 12 past seasons 11/30, rest 2+ days 36/75, opp defence soft 48/98, with Andrew Nembhard 99/203, with Pascal Siakam 97/193, with Aaron Nesmith 94/194"
+   "text": "[research] Obi Toppin under 3.5 reb (@ LAC): p=0.507 (raw 0.502) vs DraftKings implied 0.568 EV -0.107 @ DraftKings | career 177/328, season 12/24, last5 1/5, last10 5/10, vs LAC 3/8, away 92/167, month 12 past seasons 11/30, rest 2+ days 36/75, opp defence soft 48/98, with Andrew Nembhard 99/203, with Pascal Siakam 97/193, with Aaron Nesmith 94/194"
   },
   {
    "book": "DraftKings",
@@ -7365,17 +7365,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2622,
+   "ev": -0.2795,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4314,
    "prob_raw": 0.4058,
    "side": "over",
@@ -7455,22 +7455,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Andrew Nembhard over 1.5 fg3m (@ LAC): p=0.431 (raw 0.406) vs DraftKings implied 0.585 EV -0.262 @ DraftKings | career 118/327, season 13/23, last5 2/5, last10 5/10, vs LAC 1/6, away 55/165, month 12 past seasons 19/50, rest 2+ days 36/92, opp defence middle 59/145, with Pascal Siakam 87/215, with Aaron Nesmith 91/262, without Tyrese Haliburton 61/118"
+   "text": "[research] Andrew Nembhard over 1.5 fg3m (@ LAC): p=0.431 (raw 0.406) vs DraftKings implied 0.599 EV -0.280 @ DraftKings | career 118/327, season 13/23, last5 2/5, last10 5/10, vs LAC 1/6, away 55/165, month 12 past seasons 19/50, rest 2+ days 36/92, opp defence middle 59/145, with Pascal Siakam 87/215, with Aaron Nesmith 91/262, without Tyrese Haliburton 61/118"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0081,
+   "ev": -0.0313,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5801,
    "prob_raw": 0.5942,
    "side": "under",
@@ -7550,7 +7550,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Andrew Nembhard under 1.5 fg3m (@ LAC): p=0.580 (raw 0.594) vs DraftKings implied 0.585 EV -0.008 @ DraftKings | career 209/327, season 10/23, last5 3/5, last10 5/10, vs LAC 5/6, away 110/165, month 12 past seasons 31/50, rest 2+ days 56/92, opp defence middle 86/145, with Pascal Siakam 128/215, with Aaron Nesmith 171/262, without Tyrese Haliburton 57/118"
+   "text": "[research] Andrew Nembhard under 1.5 fg3m (@ LAC): p=0.580 (raw 0.594) vs DraftKings implied 0.599 EV -0.031 @ DraftKings | career 209/327, season 10/23, last5 3/5, last10 5/10, vs LAC 5/6, away 110/165, month 12 past seasons 31/50, rest 2+ days 56/92, opp defence middle 86/145, with Pascal Siakam 128/215, with Aaron Nesmith 171/262, without Tyrese Haliburton 57/118"
   },
   {
    "book": "DraftKings",
@@ -7745,17 +7745,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2004,
+   "ev": -0.1872,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4393,
    "prob_raw": 0.4157,
    "side": "over",
@@ -7835,22 +7835,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Andrew Nembhard over 13.5 pts (@ LAC): p=0.439 (raw 0.416) vs DraftKings implied 0.549 EV -0.200 @ DraftKings | career 121/327, season 11/23, last5 0/5, last10 2/10, vs LAC 0/6, away 59/165, month 12 past seasons 22/50, rest 2+ days 34/92, opp defence middle 45/96, with Pascal Siakam 95/215, with Aaron Nesmith 88/262, without Tyrese Haliburton 71/118"
+   "text": "[research] Andrew Nembhard over 13.5 pts (@ LAC): p=0.439 (raw 0.416) vs DraftKings implied 0.540 EV -0.187 @ DraftKings | career 121/327, season 11/23, last5 0/5, last10 2/10, vs LAC 0/6, away 59/165, month 12 past seasons 22/50, rest 2+ days 34/92, opp defence middle 45/96, with Pascal Siakam 95/215, with Aaron Nesmith 88/262, without Tyrese Haliburton 71/118"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0414,
+   "ev": 0.0586,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5722,
    "prob_raw": 0.5843,
    "side": "under",
@@ -7930,22 +7930,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Andrew Nembhard under 13.5 pts (@ LAC): p=0.572 (raw 0.584) vs DraftKings implied 0.549 EV +0.041 @ DraftKings | career 206/327, season 12/23, last5 5/5, last10 8/10, vs LAC 6/6, away 106/165, month 12 past seasons 28/50, rest 2+ days 58/92, opp defence middle 51/96, with Pascal Siakam 120/215, with Aaron Nesmith 174/262, without Tyrese Haliburton 47/118"
+   "text": "[research] Andrew Nembhard under 13.5 pts (@ LAC): p=0.572 (raw 0.584) vs DraftKings implied 0.540 EV +0.059 @ DraftKings | career 206/327, season 12/23, last5 5/5, last10 8/10, vs LAC 6/6, away 106/165, month 12 past seasons 28/50, rest 2+ days 58/92, opp defence middle 51/96, with Pascal Siakam 120/215, with Aaron Nesmith 174/262, without Tyrese Haliburton 47/118"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2115,
+   "ev": -0.2065,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5022,
    "prob_raw": 0.4953,
    "side": "over",
@@ -8025,22 +8025,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Andrew Nembhard over 2.5 reb (@ LAC): p=0.502 (raw 0.495) vs DraftKings implied 0.637 EV -0.211 @ DraftKings | career 162/327, season 9/23, last5 3/5, last10 4/10, vs LAC 4/6, away 76/165, month 12 past seasons 30/50, rest 2+ days 44/92, opp defence soft 61/105, with Pascal Siakam 116/215, with Aaron Nesmith 128/262, without Tyrese Haliburton 56/118"
+   "text": "[research] Andrew Nembhard over 2.5 reb (@ LAC): p=0.502 (raw 0.495) vs DraftKings implied 0.633 EV -0.206 @ DraftKings | career 162/327, season 9/23, last5 3/5, last10 4/10, vs LAC 4/6, away 76/165, month 12 past seasons 30/50, rest 2+ days 44/92, opp defence soft 61/105, with Pascal Siakam 116/215, with Aaron Nesmith 128/262, without Tyrese Haliburton 56/118"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2,
+   "ev": -0.1949,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Andrew Nembhard",
    "player_id": "4395712",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5095,
    "prob_raw": 0.5047,
    "side": "under",
@@ -8120,7 +8120,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Andrew Nembhard under 2.5 reb (@ LAC): p=0.509 (raw 0.505) vs DraftKings implied 0.637 EV -0.200 @ DraftKings | career 165/327, season 14/23, last5 2/5, last10 6/10, vs LAC 2/6, away 89/165, month 12 past seasons 20/50, rest 2+ days 48/92, opp defence soft 44/105, with Pascal Siakam 99/215, with Aaron Nesmith 134/262, without Tyrese Haliburton 62/118"
+   "text": "[research] Andrew Nembhard under 2.5 reb (@ LAC): p=0.509 (raw 0.505) vs DraftKings implied 0.633 EV -0.195 @ DraftKings | career 165/327, season 14/23, last5 2/5, last10 6/10, vs LAC 2/6, away 89/165, month 12 past seasons 20/50, rest 2+ days 48/92, opp defence soft 44/105, with Pascal Siakam 99/215, with Aaron Nesmith 134/262, without Tyrese Haliburton 62/118"
   },
   {
    "book": "DraftKings",
@@ -8325,7 +8325,7 @@
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5705,
    "prob_raw": 0.5822,
    "side": "over",
@@ -8420,7 +8420,7 @@
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.441,
    "prob_raw": 0.4178,
    "side": "under",
@@ -8505,17 +8505,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2125,
+   "ev": -0.1846,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.466,
    "prob_raw": 0.4493,
    "side": "over",
@@ -8595,22 +8595,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Garland over 2.5 fg3m (vs IND): p=0.466 (raw 0.449) vs DraftKings implied 0.592 EV -0.212 @ DraftKings | career 127/295, season 12/26, last5 1/5, last10 3/10, vs IND 5/16, home 73/147, month 12 past seasons 18/45, rest 1 day 77/171, opp defence soft 39/80, with Brandon Ingram 4/10, without Rui Hachimura 11/24, without Derrick Jones Jr. 0/2"
+   "text": "[research] Darius Garland over 2.5 fg3m (vs IND): p=0.466 (raw 0.449) vs DraftKings implied 0.571 EV -0.185 @ DraftKings | career 127/295, season 12/26, last5 1/5, last10 3/10, vs IND 5/16, home 73/147, month 12 past seasons 18/45, rest 1 day 77/171, opp defence soft 39/80, with Brandon Ingram 4/10, without Rui Hachimura 11/24, without Derrick Jones Jr. 0/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0777,
+   "ev": -0.045,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5457,
    "prob_raw": 0.5507,
    "side": "under",
@@ -8690,22 +8690,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Garland under 2.5 fg3m (vs IND): p=0.546 (raw 0.551) vs DraftKings implied 0.592 EV -0.078 @ DraftKings | career 168/295, season 14/26, last5 4/5, last10 7/10, vs IND 11/16, home 74/147, month 12 past seasons 27/45, rest 1 day 94/171, opp defence soft 41/80, with Brandon Ingram 6/10, without Rui Hachimura 13/24, without Derrick Jones Jr. 2/2"
+   "text": "[research] Darius Garland under 2.5 fg3m (vs IND): p=0.546 (raw 0.551) vs DraftKings implied 0.571 EV -0.045 @ DraftKings | career 168/295, season 14/26, last5 4/5, last10 7/10, vs IND 11/16, home 74/147, month 12 past seasons 27/45, rest 1 day 94/171, opp defence soft 41/80, with Brandon Ingram 6/10, without Rui Hachimura 13/24, without Derrick Jones Jr. 2/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0347,
+   "ev": -0.0505,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 18.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5275,
    "prob_raw": 0.5275,
    "side": "over",
@@ -8785,22 +8785,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Garland over 18.5 pts (vs IND): p=0.527 (raw 0.527) vs DraftKings implied 0.546 EV -0.035 @ DraftKings | career 159/295, season 14/26, last5 2/5, last10 4/10, vs IND 9/16, home 86/147, month 12 past seasons 22/45, rest 1 day 94/171, opp defence middle 38/87, with Brandon Ingram 5/10, without Rui Hachimura 11/24, without Derrick Jones Jr. 0/2"
+   "text": "[research] Darius Garland over 18.5 pts (vs IND): p=0.527 (raw 0.527) vs DraftKings implied 0.556 EV -0.051 @ DraftKings | career 159/295, season 14/26, last5 2/5, last10 4/10, vs IND 9/16, home 86/147, month 12 past seasons 22/45, rest 1 day 94/171, opp defence middle 38/87, with Brandon Ingram 5/10, without Rui Hachimura 11/24, without Derrick Jones Jr. 0/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1139,
+   "ev": -0.1284,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 18.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4842,
    "prob_raw": 0.4725,
    "side": "under",
@@ -8880,7 +8880,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Garland under 18.5 pts (vs IND): p=0.484 (raw 0.472) vs DraftKings implied 0.546 EV -0.114 @ DraftKings | career 136/295, season 12/26, last5 3/5, last10 6/10, vs IND 7/16, home 61/147, month 12 past seasons 23/45, rest 1 day 77/171, opp defence middle 49/87, with Brandon Ingram 5/10, without Rui Hachimura 13/24, without Derrick Jones Jr. 2/2"
+   "text": "[research] Darius Garland under 18.5 pts (vs IND): p=0.484 (raw 0.472) vs DraftKings implied 0.556 EV -0.128 @ DraftKings | career 136/295, season 12/26, last5 3/5, last10 6/10, vs IND 7/16, home 61/147, month 12 past seasons 23/45, rest 1 day 77/171, opp defence middle 49/87, with Brandon Ingram 5/10, without Rui Hachimura 13/24, without Derrick Jones Jr. 2/2"
   },
   {
    "book": "DraftKings",
@@ -9265,17 +9265,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1565,
+   "ev": -0.1519,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4686,
    "prob_raw": 0.4526,
    "side": "over",
@@ -9355,22 +9355,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Garland over 2.5 reb (vs IND): p=0.469 (raw 0.453) vs DraftKings implied 0.556 EV -0.157 @ DraftKings | career 140/295, season 10/26, last5 1/5, last10 4/10, vs IND 6/16, home 70/147, month 12 past seasons 21/45, rest 1 day 75/171, opp defence soft 49/93, with Brandon Ingram 3/10, without Rui Hachimura 10/24, without Derrick Jones Jr. 1/2"
+   "text": "[research] Darius Garland over 2.5 reb (vs IND): p=0.469 (raw 0.453) vs DraftKings implied 0.552 EV -0.152 @ DraftKings | career 140/295, season 10/26, last5 1/5, last10 4/10, vs IND 6/16, home 70/147, month 12 past seasons 21/45, rest 1 day 75/171, opp defence soft 49/93, with Brandon Ingram 3/10, without Rui Hachimura 10/24, without Derrick Jones Jr. 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0224,
+   "ev": -0.017,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5431,
    "prob_raw": 0.5474,
    "side": "under",
@@ -9450,22 +9450,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Garland under 2.5 reb (vs IND): p=0.543 (raw 0.547) vs DraftKings implied 0.556 EV -0.022 @ DraftKings | career 155/295, season 16/26, last5 4/5, last10 6/10, vs IND 10/16, home 77/147, month 12 past seasons 24/45, rest 1 day 96/171, opp defence soft 44/93, with Brandon Ingram 7/10, without Rui Hachimura 14/24, without Derrick Jones Jr. 1/2"
+   "text": "[research] Darius Garland under 2.5 reb (vs IND): p=0.543 (raw 0.547) vs DraftKings implied 0.552 EV -0.017 @ DraftKings | career 155/295, season 16/26, last5 4/5, last10 6/10, vs IND 10/16, home 77/147, month 12 past seasons 24/45, rest 1 day 96/171, opp defence soft 44/93, with Brandon Ingram 7/10, without Rui Hachimura 14/24, without Derrick Jones Jr. 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.5466,
+   "ev": -0.5382,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6173,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.2798,
    "prob_raw": 0.2255,
    "side": "over",
@@ -9545,22 +9545,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Nesmith over 2.5 ast (@ LAC): p=0.280 (raw 0.226) vs DraftKings implied 0.617 EV -0.547 @ DraftKings | career 57/300, season 9/24, last5 3/5, last10 5/10, vs LAC 2/7, away 28/154, month 12 past seasons 3/33, rest 2+ days 19/73, opp defence middle 15/80, with Andrew Nembhard 53/262, with Pascal Siakam 42/182, without Tyrese Haliburton 24/105"
+   "text": "[research] Aaron Nesmith over 2.5 ast (@ LAC): p=0.280 (raw 0.226) vs DraftKings implied 0.606 EV -0.538 @ DraftKings | career 57/300, season 9/24, last5 3/5, last10 5/10, vs LAC 2/7, away 28/154, month 12 past seasons 3/33, rest 2+ days 19/73, opp defence middle 15/80, with Andrew Nembhard 53/262, with Pascal Siakam 42/182, without Tyrese Haliburton 24/105"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.1818,
+   "ev": 0.2037,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6173,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.7295,
    "prob_raw": 0.7745,
    "side": "under",
@@ -9640,7 +9640,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Nesmith under 2.5 ast (@ LAC): p=0.730 (raw 0.774) vs DraftKings implied 0.617 EV +0.182 @ DraftKings | career 243/300, season 15/24, last5 2/5, last10 5/10, vs LAC 5/7, away 126/154, month 12 past seasons 30/33, rest 2+ days 54/73, opp defence middle 65/80, with Andrew Nembhard 209/262, with Pascal Siakam 140/182, without Tyrese Haliburton 81/105"
+   "text": "[research] Aaron Nesmith under 2.5 ast (@ LAC): p=0.730 (raw 0.774) vs DraftKings implied 0.606 EV +0.204 @ DraftKings | career 243/300, season 15/24, last5 2/5, last10 5/10, vs LAC 5/7, away 126/154, month 12 past seasons 30/33, rest 2+ days 54/73, opp defence middle 65/80, with Andrew Nembhard 209/262, with Pascal Siakam 140/182, without Tyrese Haliburton 81/105"
   },
   {
    "book": "DraftKings",
@@ -9835,17 +9835,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.4613,
+   "ev": -0.4507,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6579,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.3544,
    "prob_raw": 0.3114,
    "side": "over",
@@ -9925,22 +9925,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Nesmith over 2.5 fg3m (@ LAC): p=0.354 (raw 0.311) vs DraftKings implied 0.658 EV -0.461 @ DraftKings | career 90/300, season 7/24, last5 3/5, last10 4/10, vs LAC 2/7, away 49/154, month 12 past seasons 12/33, rest 2+ days 21/73, opp defence middle 38/130, with Andrew Nembhard 78/262, with Pascal Siakam 60/182, without Tyrese Haliburton 37/105"
+   "text": "[research] Aaron Nesmith over 2.5 fg3m (@ LAC): p=0.354 (raw 0.311) vs DraftKings implied 0.645 EV -0.451 @ DraftKings | career 90/300, season 7/24, last5 3/5, last10 4/10, vs LAC 2/7, away 49/154, month 12 past seasons 12/33, rest 2+ days 21/73, opp defence middle 38/130, with Andrew Nembhard 78/262, with Pascal Siakam 60/182, without Tyrese Haliburton 37/105"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0024,
+   "ev": 0.0172,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.6579,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6563,
    "prob_raw": 0.6886,
    "side": "under",
@@ -10020,22 +10020,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Nesmith under 2.5 fg3m (@ LAC): p=0.656 (raw 0.689) vs DraftKings implied 0.658 EV -0.002 @ DraftKings | career 210/300, season 17/24, last5 2/5, last10 6/10, vs LAC 5/7, away 105/154, month 12 past seasons 21/33, rest 2+ days 52/73, opp defence middle 92/130, with Andrew Nembhard 184/262, with Pascal Siakam 122/182, without Tyrese Haliburton 68/105"
+   "text": "[research] Aaron Nesmith under 2.5 fg3m (@ LAC): p=0.656 (raw 0.689) vs DraftKings implied 0.645 EV +0.017 @ DraftKings | career 210/300, season 17/24, last5 2/5, last10 6/10, vs LAC 5/7, away 105/154, month 12 past seasons 21/33, rest 2+ days 52/73, opp defence middle 92/130, with Andrew Nembhard 184/262, with Pascal Siakam 122/182, without Tyrese Haliburton 68/105"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2705,
+   "ev": -0.2664,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4099,
    "prob_raw": 0.3789,
    "side": "over",
@@ -10115,22 +10115,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Nesmith over 13.5 pts (@ LAC): p=0.410 (raw 0.379) vs DraftKings implied 0.562 EV -0.271 @ DraftKings | career 109/300, season 9/24, last5 3/5, last10 5/10, vs LAC 3/7, away 55/154, month 12 past seasons 13/33, rest 2+ days 24/73, opp defence middle 35/86, with Andrew Nembhard 94/262, with Pascal Siakam 70/182, without Tyrese Haliburton 48/105"
+   "text": "[research] Aaron Nesmith over 13.5 pts (@ LAC): p=0.410 (raw 0.379) vs DraftKings implied 0.559 EV -0.266 @ DraftKings | career 109/300, season 9/24, last5 3/5, last10 5/10, vs LAC 3/7, away 55/154, month 12 past seasons 13/33, rest 2+ days 24/73, opp defence middle 35/86, with Andrew Nembhard 94/262, with Pascal Siakam 70/182, without Tyrese Haliburton 48/105"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0706,
+   "ev": 0.0766,
    "fair": null,
    "game_id": "401910158",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAC",
    "player": "Aaron Nesmith",
    "player_id": "4396909",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6015,
    "prob_raw": 0.6211,
    "side": "under",
@@ -10210,7 +10210,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Nesmith under 13.5 pts (@ LAC): p=0.602 (raw 0.621) vs DraftKings implied 0.562 EV +0.071 @ DraftKings | career 191/300, season 15/24, last5 2/5, last10 5/10, vs LAC 4/7, away 99/154, month 12 past seasons 20/33, rest 2+ days 49/73, opp defence middle 51/86, with Andrew Nembhard 168/262, with Pascal Siakam 112/182, without Tyrese Haliburton 57/105"
+   "text": "[research] Aaron Nesmith under 13.5 pts (@ LAC): p=0.602 (raw 0.621) vs DraftKings implied 0.559 EV +0.077 @ DraftKings | career 191/300, season 15/24, last5 2/5, last10 5/10, vs LAC 4/7, away 99/154, month 12 past seasons 20/33, rest 2+ days 49/73, opp defence middle 51/86, with Andrew Nembhard 168/262, with Pascal Siakam 112/182, without Tyrese Haliburton 57/105"
   },
   {
    "book": "DraftKings",
@@ -10405,17 +10405,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.4952,
+   "ev": -0.5106,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.3078,
    "prob_raw": 0.2569,
    "side": "over",
@@ -10495,22 +10495,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kobe Sanders over 2.5 ast (vs IND): p=0.308 (raw 0.257) vs DraftKings implied 0.610 EV -0.495 @ DraftKings | career 24/94, season 7/25, last5 0/5, last10 0/10, vs IND 0/1, home 13/44, month 12 past seasons 3/12, rest 1 day 15/51, opp defence middle 5/22, with Darius Garland 9/41, with Brandon Ingram 0/9, without Rui Hachimura 18/73"
+   "text": "[research] Kobe Sanders over 2.5 ast (vs IND): p=0.308 (raw 0.257) vs DraftKings implied 0.629 EV -0.511 @ DraftKings | career 24/94, season 7/25, last5 0/5, last10 0/10, vs IND 0/1, home 13/44, month 12 past seasons 3/12, rest 1 day 15/51, opp defence middle 5/22, with Darius Garland 9/41, with Brandon Ingram 0/9, without Rui Hachimura 18/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.1515,
+   "ev": 0.1164,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.7021,
    "prob_raw": 0.7431,
    "side": "under",
@@ -10590,22 +10590,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kobe Sanders under 2.5 ast (vs IND): p=0.702 (raw 0.743) vs DraftKings implied 0.610 EV +0.151 @ DraftKings | career 70/94, season 18/25, last5 5/5, last10 10/10, vs IND 1/1, home 31/44, month 12 past seasons 9/12, rest 1 day 36/51, opp defence middle 17/22, with Darius Garland 32/41, with Brandon Ingram 9/9, without Rui Hachimura 55/73"
+   "text": "[research] Kobe Sanders under 2.5 ast (vs IND): p=0.702 (raw 0.743) vs DraftKings implied 0.629 EV +0.116 @ DraftKings | career 70/94, season 18/25, last5 5/5, last10 10/10, vs IND 1/1, home 31/44, month 12 past seasons 9/12, rest 1 day 36/51, opp defence middle 17/22, with Darius Garland 32/41, with Brandon Ingram 9/9, without Rui Hachimura 55/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.2918,
+   "ev": -0.3162,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.407,
    "prob_raw": 0.3754,
    "side": "over",
@@ -10685,22 +10685,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kobe Sanders over 1.5 fg3m (vs IND): p=0.407 (raw 0.375) vs DraftKings implied 0.575 EV -0.292 @ DraftKings | career 36/94, season 9/25, last5 3/5, last10 4/10, vs IND 1/1, home 17/44, month 12 past seasons 3/12, rest 1 day 20/51, opp defence soft 9/28, with Darius Garland 15/41, with Brandon Ingram 4/9, without Rui Hachimura 28/73"
+   "text": "[research] Kobe Sanders over 1.5 fg3m (vs IND): p=0.407 (raw 0.375) vs DraftKings implied 0.595 EV -0.316 @ DraftKings | career 36/94, season 9/25, last5 3/5, last10 4/10, vs IND 1/1, home 17/44, month 12 past seasons 3/12, rest 1 day 20/51, opp defence soft 9/28, with Darius Garland 15/41, with Brandon Ingram 4/9, without Rui Hachimura 28/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.0514,
+   "ev": 0.0152,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6043,
    "prob_raw": 0.6246,
    "side": "under",
@@ -10780,7 +10780,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kobe Sanders under 1.5 fg3m (vs IND): p=0.604 (raw 0.625) vs DraftKings implied 0.575 EV +0.051 @ DraftKings | career 58/94, season 16/25, last5 2/5, last10 6/10, vs IND 0/1, home 27/44, month 12 past seasons 9/12, rest 1 day 31/51, opp defence soft 19/28, with Darius Garland 26/41, with Brandon Ingram 5/9, without Rui Hachimura 45/73"
+   "text": "[research] Kobe Sanders under 1.5 fg3m (vs IND): p=0.604 (raw 0.625) vs DraftKings implied 0.595 EV +0.015 @ DraftKings | career 58/94, season 16/25, last5 2/5, last10 6/10, vs IND 0/1, home 27/44, month 12 past seasons 9/12, rest 1 day 31/51, opp defence soft 19/28, with Darius Garland 26/41, with Brandon Ingram 5/9, without Rui Hachimura 45/73"
   },
   {
    "book": "DraftKings",
@@ -11355,17 +11355,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.4704,
+   "ev": -0.4675,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 9.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.2848,
    "prob_raw": 0.231,
    "side": "over",
@@ -11445,22 +11445,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders over 9.5 pts (vs IND): p=0.285 (raw 0.231) vs DraftKings implied 0.538 EV -0.470 @ DraftKings | career 24/94, season 3/25, last5 0/5, last10 0/10, vs IND 0/1, home 12/44, month 12 past seasons 3/12, rest 1 day 17/51, opp defence middle 10/33, with Darius Garland 7/41, with Brandon Ingram 0/9, without Rui Hachimura 22/73"
+   "text": "[research] Kobe Sanders over 9.5 pts (vs IND): p=0.285 (raw 0.231) vs DraftKings implied 0.535 EV -0.468 @ DraftKings | career 24/94, season 3/25, last5 0/5, last10 0/10, vs IND 0/1, home 12/44, month 12 past seasons 3/12, rest 1 day 17/51, opp defence middle 10/33, with Darius Garland 7/41, with Brandon Ingram 0/9, without Rui Hachimura 22/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.348,
+   "ev": 0.3552,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 9.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.7247,
    "prob_raw": 0.769,
    "side": "under",
@@ -11540,22 +11540,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders under 9.5 pts (vs IND): p=0.725 (raw 0.769) vs DraftKings implied 0.538 EV +0.348 @ DraftKings | career 70/94, season 22/25, last5 5/5, last10 10/10, vs IND 1/1, home 32/44, month 12 past seasons 9/12, rest 1 day 34/51, opp defence middle 23/33, with Darius Garland 34/41, with Brandon Ingram 9/9, without Rui Hachimura 51/73"
+   "text": "[research] Kobe Sanders under 9.5 pts (vs IND): p=0.725 (raw 0.769) vs DraftKings implied 0.535 EV +0.355 @ DraftKings | career 70/94, season 22/25, last5 5/5, last10 10/10, vs IND 1/1, home 32/44, month 12 past seasons 9/12, rest 1 day 34/51, opp defence middle 23/33, with Darius Garland 34/41, with Brandon Ingram 9/9, without Rui Hachimura 51/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.488,
+   "ev": -0.5095,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.625,
    "k": 40.0,
    "line": 3.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.3066,
    "prob_raw": 0.2555,
    "side": "over",
@@ -11635,22 +11635,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kobe Sanders over 3.5 reb (vs IND): p=0.307 (raw 0.256) vs DraftKings implied 0.599 EV -0.488 @ DraftKings | career 24/94, season 6/25, last5 0/5, last10 1/10, vs IND 0/1, home 11/44, month 12 past seasons 5/12, rest 1 day 18/51, opp defence soft 6/24, with Darius Garland 7/41, with Brandon Ingram 0/9, without Rui Hachimura 21/73"
+   "text": "[research] Kobe Sanders over 3.5 reb (vs IND): p=0.307 (raw 0.256) vs DraftKings implied 0.625 EV -0.509 @ DraftKings | career 24/94, season 6/25, last5 0/5, last10 1/10, vs IND 0/1, home 11/44, month 12 past seasons 5/12, rest 1 day 18/51, opp defence soft 6/24, with Darius Garland 7/41, with Brandon Ingram 0/9, without Rui Hachimura 21/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.1745,
+   "ev": 0.1253,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.625,
    "k": 40.0,
    "line": 3.5,
    "opp": "IND",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.7033,
    "prob_raw": 0.7445,
    "side": "under",
@@ -11730,22 +11730,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kobe Sanders under 3.5 reb (vs IND): p=0.703 (raw 0.745) vs DraftKings implied 0.599 EV +0.174 @ DraftKings | career 70/94, season 19/25, last5 5/5, last10 9/10, vs IND 1/1, home 33/44, month 12 past seasons 7/12, rest 1 day 33/51, opp defence soft 18/24, with Darius Garland 34/41, with Brandon Ingram 9/9, without Rui Hachimura 52/73"
+   "text": "[research] Kobe Sanders under 3.5 reb (vs IND): p=0.703 (raw 0.745) vs DraftKings implied 0.625 EV +0.125 @ DraftKings | career 70/94, season 19/25, last5 5/5, last10 9/10, vs IND 1/1, home 33/44, month 12 past seasons 7/12, rest 1 day 33/51, opp defence soft 18/24, with Darius Garland 34/41, with Brandon Ingram 9/9, without Rui Hachimura 52/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0923,
+   "ev": -0.1022,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4933,
    "prob_raw": 0.484,
    "side": "over",
@@ -11813,22 +11813,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keaton Wagler over 2.5 ast (vs IND): p=0.493 (raw 0.484) vs DraftKings implied 0.543 EV -0.092 @ DraftKings | career 13/26, season 13/26, last5 1/5, last10 3/10, home 5/11, rest 1 day 8/16, opp defence middle 2/3, with Darius Garland 13/26, with Brandon Ingram 2/10, without Rui Hachimura 2/4"
+   "text": "[research] Keaton Wagler over 2.5 ast (vs IND): p=0.493 (raw 0.484) vs DraftKings implied 0.549 EV -0.102 @ DraftKings | career 13/26, season 13/26, last5 1/5, last10 3/10, home 5/11, rest 1 day 8/16, opp defence middle 2/3, with Darius Garland 13/26, with Brandon Ingram 2/10, without Rui Hachimura 2/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0461,
+   "ev": -0.0564,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 2.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5184,
    "prob_raw": 0.516,
    "side": "under",
@@ -11896,22 +11896,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keaton Wagler under 2.5 ast (vs IND): p=0.518 (raw 0.516) vs DraftKings implied 0.543 EV -0.046 @ DraftKings | career 13/26, season 13/26, last5 4/5, last10 7/10, home 6/11, rest 1 day 8/16, opp defence middle 1/3, with Darius Garland 13/26, with Brandon Ingram 8/10, without Rui Hachimura 2/4"
+   "text": "[research] Keaton Wagler under 2.5 ast (vs IND): p=0.518 (raw 0.516) vs DraftKings implied 0.549 EV -0.056 @ DraftKings | career 13/26, season 13/26, last5 4/5, last10 7/10, home 6/11, rest 1 day 8/16, opp defence middle 1/3, with Darius Garland 13/26, with Brandon Ingram 8/10, without Rui Hachimura 2/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.403,
+   "ev": -0.3915,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.3851,
    "prob_raw": 0.3485,
    "side": "over",
@@ -11979,22 +11979,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keaton Wagler over 1.5 fg3m (vs IND): p=0.385 (raw 0.348) vs DraftKings implied 0.645 EV -0.403 @ DraftKings | career 9/26, season 9/26, last5 1/5, last10 2/10, home 7/11, rest 1 day 4/16, opp defence soft 4/6, with Darius Garland 9/26, with Brandon Ingram 1/10, without Rui Hachimura 3/4"
+   "text": "[research] Keaton Wagler over 1.5 fg3m (vs IND): p=0.385 (raw 0.348) vs DraftKings implied 0.633 EV -0.392 @ DraftKings | career 9/26, season 9/26, last5 1/5, last10 2/10, home 7/11, rest 1 day 4/16, opp defence soft 4/6, with Darius Garland 9/26, with Brandon Ingram 1/10, without Rui Hachimura 3/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0298,
+   "ev": -0.011,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 1.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6259,
    "prob_raw": 0.6515,
    "side": "under",
@@ -12062,22 +12062,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keaton Wagler under 1.5 fg3m (vs IND): p=0.626 (raw 0.651) vs DraftKings implied 0.645 EV -0.030 @ DraftKings | career 17/26, season 17/26, last5 4/5, last10 8/10, home 4/11, rest 1 day 12/16, opp defence soft 2/6, with Darius Garland 17/26, with Brandon Ingram 9/10, without Rui Hachimura 1/4"
+   "text": "[research] Keaton Wagler under 1.5 fg3m (vs IND): p=0.626 (raw 0.651) vs DraftKings implied 0.633 EV -0.011 @ DraftKings | career 17/26, season 17/26, last5 4/5, last10 8/10, home 4/11, rest 1 day 12/16, opp defence soft 2/6, with Darius Garland 17/26, with Brandon Ingram 9/10, without Rui Hachimura 1/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.3143,
+   "ev": -0.2915,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.3809,
    "prob_raw": 0.3434,
    "side": "over",
@@ -12145,22 +12145,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keaton Wagler over 12.5 pts (vs IND): p=0.381 (raw 0.343) vs DraftKings implied 0.556 EV -0.314 @ DraftKings | career 9/26, season 9/26, last5 2/5, last10 3/10, home 6/11, rest 1 day 3/16, opp defence middle 0/5, with Darius Garland 9/26, with Brandon Ingram 2/10, without Rui Hachimura 3/4"
+   "text": "[research] Keaton Wagler over 12.5 pts (vs IND): p=0.381 (raw 0.343) vs DraftKings implied 0.538 EV -0.291 @ DraftKings | career 9/26, season 9/26, last5 2/5, last10 3/10, home 6/11, rest 1 day 3/16, opp defence middle 0/5, with Darius Garland 9/26, with Brandon Ingram 2/10, without Rui Hachimura 3/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": 0.1342,
+   "ev": 0.172,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.6301,
    "prob_raw": 0.6566,
    "side": "under",
@@ -12228,7 +12228,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keaton Wagler under 12.5 pts (vs IND): p=0.630 (raw 0.657) vs DraftKings implied 0.556 EV +0.134 @ DraftKings | career 17/26, season 17/26, last5 3/5, last10 7/10, home 5/11, rest 1 day 13/16, opp defence middle 5/5, with Darius Garland 17/26, with Brandon Ingram 8/10, without Rui Hachimura 1/4"
+   "text": "[research] Keaton Wagler under 12.5 pts (vs IND): p=0.630 (raw 0.657) vs DraftKings implied 0.538 EV +0.172 @ DraftKings | career 17/26, season 17/26, last5 3/5, last10 7/10, home 5/11, rest 1 day 13/16, opp defence middle 5/5, with Darius Garland 17/26, with Brandon Ingram 8/10, without Rui Hachimura 1/4"
   },
   {
    "book": "DraftKings",
@@ -12399,17 +12399,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.1724,
+   "ev": -0.2055,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 3.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.4729,
    "prob_raw": 0.4581,
    "side": "over",
@@ -12477,22 +12477,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keaton Wagler over 3.5 reb (vs IND): p=0.473 (raw 0.458) vs DraftKings implied 0.571 EV -0.172 @ DraftKings | career 12/26, season 12/26, last5 2/5, last10 3/10, home 6/11, rest 1 day 8/16, opp defence soft 1/5, with Darius Garland 12/26, with Brandon Ingram 3/10, without Rui Hachimura 3/4"
+   "text": "[research] Keaton Wagler over 3.5 reb (vs IND): p=0.473 (raw 0.458) vs DraftKings implied 0.595 EV -0.205 @ DraftKings | career 12/26, season 12/26, last5 2/5, last10 3/10, home 6/11, rest 1 day 8/16, opp defence soft 1/5, with Darius Garland 12/26, with Brandon Ingram 3/10, without Rui Hachimura 3/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-20",
-   "ev": -0.0571,
+   "ev": -0.0948,
    "fair": null,
    "game_id": "401910158",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 3.5,
    "opp": "IND",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-21T01:27:18Z",
+   "price_observed_at": "2026-12-21T02:10:14Z",
    "prob": 0.5388,
    "prob_raw": 0.5419,
    "side": "under",
@@ -12560,10 +12560,1102 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keaton Wagler under 3.5 reb (vs IND): p=0.539 (raw 0.542) vs DraftKings implied 0.571 EV -0.057 @ DraftKings | career 14/26, season 14/26, last5 3/5, last10 7/10, home 5/11, rest 1 day 8/16, opp defence soft 4/5, with Darius Garland 14/26, with Brandon Ingram 7/10, without Rui Hachimura 1/4"
+   "text": "[research] Keaton Wagler under 3.5 reb (vs IND): p=0.539 (raw 0.542) vs DraftKings implied 0.595 EV -0.095 @ DraftKings | career 14/26, season 14/26, last5 3/5, last10 7/10, home 5/11, rest 1 day 8/16, opp defence soft 4/5, with Darius Garland 14/26, with Brandon Ingram 7/10, without Rui Hachimura 1/4"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.523,
+   "fair": null,
+   "game_id": "401910158",
+   "home": true,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "IND",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.2695,
+   "prob_raw": 0.2142,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 4,
+     "n": 20,
+     "rate": 0.2,
+     "split": "career"
+    },
+    {
+     "hits": 4,
+     "n": 20,
+     "rate": 0.2,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 9,
+     "rate": 0.222,
+     "split": "home"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 4,
+     "n": 20,
+     "rate": 0.2,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 2,
+     "n": 6,
+     "rate": 0.333,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Baba Miller over 8.5 pts (vs IND): p=0.270 (raw 0.214) vs DraftKings implied 0.565 EV -0.523 @ DraftKings | career 4/20, season 4/20, last5 1/5, last10 2/10, home 2/9, rest 1 day 2/10, opp defence middle 0/4, with Darius Garland 4/20, with Brandon Ingram 2/6, without Rui Hachimura 0/4"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": 0.3092,
+   "fair": null,
+   "game_id": "401910158",
+   "home": true,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "IND",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.7397,
+   "prob_raw": 0.7858,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 16,
+     "n": 20,
+     "rate": 0.8,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 20,
+     "rate": 0.8,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 9,
+     "rate": 0.778,
+     "split": "home"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 16,
+     "n": 20,
+     "rate": 0.8,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 4,
+     "n": 6,
+     "rate": 0.667,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Baba Miller under 8.5 pts (vs IND): p=0.740 (raw 0.786) vs DraftKings implied 0.565 EV +0.309 @ DraftKings | career 16/20, season 16/20, last5 4/5, last10 8/10, home 7/9, rest 1 day 8/10, opp defence middle 4/4, with Darius Garland 16/20, with Brandon Ingram 4/6, without Rui Hachimura 4/4"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.3179,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.6024,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "LAC",
+   "player": "T.J. McConnell",
+   "player_id": "2530530",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.4109,
+   "prob_raw": 0.3802,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 130,
+     "n": 335,
+     "rate": 0.388,
+     "split": "career"
+    },
+    {
+     "hits": 5,
+     "n": 14,
+     "rate": 0.357,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 8,
+     "rate": 0.375,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 61,
+     "n": 164,
+     "rate": 0.372,
+     "split": "away"
+    },
+    {
+     "hits": 17,
+     "n": 53,
+     "rate": 0.321,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 31,
+     "n": 91,
+     "rate": 0.341,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 44,
+     "n": 96,
+     "rate": 0.458,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 111,
+     "n": 287,
+     "rate": 0.387,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 77,
+     "n": 214,
+     "rate": 0.36,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 105,
+     "n": 259,
+     "rate": 0.405,
+     "split": "with Aaron Nesmith"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] T.J. McConnell over 5.5 ast (@ LAC): p=0.411 (raw 0.380) vs DraftKings implied 0.602 EV -0.318 @ DraftKings | career 130/335, season 5/14, last5 2/5, last10 3/10, vs LAC 3/8, away 61/164, month 12 past seasons 17/53, rest 2+ days 31/91, opp defence middle 44/96, with Andrew Nembhard 111/287, with Pascal Siakam 77/214, with Aaron Nesmith 105/259"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.0033,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.6024,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "LAC",
+   "player": "T.J. McConnell",
+   "player_id": "2530530",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.6004,
+   "prob_raw": 0.6198,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 205,
+     "n": 335,
+     "rate": 0.612,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 14,
+     "rate": 0.643,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 8,
+     "rate": 0.625,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 103,
+     "n": 164,
+     "rate": 0.628,
+     "split": "away"
+    },
+    {
+     "hits": 36,
+     "n": 53,
+     "rate": 0.679,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 60,
+     "n": 91,
+     "rate": 0.659,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 52,
+     "n": 96,
+     "rate": 0.542,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 176,
+     "n": 287,
+     "rate": 0.613,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 137,
+     "n": 214,
+     "rate": 0.64,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 154,
+     "n": 259,
+     "rate": 0.595,
+     "split": "with Aaron Nesmith"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] T.J. McConnell under 5.5 ast (@ LAC): p=0.600 (raw 0.620) vs DraftKings implied 0.602 EV -0.003 @ DraftKings | career 205/335, season 9/14, last5 3/5, last10 7/10, vs LAC 5/8, away 103/164, month 12 past seasons 36/53, rest 2+ days 60/91, opp defence middle 52/96, with Andrew Nembhard 176/287, with Pascal Siakam 137/214, with Aaron Nesmith 154/259"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.5768,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "LAC",
+   "player": "Andrew Nembhard",
+   "player_id": "4395712",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.2489,
+   "prob_raw": 0.1921,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 50,
+     "n": 327,
+     "rate": 0.153,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 23,
+     "rate": 0.391,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 6,
+     "rate": 0.167,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 25,
+     "n": 165,
+     "rate": 0.152,
+     "split": "away"
+    },
+    {
+     "hits": 5,
+     "n": 50,
+     "rate": 0.1,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 8,
+     "n": 92,
+     "rate": 0.087,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 16,
+     "n": 101,
+     "rate": 0.158,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 38,
+     "n": 215,
+     "rate": 0.177,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 44,
+     "n": 262,
+     "rate": 0.168,
+     "split": "with Aaron Nesmith"
+    },
+    {
+     "hits": 42,
+     "n": 118,
+     "rate": 0.356,
+     "split": "without Tyrese Haliburton"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Andrew Nembhard over 8.5 ast (@ LAC): p=0.249 (raw 0.192) vs DraftKings implied 0.588 EV -0.577 @ DraftKings | career 50/327, season 9/23, last5 2/5, last10 4/10, vs LAC 1/6, away 25/165, month 12 past seasons 5/50, rest 2+ days 8/92, opp defence middle 16/101, with Pascal Siakam 38/215, with Aaron Nesmith 44/262, without Tyrese Haliburton 42/118"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": 0.2916,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "LAC",
+   "player": "Andrew Nembhard",
+   "player_id": "4395712",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.7598,
+   "prob_raw": 0.8079,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 277,
+     "n": 327,
+     "rate": 0.847,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 23,
+     "rate": 0.609,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 6,
+     "rate": 0.833,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 140,
+     "n": 165,
+     "rate": 0.848,
+     "split": "away"
+    },
+    {
+     "hits": 45,
+     "n": 50,
+     "rate": 0.9,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 84,
+     "n": 92,
+     "rate": 0.913,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 85,
+     "n": 101,
+     "rate": 0.842,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 177,
+     "n": 215,
+     "rate": 0.823,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 218,
+     "n": 262,
+     "rate": 0.832,
+     "split": "with Aaron Nesmith"
+    },
+    {
+     "hits": 76,
+     "n": 118,
+     "rate": 0.644,
+     "split": "without Tyrese Haliburton"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Andrew Nembhard under 8.5 ast (@ LAC): p=0.760 (raw 0.808) vs DraftKings implied 0.588 EV +0.292 @ DraftKings | career 277/327, season 14/23, last5 3/5, last10 6/10, vs LAC 5/6, away 140/165, month 12 past seasons 45/50, rest 2+ days 84/92, opp defence middle 85/101, with Pascal Siakam 177/215, with Aaron Nesmith 218/262, without Tyrese Haliburton 76/118"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.2664,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.6536,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAC",
+   "player": "T.J. McConnell",
+   "player_id": "2530530",
+   "price_observed_at": "2026-12-20T17:29:00Z",
+   "prob": 0.4795,
+   "prob_raw": 0.4664,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 163,
+     "n": 335,
+     "rate": 0.487,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 14,
+     "rate": 0.429,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 8,
+     "rate": 0.625,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 77,
+     "n": 164,
+     "rate": 0.47,
+     "split": "away"
+    },
+    {
+     "hits": 21,
+     "n": 53,
+     "rate": 0.396,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 39,
+     "n": 91,
+     "rate": 0.429,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 54,
+     "n": 108,
+     "rate": 0.5,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 134,
+     "n": 287,
+     "rate": 0.467,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 98,
+     "n": 214,
+     "rate": 0.458,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 127,
+     "n": 259,
+     "rate": 0.49,
+     "split": "with Aaron Nesmith"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] T.J. McConnell over 2.5 reb (@ LAC): p=0.479 (raw 0.466) vs DraftKings implied 0.654 EV -0.266 @ DraftKings | career 163/335, season 6/14, last5 2/5, last10 4/10, vs LAC 5/8, away 77/164, month 12 past seasons 21/53, rest 2+ days 39/91, opp defence soft 54/108, with Andrew Nembhard 134/287, with Pascal Siakam 98/214, with Aaron Nesmith 127/259"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.1856,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.6536,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAC",
+   "player": "T.J. McConnell",
+   "player_id": "2530530",
+   "price_observed_at": "2026-12-20T17:29:00Z",
+   "prob": 0.5323,
+   "prob_raw": 0.5336,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 172,
+     "n": 335,
+     "rate": 0.513,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 14,
+     "rate": 0.571,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 8,
+     "rate": 0.375,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 87,
+     "n": 164,
+     "rate": 0.53,
+     "split": "away"
+    },
+    {
+     "hits": 32,
+     "n": 53,
+     "rate": 0.604,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 52,
+     "n": 91,
+     "rate": 0.571,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 54,
+     "n": 108,
+     "rate": 0.5,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 153,
+     "n": 287,
+     "rate": 0.533,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 116,
+     "n": 214,
+     "rate": 0.542,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 132,
+     "n": 259,
+     "rate": 0.51,
+     "split": "with Aaron Nesmith"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] T.J. McConnell under 2.5 reb (@ LAC): p=0.532 (raw 0.534) vs DraftKings implied 0.654 EV -0.186 @ DraftKings | career 172/335, season 8/14, last5 3/5, last10 6/10, vs LAC 3/8, away 87/164, month 12 past seasons 32/53, rest 2+ days 52/91, opp defence soft 54/108, with Andrew Nembhard 153/287, with Pascal Siakam 116/214, with Aaron Nesmith 132/259"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.1201,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.5988,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Aaron Nesmith",
+   "player_id": "4396909",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.5269,
+   "prob_raw": 0.5268,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 161,
+     "n": 300,
+     "rate": 0.537,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 24,
+     "rate": 0.458,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 77,
+     "n": 154,
+     "rate": 0.5,
+     "split": "away"
+    },
+    {
+     "hits": 14,
+     "n": 33,
+     "rate": 0.424,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 40,
+     "n": 73,
+     "rate": 0.548,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 50,
+     "n": 92,
+     "rate": 0.543,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 145,
+     "n": 262,
+     "rate": 0.553,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 107,
+     "n": 182,
+     "rate": 0.588,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 54,
+     "n": 105,
+     "rate": 0.514,
+     "split": "without Tyrese Haliburton"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Aaron Nesmith over 3.5 reb (@ LAC): p=0.527 (raw 0.527) vs DraftKings implied 0.599 EV -0.120 @ DraftKings | career 161/300, season 11/24, last5 2/5, last10 6/10, vs LAC 3/7, away 77/154, month 12 past seasons 14/33, rest 2+ days 40/73, opp defence soft 50/92, with Andrew Nembhard 145/262, with Pascal Siakam 107/182, without Tyrese Haliburton 54/105"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.1903,
+   "fair": null,
+   "game_id": "401910158",
+   "home": false,
+   "implied": 0.5988,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Aaron Nesmith",
+   "player_id": "4396909",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.4848,
+   "prob_raw": 0.4732,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 139,
+     "n": 300,
+     "rate": 0.463,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 24,
+     "rate": 0.542,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 77,
+     "n": 154,
+     "rate": 0.5,
+     "split": "away"
+    },
+    {
+     "hits": 19,
+     "n": 33,
+     "rate": 0.576,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 33,
+     "n": 73,
+     "rate": 0.452,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 42,
+     "n": 92,
+     "rate": 0.457,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 117,
+     "n": 262,
+     "rate": 0.447,
+     "split": "with Andrew Nembhard"
+    },
+    {
+     "hits": 75,
+     "n": 182,
+     "rate": 0.412,
+     "split": "with Pascal Siakam"
+    },
+    {
+     "hits": 51,
+     "n": 105,
+     "rate": 0.486,
+     "split": "without Tyrese Haliburton"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Aaron Nesmith under 3.5 reb (@ LAC): p=0.485 (raw 0.473) vs DraftKings implied 0.599 EV -0.190 @ DraftKings | career 139/300, season 13/24, last5 3/5, last10 4/10, vs LAC 4/7, away 77/154, month 12 past seasons 19/33, rest 2+ days 33/73, opp defence soft 42/92, with Andrew Nembhard 117/262, with Pascal Siakam 75/182, without Tyrese Haliburton 51/105"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": -0.7036,
+   "fair": null,
+   "game_id": "401910158",
+   "home": true,
+   "implied": 0.5952,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "IND",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.1764,
+   "prob_raw": 0.12,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 2,
+     "n": 20,
+     "rate": 0.1,
+     "split": "career"
+    },
+    {
+     "hits": 2,
+     "n": 20,
+     "rate": 0.1,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 1,
+     "n": 10,
+     "rate": 0.1,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 9,
+     "rate": 0.222,
+     "split": "home"
+    },
+    {
+     "hits": 0,
+     "n": 10,
+     "rate": 0.0,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 2,
+     "n": 20,
+     "rate": 0.1,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 0,
+     "n": 6,
+     "rate": 0.0,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Baba Miller over 5.5 reb (vs IND): p=0.176 (raw 0.120) vs DraftKings implied 0.595 EV -0.704 @ DraftKings | career 2/20, season 2/20, last5 1/5, last10 1/10, home 2/9, rest 1 day 0/10, opp defence soft 0/4, with Darius Garland 2/20, with Brandon Ingram 0/6, without Rui Hachimura 2/4"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-20",
+   "ev": 0.3949,
+   "fair": null,
+   "game_id": "401910158",
+   "home": true,
+   "implied": 0.5952,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "IND",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-21T02:10:14Z",
+   "prob": 0.8303,
+   "prob_raw": 0.88,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 18,
+     "n": 20,
+     "rate": 0.9,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 20,
+     "rate": 0.9,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 9,
+     "n": 10,
+     "rate": 0.9,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 9,
+     "rate": 0.778,
+     "split": "home"
+    },
+    {
+     "hits": 10,
+     "n": 10,
+     "rate": 1.0,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 18,
+     "n": 20,
+     "rate": 0.9,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 6,
+     "n": 6,
+     "rate": 1.0,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 2,
+     "n": 4,
+     "rate": 0.5,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Baba Miller under 5.5 reb (vs IND): p=0.830 (raw 0.880) vs DraftKings implied 0.595 EV +0.395 @ DraftKings | career 18/20, season 18/20, last5 4/5, last10 9/10, home 7/9, rest 1 day 10/10, opp defence soft 4/4, with Darius Garland 18/20, with Brandon Ingram 6/6, without Rui Hachimura 2/4"
   }
  ],
- "run_id": "run-2026-12-21T01:27:18Z",
+ "run_id": "run-2026-12-21T02:10:14Z",
  "slate": "2026-12-20",
  "status": "research/watchlist only"
 }
