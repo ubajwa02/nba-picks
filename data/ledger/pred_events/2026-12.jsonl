@@ -36884,3 +36884,17 @@
 {"at": "2026-12-22T10:37:51Z", "data": {"stake": 1.0}, "event_id": "ec28aa22ed4adb1a", "net_units": 2.22, "pred_id": "3c8c90716e834d31", "result": "win", "type": "settled"}
 {"at": "2026-12-22T10:37:51Z", "data": {"stake": 1.0}, "event_id": "fafac482b5e1a019", "net_units": -1.0, "pred_id": "ef6b4923af243081", "result": "loss", "type": "settled"}
 {"at": "2026-12-22T10:37:51Z", "data": {"stake": 1.0}, "event_id": "7882e6ca356abbc0", "net_units": 1.9484000000000004, "pred_id": "4713801aa176aac7", "result": "win", "type": "settled"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "ff2cb0b786ec38c1", "pred_id": "380d02211269428b", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "f7e66b329a3c44e0", "pred_id": "21f30bcff6e0bb32", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "bcd5fb63cf8c19f0", "pred_id": "4ca478940b0a2394", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "feffd040b42e027e", "pred_id": "d636b80d0ee74799", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "832e9ddd1acc6520", "pred_id": "ff3bcf9b0b957786", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "511fde77d8e36c57", "pred_id": "ab01292966fd32c8", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "1c66c9a6493510ac", "pred_id": "3bdd38da19529d33", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "4d0fa92f6ea598a4", "pred_id": "03ac3b04d983779c", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "310b1b94674aa6f1", "pred_id": "240fcbe9ae0a4d13", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "7676a59ad91efecc", "pred_id": "391b6acb08ea978d", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "6fc3abfd091ef73d", "pred_id": "69ebc838dd4e5f59", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "7dd87252ea78da28", "pred_id": "02aa9652265b6681", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "7cca07d1ee6f8d19", "pred_id": "522b8bda03cc33d3", "type": "note"}
+{"at": "2026-12-22T23:47:00Z", "data": {"paper_record": true}, "event_id": "bdbd9e26e9ae8978", "pred_id": "9ffa76fc0fa0cda9", "type": "note"}
