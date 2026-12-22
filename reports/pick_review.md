@@ -2,18 +2,19 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 138-83 on 221 graded posted picks, +7.06u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 132-80 (+4.93u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 50-28 (+9.11u); gap<5pts 85-54 (-3.49u); gap>=15pts 3-1 (+1.44u).
+- 138-84 on 222 graded posted picks, +6.06u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 132-81 (+3.93u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-28 (+9.11u); gap<5pts 85-55 (-4.49u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 59-41 (-2.06u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=84842): model Brier 0.1886 vs book 0.1851 (lower is better).
+- By prop split sample: fuller splits 59-42 (-3.06u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=85188): model Brier 0.1889 vs book 0.1854 (lower is better).
 
 ## 2026-12-21
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
 | De'Andre Hunter o1.5 fg3m | win | +0.65 | 0.638 | 0.606 | +0.05 |  | career 165/274, season 17/25, last10 7/10 |
+| Brayden Burries u1.5 fg3m | loss | -1.00 | 0.664 | 0.628 | +0.06 |  | career 22/30, season 22/30, last10 8/10 |
 
 ## 2026-12-20
 
