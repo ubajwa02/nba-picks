@@ -3,11 +3,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.3475,
+   "ev": -0.3554,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
@@ -93,16 +93,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Caleb Martin over 2.5 ast (@ GS): p=0.396 (raw 0.361) vs DraftKings implied 0.606 EV -0.347 @ DraftKings | career 91/292, season 12/20, last5 3/5, last10 8/10, vs GS 2/7, away 46/146, month 12 past seasons 12/40, rest 2+ days 24/78, opp defence soft 34/86, with Cooper Flagg 21/69, without Kyrie Irving 21/80, without P.J. Washington 13/31"
+   "text": "[research] Caleb Martin over 2.5 ast (@ GS): p=0.396 (raw 0.361) vs DraftKings implied 0.614 EV -0.355 @ DraftKings | career 91/292, season 12/20, last5 3/5, last10 8/10, vs GS 2/7, away 46/146, month 12 past seasons 12/40, rest 2+ days 24/78, opp defence soft 34/86, with Cooper Flagg 21/69, without Kyrie Irving 21/80, without P.J. Washington 13/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.0159,
+   "ev": 0.0036,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
@@ -188,7 +188,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Caleb Martin under 2.5 ast (@ GS): p=0.616 (raw 0.639) vs DraftKings implied 0.606 EV +0.016 @ DraftKings | career 201/292, season 8/20, last5 2/5, last10 2/10, vs GS 5/7, away 100/146, month 12 past seasons 28/40, rest 2+ days 54/78, opp defence soft 52/86, with Cooper Flagg 48/69, without Kyrie Irving 59/80, without P.J. Washington 18/31"
+   "text": "[research] Caleb Martin under 2.5 ast (@ GS): p=0.616 (raw 0.639) vs DraftKings implied 0.614 EV +0.004 @ DraftKings | career 201/292, season 8/20, last5 2/5, last10 2/10, vs GS 5/7, away 100/146, month 12 past seasons 28/40, rest 2+ days 54/78, opp defence soft 52/86, with Cooper Flagg 48/69, without Kyrie Irving 59/80, without P.J. Washington 18/31"
   },
   {
    "book": "DraftKings",
@@ -583,7 +583,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4428,
    "prob_raw": 0.42,
    "side": "over",
@@ -678,7 +678,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.5688,
    "prob_raw": 0.58,
    "side": "under",
@@ -3613,11 +3613,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0951,
+   "ev": -0.1099,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
@@ -3703,16 +3703,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Naji Marshall over 2.5 ast (@ GS): p=0.492 (raw 0.482) vs DraftKings implied 0.543 EV -0.095 @ DraftKings | career 151/318, season 10/24, last5 0/5, last10 1/10, vs GS 4/12, away 77/157, month 12 past seasons 18/48, rest 2+ days 33/77, opp defence soft 53/111, with Cooper Flagg 49/87, without Kyrie Irving 69/112, without P.J. Washington 28/49"
+   "text": "[research] Naji Marshall over 2.5 ast (@ GS): p=0.492 (raw 0.482) vs DraftKings implied 0.552 EV -0.110 @ DraftKings | career 151/318, season 10/24, last5 0/5, last10 1/10, vs GS 4/12, away 77/157, month 12 past seasons 18/48, rest 2+ days 33/77, opp defence soft 53/111, with Cooper Flagg 49/87, without Kyrie Irving 69/112, without P.J. Washington 28/49"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0433,
+   "ev": -0.0589,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
@@ -3798,16 +3798,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Naji Marshall under 2.5 ast (@ GS): p=0.520 (raw 0.518) vs DraftKings implied 0.543 EV -0.043 @ DraftKings | career 167/318, season 14/24, last5 5/5, last10 9/10, vs GS 8/12, away 80/157, month 12 past seasons 30/48, rest 2+ days 44/77, opp defence soft 58/111, with Cooper Flagg 38/87, without Kyrie Irving 43/112, without P.J. Washington 21/49"
+   "text": "[research] Naji Marshall under 2.5 ast (@ GS): p=0.520 (raw 0.518) vs DraftKings implied 0.552 EV -0.059 @ DraftKings | career 167/318, season 14/24, last5 5/5, last10 9/10, vs GS 8/12, away 80/157, month 12 past seasons 30/48, rest 2+ days 44/77, opp defence soft 58/111, with Cooper Flagg 38/87, without Kyrie Irving 43/112, without P.J. Washington 21/49"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.1268,
+   "ev": -0.1382,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6536,
+   "implied": 0.6623,
    "k": 40.0,
    "line": 0.5,
    "opp": "GS",
@@ -3893,16 +3893,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Naji Marshall over 0.5 fg3m (@ GS): p=0.571 (raw 0.583) vs DraftKings implied 0.654 EV -0.127 @ DraftKings | career 180/318, season 13/24, last5 3/5, last10 5/10, vs GS 5/12, away 93/157, month 12 past seasons 33/48, rest 2+ days 47/77, opp defence middle 63/110, with Cooper Flagg 49/87, without Kyrie Irving 66/112, without P.J. Washington 32/49"
+   "text": "[research] Naji Marshall over 0.5 fg3m (@ GS): p=0.571 (raw 0.583) vs DraftKings implied 0.662 EV -0.138 @ DraftKings | career 180/318, season 13/24, last5 3/5, last10 5/10, vs GS 5/12, away 93/157, month 12 past seasons 33/48, rest 2+ days 47/77, opp defence middle 63/110, with Cooper Flagg 49/87, without Kyrie Irving 66/112, without P.J. Washington 32/49"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.3256,
+   "ev": -0.3344,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6536,
+   "implied": 0.6623,
    "k": 40.0,
    "line": 0.5,
    "opp": "GS",
@@ -3988,7 +3988,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Naji Marshall under 0.5 fg3m (@ GS): p=0.441 (raw 0.417) vs DraftKings implied 0.654 EV -0.326 @ DraftKings | career 138/318, season 11/24, last5 2/5, last10 5/10, vs GS 7/12, away 64/157, month 12 past seasons 15/48, rest 2+ days 30/77, opp defence middle 47/110, with Cooper Flagg 38/87, without Kyrie Irving 46/112, without P.J. Washington 17/49"
+   "text": "[research] Naji Marshall under 0.5 fg3m (@ GS): p=0.441 (raw 0.417) vs DraftKings implied 0.662 EV -0.334 @ DraftKings | career 138/318, season 11/24, last5 2/5, last10 5/10, vs GS 7/12, away 64/157, month 12 past seasons 15/48, rest 2+ days 30/77, opp defence middle 47/110, with Cooper Flagg 38/87, without Kyrie Irving 46/112, without P.J. Washington 17/49"
   },
   {
    "book": "DraftKings",
@@ -4183,11 +4183,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0792,
+   "ev": -0.0841,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 11.5,
    "opp": "GS",
@@ -4273,16 +4273,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Naji Marshall over 11.5 pts (@ GS): p=0.495 (raw 0.486) vs DraftKings implied 0.538 EV -0.079 @ DraftKings | career 133/318, season 11/24, last5 2/5, last10 4/10, vs GS 6/12, away 76/157, month 12 past seasons 24/48, rest 2+ days 31/77, opp defence middle 44/104, with Cooper Flagg 50/87, without Kyrie Irving 71/112, without P.J. Washington 32/49"
+   "text": "[research] Naji Marshall over 11.5 pts (@ GS): p=0.495 (raw 0.486) vs DraftKings implied 0.540 EV -0.084 @ DraftKings | career 133/318, season 11/24, last5 2/5, last10 4/10, vs GS 6/12, away 76/157, month 12 past seasons 24/48, rest 2+ days 31/77, opp defence middle 44/104, with Cooper Flagg 50/87, without Kyrie Irving 71/112, without P.J. Washington 32/49"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.039,
+   "ev": -0.0441,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 11.5,
    "opp": "GS",
@@ -4368,7 +4368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Naji Marshall under 11.5 pts (@ GS): p=0.517 (raw 0.514) vs DraftKings implied 0.538 EV -0.039 @ DraftKings | career 185/318, season 13/24, last5 3/5, last10 6/10, vs GS 6/12, away 81/157, month 12 past seasons 24/48, rest 2+ days 46/77, opp defence middle 60/104, with Cooper Flagg 37/87, without Kyrie Irving 41/112, without P.J. Washington 17/49"
+   "text": "[research] Naji Marshall under 11.5 pts (@ GS): p=0.517 (raw 0.514) vs DraftKings implied 0.540 EV -0.044 @ DraftKings | career 185/318, season 13/24, last5 3/5, last10 6/10, vs GS 6/12, away 81/157, month 12 past seasons 24/48, rest 2+ days 46/77, opp defence middle 60/104, with Cooper Flagg 37/87, without Kyrie Irving 41/112, without P.J. Washington 17/49"
   },
   {
    "book": "DraftKings",
@@ -4563,17 +4563,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4461,
+   "ev": -0.4323,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6211,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T02:05:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.344,
    "prob_raw": 0.2991,
    "side": "over",
@@ -4647,22 +4647,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Williams over 3.5 ast (vs DAL): p=0.344 (raw 0.299) vs DraftKings implied 0.621 EV -0.446 @ DraftKings | career 49/138, season 3/21, last5 0/5, last10 1/10, home 24/68, month 12 past seasons 6/12, rest 1 day 26/67, opp defence middle 19/44, with Brandin Podziemski 2/19, with Yaxel Lendeborg 3/21, with Stephen Curry 1/14"
+   "text": "[research] Brandon Williams over 3.5 ast (vs DAL): p=0.344 (raw 0.299) vs DraftKings implied 0.606 EV -0.432 @ DraftKings | career 49/138, season 3/21, last5 0/5, last10 1/10, home 24/68, month 12 past seasons 6/12, rest 1 day 26/67, opp defence middle 19/44, with Brandin Podziemski 2/19, with Yaxel Lendeborg 3/21, with Stephen Curry 1/14"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.073,
+   "ev": 0.0997,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6211,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T02:05:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.6665,
    "prob_raw": 0.7009,
    "side": "under",
@@ -4736,7 +4736,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Williams under 3.5 ast (vs DAL): p=0.666 (raw 0.701) vs DraftKings implied 0.621 EV +0.073 @ DraftKings | career 89/138, season 18/21, last5 5/5, last10 9/10, home 44/68, month 12 past seasons 6/12, rest 1 day 41/67, opp defence middle 25/44, with Brandin Podziemski 17/19, with Yaxel Lendeborg 18/21, with Stephen Curry 13/14"
+   "text": "[research] Brandon Williams under 3.5 ast (vs DAL): p=0.666 (raw 0.701) vs DraftKings implied 0.606 EV +0.100 @ DraftKings | career 89/138, season 18/21, last5 5/5, last10 9/10, home 44/68, month 12 past seasons 6/12, rest 1 day 41/67, opp defence middle 25/44, with Brandin Podziemski 17/19, with Yaxel Lendeborg 18/21, with Stephen Curry 13/14"
   },
   {
    "book": "DraftKings",
@@ -4929,7 +4929,7 @@
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3393,
    "prob_raw": 0.2934,
    "side": "over",
@@ -5024,7 +5024,7 @@
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.6712,
    "prob_raw": 0.7066,
    "side": "under",
@@ -5299,17 +5299,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4528,
+   "ev": -0.4616,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5348,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:32:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.2926,
    "prob_raw": 0.2397,
    "side": "over",
@@ -5389,22 +5389,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Charles Bassey over 11.5 pts (vs DAL): p=0.293 (raw 0.240) vs DraftKings implied 0.535 EV -0.453 @ DraftKings | career 20/128, season 10/26, last5 2/5, last10 6/10, vs DAL 1/5, home 12/68, month 12 past seasons 2/23, rest 1 day 12/63, opp defence middle 4/38, with Brandin Podziemski 13/31, with Yaxel Lendeborg 10/26, with Stephen Curry 8/19"
+   "text": "[research] Charles Bassey over 11.5 pts (vs DAL): p=0.293 (raw 0.240) vs DraftKings implied 0.543 EV -0.462 @ DraftKings | career 20/128, season 10/26, last5 2/5, last10 6/10, vs DAL 1/5, home 12/68, month 12 past seasons 2/23, rest 1 day 12/63, opp defence middle 4/38, with Brandin Podziemski 13/31, with Yaxel Lendeborg 10/26, with Stephen Curry 8/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.3408,
+   "ev": 0.3193,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5348,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:32:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.717,
    "prob_raw": 0.7603,
    "side": "under",
@@ -5484,22 +5484,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Charles Bassey under 11.5 pts (vs DAL): p=0.717 (raw 0.760) vs DraftKings implied 0.535 EV +0.341 @ DraftKings | career 108/128, season 16/26, last5 3/5, last10 4/10, vs DAL 4/5, home 56/68, month 12 past seasons 21/23, rest 1 day 51/63, opp defence middle 34/38, with Brandin Podziemski 18/31, with Yaxel Lendeborg 16/26, with Stephen Curry 11/19"
+   "text": "[research] Charles Bassey under 11.5 pts (vs DAL): p=0.717 (raw 0.760) vs DraftKings implied 0.543 EV +0.319 @ DraftKings | career 108/128, season 16/26, last5 3/5, last10 4/10, vs DAL 4/5, home 56/68, month 12 past seasons 21/23, rest 1 day 51/63, opp defence middle 34/38, with Brandin Podziemski 18/31, with Yaxel Lendeborg 16/26, with Stephen Curry 11/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4651,
+   "ev": -0.4315,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 8.5,
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3056,
    "prob_raw": 0.2545,
    "side": "over",
@@ -5579,22 +5579,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Charles Bassey over 8.5 reb (vs DAL): p=0.306 (raw 0.255) vs DraftKings implied 0.571 EV -0.465 @ DraftKings | career 25/128, season 8/26, last5 1/5, last10 4/10, vs DAL 0/5, home 17/68, month 12 past seasons 5/23, rest 1 day 15/63, opp defence middle 13/42, with Brandin Podziemski 10/31, with Yaxel Lendeborg 8/26, with Stephen Curry 5/19"
+   "text": "[research] Charles Bassey over 8.5 reb (vs DAL): p=0.306 (raw 0.255) vs DraftKings implied 0.538 EV -0.431 @ DraftKings | career 25/128, season 8/26, last5 1/5, last10 4/10, vs DAL 0/5, home 17/68, month 12 past seasons 5/23, rest 1 day 15/63, opp defence middle 13/42, with Brandin Podziemski 10/31, with Yaxel Lendeborg 8/26, with Stephen Curry 5/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2324,
+   "ev": 0.3099,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 8.5,
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.7042,
    "prob_raw": 0.7455,
    "side": "under",
@@ -5674,22 +5674,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Charles Bassey under 8.5 reb (vs DAL): p=0.704 (raw 0.746) vs DraftKings implied 0.571 EV +0.232 @ DraftKings | career 103/128, season 18/26, last5 4/5, last10 6/10, vs DAL 5/5, home 51/68, month 12 past seasons 18/23, rest 1 day 48/63, opp defence middle 29/42, with Brandin Podziemski 21/31, with Yaxel Lendeborg 18/26, with Stephen Curry 14/19"
+   "text": "[research] Charles Bassey under 8.5 reb (vs DAL): p=0.704 (raw 0.746) vs DraftKings implied 0.538 EV +0.310 @ DraftKings | career 103/128, season 18/26, last5 4/5, last10 6/10, vs DAL 5/5, home 51/68, month 12 past seasons 18/23, rest 1 day 48/63, opp defence middle 29/42, with Brandin Podziemski 21/31, with Yaxel Lendeborg 18/26, with Stephen Curry 14/19"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.1955,
+   "ev": -0.2006,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:01:00Z",
    "prob": 0.5059,
    "prob_raw": 0.5001,
    "side": "over",
@@ -5769,22 +5769,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Santi Aldama over 1.5 ast (@ GS): p=0.506 (raw 0.500) vs DraftKings implied 0.629 EV -0.196 @ DraftKings | career 149/276, season 5/18, last5 3/5, last10 5/10, vs GS 6/13, away 78/139, month 12 past seasons 28/50, rest 2+ days 41/78, opp defence soft 46/83, with Cooper Flagg 5/18, without Kyrie Irving 4/4, without P.J. Washington 2/5"
+   "text": "[research] Santi Aldama over 1.5 ast (@ GS): p=0.506 (raw 0.500) vs DraftKings implied 0.633 EV -0.201 @ DraftKings | career 149/276, season 5/18, last5 3/5, last10 5/10, vs GS 6/13, away 78/139, month 12 past seasons 28/50, rest 2+ days 41/78, opp defence soft 46/83, with Cooper Flagg 5/18, without Kyrie Irving 4/4, without P.J. Washington 2/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.1958,
+   "ev": -0.2008,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:01:00Z",
    "prob": 0.5058,
    "prob_raw": 0.4999,
    "side": "under",
@@ -5864,16 +5864,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Santi Aldama under 1.5 ast (@ GS): p=0.506 (raw 0.500) vs DraftKings implied 0.629 EV -0.196 @ DraftKings | career 127/276, season 13/18, last5 2/5, last10 5/10, vs GS 7/13, away 61/139, month 12 past seasons 22/50, rest 2+ days 37/78, opp defence soft 37/83, with Cooper Flagg 13/18, without Kyrie Irving 0/4, without P.J. Washington 3/5"
+   "text": "[research] Santi Aldama under 1.5 ast (@ GS): p=0.506 (raw 0.500) vs DraftKings implied 0.633 EV -0.201 @ DraftKings | career 127/276, season 13/18, last5 2/5, last10 5/10, vs GS 7/13, away 61/139, month 12 past seasons 22/50, rest 2+ days 37/78, opp defence soft 37/83, with Cooper Flagg 13/18, without Kyrie Irving 0/4, without P.J. Washington 3/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.3106,
+   "ev": -0.3149,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.625,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
@@ -5959,16 +5959,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Santi Aldama over 1.5 fg3m (@ GS): p=0.428 (raw 0.402) vs DraftKings implied 0.621 EV -0.311 @ DraftKings | career 121/276, season 4/18, last5 2/5, last10 2/10, vs GS 7/13, away 56/139, month 12 past seasons 26/50, rest 2+ days 37/78, opp defence middle 36/87, with Cooper Flagg 4/18, without Kyrie Irving 1/4, without P.J. Washington 1/5"
+   "text": "[research] Santi Aldama over 1.5 fg3m (@ GS): p=0.428 (raw 0.402) vs DraftKings implied 0.625 EV -0.315 @ DraftKings | career 121/276, season 4/18, last5 2/5, last10 2/10, vs GS 7/13, away 56/139, month 12 past seasons 26/50, rest 2+ days 37/78, opp defence middle 36/87, with Cooper Flagg 4/18, without Kyrie Irving 1/4, without P.J. Washington 1/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0609,
+   "ev": -0.0668,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6211,
+   "implied": 0.625,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
@@ -6054,7 +6054,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Santi Aldama under 1.5 fg3m (@ GS): p=0.583 (raw 0.598) vs DraftKings implied 0.621 EV -0.061 @ DraftKings | career 155/276, season 14/18, last5 3/5, last10 8/10, vs GS 6/13, away 83/139, month 12 past seasons 24/50, rest 2+ days 41/78, opp defence middle 51/87, with Cooper Flagg 14/18, without Kyrie Irving 3/4, without P.J. Washington 4/5"
+   "text": "[research] Santi Aldama under 1.5 fg3m (@ GS): p=0.583 (raw 0.598) vs DraftKings implied 0.625 EV -0.067 @ DraftKings | career 155/276, season 14/18, last5 3/5, last10 8/10, vs GS 6/13, away 83/139, month 12 past seasons 24/50, rest 2+ days 41/78, opp defence middle 51/87, with Cooper Flagg 14/18, without Kyrie Irving 3/4, without P.J. Washington 4/5"
   },
   {
    "book": "DraftKings",
@@ -6069,7 +6069,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4268,
    "prob_raw": 0.4,
    "side": "over",
@@ -6164,7 +6164,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.5847,
    "prob_raw": 0.6,
    "side": "under",
@@ -6449,7 +6449,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:07:00Z",
    "prob": 0.5489,
    "prob_raw": 0.5548,
    "side": "over",
@@ -6544,7 +6544,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:07:00Z",
    "prob": 0.4628,
    "prob_raw": 0.4452,
    "side": "under",
@@ -7009,17 +7009,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.5846,
+   "ev": -0.5946,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.2502,
    "prob_raw": 0.1935,
    "side": "over",
@@ -7099,22 +7099,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 5.5 ast (vs DAL): p=0.250 (raw 0.194) vs DraftKings implied 0.602 EV -0.585 @ DraftKings | career 50/261, season 6/26, last5 1/5, last10 2/10, vs DAL 3/12, home 26/127, month 12 past seasons 7/38, rest 1 day 25/154, opp defence middle 11/62, with Yaxel Lendeborg 6/26, with Stephen Curry 29/189, without Draymond Green 13/54"
+   "text": "[research] Brandin Podziemski over 5.5 ast (vs DAL): p=0.250 (raw 0.194) vs DraftKings implied 0.617 EV -0.595 @ DraftKings | career 50/261, season 6/26, last5 1/5, last10 2/10, vs DAL 3/12, home 26/127, month 12 past seasons 7/38, rest 1 day 25/154, opp defence middle 11/62, with Yaxel Lendeborg 6/26, with Stephen Curry 29/189, without Draymond Green 13/54"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2591,
+   "ev": 0.2288,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.7585,
    "prob_raw": 0.8065,
    "side": "under",
@@ -7194,22 +7194,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 5.5 ast (vs DAL): p=0.758 (raw 0.806) vs DraftKings implied 0.602 EV +0.259 @ DraftKings | career 211/261, season 20/26, last5 4/5, last10 8/10, vs DAL 9/12, home 101/127, month 12 past seasons 31/38, rest 1 day 129/154, opp defence middle 51/62, with Yaxel Lendeborg 20/26, with Stephen Curry 160/189, without Draymond Green 41/54"
+   "text": "[research] Brandin Podziemski under 5.5 ast (vs DAL): p=0.758 (raw 0.806) vs DraftKings implied 0.617 EV +0.229 @ DraftKings | career 211/261, season 20/26, last5 4/5, last10 8/10, vs DAL 9/12, home 101/127, month 12 past seasons 31/38, rest 1 day 129/154, opp defence middle 51/62, with Yaxel Lendeborg 20/26, with Stephen Curry 160/189, without Draymond Green 41/54"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.3173,
+   "ev": -0.3814,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3772,
    "prob_raw": 0.3388,
    "side": "over",
@@ -7289,22 +7289,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 2.5 fg3m (vs DAL): p=0.377 (raw 0.339) vs DraftKings implied 0.552 EV -0.317 @ DraftKings | career 69/261, season 16/26, last5 2/5, last10 7/10, vs DAL 2/12, home 37/127, month 12 past seasons 7/38, rest 1 day 47/154, opp defence middle 28/75, with Yaxel Lendeborg 16/26, with Stephen Curry 42/189, without Draymond Green 17/54"
+   "text": "[research] Brandin Podziemski over 2.5 fg3m (vs DAL): p=0.377 (raw 0.339) vs DraftKings implied 0.610 EV -0.381 @ DraftKings | career 69/261, season 16/26, last5 2/5, last10 7/10, vs DAL 2/12, home 37/127, month 12 past seasons 7/38, rest 1 day 47/154, opp defence middle 28/75, with Yaxel Lendeborg 16/26, with Stephen Curry 42/189, without Draymond Green 17/54"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.1471,
+   "ev": 0.0394,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.6338,
    "prob_raw": 0.6612,
    "side": "under",
@@ -7384,7 +7384,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 2.5 fg3m (vs DAL): p=0.634 (raw 0.661) vs DraftKings implied 0.552 EV +0.147 @ DraftKings | career 192/261, season 10/26, last5 3/5, last10 3/10, vs DAL 10/12, home 90/127, month 12 past seasons 31/38, rest 1 day 107/154, opp defence middle 47/75, with Yaxel Lendeborg 10/26, with Stephen Curry 147/189, without Draymond Green 37/54"
+   "text": "[research] Brandin Podziemski under 2.5 fg3m (vs DAL): p=0.634 (raw 0.661) vs DraftKings implied 0.610 EV +0.039 @ DraftKings | career 192/261, season 10/26, last5 3/5, last10 3/10, vs DAL 10/12, home 90/127, month 12 past seasons 31/38, rest 1 day 107/154, opp defence middle 47/75, with Yaxel Lendeborg 10/26, with Stephen Curry 147/189, without Draymond Green 37/54"
   },
   {
    "book": "DraftKings",
@@ -7959,17 +7959,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.2123,
+   "ev": -0.2491,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4607,
    "prob_raw": 0.4426,
    "side": "over",
@@ -8049,22 +8049,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 5.5 reb (vs DAL): p=0.461 (raw 0.443) vs DraftKings implied 0.585 EV -0.212 @ DraftKings | career 118/261, season 12/26, last5 3/5, last10 5/10, vs DAL 5/12, home 56/127, month 12 past seasons 16/38, rest 1 day 67/154, opp defence middle 36/81, with Yaxel Lendeborg 12/26, with Stephen Curry 76/189, without Draymond Green 25/54"
+   "text": "[research] Brandin Podziemski over 5.5 reb (vs DAL): p=0.461 (raw 0.443) vs DraftKings implied 0.614 EV -0.249 @ DraftKings | career 118/261, season 12/26, last5 3/5, last10 5/10, vs DAL 5/12, home 56/127, month 12 past seasons 16/38, rest 1 day 67/154, opp defence middle 36/81, with Yaxel Lendeborg 12/26, with Stephen Curry 76/189, without Draymond Green 25/54"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0578,
+   "ev": -0.1019,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 5.5,
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.551,
    "prob_raw": 0.5574,
    "side": "under",
@@ -8144,7 +8144,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 5.5 reb (vs DAL): p=0.551 (raw 0.557) vs DraftKings implied 0.585 EV -0.058 @ DraftKings | career 143/261, season 14/26, last5 2/5, last10 5/10, vs DAL 7/12, home 71/127, month 12 past seasons 22/38, rest 1 day 87/154, opp defence middle 45/81, with Yaxel Lendeborg 14/26, with Stephen Curry 113/189, without Draymond Green 29/54"
+   "text": "[research] Brandin Podziemski under 5.5 reb (vs DAL): p=0.551 (raw 0.557) vs DraftKings implied 0.614 EV -0.102 @ DraftKings | career 143/261, season 14/26, last5 2/5, last10 5/10, vs DAL 7/12, home 71/127, month 12 past seasons 22/38, rest 1 day 87/154, opp defence middle 45/81, with Yaxel Lendeborg 14/26, with Stephen Curry 113/189, without Draymond Green 29/54"
   },
   {
    "book": "DraftKings",
@@ -9217,17 +9217,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4907,
+   "ev": -0.4971,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T01:59:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3203,
    "prob_raw": 0.2713,
    "side": "over",
@@ -9307,22 +9307,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Gui Santos over 2.5 ast (vs DAL): p=0.320 (raw 0.271) vs DraftKings implied 0.629 EV -0.491 @ DraftKings | career 49/185, season 9/25, last5 3/5, last10 5/10, vs DAL 2/5, home 15/84, month 12 past seasons 1/15, rest 1 day 31/90, opp defence middle 13/45, with Brandin Podziemski 43/166, with Yaxel Lendeborg 9/25, with Stephen Curry 23/123"
+   "text": "[research] Gui Santos over 2.5 ast (vs DAL): p=0.320 (raw 0.271) vs DraftKings implied 0.637 EV -0.497 @ DraftKings | career 49/185, season 9/25, last5 3/5, last10 5/10, vs DAL 2/5, home 15/84, month 12 past seasons 1/15, rest 1 day 31/90, opp defence middle 13/45, with Brandin Podziemski 43/166, with Yaxel Lendeborg 9/25, with Stephen Curry 23/123"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.0968,
+   "ev": 0.083,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 2.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T01:59:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.6898,
    "prob_raw": 0.7287,
    "side": "under",
@@ -9402,7 +9402,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Gui Santos under 2.5 ast (vs DAL): p=0.690 (raw 0.729) vs DraftKings implied 0.629 EV +0.097 @ DraftKings | career 136/185, season 16/25, last5 2/5, last10 5/10, vs DAL 3/5, home 69/84, month 12 past seasons 14/15, rest 1 day 59/90, opp defence middle 32/45, with Brandin Podziemski 123/166, with Yaxel Lendeborg 16/25, with Stephen Curry 100/123"
+   "text": "[research] Gui Santos under 2.5 ast (vs DAL): p=0.690 (raw 0.729) vs DraftKings implied 0.637 EV +0.083 @ DraftKings | career 136/185, season 16/25, last5 2/5, last10 5/10, vs DAL 3/5, home 69/84, month 12 past seasons 14/15, rest 1 day 59/90, opp defence middle 32/45, with Brandin Podziemski 123/166, with Yaxel Lendeborg 16/25, with Stephen Curry 100/123"
   },
   {
    "book": "DraftKings",
@@ -9597,17 +9597,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.63,
+   "ev": -0.6064,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.2357,
    "prob_raw": 0.1782,
    "side": "over",
@@ -9687,22 +9687,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Gui Santos over 1.5 fg3m (vs DAL): p=0.236 (raw 0.178) vs DraftKings implied 0.637 EV -0.630 @ DraftKings | career 34/185, season 5/25, last5 1/5, last10 3/10, vs DAL 0/5, home 17/84, month 12 past seasons 3/15, rest 1 day 14/90, opp defence middle 10/54, with Brandin Podziemski 30/166, with Yaxel Lendeborg 5/25, with Stephen Curry 15/123"
+   "text": "[research] Gui Santos over 1.5 fg3m (vs DAL): p=0.236 (raw 0.178) vs DraftKings implied 0.599 EV -0.606 @ DraftKings | career 34/185, season 5/25, last5 1/5, last10 3/10, vs DAL 0/5, home 17/84, month 12 past seasons 3/15, rest 1 day 14/90, opp defence middle 10/54, with Brandin Podziemski 30/166, with Yaxel Lendeborg 5/25, with Stephen Curry 15/123"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2131,
+   "ev": 0.2904,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 1.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.7727,
    "prob_raw": 0.8218,
    "side": "under",
@@ -9782,7 +9782,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Gui Santos under 1.5 fg3m (vs DAL): p=0.773 (raw 0.822) vs DraftKings implied 0.637 EV +0.213 @ DraftKings | career 151/185, season 20/25, last5 4/5, last10 7/10, vs DAL 5/5, home 67/84, month 12 past seasons 12/15, rest 1 day 76/90, opp defence middle 44/54, with Brandin Podziemski 136/166, with Yaxel Lendeborg 20/25, with Stephen Curry 108/123"
+   "text": "[research] Gui Santos under 1.5 fg3m (vs DAL): p=0.773 (raw 0.822) vs DraftKings implied 0.599 EV +0.290 @ DraftKings | career 151/185, season 20/25, last5 4/5, last10 7/10, vs DAL 5/5, home 67/84, month 12 past seasons 12/15, rest 1 day 76/90, opp defence middle 44/54, with Brandin Podziemski 136/166, with Yaxel Lendeborg 20/25, with Stephen Curry 108/123"
   },
   {
    "book": "DraftKings",
@@ -9977,17 +9977,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4572,
+   "ev": -0.4391,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T00:10:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3015,
    "prob_raw": 0.2498,
    "side": "over",
@@ -10067,22 +10067,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Gui Santos over 11.5 pts (vs DAL): p=0.301 (raw 0.250) vs DraftKings implied 0.556 EV -0.457 @ DraftKings | career 45/185, season 9/25, last5 2/5, last10 4/10, vs DAL 1/5, home 18/84, month 12 past seasons 2/15, rest 1 day 23/90, opp defence middle 15/54, with Brandin Podziemski 41/166, with Yaxel Lendeborg 9/25, with Stephen Curry 16/123"
+   "text": "[research] Gui Santos over 11.5 pts (vs DAL): p=0.301 (raw 0.250) vs DraftKings implied 0.538 EV -0.439 @ DraftKings | career 45/185, season 9/25, last5 2/5, last10 4/10, vs DAL 1/5, home 18/84, month 12 past seasons 2/15, rest 1 day 23/90, opp defence middle 15/54, with Brandin Podziemski 41/166, with Yaxel Lendeborg 9/25, with Stephen Curry 16/123"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2749,
+   "ev": 0.3174,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T00:10:00Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.7083,
    "prob_raw": 0.7502,
    "side": "under",
@@ -10162,22 +10162,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Gui Santos under 11.5 pts (vs DAL): p=0.708 (raw 0.750) vs DraftKings implied 0.556 EV +0.275 @ DraftKings | career 140/185, season 16/25, last5 3/5, last10 6/10, vs DAL 4/5, home 66/84, month 12 past seasons 13/15, rest 1 day 67/90, opp defence middle 39/54, with Brandin Podziemski 125/166, with Yaxel Lendeborg 16/25, with Stephen Curry 107/123"
+   "text": "[research] Gui Santos under 11.5 pts (vs DAL): p=0.708 (raw 0.750) vs DraftKings implied 0.538 EV +0.317 @ DraftKings | career 140/185, season 16/25, last5 3/5, last10 6/10, vs DAL 4/5, home 66/84, month 12 past seasons 13/15, rest 1 day 67/90, opp defence middle 39/54, with Brandin Podziemski 125/166, with Yaxel Lendeborg 16/25, with Stephen Curry 107/123"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.395,
+   "ev": -0.4227,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3457,
    "prob_raw": 0.301,
    "side": "over",
@@ -10257,22 +10257,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Gui Santos over 4.5 reb (vs DAL): p=0.346 (raw 0.301) vs DraftKings implied 0.571 EV -0.395 @ DraftKings | career 56/185, season 9/25, last5 1/5, last10 3/10, vs DAL 4/5, home 21/84, month 12 past seasons 3/15, rest 1 day 33/90, opp defence middle 15/53, with Brandin Podziemski 47/166, with Yaxel Lendeborg 9/25, with Stephen Curry 29/123"
+   "text": "[research] Gui Santos over 4.5 reb (vs DAL): p=0.346 (raw 0.301) vs DraftKings implied 0.599 EV -0.423 @ DraftKings | career 56/185, season 9/25, last5 1/5, last10 3/10, vs DAL 4/5, home 21/84, month 12 past seasons 3/15, rest 1 day 33/90, opp defence middle 15/53, with Brandin Podziemski 47/166, with Yaxel Lendeborg 9/25, with Stephen Curry 29/123"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.1635,
+   "ev": 0.1103,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.6648,
    "prob_raw": 0.699,
    "side": "under",
@@ -10352,7 +10352,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Gui Santos under 4.5 reb (vs DAL): p=0.665 (raw 0.699) vs DraftKings implied 0.571 EV +0.164 @ DraftKings | career 129/185, season 16/25, last5 4/5, last10 7/10, vs DAL 1/5, home 63/84, month 12 past seasons 12/15, rest 1 day 57/90, opp defence middle 38/53, with Brandin Podziemski 119/166, with Yaxel Lendeborg 16/25, with Stephen Curry 94/123"
+   "text": "[research] Gui Santos under 4.5 reb (vs DAL): p=0.665 (raw 0.699) vs DraftKings implied 0.599 EV +0.110 @ DraftKings | career 129/185, season 16/25, last5 4/5, last10 7/10, vs DAL 1/5, home 63/84, month 12 past seasons 12/15, rest 1 day 57/90, opp defence middle 38/53, with Brandin Podziemski 119/166, with Yaxel Lendeborg 16/25, with Stephen Curry 94/123"
   },
   {
    "book": "DraftKings",
@@ -11117,17 +11117,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4526,
+   "ev": -0.4405,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 29.5,
    "opp": "GS",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-23T02:37:05Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.3041,
    "prob_raw": 0.2527,
    "side": "over",
@@ -11207,22 +11207,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cooper Flagg over 29.5 pts (@ GS): p=0.304 (raw 0.253) vs DraftKings implied 0.556 EV -0.453 @ DraftKings | career 20/96, season 9/26, last5 3/5, last10 5/10, vs GS 2/4, away 7/48, month 12 past seasons 2/13, rest 2+ days 7/26, opp defence middle 9/32, without Kyrie Irving 14/76, without P.J. Washington 8/26, with Zaccharie Risacher 9/26"
+   "text": "[research] Cooper Flagg over 29.5 pts (@ GS): p=0.304 (raw 0.253) vs DraftKings implied 0.543 EV -0.441 @ DraftKings | career 20/96, season 9/26, last5 3/5, last10 5/10, vs GS 2/4, away 7/48, month 12 past seasons 2/13, rest 2+ days 7/26, opp defence middle 9/32, without Kyrie Irving 14/76, without P.J. Washington 8/26, with Zaccharie Risacher 9/26"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2704,
+   "ev": 0.2986,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 29.5,
    "opp": "GS",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-23T02:37:05Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.7058,
    "prob_raw": 0.7473,
    "side": "under",
@@ -11302,7 +11302,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cooper Flagg under 29.5 pts (@ GS): p=0.706 (raw 0.747) vs DraftKings implied 0.556 EV +0.270 @ DraftKings | career 76/96, season 17/26, last5 2/5, last10 5/10, vs GS 2/4, away 41/48, month 12 past seasons 11/13, rest 2+ days 19/26, opp defence middle 23/32, without Kyrie Irving 62/76, without P.J. Washington 18/26, with Zaccharie Risacher 17/26"
+   "text": "[research] Cooper Flagg under 29.5 pts (@ GS): p=0.706 (raw 0.747) vs DraftKings implied 0.543 EV +0.299 @ DraftKings | career 76/96, season 17/26, last5 2/5, last10 5/10, vs GS 2/4, away 41/48, month 12 past seasons 11/13, rest 2+ days 19/26, opp defence middle 23/32, without Kyrie Irving 62/76, without P.J. Washington 18/26, with Zaccharie Risacher 17/26"
   },
   {
    "book": "DraftKings",
@@ -11675,17 +11675,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.2976,
+   "ev": -0.289,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4283,
    "prob_raw": 0.4019,
    "side": "over",
@@ -11759,22 +11759,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 4.5 ast (vs DAL): p=0.428 (raw 0.402) vs DraftKings implied 0.610 EV -0.298 @ DraftKings | career 11/28, season 11/28, last5 2/5, last10 4/10, vs DAL 0/1, home 6/12, rest 1 day 6/18, opp defence middle 0/3, with Brandin Podziemski 10/26, with Stephen Curry 7/16, without Draymond Green 6/7"
+   "text": "[research] Yaxel Lendeborg over 4.5 ast (vs DAL): p=0.428 (raw 0.402) vs DraftKings implied 0.602 EV -0.289 @ DraftKings | career 11/28, season 11/28, last5 2/5, last10 4/10, vs DAL 0/1, home 6/12, rest 1 day 6/18, opp defence middle 0/3, with Brandin Podziemski 10/26, with Stephen Curry 7/16, without Draymond Green 6/7"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0436,
+   "ev": -0.032,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 4.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.5832,
    "prob_raw": 0.5981,
    "side": "under",
@@ -11848,7 +11848,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 4.5 ast (vs DAL): p=0.583 (raw 0.598) vs DraftKings implied 0.610 EV -0.044 @ DraftKings | career 17/28, season 17/28, last5 3/5, last10 6/10, vs DAL 1/1, home 6/12, rest 1 day 12/18, opp defence middle 3/3, with Brandin Podziemski 16/26, with Stephen Curry 9/16, without Draymond Green 1/7"
+   "text": "[research] Yaxel Lendeborg under 4.5 ast (vs DAL): p=0.583 (raw 0.598) vs DraftKings implied 0.602 EV -0.032 @ DraftKings | career 17/28, season 17/28, last5 3/5, last10 6/10, vs DAL 1/1, home 6/12, rest 1 day 12/18, opp defence middle 3/3, with Brandin Podziemski 16/26, with Stephen Curry 9/16, without Draymond Green 1/7"
   },
   {
    "book": "DraftKings",
@@ -12387,17 +12387,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0968,
+   "ev": -0.092,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 20.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4856,
    "prob_raw": 0.4742,
    "side": "over",
@@ -12471,22 +12471,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 20.5 pts (vs DAL): p=0.486 (raw 0.474) vs DraftKings implied 0.538 EV -0.097 @ DraftKings | career 13/28, season 13/28, last5 2/5, last10 5/10, vs DAL 0/1, home 6/12, rest 1 day 10/18, opp defence middle 3/8, with Brandin Podziemski 12/26, with Stephen Curry 8/16, without Draymond Green 5/7"
+   "text": "[research] Yaxel Lendeborg over 20.5 pts (vs DAL): p=0.486 (raw 0.474) vs DraftKings implied 0.535 EV -0.092 @ DraftKings | career 13/28, season 13/28, last5 2/5, last10 5/10, vs DAL 0/1, home 6/12, rest 1 day 10/18, opp defence middle 3/8, with Brandin Podziemski 12/26, with Stephen Curry 8/16, without Draymond Green 5/7"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.0214,
+   "ev": -0.0161,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 20.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.5262,
    "prob_raw": 0.5258,
    "side": "under",
@@ -12560,7 +12560,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 20.5 pts (vs DAL): p=0.526 (raw 0.526) vs DraftKings implied 0.538 EV -0.021 @ DraftKings | career 15/28, season 15/28, last5 3/5, last10 5/10, vs DAL 1/1, home 6/12, rest 1 day 8/18, opp defence middle 5/8, with Brandin Podziemski 14/26, with Stephen Curry 8/16, without Draymond Green 2/7"
+   "text": "[research] Yaxel Lendeborg under 20.5 pts (vs DAL): p=0.526 (raw 0.526) vs DraftKings implied 0.535 EV -0.016 @ DraftKings | career 15/28, season 15/28, last5 3/5, last10 5/10, vs DAL 1/1, home 6/12, rest 1 day 8/18, opp defence middle 5/8, with Brandin Podziemski 14/26, with Stephen Curry 8/16, without Draymond Green 2/7"
   },
   {
    "book": "DraftKings",
@@ -12743,17 +12743,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.033,
+   "ev": -0.0772,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 7.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.5526,
    "prob_raw": 0.5595,
    "side": "over",
@@ -12827,22 +12827,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 7.5 reb (vs DAL): p=0.553 (raw 0.559) vs DraftKings implied 0.571 EV -0.033 @ DraftKings | career 16/28, season 16/28, last5 1/5, last10 5/10, vs DAL 0/1, home 8/12, rest 1 day 8/18, opp defence middle 6/11, with Brandin Podziemski 15/26, with Stephen Curry 9/16, without Draymond Green 3/7"
+   "text": "[research] Yaxel Lendeborg over 7.5 reb (vs DAL): p=0.553 (raw 0.559) vs DraftKings implied 0.599 EV -0.077 @ DraftKings | career 16/28, season 16/28, last5 1/5, last10 5/10, vs DAL 0/1, home 8/12, rest 1 day 8/18, opp defence middle 6/11, with Brandin Podziemski 15/26, with Stephen Curry 9/16, without Draymond Green 3/7"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.1967,
+   "ev": -0.2334,
    "fair": null,
    "game_id": "401910171",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 7.5,
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T02:52:44Z",
+   "price_observed_at": "2026-12-23T03:21:13Z",
    "prob": 0.4591,
    "prob_raw": 0.4405,
    "side": "under",
@@ -12916,7 +12916,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 7.5 reb (vs DAL): p=0.459 (raw 0.441) vs DraftKings implied 0.571 EV -0.197 @ DraftKings | career 12/28, season 12/28, last5 4/5, last10 5/10, vs DAL 1/1, home 4/12, rest 1 day 10/18, opp defence middle 5/11, with Brandin Podziemski 11/26, with Stephen Curry 7/16, without Draymond Green 4/7"
+   "text": "[research] Yaxel Lendeborg under 7.5 reb (vs DAL): p=0.459 (raw 0.441) vs DraftKings implied 0.599 EV -0.233 @ DraftKings | career 12/28, season 12/28, last5 4/5, last10 5/10, vs DAL 1/1, home 4/12, rest 1 day 10/18, opp defence middle 5/11, with Brandin Podziemski 11/26, with Stephen Curry 7/16, without Draymond Green 4/7"
   },
   {
    "book": "DraftKings",
@@ -13111,11 +13111,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4075,
+   "ev": -0.3931,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
@@ -13201,16 +13201,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Zaccharie Risacher over 1.5 fg3m (@ GS): p=0.359 (raw 0.317) vs DraftKings implied 0.606 EV -0.407 @ DraftKings | career 64/173, season 5/27, last5 2/5, last10 2/10, vs GS 3/4, away 32/86, month 12 past seasons 8/26, rest 2+ days 17/46, opp defence middle 20/52, with Cooper Flagg 5/26, without Kyrie Irving 2/7, without P.J. Washington 1/5"
+   "text": "[research] Zaccharie Risacher over 1.5 fg3m (@ GS): p=0.359 (raw 0.317) vs DraftKings implied 0.592 EV -0.393 @ DraftKings | career 64/173, season 5/27, last5 2/5, last10 2/10, vs GS 3/4, away 32/86, month 12 past seasons 8/26, rest 2+ days 17/46, opp defence middle 20/52, with Cooper Flagg 5/26, without Kyrie Irving 2/7, without P.J. Washington 1/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.0752,
+   "ev": 0.1013,
    "fair": null,
    "game_id": "401910171",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
@@ -13296,7 +13296,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Zaccharie Risacher under 1.5 fg3m (@ GS): p=0.652 (raw 0.683) vs DraftKings implied 0.606 EV +0.075 @ DraftKings | career 109/173, season 22/27, last5 3/5, last10 8/10, vs GS 1/4, away 54/86, month 12 past seasons 18/26, rest 2+ days 29/46, opp defence middle 32/52, with Cooper Flagg 21/26, without Kyrie Irving 5/7, without P.J. Washington 4/5"
+   "text": "[research] Zaccharie Risacher under 1.5 fg3m (@ GS): p=0.652 (raw 0.683) vs DraftKings implied 0.592 EV +0.101 @ DraftKings | career 109/173, season 22/27, last5 3/5, last10 8/10, vs GS 1/4, away 54/86, month 12 past seasons 18/26, rest 2+ days 29/46, opp defence middle 32/52, with Cooper Flagg 21/26, without Kyrie Irving 5/7, without P.J. Washington 4/5"
   },
   {
    "book": "DraftKings",
@@ -14817,9 +14817,555 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Draymond Green under 4.5 reb (vs DAL): p=0.352 (raw 0.309) vs DraftKings implied 0.562 EV -0.373 @ DraftKings | career 88/313, season 11/21, last5 3/5, last10 5/10, vs DAL 4/13, home 40/153, month 12 past seasons 9/36, rest 2+ days 20/91, opp defence middle 29/94, with Brandin Podziemski 61/207, with Yaxel Lendeborg 11/21, with Stephen Curry 63/240"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": -0.2545,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.5587,
+   "k": 40.0,
+   "line": 12.5,
+   "opp": "DAL",
+   "player": "Brandon Williams",
+   "player_id": "4397040",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.4165,
+   "prob_raw": 0.3871,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 58,
+     "n": 138,
+     "rate": 0.42,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 21,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 29,
+     "n": 68,
+     "rate": 0.426,
+     "split": "home"
+    },
+    {
+     "hits": 4,
+     "n": 12,
+     "rate": 0.333,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 27,
+     "n": 67,
+     "rate": 0.403,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 22,
+     "n": 52,
+     "rate": 0.423,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 5,
+     "n": 19,
+     "rate": 0.263,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 7,
+     "n": 21,
+     "rate": 0.333,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 3,
+     "n": 14,
+     "rate": 0.214,
+     "split": "with Stephen Curry"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Brandon Williams over 12.5 pts (vs DAL): p=0.416 (raw 0.387) vs DraftKings implied 0.559 EV -0.255 @ DraftKings | career 58/138, season 7/21, last5 1/5, last10 3/10, home 29/68, month 12 past seasons 4/12, rest 1 day 27/67, opp defence middle 22/52, with Brandin Podziemski 5/19, with Yaxel Lendeborg 7/21, with Stephen Curry 3/14"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": 0.0649,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.5587,
+   "k": 40.0,
+   "line": 12.5,
+   "opp": "DAL",
+   "player": "Brandon Williams",
+   "player_id": "4397040",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.5949,
+   "prob_raw": 0.6129,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 80,
+     "n": 138,
+     "rate": 0.58,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 21,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 39,
+     "n": 68,
+     "rate": 0.574,
+     "split": "home"
+    },
+    {
+     "hits": 8,
+     "n": 12,
+     "rate": 0.667,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 40,
+     "n": 67,
+     "rate": 0.597,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 30,
+     "n": 52,
+     "rate": 0.577,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 14,
+     "n": 19,
+     "rate": 0.737,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 14,
+     "n": 21,
+     "rate": 0.667,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 11,
+     "n": 14,
+     "rate": 0.786,
+     "split": "with Stephen Curry"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Brandon Williams under 12.5 pts (vs DAL): p=0.595 (raw 0.613) vs DraftKings implied 0.559 EV +0.065 @ DraftKings | career 80/138, season 14/21, last5 4/5, last10 7/10, home 39/68, month 12 past seasons 8/12, rest 1 day 40/67, opp defence middle 30/52, with Brandin Podziemski 14/19, with Yaxel Lendeborg 14/21, with Stephen Curry 11/14"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": -0.4266,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.5348,
+   "k": 40.0,
+   "line": 17.5,
+   "opp": "DAL",
+   "player": "Brandin Podziemski",
+   "player_id": "4709138",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.3066,
+   "prob_raw": 0.2556,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 58,
+     "n": 261,
+     "rate": 0.222,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 26,
+     "rate": 0.462,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 12,
+     "rate": 0.083,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 29,
+     "n": 127,
+     "rate": 0.228,
+     "split": "home"
+    },
+    {
+     "hits": 6,
+     "n": 38,
+     "rate": 0.158,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 34,
+     "n": 154,
+     "rate": 0.221,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 15,
+     "n": 73,
+     "rate": 0.205,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 12,
+     "n": 26,
+     "rate": 0.462,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 35,
+     "n": 189,
+     "rate": 0.185,
+     "split": "with Stephen Curry"
+    },
+    {
+     "hits": 12,
+     "n": 54,
+     "rate": 0.222,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Brandin Podziemski over 17.5 pts (vs DAL): p=0.307 (raw 0.256) vs DraftKings implied 0.535 EV -0.427 @ DraftKings | career 58/261, season 12/26, last5 2/5, last10 5/10, vs DAL 1/12, home 29/127, month 12 past seasons 6/38, rest 1 day 34/154, opp defence middle 15/73, with Yaxel Lendeborg 12/26, with Stephen Curry 35/189, without Draymond Green 12/54"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": 0.3151,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.5348,
+   "k": 40.0,
+   "line": 17.5,
+   "opp": "DAL",
+   "player": "Brandin Podziemski",
+   "player_id": "4709138",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.7033,
+   "prob_raw": 0.7444,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 203,
+     "n": 261,
+     "rate": 0.778,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 26,
+     "rate": 0.538,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 11,
+     "n": 12,
+     "rate": 0.917,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 98,
+     "n": 127,
+     "rate": 0.772,
+     "split": "home"
+    },
+    {
+     "hits": 32,
+     "n": 38,
+     "rate": 0.842,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 120,
+     "n": 154,
+     "rate": 0.779,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 58,
+     "n": 73,
+     "rate": 0.795,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 14,
+     "n": 26,
+     "rate": 0.538,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 154,
+     "n": 189,
+     "rate": 0.815,
+     "split": "with Stephen Curry"
+    },
+    {
+     "hits": 42,
+     "n": 54,
+     "rate": 0.778,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Brandin Podziemski under 17.5 pts (vs DAL): p=0.703 (raw 0.744) vs DraftKings implied 0.535 EV +0.315 @ DraftKings | career 203/261, season 14/26, last5 3/5, last10 5/10, vs DAL 11/12, home 98/127, month 12 past seasons 32/38, rest 1 day 120/154, opp defence middle 58/73, with Yaxel Lendeborg 14/26, with Stephen Curry 154/189, without Draymond Green 42/54"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": -0.5639,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.6452,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "DAL",
+   "player": "Yaxel Lendeborg",
+   "player_id": "5175737",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.2814,
+   "prob_raw": 0.2272,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 6,
+     "n": 28,
+     "rate": 0.214,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 28,
+     "rate": 0.214,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 1,
+     "rate": 0.0,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 4,
+     "n": 12,
+     "rate": 0.333,
+     "split": "home"
+    },
+    {
+     "hits": 5,
+     "n": 18,
+     "rate": 0.278,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 2,
+     "n": 9,
+     "rate": 0.222,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 5,
+     "n": 26,
+     "rate": 0.192,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 2,
+     "n": 16,
+     "rate": 0.125,
+     "split": "with Stephen Curry"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Yaxel Lendeborg over 2.5 fg3m (vs DAL): p=0.281 (raw 0.227) vs DraftKings implied 0.645 EV -0.564 @ DraftKings | career 6/28, season 6/28, last5 1/5, last10 3/10, vs DAL 0/1, home 4/12, rest 1 day 5/18, opp defence middle 2/9, with Brandin Podziemski 5/26, with Stephen Curry 2/16, without Draymond Green 3/7"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": 0.1285,
+   "fair": null,
+   "game_id": "401910171",
+   "home": true,
+   "implied": 0.6452,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "DAL",
+   "player": "Yaxel Lendeborg",
+   "player_id": "5175737",
+   "price_observed_at": "2026-12-23T03:21:13Z",
+   "prob": 0.728,
+   "prob_raw": 0.7728,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 22,
+     "n": 28,
+     "rate": 0.786,
+     "split": "career"
+    },
+    {
+     "hits": 22,
+     "n": 28,
+     "rate": 0.786,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 1,
+     "rate": 1.0,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 8,
+     "n": 12,
+     "rate": 0.667,
+     "split": "home"
+    },
+    {
+     "hits": 13,
+     "n": 18,
+     "rate": 0.722,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 7,
+     "n": 9,
+     "rate": 0.778,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 21,
+     "n": 26,
+     "rate": 0.808,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 14,
+     "n": 16,
+     "rate": 0.875,
+     "split": "with Stephen Curry"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Yaxel Lendeborg under 2.5 fg3m (vs DAL): p=0.728 (raw 0.773) vs DraftKings implied 0.645 EV +0.129 @ DraftKings | career 22/28, season 22/28, last5 4/5, last10 7/10, vs DAL 1/1, home 8/12, rest 1 day 13/18, opp defence middle 7/9, with Brandin Podziemski 21/26, with Stephen Curry 14/16, without Draymond Green 4/7"
   }
  ],
- "run_id": "run-2026-12-23T02:52:44Z",
+ "run_id": "run-2026-12-23T03:21:13Z",
  "slate": "2026-12-22",
  "status": "research/watchlist only"
 }
