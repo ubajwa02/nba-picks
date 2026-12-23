@@ -7,7 +7,7 @@ Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/pri
 - By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 85-56 (-5.49u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
 - By prop split sample: fuller splits 59-44 (-5.06u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=85694): model Brier 0.1892 vs book 0.1858 (lower is better).
+- Wider settled predictions (n=85838): model Brier 0.1893 vs book 0.1859 (lower is better).
 
 ## 2026-12-21
 
