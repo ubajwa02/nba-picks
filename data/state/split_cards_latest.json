@@ -203,7 +203,7 @@
    "opp": "DET",
    "player": "Kenrich Williams",
    "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3236,
    "prob_raw": 0.2751,
    "side": "over",
@@ -298,7 +298,7 @@
    "opp": "DET",
    "player": "Kenrich Williams",
    "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6866,
    "prob_raw": 0.7249,
    "side": "under",
@@ -583,7 +583,7 @@
    "opp": "DET",
    "player": "Kenrich Williams",
    "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.2962,
    "prob_raw": 0.2438,
    "side": "over",
@@ -678,7 +678,7 @@
    "opp": "DET",
    "player": "Kenrich Williams",
    "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.7135,
    "prob_raw": 0.7562,
    "side": "under",
@@ -949,6 +949,196 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Kenrich Williams under 4.5 reb (vs DET): p=0.648 (raw 0.679) vs DraftKings implied 0.610 EV +0.063 @ DraftKings | career 214/309, season 17/28, last5 3/5, last10 5/10, vs DET 4/6, home 103/154, month 12 past seasons 31/46, rest 1 day 116/169, opp defence soft 60/84, with Shai Gilgeous-Alexander 199/275, without Ajay Mitchell 139/209, with Jared McCain 43/62"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": -0.5454,
+   "fair": null,
+   "game_id": "401910170",
+   "home": true,
+   "implied": 0.5917,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "DET",
+   "player": "Kenrich Williams",
+   "player_id": "3133626",
+   "price_observed_at": "2026-12-23T00:48:31Z",
+   "prob": 0.269,
+   "prob_raw": 0.2136,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 64,
+     "n": 309,
+     "rate": 0.207,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 28,
+     "rate": 0.286,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 6,
+     "rate": 0.167,
+     "split": "vs DET"
+    },
+    {
+     "hits": 32,
+     "n": 154,
+     "rate": 0.208,
+     "split": "home"
+    },
+    {
+     "hits": 9,
+     "n": 46,
+     "rate": 0.196,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 35,
+     "n": 169,
+     "rate": 0.207,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 15,
+     "n": 84,
+     "rate": 0.179,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 50,
+     "n": 275,
+     "rate": 0.182,
+     "split": "with Shai Gilgeous-Alexander"
+    },
+    {
+     "hits": 46,
+     "n": 209,
+     "rate": 0.22,
+     "split": "without Ajay Mitchell"
+    },
+    {
+     "hits": 14,
+     "n": 62,
+     "rate": 0.226,
+     "split": "with Jared McCain"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kenrich Williams over 5.5 reb (vs DET): p=0.269 (raw 0.214) vs DraftKings implied 0.592 EV -0.545 @ DraftKings | career 64/309, season 8/28, last5 1/5, last10 3/10, vs DET 1/6, home 32/154, month 12 past seasons 9/46, rest 1 day 35/169, opp defence soft 15/84, with Shai Gilgeous-Alexander 50/275, without Ajay Mitchell 46/209, with Jared McCain 14/62"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": 0.2508,
+   "fair": null,
+   "game_id": "401910170",
+   "home": true,
+   "implied": 0.5917,
+   "k": 40.0,
+   "line": 5.5,
+   "opp": "DET",
+   "player": "Kenrich Williams",
+   "player_id": "3133626",
+   "price_observed_at": "2026-12-23T00:48:31Z",
+   "prob": 0.7401,
+   "prob_raw": 0.7864,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 245,
+     "n": 309,
+     "rate": 0.793,
+     "split": "career"
+    },
+    {
+     "hits": 20,
+     "n": 28,
+     "rate": 0.714,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 6,
+     "rate": 0.833,
+     "split": "vs DET"
+    },
+    {
+     "hits": 122,
+     "n": 154,
+     "rate": 0.792,
+     "split": "home"
+    },
+    {
+     "hits": 37,
+     "n": 46,
+     "rate": 0.804,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 134,
+     "n": 169,
+     "rate": 0.793,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 69,
+     "n": 84,
+     "rate": 0.821,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 225,
+     "n": 275,
+     "rate": 0.818,
+     "split": "with Shai Gilgeous-Alexander"
+    },
+    {
+     "hits": 163,
+     "n": 209,
+     "rate": 0.78,
+     "split": "without Ajay Mitchell"
+    },
+    {
+     "hits": 48,
+     "n": 62,
+     "rate": 0.774,
+     "split": "with Jared McCain"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kenrich Williams under 5.5 reb (vs DET): p=0.740 (raw 0.786) vs DraftKings implied 0.592 EV +0.251 @ DraftKings | career 245/309, season 20/28, last5 4/5, last10 7/10, vs DET 5/6, home 122/154, month 12 past seasons 37/46, rest 1 day 134/169, opp defence soft 69/84, with Shai Gilgeous-Alexander 225/275, without Ajay Mitchell 163/209, with Jared McCain 48/62"
   },
   {
    "book": "DraftKings",
@@ -1523,11 +1713,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.192,
+   "ev": -0.1876,
    "fair": null,
    "game_id": "401910170",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 13.5,
    "opp": "OKC",
@@ -1613,16 +1803,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Duncan Robinson over 13.5 pts (@ OKC): p=0.434 (raw 0.409) vs DraftKings implied 0.538 EV -0.192 @ DraftKings | career 121/329, season 11/21, last5 3/5, last10 4/10, vs OKC 2/5, away 56/166, month 12 past seasons 17/46, rest 1 day 76/180, opp defence middle 42/116, without Cade Cunningham 13/24, with Daniss Jenkins 46/100, with Ausar Thompson 43/100"
+   "text": "[research] Duncan Robinson over 13.5 pts (@ OKC): p=0.434 (raw 0.409) vs DraftKings implied 0.535 EV -0.188 @ DraftKings | career 121/329, season 11/21, last5 3/5, last10 4/10, vs OKC 2/5, away 56/166, month 12 past seasons 17/46, rest 1 day 76/180, opp defence middle 42/116, without Cade Cunningham 13/24, with Daniss Jenkins 46/100, with Ausar Thompson 43/100"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.0734,
+   "ev": 0.0792,
    "fair": null,
    "game_id": "401910170",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 13.5,
    "opp": "OKC",
@@ -1708,7 +1898,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Duncan Robinson under 13.5 pts (@ OKC): p=0.577 (raw 0.591) vs DraftKings implied 0.538 EV +0.073 @ DraftKings | career 208/329, season 10/21, last5 2/5, last10 6/10, vs OKC 3/5, away 110/166, month 12 past seasons 29/46, rest 1 day 104/180, opp defence middle 74/116, without Cade Cunningham 11/24, with Daniss Jenkins 54/100, with Ausar Thompson 57/100"
+   "text": "[research] Duncan Robinson under 13.5 pts (@ OKC): p=0.577 (raw 0.591) vs DraftKings implied 0.535 EV +0.079 @ DraftKings | career 208/329, season 10/21, last5 2/5, last10 6/10, vs OKC 3/5, away 110/166, month 12 past seasons 29/46, rest 1 day 104/180, opp defence middle 74/116, without Cade Cunningham 11/24, with Daniss Jenkins 54/100, with Ausar Thompson 57/100"
   },
   {
    "book": "DraftKings",
@@ -2103,7 +2293,7 @@
    "opp": "OKC",
    "player": "John Collins",
    "player_id": "3908845",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3798,
    "prob_raw": 0.3419,
    "side": "over",
@@ -2198,7 +2388,7 @@
    "opp": "OKC",
    "player": "John Collins",
    "player_id": "3908845",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6312,
    "prob_raw": 0.6581,
    "side": "under",
@@ -3813,7 +4003,7 @@
    "opp": "OKC",
    "player": "Kevin Huerter",
    "player_id": "4066372",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3364,
    "prob_raw": 0.29,
    "side": "over",
@@ -3908,7 +4098,7 @@
    "opp": "OKC",
    "player": "Kevin Huerter",
    "player_id": "4066372",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.674,
    "prob_raw": 0.71,
    "side": "under",
@@ -4573,7 +4763,7 @@
    "opp": "OKC",
    "player": "Kevin Huerter",
    "player_id": "4066372",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5376,
    "prob_raw": 0.5404,
    "side": "over",
@@ -4668,7 +4858,7 @@
    "opp": "OKC",
    "player": "Kevin Huerter",
    "player_id": "4066372",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4741,
    "prob_raw": 0.4596,
    "side": "under",
@@ -5713,7 +5903,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.551,
    "prob_raw": 0.5575,
    "side": "over",
@@ -5808,7 +5998,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4606,
    "prob_raw": 0.4425,
    "side": "under",
@@ -6283,7 +6473,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4312,
    "prob_raw": 0.4055,
    "side": "over",
@@ -6378,7 +6568,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5802,
    "prob_raw": 0.5945,
    "side": "under",
@@ -6473,7 +6663,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5235,
    "prob_raw": 0.5225,
    "side": "over",
@@ -6568,7 +6758,7 @@
    "opp": "DET",
    "player": "Shai Gilgeous-Alexander",
    "player_id": "4278073",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4882,
    "prob_raw": 0.4775,
    "side": "under",
@@ -7613,7 +7803,7 @@
    "opp": "OKC",
    "player": "Paul Reed",
    "player_id": "4278562",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3972,
    "prob_raw": 0.3633,
    "side": "over",
@@ -7708,7 +7898,7 @@
    "opp": "OKC",
    "player": "Paul Reed",
    "player_id": "4278562",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.614,
    "prob_raw": 0.6367,
    "side": "under",
@@ -8551,7 +8741,7 @@
    "opp": "OKC",
    "player": "Isaiah Joe",
    "player_id": "4395702",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.42,
    "prob_raw": 0.3915,
    "side": "over",
@@ -8640,7 +8830,7 @@
    "opp": "OKC",
    "player": "Isaiah Joe",
    "player_id": "4395702",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5914,
    "prob_raw": 0.6085,
    "side": "under",
@@ -9085,7 +9275,7 @@
    "opp": "OKC",
    "player": "Isaiah Joe",
    "player_id": "4395702",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4516,
    "prob_raw": 0.4312,
    "side": "over",
@@ -9174,7 +9364,7 @@
    "opp": "OKC",
    "player": "Isaiah Joe",
    "player_id": "4395702",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.56,
    "prob_raw": 0.5688,
    "side": "under",
@@ -10201,7 +10391,7 @@
    "opp": "OKC",
    "player": "Ronald Holland II",
    "player_id": "4683771",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4471,
    "prob_raw": 0.4254,
    "side": "over",
@@ -10296,7 +10486,7 @@
    "opp": "OKC",
    "player": "Ronald Holland II",
    "player_id": "4683771",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5645,
    "prob_raw": 0.5746,
    "side": "under",
@@ -10391,7 +10581,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4244,
    "prob_raw": 0.397,
    "side": "over",
@@ -10486,7 +10676,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.587,
    "prob_raw": 0.603,
    "side": "under",
@@ -10581,7 +10771,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3826,
    "prob_raw": 0.3454,
    "side": "over",
@@ -10676,7 +10866,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6284,
    "prob_raw": 0.6546,
    "side": "under",
@@ -11151,7 +11341,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4532,
    "prob_raw": 0.4331,
    "side": "over",
@@ -11246,7 +11436,7 @@
    "opp": "DET",
    "player": "Jared McCain",
    "player_id": "4683778",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5584,
    "prob_raw": 0.5669,
    "side": "under",
@@ -11721,7 +11911,7 @@
    "opp": "OKC",
    "player": "Ausar Thompson",
    "player_id": "4684742",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4569,
    "prob_raw": 0.4378,
    "side": "over",
@@ -11816,7 +12006,7 @@
    "opp": "OKC",
    "player": "Ausar Thompson",
    "player_id": "4684742",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5548,
    "prob_raw": 0.5622,
    "side": "under",
@@ -12101,7 +12291,7 @@
    "opp": "OKC",
    "player": "Ausar Thompson",
    "player_id": "4684742",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.2831,
    "prob_raw": 0.2292,
    "side": "over",
@@ -12196,7 +12386,7 @@
    "opp": "OKC",
    "player": "Ausar Thompson",
    "player_id": "4684742",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.7263,
    "prob_raw": 0.7708,
    "side": "under",
@@ -13041,6 +13231,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
+   "ev": -0.4141,
+   "fair": null,
+   "game_id": "401910170",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 16.5,
+   "opp": "OKC",
+   "player": "Daniss Jenkins",
+   "player_id": "5107199",
+   "price_observed_at": "2026-12-23T00:48:31Z",
+   "prob": 0.3219,
+   "prob_raw": 0.2731,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 28,
+     "n": 118,
+     "rate": 0.237,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 28,
+     "rate": 0.429,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "split": "vs OKC"
+    },
+    {
+     "hits": 10,
+     "n": 60,
+     "rate": 0.167,
+     "split": "away"
+    },
+    {
+     "hits": 0,
+     "n": 12,
+     "rate": 0.0,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 10,
+     "n": 63,
+     "rate": 0.159,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 15,
+     "n": 56,
+     "rate": 0.268,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 18,
+     "n": 33,
+     "rate": 0.545,
+     "split": "without Cade Cunningham"
+    },
+    {
+     "hits": 24,
+     "n": 100,
+     "rate": 0.24,
+     "split": "with Duncan Robinson"
+    },
+    {
+     "hits": 23,
+     "n": 104,
+     "rate": 0.221,
+     "split": "with Ausar Thompson"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Daniss Jenkins over 16.5 pts (@ OKC): p=0.322 (raw 0.273) vs DraftKings implied 0.549 EV -0.414 @ DraftKings | career 28/118, season 12/28, last5 3/5, last10 6/10, vs OKC 0/2, away 10/60, month 12 past seasons 0/12, rest 1 day 10/63, opp defence middle 15/56, without Cade Cunningham 18/33, with Duncan Robinson 24/100, with Ausar Thompson 23/104"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
+   "ev": 0.2526,
+   "fair": null,
+   "game_id": "401910170",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 16.5,
+   "opp": "OKC",
+   "player": "Daniss Jenkins",
+   "player_id": "5107199",
+   "price_observed_at": "2026-12-23T00:48:31Z",
+   "prob": 0.6883,
+   "prob_raw": 0.7269,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 90,
+     "n": 118,
+     "rate": 0.763,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 28,
+     "rate": 0.571,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 2,
+     "rate": 1.0,
+     "split": "vs OKC"
+    },
+    {
+     "hits": 50,
+     "n": 60,
+     "rate": 0.833,
+     "split": "away"
+    },
+    {
+     "hits": 12,
+     "n": 12,
+     "rate": 1.0,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 53,
+     "n": 63,
+     "rate": 0.841,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 41,
+     "n": 56,
+     "rate": 0.732,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 15,
+     "n": 33,
+     "rate": 0.455,
+     "split": "without Cade Cunningham"
+    },
+    {
+     "hits": 76,
+     "n": 100,
+     "rate": 0.76,
+     "split": "with Duncan Robinson"
+    },
+    {
+     "hits": 81,
+     "n": 104,
+     "rate": 0.779,
+     "split": "with Ausar Thompson"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Daniss Jenkins under 16.5 pts (@ OKC): p=0.688 (raw 0.727) vs DraftKings implied 0.549 EV +0.253 @ DraftKings | career 90/118, season 16/28, last5 2/5, last10 4/10, vs OKC 2/2, away 50/60, month 12 past seasons 12/12, rest 1 day 53/63, opp defence middle 41/56, without Cade Cunningham 15/33, with Duncan Robinson 76/100, with Ausar Thompson 81/104"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-22",
    "ev": -0.266,
    "fair": null,
    "game_id": "401910170",
@@ -13431,7 +13811,7 @@
    "opp": "DET",
    "player": "Nikola Topic",
    "player_id": "5159925",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3471,
    "prob_raw": 0.3027,
    "side": "over",
@@ -13520,7 +13900,7 @@
    "opp": "DET",
    "player": "Nikola Topic",
    "player_id": "5159925",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6634,
    "prob_raw": 0.6973,
    "side": "under",
@@ -13777,11 +14157,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.5095,
+   "ev": -0.5149,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 6.5,
    "opp": "DET",
@@ -13861,16 +14241,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Topic over 6.5 pts (vs DET): p=0.267 (raw 0.211) vs DraftKings implied 0.543 EV -0.509 @ DraftKings | career 5/26, season 2/8, last5 1/5, last10 2/10, vs DET 0/1, home 2/12, rest 1 day 3/11, opp defence tough 2/10, with Shai Gilgeous-Alexander 2/19, without Ajay Mitchell 3/12, with Jared McCain 5/26"
+   "text": "[research] Nikola Topic over 6.5 pts (vs DET): p=0.267 (raw 0.211) vs DraftKings implied 0.549 EV -0.515 @ DraftKings | career 5/26, season 2/8, last5 1/5, last10 2/10, vs DET 0/1, home 2/12, rest 1 day 3/11, opp defence tough 2/10, with Shai Gilgeous-Alexander 2/19, without Ajay Mitchell 3/12, with Jared McCain 5/26"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.3663,
+   "ev": 0.3514,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 6.5,
    "opp": "DET",
@@ -13950,16 +14330,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Topic under 6.5 pts (vs DET): p=0.743 (raw 0.789) vs DraftKings implied 0.543 EV +0.366 @ DraftKings | career 21/26, season 6/8, last5 4/5, last10 8/10, vs DET 1/1, home 10/12, rest 1 day 8/11, opp defence tough 8/10, with Shai Gilgeous-Alexander 17/19, without Ajay Mitchell 9/12, with Jared McCain 21/26"
+   "text": "[research] Nikola Topic under 6.5 pts (vs DET): p=0.743 (raw 0.789) vs DraftKings implied 0.549 EV +0.351 @ DraftKings | career 21/26, season 6/8, last5 4/5, last10 8/10, vs DET 1/1, home 10/12, rest 1 day 8/11, opp defence tough 8/10, with Shai Gilgeous-Alexander 17/19, without Ajay Mitchell 9/12, with Jared McCain 21/26"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.6151,
+   "ev": -0.6175,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.625,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "DET",
@@ -14039,16 +14419,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Topic over 2.5 reb (vs DET): p=0.240 (raw 0.183) vs DraftKings implied 0.625 EV -0.615 @ DraftKings | career 4/26, season 2/8, last5 1/5, last10 2/10, vs DET 0/1, home 3/12, rest 1 day 1/11, opp defence soft 1/5, with Shai Gilgeous-Alexander 2/19, without Ajay Mitchell 3/12, with Jared McCain 4/26"
+   "text": "[research] Nikola Topic over 2.5 reb (vs DET): p=0.240 (raw 0.183) vs DraftKings implied 0.629 EV -0.618 @ DraftKings | career 4/26, season 2/8, last5 1/5, last10 2/10, vs DET 0/1, home 3/12, rest 1 day 1/11, opp defence soft 1/5, with Shai Gilgeous-Alexander 2/19, without Ajay Mitchell 3/12, with Jared McCain 4/26"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.2287,
+   "ev": 0.221,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.625,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "DET",
@@ -14128,7 +14508,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Topic under 2.5 reb (vs DET): p=0.768 (raw 0.817) vs DraftKings implied 0.625 EV +0.229 @ DraftKings | career 22/26, season 6/8, last5 4/5, last10 8/10, vs DET 1/1, home 9/12, rest 1 day 10/11, opp defence soft 4/5, with Shai Gilgeous-Alexander 17/19, without Ajay Mitchell 9/12, with Jared McCain 22/26"
+   "text": "[research] Nikola Topic under 2.5 reb (vs DET): p=0.768 (raw 0.817) vs DraftKings implied 0.629 EV +0.221 @ DraftKings | career 22/26, season 6/8, last5 4/5, last10 8/10, vs DET 1/1, home 9/12, rest 1 day 10/11, opp defence soft 4/5, with Shai Gilgeous-Alexander 17/19, without Ajay Mitchell 9/12, with Jared McCain 22/26"
   },
   {
    "book": "DraftKings",
@@ -14475,7 +14855,7 @@
    "opp": "DET",
    "player": "Aday Mara",
    "player_id": "5174983",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3277,
    "prob_raw": 0.2799,
    "side": "over",
@@ -14558,7 +14938,7 @@
    "opp": "DET",
    "player": "Aday Mara",
    "player_id": "5174983",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6826,
    "prob_raw": 0.7201,
    "side": "under",
@@ -14807,7 +15187,7 @@
    "opp": "DET",
    "player": "Aday Mara",
    "player_id": "5174983",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4201,
    "prob_raw": 0.3916,
    "side": "over",
@@ -14890,7 +15270,7 @@
    "opp": "DET",
    "player": "Aday Mara",
    "player_id": "5174983",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5913,
    "prob_raw": 0.6084,
    "side": "under",
@@ -15139,7 +15519,7 @@
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3323,
    "prob_raw": 0.2852,
    "side": "over",
@@ -15222,7 +15602,7 @@
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6781,
    "prob_raw": 0.7148,
    "side": "under",
@@ -15471,7 +15851,7 @@
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3992,
    "prob_raw": 0.3657,
    "side": "over",
@@ -15554,7 +15934,7 @@
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.612,
    "prob_raw": 0.6343,
    "side": "under",
@@ -15627,17 +16007,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.2404,
+   "ev": -0.2278,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 10.5,
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.422,
    "prob_raw": 0.394,
    "side": "over",
@@ -15705,22 +16085,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Bennett Stirtz over 10.5 pts (vs DET): p=0.422 (raw 0.394) vs DraftKings implied 0.556 EV -0.240 @ DraftKings | career 11/28, season 11/28, last5 3/5, last10 4/10, home 5/12, rest 1 day 5/14, opp defence tough 0/2, with Shai Gilgeous-Alexander 10/27, without Ajay Mitchell 1/3, with Jared McCain 11/28"
+   "text": "[research] Bennett Stirtz over 10.5 pts (vs DET): p=0.422 (raw 0.394) vs DraftKings implied 0.546 EV -0.228 @ DraftKings | career 11/28, season 11/28, last5 3/5, last10 4/10, home 5/12, rest 1 day 5/14, opp defence tough 0/2, with Shai Gilgeous-Alexander 10/27, without Ajay Mitchell 1/3, with Jared McCain 11/28"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": 0.061,
+   "ev": 0.0787,
    "fair": null,
    "game_id": "401910170",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 10.5,
    "opp": "DET",
    "player": "Bennett Stirtz",
    "player_id": "5241364",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5894,
    "prob_raw": 0.606,
    "side": "under",
@@ -15788,7 +16168,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Bennett Stirtz under 10.5 pts (vs DET): p=0.589 (raw 0.606) vs DraftKings implied 0.556 EV +0.061 @ DraftKings | career 17/28, season 17/28, last5 2/5, last10 6/10, home 7/12, rest 1 day 9/14, opp defence tough 2/2, with Shai Gilgeous-Alexander 17/27, without Ajay Mitchell 2/3, with Jared McCain 17/28"
+   "text": "[research] Bennett Stirtz under 10.5 pts (vs DET): p=0.589 (raw 0.606) vs DraftKings implied 0.546 EV +0.079 @ DraftKings | career 17/28, season 17/28, last5 2/5, last10 6/10, home 7/12, rest 1 day 9/14, opp defence tough 2/2, with Shai Gilgeous-Alexander 17/27, without Ajay Mitchell 2/3, with Jared McCain 17/28"
   },
   {
    "book": "DraftKings",
@@ -16125,386 +16505,6 @@
   {
    "book": "DraftKings",
    "date": "2026-12-22",
-   "ev": -0.4141,
-   "fair": null,
-   "game_id": "401910170",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 16.5,
-   "opp": "OKC",
-   "player": "Daniss Jenkins",
-   "player_id": "5107199",
-   "price_observed_at": "2026-12-23T00:41:02Z",
-   "prob": 0.3219,
-   "prob_raw": 0.2731,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 28,
-     "n": 118,
-     "rate": 0.237,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 28,
-     "rate": 0.429,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 0,
-     "n": 2,
-     "rate": 0.0,
-     "split": "vs OKC"
-    },
-    {
-     "hits": 10,
-     "n": 60,
-     "rate": 0.167,
-     "split": "away"
-    },
-    {
-     "hits": 0,
-     "n": 12,
-     "rate": 0.0,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 10,
-     "n": 63,
-     "rate": 0.159,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 15,
-     "n": 56,
-     "rate": 0.268,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 18,
-     "n": 33,
-     "rate": 0.545,
-     "split": "without Cade Cunningham"
-    },
-    {
-     "hits": 24,
-     "n": 100,
-     "rate": 0.24,
-     "split": "with Duncan Robinson"
-    },
-    {
-     "hits": 23,
-     "n": 104,
-     "rate": 0.221,
-     "split": "with Ausar Thompson"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Daniss Jenkins over 16.5 pts (@ OKC): p=0.322 (raw 0.273) vs DraftKings implied 0.549 EV -0.414 @ DraftKings | career 28/118, season 12/28, last5 3/5, last10 6/10, vs OKC 0/2, away 10/60, month 12 past seasons 0/12, rest 1 day 10/63, opp defence middle 15/56, without Cade Cunningham 18/33, with Duncan Robinson 24/100, with Ausar Thompson 23/104"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-22",
-   "ev": 0.2526,
-   "fair": null,
-   "game_id": "401910170",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 16.5,
-   "opp": "OKC",
-   "player": "Daniss Jenkins",
-   "player_id": "5107199",
-   "price_observed_at": "2026-12-23T00:41:02Z",
-   "prob": 0.6883,
-   "prob_raw": 0.7269,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 90,
-     "n": 118,
-     "rate": 0.763,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 28,
-     "rate": 0.571,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 2,
-     "rate": 1.0,
-     "split": "vs OKC"
-    },
-    {
-     "hits": 50,
-     "n": 60,
-     "rate": 0.833,
-     "split": "away"
-    },
-    {
-     "hits": 12,
-     "n": 12,
-     "rate": 1.0,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 53,
-     "n": 63,
-     "rate": 0.841,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 41,
-     "n": 56,
-     "rate": 0.732,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 15,
-     "n": 33,
-     "rate": 0.455,
-     "split": "without Cade Cunningham"
-    },
-    {
-     "hits": 76,
-     "n": 100,
-     "rate": 0.76,
-     "split": "with Duncan Robinson"
-    },
-    {
-     "hits": 81,
-     "n": 104,
-     "rate": 0.779,
-     "split": "with Ausar Thompson"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Daniss Jenkins under 16.5 pts (@ OKC): p=0.688 (raw 0.727) vs DraftKings implied 0.549 EV +0.253 @ DraftKings | career 90/118, season 16/28, last5 2/5, last10 4/10, vs OKC 2/2, away 50/60, month 12 past seasons 12/12, rest 1 day 53/63, opp defence middle 41/56, without Cade Cunningham 15/33, with Duncan Robinson 76/100, with Ausar Thompson 81/104"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-22",
-   "ev": -0.5481,
-   "fair": null,
-   "game_id": "401910170",
-   "home": true,
-   "implied": 0.5952,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "DET",
-   "player": "Kenrich Williams",
-   "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
-   "prob": 0.269,
-   "prob_raw": 0.2136,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 64,
-     "n": 309,
-     "rate": 0.207,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 28,
-     "rate": 0.286,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 6,
-     "rate": 0.167,
-     "split": "vs DET"
-    },
-    {
-     "hits": 32,
-     "n": 154,
-     "rate": 0.208,
-     "split": "home"
-    },
-    {
-     "hits": 9,
-     "n": 46,
-     "rate": 0.196,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 35,
-     "n": 169,
-     "rate": 0.207,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 15,
-     "n": 84,
-     "rate": 0.179,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 50,
-     "n": 275,
-     "rate": 0.182,
-     "split": "with Shai Gilgeous-Alexander"
-    },
-    {
-     "hits": 46,
-     "n": 209,
-     "rate": 0.22,
-     "split": "without Ajay Mitchell"
-    },
-    {
-     "hits": 14,
-     "n": 62,
-     "rate": 0.226,
-     "split": "with Jared McCain"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Kenrich Williams over 5.5 reb (vs DET): p=0.269 (raw 0.214) vs DraftKings implied 0.595 EV -0.548 @ DraftKings | career 64/309, season 8/28, last5 1/5, last10 3/10, vs DET 1/6, home 32/154, month 12 past seasons 9/46, rest 1 day 35/169, opp defence soft 15/84, with Shai Gilgeous-Alexander 50/275, without Ajay Mitchell 46/209, with Jared McCain 14/62"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-22",
-   "ev": 0.2434,
-   "fair": null,
-   "game_id": "401910170",
-   "home": true,
-   "implied": 0.5952,
-   "k": 40.0,
-   "line": 5.5,
-   "opp": "DET",
-   "player": "Kenrich Williams",
-   "player_id": "3133626",
-   "price_observed_at": "2026-12-23T00:41:02Z",
-   "prob": 0.7401,
-   "prob_raw": 0.7864,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 245,
-     "n": 309,
-     "rate": 0.793,
-     "split": "career"
-    },
-    {
-     "hits": 20,
-     "n": 28,
-     "rate": 0.714,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 7,
-     "n": 10,
-     "rate": 0.7,
-     "split": "last10"
-    },
-    {
-     "hits": 5,
-     "n": 6,
-     "rate": 0.833,
-     "split": "vs DET"
-    },
-    {
-     "hits": 122,
-     "n": 154,
-     "rate": 0.792,
-     "split": "home"
-    },
-    {
-     "hits": 37,
-     "n": 46,
-     "rate": 0.804,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 134,
-     "n": 169,
-     "rate": 0.793,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 69,
-     "n": 84,
-     "rate": 0.821,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 225,
-     "n": 275,
-     "rate": 0.818,
-     "split": "with Shai Gilgeous-Alexander"
-    },
-    {
-     "hits": 163,
-     "n": 209,
-     "rate": 0.78,
-     "split": "without Ajay Mitchell"
-    },
-    {
-     "hits": 48,
-     "n": 62,
-     "rate": 0.774,
-     "split": "with Jared McCain"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Kenrich Williams under 5.5 reb (vs DET): p=0.740 (raw 0.786) vs DraftKings implied 0.595 EV +0.243 @ DraftKings | career 245/309, season 20/28, last5 4/5, last10 7/10, vs DET 5/6, home 122/154, month 12 past seasons 37/46, rest 1 day 134/169, opp defence soft 69/84, with Shai Gilgeous-Alexander 225/275, without Ajay Mitchell 163/209, with Jared McCain 48/62"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-22",
    "ev": -0.3712,
    "fair": null,
    "game_id": "401910171",
@@ -16515,7 +16515,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3955,
    "prob_raw": 0.3612,
    "side": "over",
@@ -16610,7 +16610,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6157,
    "prob_raw": 0.6388,
    "side": "under",
@@ -17085,7 +17085,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4428,
    "prob_raw": 0.42,
    "side": "over",
@@ -17180,7 +17180,7 @@
    "opp": "GS",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5688,
    "prob_raw": 0.58,
    "side": "under",
@@ -21075,7 +21075,7 @@
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.344,
    "prob_raw": 0.2991,
    "side": "over",
@@ -21164,7 +21164,7 @@
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6665,
    "prob_raw": 0.7009,
    "side": "under",
@@ -21253,7 +21253,7 @@
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.375,
    "prob_raw": 0.3362,
    "side": "over",
@@ -21342,7 +21342,7 @@
    "opp": "DAL",
    "player": "Brandon Williams",
    "player_id": "4397040",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6359,
    "prob_raw": 0.6638,
    "side": "under",
@@ -21621,7 +21621,7 @@
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.317,
    "prob_raw": 0.2675,
    "side": "over",
@@ -21716,7 +21716,7 @@
    "opp": "DAL",
    "player": "Charles Bassey",
    "player_id": "4397886",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6931,
    "prob_raw": 0.7325,
    "side": "under",
@@ -22001,7 +22001,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5059,
    "prob_raw": 0.5001,
    "side": "over",
@@ -22096,7 +22096,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5058,
    "prob_raw": 0.4999,
    "side": "under",
@@ -22761,7 +22761,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5489,
    "prob_raw": 0.5548,
    "side": "over",
@@ -22856,7 +22856,7 @@
    "opp": "GS",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4628,
    "prob_raw": 0.4452,
    "side": "under",
@@ -23901,7 +23901,7 @@
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3376,
    "prob_raw": 0.2914,
    "side": "over",
@@ -23996,7 +23996,7 @@
    "opp": "DAL",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6729,
    "prob_raw": 0.7086,
    "side": "under",
@@ -25349,7 +25349,7 @@
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3203,
    "prob_raw": 0.2713,
    "side": "over",
@@ -25444,7 +25444,7 @@
    "opp": "DAL",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6898,
    "prob_raw": 0.7287,
    "side": "under",
@@ -27059,7 +27059,7 @@
    "opp": "GS",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.3768,
    "prob_raw": 0.3384,
    "side": "over",
@@ -27154,7 +27154,7 @@
    "opp": "GS",
    "player": "Cooper Flagg",
    "player_id": "5041939",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.6341,
    "prob_raw": 0.6616,
    "side": "under",
@@ -28139,7 +28139,7 @@
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.4856,
    "prob_raw": 0.4742,
    "side": "over",
@@ -28228,7 +28228,7 @@
    "opp": "DAL",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-23T00:41:02Z",
+   "price_observed_at": "2026-12-23T00:48:31Z",
    "prob": 0.5262,
    "prob_raw": 0.5258,
    "side": "under",
@@ -30561,7 +30561,7 @@
    "text": "[research] Draymond Green under 4.5 reb (vs DAL): p=0.352 (raw 0.309) vs DraftKings implied 0.562 EV -0.373 @ DraftKings | career 88/313, season 11/21, last5 3/5, last10 5/10, vs DAL 4/13, home 40/153, month 12 past seasons 9/36, rest 2+ days 20/91, opp defence middle 29/94, with Brandin Podziemski 61/207, with Yaxel Lendeborg 11/21, with Stephen Curry 63/240"
   }
  ],
- "run_id": "run-2026-12-23T00:41:02Z",
+ "run_id": "run-2026-12-23T00:48:31Z",
  "slate": "2026-12-22",
  "status": "research/watchlist only"
 }
