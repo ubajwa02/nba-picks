@@ -50,3 +50,4 @@
 {"at": "2026-12-22T23:47:00Z", "dk_price_american": 158, "fd_price_american": 158, "game_id": "401910171", "label": "Caleb Martin o1.5 fg3m", "line": 1.5, "player_id": "3138160", "side": "over", "slate": "2026-12-22", "stage": "posted", "stat": "fg3m"}
 {"at": "2026-12-22T23:47:00Z", "dk_price_american": -159, "fd_price_american": -146, "game_id": "401910170", "label": "Duncan Robinson o2.5 fg3m", "line": 2.5, "player_id": "3157465", "side": "over", "slate": "2026-12-22", "stage": "posted", "stat": "fg3m"}
 {"at": "2026-12-23T00:41:02Z", "fd_price_american": -146, "game_id": "401910170", "label": "Duncan Robinson o2.5 fg3m", "line": 2.5, "player_id": "3157465", "side": "over", "slate": "2026-12-22", "stage": "close", "stat": "fg3m"}
+{"at": "2026-12-23T02:52:44Z", "fd_price_american": 158, "game_id": "401910171", "label": "Caleb Martin o1.5 fg3m", "line": 1.5, "player_id": "3138160", "side": "over", "slate": "2026-12-22", "stage": "close", "stat": "fg3m"}

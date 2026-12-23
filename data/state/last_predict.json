@@ -13,7 +13,7 @@
  },
  "eligible": 0,
  "games": 1,
- "injuries_observed_at": "2026-12-23T02:42:24Z",
+ "injuries_observed_at": "2026-12-23T02:52:44Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -77,6 +77,8 @@
   "10c30b19b6dce00a",
   "fa8742edb949a10c",
   "2dfc4c9c794fb38a",
+  "706ee61f2ee0cbfa",
+  "8f996e085c4216c5",
   "9bd6c60874184d96",
   "9257a306578f82fb",
   "156ea31d937f6c3d",
@@ -93,6 +95,8 @@
   "f3e895acc6b9cc07",
   "1dc0e18db9a02d63",
   "7b71858a77cdf69e",
+  "4c7102f50fba6018",
+  "d015369997db4dce",
   "58ebfda2b1e102bf",
   "817dc6b32880c094",
   "1496e9ea35a9822a",
@@ -123,6 +127,8 @@
   "94e9fe3362a2796f",
   "57627393a97eb871",
   "fa352f59e76d8291",
+  "fa3a4eef628534c0",
+  "cae63ea612b63d55",
   "ca37afe5ab54c430",
   "df9da37930b52dcb",
   "f715f6ca48486e09",
@@ -175,14 +181,8 @@
   "1fb7b81095e97795",
   "274b26ab29f9012f",
   "e9832a131f0e5efb",
-  "d1caa87e40d91308",
-  "c16fa8b3167d87a0",
-  "706ee61f2ee0cbfa",
-  "8f996e085c4216c5",
-  "fa3a4eef628534c0",
-  "cae63ea612b63d55",
-  "4c7102f50fba6018",
-  "d015369997db4dce"
+  "a76563f16d0bbbe1",
+  "50fe2fca0c75ea14"
  ],
  "prop_model": "props-v0",
  "prop_side_check": {
@@ -196,8 +196,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2026-12-23T02:42:24Z",
+ "run_id": "run-2026-12-23T02:52:44Z",
  "slate": "2026-12-22",
  "split_cards": 158,
- "written": 66
+ "written": 2
 }
