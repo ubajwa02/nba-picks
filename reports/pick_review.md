@@ -2,18 +2,19 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 139-86 on 225 graded posted picks, +4.69u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 133-83 (+2.56u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 86-56 (-4.86u); gap>=15pts 3-1 (+1.44u).
+- 140-86 on 226 graded posted picks, +6.27u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 134-83 (+4.14u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 87-56 (-3.28u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 60-44 (-4.43u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=86024): model Brier 0.1895 vs book 0.1861 (lower is better).
+- By prop split sample: fuller splits 61-44 (-2.85u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=86172): model Brier 0.1896 vs book 0.1862 (lower is better).
 
 ## 2026-12-22
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
 | Duncan Robinson o2.5 fg3m | win | +0.63 | 0.600 | 0.614 | -0.02 |  | career 161/329, season 14/21, last10 5/10 |
+| Caleb Martin o1.5 fg3m | win | +1.58 | 0.406 | 0.388 | +0.05 |  | career 81/292, season 7/20, last10 4/10 |
 
 ## 2026-12-21
 
