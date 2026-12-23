@@ -42,7 +42,7 @@ Brier: model 0.1896 vs market-implied 0.1862 (n=86172; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 140-86-0, +6.27u, pending 0.
+Record 140-86-0, +6.27u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -277,6 +277,10 @@ Record 140-86-0, +6.27u, pending 0.
 | 2026-12-21 | Brayden Burries u1.5 fg3m | -169 | 3 | loss | -1.00 |
 | 2026-12-22 | Caleb Martin o1.5 fg3m | +158 | 4 | win | +1.58 |
 | 2026-12-22 | Duncan Robinson o2.5 fg3m | -159 | 5 | win | +0.63 |
+| 2026-12-23 | Ayo Dosunmu o4.5 reb | +120 | None | pending | +0.00 |
+| 2026-12-23 | Brice Sensabaugh o1.5 fg3m | -159 | None | pending | +0.00 |
+| 2026-12-23 | Zach LaVine u2.5 ast | -169 | None | pending | +0.00 |
+| 2026-12-23 | Sam Merrill u2.5 fg3m | -161 | None | pending | +0.00 |
 
 ## Rows
 
