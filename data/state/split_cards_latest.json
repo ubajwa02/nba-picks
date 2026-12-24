@@ -3,6 +3,576 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
+   "ev": 0.1729,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.6589,
+   "prob_raw": 0.6919,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 183,
+     "n": 278,
+     "rate": 0.658,
+     "split": "career"
+    },
+    {
+     "hits": 20,
+     "n": 27,
+     "rate": 0.741,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 13,
+     "n": 16,
+     "rate": 0.812,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 96,
+     "n": 142,
+     "rate": 0.676,
+     "split": "away"
+    },
+    {
+     "hits": 25,
+     "n": 36,
+     "rate": 0.694,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 112,
+     "n": 161,
+     "rate": 0.696,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 72,
+     "n": 103,
+     "rate": 0.699,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Kris Dunn over 2.5 ast (@ LAL): p=0.659 (raw 0.692) vs DraftKings implied 0.562 EV +0.173 @ DraftKings | career 183/278, season 20/27, last5 3/5, last10 6/10, vs LAL 13/16, away 96/142, month 12 past seasons 25/36, rest 1 day 112/161, opp defence soft 72/103, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.374,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.3517,
+   "prob_raw": 0.3081,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 95,
+     "n": 278,
+     "rate": 0.342,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 27,
+     "rate": 0.259,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 16,
+     "rate": 0.188,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 46,
+     "n": 142,
+     "rate": 0.324,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 36,
+     "rate": 0.306,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 49,
+     "n": 161,
+     "rate": 0.304,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 31,
+     "n": 103,
+     "rate": 0.301,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Kris Dunn under 2.5 ast (@ LAL): p=0.352 (raw 0.308) vs DraftKings implied 0.562 EV -0.374 @ DraftKings | career 95/278, season 7/27, last5 2/5, last10 4/10, vs LAL 3/16, away 46/142, month 12 past seasons 11/36, rest 1 day 49/161, opp defence soft 31/103, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.3268,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.7211,
+   "prob_raw": 0.7649,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 211,
+     "n": 278,
+     "rate": 0.759,
+     "split": "career"
+    },
+    {
+     "hits": 19,
+     "n": 27,
+     "rate": 0.704,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 14,
+     "n": 16,
+     "rate": 0.875,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 113,
+     "n": 142,
+     "rate": 0.796,
+     "split": "away"
+    },
+    {
+     "hits": 31,
+     "n": 36,
+     "rate": 0.861,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 122,
+     "n": 161,
+     "rate": 0.758,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 72,
+     "n": 94,
+     "rate": 0.766,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 2,
+     "n": 2,
+     "rate": 1.0,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 2,
+     "n": 2,
+     "rate": 1.0,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 2,
+     "n": 2,
+     "rate": 1.0,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Kris Dunn over 3.5 pts (@ LAL): p=0.721 (raw 0.765) vs DraftKings implied 0.543 EV +0.327 @ DraftKings | career 211/278, season 19/27, last5 3/5, last10 6/10, vs LAL 14/16, away 113/142, month 12 past seasons 31/36, rest 1 day 122/161, opp defence middle 72/94, with Nikola Jokic 2/2, with Jamal Murray 2/2, with Christian Braun 2/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.4693,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.5435,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.2884,
+   "prob_raw": 0.2351,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 67,
+     "n": 278,
+     "rate": 0.241,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 27,
+     "rate": 0.296,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 16,
+     "rate": 0.125,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 29,
+     "n": 142,
+     "rate": 0.204,
+     "split": "away"
+    },
+    {
+     "hits": 5,
+     "n": 36,
+     "rate": 0.139,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 39,
+     "n": 161,
+     "rate": 0.242,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 22,
+     "n": 94,
+     "rate": 0.234,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Kris Dunn under 3.5 pts (@ LAL): p=0.288 (raw 0.235) vs DraftKings implied 0.543 EV -0.469 @ DraftKings | career 67/278, season 8/27, last5 2/5, last10 4/10, vs LAL 2/16, away 29/142, month 12 past seasons 5/36, rest 1 day 39/161, opp defence middle 22/94, with Nikola Jokic 0/2, with Jamal Murray 0/2, with Christian Braun 0/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.0715,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.6289,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.584,
+   "prob_raw": 0.5992,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 164,
+     "n": 278,
+     "rate": 0.59,
+     "split": "career"
+    },
+    {
+     "hits": 19,
+     "n": 27,
+     "rate": 0.704,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 16,
+     "rate": 0.5,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 87,
+     "n": 142,
+     "rate": 0.613,
+     "split": "away"
+    },
+    {
+     "hits": 21,
+     "n": 36,
+     "rate": 0.583,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 92,
+     "n": 161,
+     "rate": 0.571,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 45,
+     "n": 82,
+     "rate": 0.549,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kris Dunn over 2.5 reb (@ LAL): p=0.584 (raw 0.599) vs DraftKings implied 0.629 EV -0.071 @ DraftKings | career 164/278, season 19/27, last5 2/5, last10 5/10, vs LAL 8/16, away 87/142, month 12 past seasons 21/36, rest 1 day 92/161, opp defence tough 45/82, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.3203,
+   "fair": null,
+   "game_id": "401910184",
+   "home": false,
+   "implied": 0.6289,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "LAL",
+   "player": "Kris Dunn",
+   "player_id": "2991139",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.4275,
+   "prob_raw": 0.4008,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 114,
+     "n": 278,
+     "rate": 0.41,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 27,
+     "rate": 0.296,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 8,
+     "n": 16,
+     "rate": 0.5,
+     "split": "vs LAL"
+    },
+    {
+     "hits": 55,
+     "n": 142,
+     "rate": 0.387,
+     "split": "away"
+    },
+    {
+     "hits": 15,
+     "n": 36,
+     "rate": 0.417,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 69,
+     "n": 161,
+     "rate": 0.429,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 37,
+     "n": 82,
+     "rate": 0.451,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kris Dunn under 2.5 reb (@ LAL): p=0.427 (raw 0.401) vs DraftKings implied 0.629 EV -0.320 @ DraftKings | career 114/278, season 8/27, last5 3/5, last10 5/10, vs LAL 8/16, away 55/142, month 12 past seasons 15/36, rest 1 day 69/161, opp defence tough 37/82, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
    "ev": 0.0734,
    "fair": null,
    "game_id": "401910184",
@@ -4763,7 +5333,7 @@
    "opp": "DEN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4547,
    "prob_raw": 0.435,
    "side": "over",
@@ -4858,7 +5428,7 @@
    "opp": "DEN",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5569,
    "prob_raw": 0.565,
    "side": "under",
@@ -6473,7 +7043,7 @@
    "opp": "LAL",
    "player": "Rui Hachimura",
    "player_id": "4066648",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4967,
    "prob_raw": 0.4884,
    "side": "over",
@@ -6568,7 +7138,7 @@
    "opp": "LAL",
    "player": "Rui Hachimura",
    "player_id": "4066648",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.515,
    "prob_raw": 0.5116,
    "side": "under",
@@ -6853,7 +7423,7 @@
    "opp": "LAL",
    "player": "Rui Hachimura",
    "player_id": "4066648",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5068,
    "prob_raw": 0.5012,
    "side": "over",
@@ -6948,7 +7518,7 @@
    "opp": "LAL",
    "player": "Rui Hachimura",
    "player_id": "4066648",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5049,
    "prob_raw": 0.4988,
    "side": "under",
@@ -9323,7 +9893,7 @@
    "opp": "LAL",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4154,
    "prob_raw": 0.3858,
    "side": "over",
@@ -9418,7 +9988,7 @@
    "opp": "LAL",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.596,
    "prob_raw": 0.6142,
    "side": "under",
@@ -10463,7 +11033,7 @@
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5838,
    "prob_raw": 0.599,
    "side": "over",
@@ -10558,7 +11128,7 @@
    "opp": "DEN",
    "player": "Ziaire Williams",
    "player_id": "4433137",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4276,
    "prob_raw": 0.401,
    "side": "under",
@@ -11783,576 +12353,6 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.3268,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.7211,
-   "prob_raw": 0.7649,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 211,
-     "n": 278,
-     "rate": 0.759,
-     "split": "career"
-    },
-    {
-     "hits": 19,
-     "n": 27,
-     "rate": 0.704,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 14,
-     "n": 16,
-     "rate": 0.875,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 113,
-     "n": 142,
-     "rate": 0.796,
-     "split": "away"
-    },
-    {
-     "hits": 31,
-     "n": 36,
-     "rate": 0.861,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 122,
-     "n": 161,
-     "rate": 0.758,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 72,
-     "n": 94,
-     "rate": 0.766,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 2,
-     "n": 2,
-     "rate": 1.0,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 2,
-     "n": 2,
-     "rate": 1.0,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 2,
-     "n": 2,
-     "rate": 1.0,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Kris Dunn over 3.5 pts (@ LAL): p=0.721 (raw 0.765) vs DraftKings implied 0.543 EV +0.327 @ DraftKings | career 211/278, season 19/27, last5 3/5, last10 6/10, vs LAL 14/16, away 113/142, month 12 past seasons 31/36, rest 1 day 122/161, opp defence middle 72/94, with Nikola Jokic 2/2, with Jamal Murray 2/2, with Christian Braun 2/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.4693,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.5435,
-   "k": 40.0,
-   "line": 3.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.2884,
-   "prob_raw": 0.2351,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 67,
-     "n": 278,
-     "rate": 0.241,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 27,
-     "rate": 0.296,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 16,
-     "rate": 0.125,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 29,
-     "n": 142,
-     "rate": 0.204,
-     "split": "away"
-    },
-    {
-     "hits": 5,
-     "n": 36,
-     "rate": 0.139,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 39,
-     "n": 161,
-     "rate": 0.242,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 22,
-     "n": 94,
-     "rate": 0.234,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 0,
-     "n": 2,
-     "rate": 0.0,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 0,
-     "n": 2,
-     "rate": 0.0,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 0,
-     "n": 2,
-     "rate": 0.0,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Kris Dunn under 3.5 pts (@ LAL): p=0.288 (raw 0.235) vs DraftKings implied 0.543 EV -0.469 @ DraftKings | career 67/278, season 8/27, last5 2/5, last10 4/10, vs LAL 2/16, away 29/142, month 12 past seasons 5/36, rest 1 day 39/161, opp defence middle 22/94, with Nikola Jokic 0/2, with Jamal Murray 0/2, with Christian Braun 0/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": 0.1729,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.5618,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.6589,
-   "prob_raw": 0.6919,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 183,
-     "n": 278,
-     "rate": 0.658,
-     "split": "career"
-    },
-    {
-     "hits": 20,
-     "n": 27,
-     "rate": 0.741,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 13,
-     "n": 16,
-     "rate": 0.812,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 96,
-     "n": 142,
-     "rate": 0.676,
-     "split": "away"
-    },
-    {
-     "hits": 25,
-     "n": 36,
-     "rate": 0.694,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 112,
-     "n": 161,
-     "rate": 0.696,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 72,
-     "n": 103,
-     "rate": 0.699,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Kris Dunn over 2.5 ast (@ LAL): p=0.659 (raw 0.692) vs DraftKings implied 0.562 EV +0.173 @ DraftKings | career 183/278, season 20/27, last5 3/5, last10 6/10, vs LAL 13/16, away 96/142, month 12 past seasons 25/36, rest 1 day 112/161, opp defence soft 72/103, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.374,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.5618,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.3517,
-   "prob_raw": 0.3081,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 95,
-     "n": 278,
-     "rate": 0.342,
-     "split": "career"
-    },
-    {
-     "hits": 7,
-     "n": 27,
-     "rate": 0.259,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 16,
-     "rate": 0.188,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 46,
-     "n": 142,
-     "rate": 0.324,
-     "split": "away"
-    },
-    {
-     "hits": 11,
-     "n": 36,
-     "rate": 0.306,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 49,
-     "n": 161,
-     "rate": 0.304,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 31,
-     "n": 103,
-     "rate": 0.301,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "ast",
-   "status": "research",
-   "text": "[research] Kris Dunn under 2.5 ast (@ LAL): p=0.352 (raw 0.308) vs DraftKings implied 0.562 EV -0.374 @ DraftKings | career 95/278, season 7/27, last5 2/5, last10 4/10, vs LAL 3/16, away 46/142, month 12 past seasons 11/36, rest 1 day 49/161, opp defence soft 31/103, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.0715,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.6289,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.584,
-   "prob_raw": 0.5992,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 164,
-     "n": 278,
-     "rate": 0.59,
-     "split": "career"
-    },
-    {
-     "hits": 19,
-     "n": 27,
-     "rate": 0.704,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 16,
-     "rate": 0.5,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 87,
-     "n": 142,
-     "rate": 0.613,
-     "split": "away"
-    },
-    {
-     "hits": 21,
-     "n": 36,
-     "rate": 0.583,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 92,
-     "n": 161,
-     "rate": 0.571,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 45,
-     "n": 82,
-     "rate": 0.549,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Kris Dunn over 2.5 reb (@ LAL): p=0.584 (raw 0.599) vs DraftKings implied 0.629 EV -0.071 @ DraftKings | career 164/278, season 19/27, last5 2/5, last10 5/10, vs LAL 8/16, away 87/142, month 12 past seasons 21/36, rest 1 day 92/161, opp defence tough 45/82, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.3203,
-   "fair": null,
-   "game_id": "401910184",
-   "home": false,
-   "implied": 0.6289,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "LAL",
-   "player": "Kris Dunn",
-   "player_id": "2991139",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.4275,
-   "prob_raw": 0.4008,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 114,
-     "n": 278,
-     "rate": 0.41,
-     "split": "career"
-    },
-    {
-     "hits": 8,
-     "n": 27,
-     "rate": 0.296,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 8,
-     "n": 16,
-     "rate": 0.5,
-     "split": "vs LAL"
-    },
-    {
-     "hits": 55,
-     "n": 142,
-     "rate": 0.387,
-     "split": "away"
-    },
-    {
-     "hits": 15,
-     "n": 36,
-     "rate": 0.417,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 69,
-     "n": 161,
-     "rate": 0.429,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 37,
-     "n": 82,
-     "rate": 0.451,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 1,
-     "n": 2,
-     "rate": 0.5,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Kris Dunn under 2.5 reb (@ LAL): p=0.427 (raw 0.401) vs DraftKings implied 0.629 EV -0.320 @ DraftKings | career 114/278, season 8/27, last5 3/5, last10 5/10, vs LAL 8/16, away 55/142, month 12 past seasons 15/36, rest 1 day 69/161, opp defence tough 37/82, with Nikola Jokic 1/2, with Jamal Murray 1/2, with Christian Braun 1/2"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
    "ev": -0.0163,
    "fair": null,
    "game_id": "401910185",
@@ -13493,11 +13493,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.5744,
+   "ev": -0.5915,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 3.5,
    "opp": "SAC",
@@ -13583,16 +13583,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Caleb Martin over 3.5 ast (@ SAC): p=0.245 (raw 0.188) vs DraftKings implied 0.575 EV -0.574 @ DraftKings | career 40/293, season 9/21, last5 3/5, last10 6/10, vs SAC 0/10, away 23/147, month 12 past seasons 5/40, rest b2b 8/42, opp defence middle 9/84, with Cooper Flagg 11/70, without Kyrie Irving 11/81, without P.J. Washington 6/32"
+   "text": "[research] Caleb Martin over 3.5 ast (@ SAC): p=0.245 (raw 0.188) vs DraftKings implied 0.599 EV -0.592 @ DraftKings | career 40/293, season 9/21, last5 3/5, last10 6/10, vs SAC 0/10, away 23/147, month 12 past seasons 5/40, rest b2b 8/42, opp defence middle 9/84, with Cooper Flagg 11/70, without Kyrie Irving 11/81, without P.J. Washington 6/32"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.3293,
+   "ev": 0.2759,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5747,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 3.5,
    "opp": "SAC",
@@ -13678,16 +13678,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Caleb Martin under 3.5 ast (@ SAC): p=0.764 (raw 0.812) vs DraftKings implied 0.575 EV +0.329 @ DraftKings | career 253/293, season 12/21, last5 2/5, last10 4/10, vs SAC 10/10, away 124/147, month 12 past seasons 35/40, rest b2b 34/42, opp defence middle 75/84, with Cooper Flagg 59/70, without Kyrie Irving 70/81, without P.J. Washington 26/32"
+   "text": "[research] Caleb Martin under 3.5 ast (@ SAC): p=0.764 (raw 0.812) vs DraftKings implied 0.599 EV +0.276 @ DraftKings | career 253/293, season 12/21, last5 2/5, last10 4/10, vs SAC 10/10, away 124/147, month 12 past seasons 35/40, rest b2b 34/42, opp defence middle 75/84, with Cooper Flagg 59/70, without Kyrie Irving 70/81, without P.J. Washington 26/32"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.4531,
+   "ev": -0.4653,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -13773,16 +13773,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Caleb Martin over 1.5 fg3m (@ SAC): p=0.307 (raw 0.256) vs DraftKings implied 0.562 EV -0.453 @ DraftKings | career 82/293, season 8/21, last5 2/5, last10 4/10, vs SAC 2/10, away 38/147, month 12 past seasons 11/40, rest b2b 11/42, opp defence middle 27/84, with Cooper Flagg 10/70, without Kyrie Irving 7/81, without P.J. Washington 5/32"
+   "text": "[research] Caleb Martin over 1.5 fg3m (@ SAC): p=0.307 (raw 0.256) vs DraftKings implied 0.575 EV -0.465 @ DraftKings | career 82/293, season 8/21, last5 2/5, last10 4/10, vs SAC 2/10, away 38/147, month 12 past seasons 11/40, rest b2b 11/42, opp defence middle 27/84, with Cooper Flagg 10/70, without Kyrie Irving 7/81, without P.J. Washington 5/32"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.2507,
+   "ev": 0.2226,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -13868,7 +13868,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Caleb Martin under 1.5 fg3m (@ SAC): p=0.703 (raw 0.744) vs DraftKings implied 0.562 EV +0.251 @ DraftKings | career 211/293, season 13/21, last5 3/5, last10 6/10, vs SAC 8/10, away 109/147, month 12 past seasons 29/40, rest b2b 31/42, opp defence middle 57/84, with Cooper Flagg 60/70, without Kyrie Irving 74/81, without P.J. Washington 27/32"
+   "text": "[research] Caleb Martin under 1.5 fg3m (@ SAC): p=0.703 (raw 0.744) vs DraftKings implied 0.575 EV +0.223 @ DraftKings | career 211/293, season 13/21, last5 3/5, last10 6/10, vs SAC 8/10, away 109/147, month 12 past seasons 29/40, rest b2b 31/42, opp defence middle 57/84, with Cooper Flagg 60/70, without Kyrie Irving 74/81, without P.J. Washington 27/32"
   },
   {
    "book": "DraftKings",
@@ -13883,7 +13883,7 @@
    "opp": "SAC",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4571,
    "prob_raw": 0.4381,
    "side": "over",
@@ -13978,7 +13978,7 @@
    "opp": "SAC",
    "player": "Caleb Martin",
    "player_id": "3138160",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5546,
    "prob_raw": 0.5619,
    "side": "under",
@@ -14823,11 +14823,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.2669,
+   "ev": 0.2465,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 13.5,
    "opp": "DAL",
@@ -14913,16 +14913,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Domantas Sabonis over 13.5 pts (vs DAL): p=0.681 (raw 0.718) vs DraftKings implied 0.538 EV +0.267 @ DraftKings | career 223/287, season 15/27, last5 2/5, last10 4/10, vs DAL 7/11, home 107/142, month 12 past seasons 35/39, rest 1 day 132/166, opp defence middle 71/89, with Darius Acuff Jr. 15/27, with De'Andre Hunter 15/26, with Zach LaVine 37/61"
+   "text": "[research] Domantas Sabonis over 13.5 pts (vs DAL): p=0.681 (raw 0.718) vs DraftKings implied 0.546 EV +0.246 @ DraftKings | career 223/287, season 15/27, last5 2/5, last10 4/10, vs DAL 7/11, home 107/142, month 12 past seasons 35/39, rest 1 day 132/166, opp defence middle 71/89, with Darius Acuff Jr. 15/27, with De'Andre Hunter 15/26, with Zach LaVine 37/61"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3877,
+   "ev": -0.3976,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 13.5,
    "opp": "DAL",
@@ -15008,7 +15008,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Domantas Sabonis under 13.5 pts (vs DAL): p=0.329 (raw 0.282) vs DraftKings implied 0.538 EV -0.388 @ DraftKings | career 64/287, season 12/27, last5 3/5, last10 6/10, vs DAL 4/11, home 35/142, month 12 past seasons 4/39, rest 1 day 34/166, opp defence middle 18/89, with Darius Acuff Jr. 12/27, with De'Andre Hunter 11/26, with Zach LaVine 24/61"
+   "text": "[research] Domantas Sabonis under 13.5 pts (vs DAL): p=0.329 (raw 0.282) vs DraftKings implied 0.546 EV -0.398 @ DraftKings | career 64/287, season 12/27, last5 3/5, last10 6/10, vs DAL 4/11, home 35/142, month 12 past seasons 4/39, rest 1 day 34/166, opp defence middle 18/89, with Darius Acuff Jr. 12/27, with De'Andre Hunter 11/26, with Zach LaVine 24/61"
   },
   {
    "book": "DraftKings",
@@ -16923,7 +16923,7 @@
    "opp": "SAC",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3611,
    "prob_raw": 0.3194,
    "side": "over",
@@ -17018,7 +17018,7 @@
    "opp": "SAC",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6496,
    "prob_raw": 0.6806,
    "side": "under",
@@ -17483,17 +17483,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3491,
+   "ev": -0.3452,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 7.5,
    "opp": "SAC",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-24T02:33:00Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3874,
    "prob_raw": 0.3513,
    "side": "over",
@@ -17573,22 +17573,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Daniel Gafford over 7.5 reb (@ SAC): p=0.387 (raw 0.351) vs DraftKings implied 0.595 EV -0.349 @ DraftKings | career 109/316, season 11/28, last5 3/5, last10 7/10, vs SAC 1/11, away 55/161, month 12 past seasons 15/50, rest b2b 17/46, opp defence middle 27/93, with Cooper Flagg 30/73, without Kyrie Irving 28/81, without P.J. Washington 10/31"
+   "text": "[research] Daniel Gafford over 7.5 reb (@ SAC): p=0.387 (raw 0.351) vs DraftKings implied 0.592 EV -0.345 @ DraftKings | career 109/316, season 11/28, last5 3/5, last10 7/10, vs SAC 1/11, away 55/161, month 12 past seasons 15/50, rest b2b 17/46, opp defence middle 27/93, with Cooper Flagg 30/73, without Kyrie Irving 28/81, without P.J. Washington 10/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.0477,
+   "ev": 0.054,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 7.5,
    "opp": "SAC",
    "player": "Daniel Gafford",
    "player_id": "4278049",
-   "price_observed_at": "2026-12-24T02:33:00Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6236,
    "prob_raw": 0.6487,
    "side": "under",
@@ -17668,7 +17668,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Daniel Gafford under 7.5 reb (@ SAC): p=0.624 (raw 0.649) vs DraftKings implied 0.595 EV +0.048 @ DraftKings | career 207/316, season 17/28, last5 2/5, last10 3/10, vs SAC 10/11, away 106/161, month 12 past seasons 35/50, rest b2b 29/46, opp defence middle 66/93, with Cooper Flagg 43/73, without Kyrie Irving 53/81, without P.J. Washington 21/31"
+   "text": "[research] Daniel Gafford under 7.5 reb (@ SAC): p=0.624 (raw 0.649) vs DraftKings implied 0.592 EV +0.054 @ DraftKings | career 207/316, season 17/28, last5 2/5, last10 3/10, vs SAC 10/11, away 106/161, month 12 past seasons 35/50, rest b2b 29/46, opp defence middle 66/93, with Cooper Flagg 43/73, without Kyrie Irving 53/81, without P.J. Washington 21/31"
   },
   {
    "book": "DraftKings",
@@ -17863,11 +17863,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.4064,
+   "ev": -0.4224,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
@@ -17953,16 +17953,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Precious Achiuwa over 11.5 pts (vs DAL): p=0.321 (raw 0.272) vs DraftKings implied 0.540 EV -0.406 @ DraftKings | career 81/302, season 8/25, last5 2/5, last10 4/10, vs DAL 3/8, home 44/159, month 12 past seasons 6/36, rest 1 day 45/182, opp defence middle 23/89, with Darius Acuff Jr. 8/25, with De'Andre Hunter 8/25, with Zach LaVine 12/50"
+   "text": "[research] Precious Achiuwa over 11.5 pts (vs DAL): p=0.321 (raw 0.272) vs DraftKings implied 0.556 EV -0.422 @ DraftKings | career 81/302, season 8/25, last5 2/5, last10 4/10, vs DAL 3/8, home 44/159, month 12 past seasons 6/36, rest 1 day 45/182, opp defence middle 23/89, with Darius Acuff Jr. 8/25, with De'Andre Hunter 8/25, with Zach LaVine 12/50"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.2752,
+   "ev": 0.2407,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 11.5,
    "opp": "DAL",
@@ -18048,7 +18048,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Precious Achiuwa under 11.5 pts (vs DAL): p=0.689 (raw 0.728) vs DraftKings implied 0.540 EV +0.275 @ DraftKings | career 221/302, season 17/25, last5 3/5, last10 6/10, vs DAL 5/8, home 115/159, month 12 past seasons 30/36, rest 1 day 137/182, opp defence middle 66/89, with Darius Acuff Jr. 17/25, with De'Andre Hunter 17/25, with Zach LaVine 38/50"
+   "text": "[research] Precious Achiuwa under 11.5 pts (vs DAL): p=0.689 (raw 0.728) vs DraftKings implied 0.556 EV +0.241 @ DraftKings | career 221/302, season 17/25, last5 3/5, last10 6/10, vs DAL 5/8, home 115/159, month 12 past seasons 30/36, rest 1 day 137/182, opp defence middle 66/89, with Darius Acuff Jr. 17/25, with De'Andre Hunter 17/25, with Zach LaVine 38/50"
   },
   {
    "book": "DraftKings",
@@ -18243,6 +18243,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
+   "ev": -0.3124,
+   "fair": null,
+   "game_id": "401910185",
+   "home": true,
+   "implied": 0.5952,
+   "k": 40.0,
+   "line": 6.5,
+   "opp": "DAL",
+   "player": "Precious Achiuwa",
+   "player_id": "4431679",
+   "price_observed_at": "2026-12-24T02:46:09Z",
+   "prob": 0.4093,
+   "prob_raw": 0.3782,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 114,
+     "n": 302,
+     "rate": 0.377,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 25,
+     "rate": 0.36,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 8,
+     "rate": 0.75,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 66,
+     "n": 159,
+     "rate": 0.415,
+     "split": "home"
+    },
+    {
+     "hits": 12,
+     "n": 36,
+     "rate": 0.333,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 66,
+     "n": 182,
+     "rate": 0.363,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 44,
+     "n": 114,
+     "rate": 0.386,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 9,
+     "n": 25,
+     "rate": 0.36,
+     "split": "with Darius Acuff Jr."
+    },
+    {
+     "hits": 9,
+     "n": 25,
+     "rate": 0.36,
+     "split": "with De'Andre Hunter"
+    },
+    {
+     "hits": 19,
+     "n": 50,
+     "rate": 0.38,
+     "split": "with Zach LaVine"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Precious Achiuwa over 6.5 reb (vs DAL): p=0.409 (raw 0.378) vs DraftKings implied 0.595 EV -0.312 @ DraftKings | career 114/302, season 9/25, last5 2/5, last10 4/10, vs DAL 6/8, home 66/159, month 12 past seasons 12/36, rest 1 day 66/182, opp defence middle 44/114, with Darius Acuff Jr. 9/25, with De'Andre Hunter 9/25, with Zach LaVine 19/50"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.0114,
+   "fair": null,
+   "game_id": "401910185",
+   "home": true,
+   "implied": 0.5952,
+   "k": 40.0,
+   "line": 6.5,
+   "opp": "DAL",
+   "player": "Precious Achiuwa",
+   "player_id": "4431679",
+   "price_observed_at": "2026-12-24T02:46:09Z",
+   "prob": 0.602,
+   "prob_raw": 0.6218,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 188,
+     "n": 302,
+     "rate": 0.623,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 25,
+     "rate": 0.64,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 8,
+     "rate": 0.25,
+     "split": "vs DAL"
+    },
+    {
+     "hits": 93,
+     "n": 159,
+     "rate": 0.585,
+     "split": "home"
+    },
+    {
+     "hits": 24,
+     "n": 36,
+     "rate": 0.667,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 116,
+     "n": 182,
+     "rate": 0.637,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 70,
+     "n": 114,
+     "rate": 0.614,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 16,
+     "n": 25,
+     "rate": 0.64,
+     "split": "with Darius Acuff Jr."
+    },
+    {
+     "hits": 16,
+     "n": 25,
+     "rate": 0.64,
+     "split": "with De'Andre Hunter"
+    },
+    {
+     "hits": 31,
+     "n": 50,
+     "rate": 0.62,
+     "split": "with Zach LaVine"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Precious Achiuwa under 6.5 reb (vs DAL): p=0.602 (raw 0.622) vs DraftKings implied 0.595 EV +0.011 @ DraftKings | career 188/302, season 16/25, last5 3/5, last10 6/10, vs DAL 2/8, home 93/159, month 12 past seasons 24/36, rest 1 day 116/182, opp defence middle 70/114, with Darius Acuff Jr. 16/25, with De'Andre Hunter 16/25, with Zach LaVine 31/50"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
    "ev": -0.4278,
    "fair": null,
    "game_id": "401910185",
@@ -18253,7 +18443,7 @@
    "opp": "DAL",
    "player": "Precious Achiuwa",
    "player_id": "4431679",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3406,
    "prob_raw": 0.295,
    "side": "over",
@@ -18348,7 +18538,7 @@
    "opp": "DAL",
    "player": "Precious Achiuwa",
    "player_id": "4431679",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6699,
    "prob_raw": 0.705,
    "side": "under",
@@ -18433,11 +18623,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1968,
+   "ev": -0.2224,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -18523,16 +18713,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Santi Aldama over 1.5 ast (@ SAC): p=0.512 (raw 0.507) vs DraftKings implied 0.637 EV -0.197 @ DraftKings | career 150/277, season 6/19, last5 4/5, last10 6/10, vs SAC 6/10, away 79/140, month 12 past seasons 28/50, rest b2b 19/37, opp defence middle 50/92, with Cooper Flagg 6/19, without Kyrie Irving 5/5, without P.J. Washington 3/6"
+   "text": "[research] Santi Aldama over 1.5 ast (@ SAC): p=0.512 (raw 0.507) vs DraftKings implied 0.658 EV -0.222 @ DraftKings | career 150/277, season 6/19, last5 4/5, last10 6/10, vs SAC 6/10, away 79/140, month 12 past seasons 28/50, rest b2b 19/37, opp defence middle 50/92, with Cooper Flagg 6/19, without Kyrie Irving 5/5, without P.J. Washington 3/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2147,
+   "ev": -0.2397,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -18618,16 +18808,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Santi Aldama under 1.5 ast (@ SAC): p=0.500 (raw 0.493) vs DraftKings implied 0.637 EV -0.215 @ DraftKings | career 127/277, season 13/19, last5 1/5, last10 4/10, vs SAC 4/10, away 61/140, month 12 past seasons 22/50, rest b2b 18/37, opp defence middle 42/92, with Cooper Flagg 13/19, without Kyrie Irving 0/5, without P.J. Washington 3/6"
+   "text": "[research] Santi Aldama under 1.5 ast (@ SAC): p=0.500 (raw 0.493) vs DraftKings implied 0.658 EV -0.240 @ DraftKings | career 127/277, season 13/19, last5 1/5, last10 4/10, vs SAC 4/10, away 61/140, month 12 past seasons 22/50, rest b2b 18/37, opp defence middle 42/92, with Cooper Flagg 13/19, without Kyrie Irving 0/5, without P.J. Washington 3/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3285,
+   "ev": -0.3116,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -18713,16 +18903,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Santi Aldama over 1.5 fg3m (@ SAC): p=0.422 (raw 0.394) vs DraftKings implied 0.629 EV -0.329 @ DraftKings | career 121/277, season 4/19, last5 1/5, last10 2/10, vs SAC 6/10, away 56/140, month 12 past seasons 26/50, rest b2b 20/37, opp defence middle 36/88, with Cooper Flagg 4/19, without Kyrie Irving 1/5, without P.J. Washington 1/6"
+   "text": "[research] Santi Aldama over 1.5 fg3m (@ SAC): p=0.422 (raw 0.394) vs DraftKings implied 0.614 EV -0.312 @ DraftKings | career 121/277, season 4/19, last5 1/5, last10 2/10, vs SAC 6/10, away 56/140, month 12 past seasons 26/50, rest b2b 20/37, opp defence middle 36/88, with Cooper Flagg 4/19, without Kyrie Irving 1/5, without P.J. Washington 1/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0633,
+   "ev": -0.0398,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.6289,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
@@ -18808,7 +18998,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Santi Aldama under 1.5 fg3m (@ SAC): p=0.589 (raw 0.606) vs DraftKings implied 0.629 EV -0.063 @ DraftKings | career 156/277, season 15/19, last5 4/5, last10 8/10, vs SAC 4/10, away 84/140, month 12 past seasons 24/50, rest b2b 17/37, opp defence middle 52/88, with Cooper Flagg 15/19, without Kyrie Irving 4/5, without P.J. Washington 5/6"
+   "text": "[research] Santi Aldama under 1.5 fg3m (@ SAC): p=0.589 (raw 0.606) vs DraftKings implied 0.614 EV -0.040 @ DraftKings | career 156/277, season 15/19, last5 4/5, last10 8/10, vs SAC 4/10, away 84/140, month 12 past seasons 24/50, rest b2b 17/37, opp defence middle 52/88, with Cooper Flagg 15/19, without Kyrie Irving 4/5, without P.J. Washington 5/6"
   },
   {
    "book": "DraftKings",
@@ -19003,11 +19193,201 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0326,
+   "ev": -0.3008,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5405,
+   "k": 40.0,
+   "line": 11.5,
+   "opp": "SAC",
+   "player": "Santi Aldama",
+   "player_id": "4593125",
+   "price_observed_at": "2026-12-24T02:46:09Z",
+   "prob": 0.3779,
+   "prob_raw": 0.3397,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 113,
+     "n": 277,
+     "rate": 0.408,
+     "split": "career"
+    },
+    {
+     "hits": 3,
+     "n": 19,
+     "rate": 0.158,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 46,
+     "n": 140,
+     "rate": 0.329,
+     "split": "away"
+    },
+    {
+     "hits": 21,
+     "n": 50,
+     "rate": 0.42,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 17,
+     "n": 37,
+     "rate": 0.459,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 29,
+     "n": 84,
+     "rate": 0.345,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 3,
+     "n": 19,
+     "rate": 0.158,
+     "split": "with Cooper Flagg"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "without Kyrie Irving"
+    },
+    {
+     "hits": 1,
+     "n": 6,
+     "rate": 0.167,
+     "split": "without P.J. Washington"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Santi Aldama over 11.5 pts (@ SAC): p=0.378 (raw 0.340) vs DraftKings implied 0.540 EV -0.301 @ DraftKings | career 113/277, season 3/19, last5 1/5, last10 2/10, vs SAC 5/10, away 46/140, month 12 past seasons 21/50, rest b2b 17/37, opp defence soft 29/84, with Cooper Flagg 3/19, without Kyrie Irving 1/5, without P.J. Washington 1/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.1711,
+   "fair": null,
+   "game_id": "401910185",
+   "home": false,
+   "implied": 0.5405,
+   "k": 40.0,
+   "line": 11.5,
+   "opp": "SAC",
+   "player": "Santi Aldama",
+   "player_id": "4593125",
+   "price_observed_at": "2026-12-24T02:46:09Z",
+   "prob": 0.633,
+   "prob_raw": 0.6603,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 164,
+     "n": 277,
+     "rate": 0.592,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 19,
+     "rate": 0.842,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 8,
+     "n": 10,
+     "rate": 0.8,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 94,
+     "n": 140,
+     "rate": 0.671,
+     "split": "away"
+    },
+    {
+     "hits": 29,
+     "n": 50,
+     "rate": 0.58,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 20,
+     "n": 37,
+     "rate": 0.541,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 55,
+     "n": 84,
+     "rate": 0.655,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 16,
+     "n": 19,
+     "rate": 0.842,
+     "split": "with Cooper Flagg"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "without Kyrie Irving"
+    },
+    {
+     "hits": 5,
+     "n": 6,
+     "rate": 0.833,
+     "split": "without P.J. Washington"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Santi Aldama under 11.5 pts (@ SAC): p=0.633 (raw 0.660) vs DraftKings implied 0.540 EV +0.171 @ DraftKings | career 164/277, season 16/19, last5 4/5, last10 8/10, vs SAC 5/10, away 94/140, month 12 past seasons 29/50, rest b2b 20/37, opp defence soft 55/84, with Cooper Flagg 16/19, without Kyrie Irving 4/5, without P.J. Washington 5/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.0113,
+   "fair": null,
+   "game_id": "401910185",
+   "home": false,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
@@ -19093,16 +19473,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Santi Aldama over 4.5 reb (@ SAC): p=0.550 (raw 0.556) vs DraftKings implied 0.568 EV -0.033 @ DraftKings | career 181/277, season 4/19, last5 2/5, last10 3/10, vs SAC 6/10, away 86/140, month 12 past seasons 32/50, rest b2b 25/37, opp defence middle 57/89, with Cooper Flagg 4/19, without Kyrie Irving 2/5, without P.J. Washington 2/6"
+   "text": "[research] Santi Aldama over 4.5 reb (@ SAC): p=0.550 (raw 0.556) vs DraftKings implied 0.543 EV +0.011 @ DraftKings | career 181/277, season 4/19, last5 2/5, last10 3/10, vs SAC 6/10, away 86/140, month 12 past seasons 32/50, rest b2b 25/37, opp defence middle 57/89, with Cooper Flagg 4/19, without Kyrie Irving 2/5, without P.J. Washington 2/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1868,
+   "ev": -0.1499,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
@@ -19188,7 +19568,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Santi Aldama under 4.5 reb (@ SAC): p=0.462 (raw 0.444) vs DraftKings implied 0.568 EV -0.187 @ DraftKings | career 96/277, season 15/19, last5 3/5, last10 7/10, vs SAC 4/10, away 54/140, month 12 past seasons 18/50, rest b2b 12/37, opp defence middle 32/89, with Cooper Flagg 15/19, without Kyrie Irving 3/5, without P.J. Washington 4/6"
+   "text": "[research] Santi Aldama under 4.5 reb (@ SAC): p=0.462 (raw 0.444) vs DraftKings implied 0.543 EV -0.150 @ DraftKings | career 96/277, season 15/19, last5 3/5, last10 7/10, vs SAC 4/10, away 54/140, month 12 past seasons 18/50, rest b2b 12/37, opp defence middle 32/89, with Cooper Flagg 15/19, without Kyrie Irving 3/5, without P.J. Washington 4/6"
   },
   {
    "book": "DraftKings",
@@ -21389,6 +21769,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
+   "ev": -0.4707,
+   "fair": null,
+   "game_id": "401910185",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 30.5,
+   "opp": "SAC",
+   "player": "Cooper Flagg",
+   "player_id": "5041939",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.2908,
+   "prob_raw": 0.2377,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 20,
+     "n": 97,
+     "rate": 0.206,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 27,
+     "rate": 0.333,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 3,
+     "rate": 0.0,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 7,
+     "n": 49,
+     "rate": 0.143,
+     "split": "away"
+    },
+    {
+     "hits": 2,
+     "n": 13,
+     "rate": 0.154,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 3,
+     "n": 16,
+     "rate": 0.188,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 4,
+     "n": 27,
+     "rate": 0.148,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 14,
+     "n": 77,
+     "rate": 0.182,
+     "split": "without Kyrie Irving"
+    },
+    {
+     "hits": 8,
+     "n": 27,
+     "rate": 0.296,
+     "split": "without P.J. Washington"
+    },
+    {
+     "hits": 9,
+     "n": 27,
+     "rate": 0.333,
+     "split": "with Zaccharie Risacher"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Cooper Flagg over 30.5 pts (@ SAC): p=0.291 (raw 0.238) vs DraftKings implied 0.549 EV -0.471 @ DraftKings | career 20/97, season 9/27, last5 3/5, last10 5/10, vs SAC 0/3, away 7/49, month 12 past seasons 2/13, rest b2b 3/16, opp defence soft 4/27, without Kyrie Irving 14/77, without P.J. Washington 8/27, with Zaccharie Risacher 9/27"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.3082,
+   "fair": null,
+   "game_id": "401910185",
+   "home": false,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 30.5,
+   "opp": "SAC",
+   "player": "Cooper Flagg",
+   "player_id": "5041939",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.7188,
+   "prob_raw": 0.7623,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 77,
+     "n": 97,
+     "rate": 0.794,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 27,
+     "rate": 0.667,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 3,
+     "rate": 1.0,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 42,
+     "n": 49,
+     "rate": 0.857,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 13,
+     "rate": 0.846,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 13,
+     "n": 16,
+     "rate": 0.812,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 23,
+     "n": 27,
+     "rate": 0.852,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 63,
+     "n": 77,
+     "rate": 0.818,
+     "split": "without Kyrie Irving"
+    },
+    {
+     "hits": 19,
+     "n": 27,
+     "rate": 0.704,
+     "split": "without P.J. Washington"
+    },
+    {
+     "hits": 18,
+     "n": 27,
+     "rate": 0.667,
+     "split": "with Zaccharie Risacher"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Cooper Flagg under 30.5 pts (@ SAC): p=0.719 (raw 0.762) vs DraftKings implied 0.549 EV +0.308 @ DraftKings | career 77/97, season 18/27, last5 2/5, last10 5/10, vs SAC 3/3, away 42/49, month 12 past seasons 11/13, rest b2b 13/16, opp defence soft 23/27, without Kyrie Irving 63/77, without P.J. Washington 19/27, with Zaccharie Risacher 18/27"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
    "ev": -0.0216,
    "fair": null,
    "game_id": "401910185",
@@ -21935,17 +22505,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.13,
+   "ev": -0.106,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 23.5,
    "opp": "DAL",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.478,
    "prob_raw": 0.4646,
    "side": "over",
@@ -22019,22 +22589,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. over 23.5 pts (vs DAL): p=0.478 (raw 0.465) vs DraftKings implied 0.549 EV -0.130 @ DraftKings | career 13/28, season 13/28, last5 2/5, last10 5/10, vs DAL 1/1, home 9/15, rest 1 day 8/17, opp defence middle 1/6, with De'Andre Hunter 12/26, with Zach LaVine 9/21, with Domantas Sabonis 12/27"
+   "text": "[research] Darius Acuff Jr. over 23.5 pts (vs DAL): p=0.478 (raw 0.465) vs DraftKings implied 0.535 EV -0.106 @ DraftKings | career 13/28, season 13/28, last5 2/5, last10 5/10, vs DAL 1/1, home 9/15, rest 1 day 8/17, opp defence middle 1/6, with De'Andre Hunter 12/26, with Zach LaVine 9/21, with Domantas Sabonis 12/27"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0287,
+   "ev": -0.002,
    "fair": null,
    "game_id": "401910185",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 23.5,
    "opp": "DAL",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5337,
    "prob_raw": 0.5354,
    "side": "under",
@@ -22108,7 +22678,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. under 23.5 pts (vs DAL): p=0.534 (raw 0.535) vs DraftKings implied 0.549 EV -0.029 @ DraftKings | career 15/28, season 15/28, last5 3/5, last10 5/10, vs DAL 0/1, home 6/15, rest 1 day 9/17, opp defence middle 5/6, with De'Andre Hunter 14/26, with Zach LaVine 12/21, with Domantas Sabonis 15/27"
+   "text": "[research] Darius Acuff Jr. under 23.5 pts (vs DAL): p=0.534 (raw 0.535) vs DraftKings implied 0.535 EV -0.002 @ DraftKings | career 15/28, season 15/28, last5 3/5, last10 5/10, vs DAL 0/1, home 6/15, rest 1 day 9/17, opp defence middle 5/6, with De'Andre Hunter 14/26, with Zach LaVine 12/21, with Domantas Sabonis 15/27"
   },
   {
    "book": "DraftKings",
@@ -23419,31 +23989,31 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3008,
+   "ev": -0.3983,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5618,
    "k": 40.0,
-   "line": 11.5,
+   "line": 12.5,
    "opp": "SAC",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.3779,
-   "prob_raw": 0.3397,
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.338,
+   "prob_raw": 0.292,
    "side": "over",
    "splits": [
     {
-     "hits": 113,
+     "hits": 97,
      "n": 277,
-     "rate": 0.408,
+     "rate": 0.35,
      "split": "career"
     },
     {
-     "hits": 3,
+     "hits": 2,
      "n": 19,
-     "rate": 0.158,
+     "rate": 0.105,
      "split": "season"
     },
     {
@@ -23459,39 +24029,39 @@
      "split": "last10"
     },
     {
-     "hits": 5,
+     "hits": 4,
      "n": 10,
-     "rate": 0.5,
+     "rate": 0.4,
      "split": "vs SAC"
     },
     {
-     "hits": 46,
+     "hits": 41,
      "n": 140,
-     "rate": 0.329,
+     "rate": 0.293,
      "split": "away"
     },
     {
-     "hits": 21,
+     "hits": 19,
      "n": 50,
-     "rate": 0.42,
+     "rate": 0.38,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 17,
+     "hits": 16,
      "n": 37,
-     "rate": 0.459,
+     "rate": 0.432,
      "split": "rest b2b"
     },
     {
-     "hits": 29,
+     "hits": 25,
      "n": 84,
-     "rate": 0.345,
+     "rate": 0.298,
      "split": "opp defence soft"
     },
     {
-     "hits": 3,
+     "hits": 2,
      "n": 19,
-     "rate": 0.158,
+     "rate": 0.105,
      "split": "with Cooper Flagg"
     },
     {
@@ -23509,36 +24079,36 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Santi Aldama over 11.5 pts (@ SAC): p=0.378 (raw 0.340) vs DraftKings implied 0.540 EV -0.301 @ DraftKings | career 113/277, season 3/19, last5 1/5, last10 2/10, vs SAC 5/10, away 46/140, month 12 past seasons 21/50, rest b2b 17/37, opp defence soft 29/84, with Cooper Flagg 3/19, without Kyrie Irving 1/5, without P.J. Washington 1/6"
+   "text": "[research] Santi Aldama over 12.5 pts (@ SAC): p=0.338 (raw 0.292) vs DraftKings implied 0.562 EV -0.398 @ DraftKings | career 97/277, season 2/19, last5 1/5, last10 2/10, vs SAC 4/10, away 41/140, month 12 past seasons 19/50, rest b2b 16/37, opp defence soft 25/84, with Cooper Flagg 2/19, without Kyrie Irving 1/5, without P.J. Washington 1/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1711,
+   "ev": 0.1969,
    "fair": null,
    "game_id": "401910185",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5618,
    "k": 40.0,
-   "line": 11.5,
+   "line": 12.5,
    "opp": "SAC",
    "player": "Santi Aldama",
    "player_id": "4593125",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.633,
-   "prob_raw": 0.6603,
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.6724,
+   "prob_raw": 0.708,
    "side": "under",
    "splits": [
     {
-     "hits": 164,
+     "hits": 180,
      "n": 277,
-     "rate": 0.592,
+     "rate": 0.65,
      "split": "career"
     },
     {
-     "hits": 16,
+     "hits": 17,
      "n": 19,
-     "rate": 0.842,
+     "rate": 0.895,
      "split": "season"
     },
     {
@@ -23554,39 +24124,39 @@
      "split": "last10"
     },
     {
-     "hits": 5,
+     "hits": 6,
      "n": 10,
-     "rate": 0.5,
+     "rate": 0.6,
      "split": "vs SAC"
     },
     {
-     "hits": 94,
+     "hits": 99,
      "n": 140,
-     "rate": 0.671,
+     "rate": 0.707,
      "split": "away"
     },
     {
-     "hits": 29,
+     "hits": 31,
      "n": 50,
-     "rate": 0.58,
+     "rate": 0.62,
      "split": "month 12 past seasons"
     },
     {
-     "hits": 20,
+     "hits": 21,
      "n": 37,
-     "rate": 0.541,
+     "rate": 0.568,
      "split": "rest b2b"
     },
     {
-     "hits": 55,
+     "hits": 59,
      "n": 84,
-     "rate": 0.655,
+     "rate": 0.702,
      "split": "opp defence soft"
     },
     {
-     "hits": 16,
+     "hits": 17,
      "n": 19,
-     "rate": 0.842,
+     "rate": 0.895,
      "split": "with Cooper Flagg"
     },
     {
@@ -23604,402 +24174,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Santi Aldama under 11.5 pts (@ SAC): p=0.633 (raw 0.660) vs DraftKings implied 0.540 EV +0.171 @ DraftKings | career 164/277, season 16/19, last5 4/5, last10 8/10, vs SAC 5/10, away 94/140, month 12 past seasons 29/50, rest b2b 20/37, opp defence soft 55/84, with Cooper Flagg 16/19, without Kyrie Irving 4/5, without P.J. Washington 5/6"
+   "text": "[research] Santi Aldama under 12.5 pts (@ SAC): p=0.672 (raw 0.708) vs DraftKings implied 0.562 EV +0.197 @ DraftKings | career 180/277, season 17/19, last5 4/5, last10 8/10, vs SAC 6/10, away 99/140, month 12 past seasons 31/50, rest b2b 21/37, opp defence soft 59/84, with Cooper Flagg 17/19, without Kyrie Irving 4/5, without P.J. Washington 5/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.4707,
-   "fair": null,
-   "game_id": "401910185",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 30.5,
-   "opp": "SAC",
-   "player": "Cooper Flagg",
-   "player_id": "5041939",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.2908,
-   "prob_raw": 0.2377,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 20,
-     "n": 97,
-     "rate": 0.206,
-     "split": "career"
-    },
-    {
-     "hits": 9,
-     "n": 27,
-     "rate": 0.333,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 0,
-     "n": 3,
-     "rate": 0.0,
-     "split": "vs SAC"
-    },
-    {
-     "hits": 7,
-     "n": 49,
-     "rate": 0.143,
-     "split": "away"
-    },
-    {
-     "hits": 2,
-     "n": 13,
-     "rate": 0.154,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 3,
-     "n": 16,
-     "rate": 0.188,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 4,
-     "n": 27,
-     "rate": 0.148,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 14,
-     "n": 77,
-     "rate": 0.182,
-     "split": "without Kyrie Irving"
-    },
-    {
-     "hits": 8,
-     "n": 27,
-     "rate": 0.296,
-     "split": "without P.J. Washington"
-    },
-    {
-     "hits": 9,
-     "n": 27,
-     "rate": 0.333,
-     "split": "with Zaccharie Risacher"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Cooper Flagg over 30.5 pts (@ SAC): p=0.291 (raw 0.238) vs DraftKings implied 0.549 EV -0.471 @ DraftKings | career 20/97, season 9/27, last5 3/5, last10 5/10, vs SAC 0/3, away 7/49, month 12 past seasons 2/13, rest b2b 3/16, opp defence soft 4/27, without Kyrie Irving 14/77, without P.J. Washington 8/27, with Zaccharie Risacher 9/27"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": 0.3082,
-   "fair": null,
-   "game_id": "401910185",
-   "home": false,
-   "implied": 0.5495,
-   "k": 40.0,
-   "line": 30.5,
-   "opp": "SAC",
-   "player": "Cooper Flagg",
-   "player_id": "5041939",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.7188,
-   "prob_raw": 0.7623,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 77,
-     "n": 97,
-     "rate": 0.794,
-     "split": "career"
-    },
-    {
-     "hits": 18,
-     "n": 27,
-     "rate": 0.667,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 5,
-     "n": 10,
-     "rate": 0.5,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 3,
-     "rate": 1.0,
-     "split": "vs SAC"
-    },
-    {
-     "hits": 42,
-     "n": 49,
-     "rate": 0.857,
-     "split": "away"
-    },
-    {
-     "hits": 11,
-     "n": 13,
-     "rate": 0.846,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 13,
-     "n": 16,
-     "rate": 0.812,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 23,
-     "n": 27,
-     "rate": 0.852,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 63,
-     "n": 77,
-     "rate": 0.818,
-     "split": "without Kyrie Irving"
-    },
-    {
-     "hits": 19,
-     "n": 27,
-     "rate": 0.704,
-     "split": "without P.J. Washington"
-    },
-    {
-     "hits": 18,
-     "n": 27,
-     "rate": 0.667,
-     "split": "with Zaccharie Risacher"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Cooper Flagg under 30.5 pts (@ SAC): p=0.719 (raw 0.762) vs DraftKings implied 0.549 EV +0.308 @ DraftKings | career 77/97, season 18/27, last5 2/5, last10 5/10, vs SAC 3/3, away 42/49, month 12 past seasons 11/13, rest b2b 13/16, opp defence soft 23/27, without Kyrie Irving 63/77, without P.J. Washington 19/27, with Zaccharie Risacher 18/27"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.3124,
-   "fair": null,
-   "game_id": "401910185",
-   "home": true,
-   "implied": 0.5952,
-   "k": 40.0,
-   "line": 6.5,
-   "opp": "DAL",
-   "player": "Precious Achiuwa",
-   "player_id": "4431679",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.4093,
-   "prob_raw": 0.3782,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 114,
-     "n": 302,
-     "rate": 0.377,
-     "split": "career"
-    },
-    {
-     "hits": 9,
-     "n": 25,
-     "rate": 0.36,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 6,
-     "n": 8,
-     "rate": 0.75,
-     "split": "vs DAL"
-    },
-    {
-     "hits": 66,
-     "n": 159,
-     "rate": 0.415,
-     "split": "home"
-    },
-    {
-     "hits": 12,
-     "n": 36,
-     "rate": 0.333,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 66,
-     "n": 182,
-     "rate": 0.363,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 44,
-     "n": 114,
-     "rate": 0.386,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 9,
-     "n": 25,
-     "rate": 0.36,
-     "split": "with Darius Acuff Jr."
-    },
-    {
-     "hits": 9,
-     "n": 25,
-     "rate": 0.36,
-     "split": "with De'Andre Hunter"
-    },
-    {
-     "hits": 19,
-     "n": 50,
-     "rate": 0.38,
-     "split": "with Zach LaVine"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Precious Achiuwa over 6.5 reb (vs DAL): p=0.409 (raw 0.378) vs DraftKings implied 0.595 EV -0.312 @ DraftKings | career 114/302, season 9/25, last5 2/5, last10 4/10, vs DAL 6/8, home 66/159, month 12 past seasons 12/36, rest 1 day 66/182, opp defence middle 44/114, with Darius Acuff Jr. 9/25, with De'Andre Hunter 9/25, with Zach LaVine 19/50"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": 0.0114,
-   "fair": null,
-   "game_id": "401910185",
-   "home": true,
-   "implied": 0.5952,
-   "k": 40.0,
-   "line": 6.5,
-   "opp": "DAL",
-   "player": "Precious Achiuwa",
-   "player_id": "4431679",
-   "price_observed_at": "2026-12-24T02:46:09Z",
-   "prob": 0.602,
-   "prob_raw": 0.6218,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 188,
-     "n": 302,
-     "rate": 0.623,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 25,
-     "rate": 0.64,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 2,
-     "n": 8,
-     "rate": 0.25,
-     "split": "vs DAL"
-    },
-    {
-     "hits": 93,
-     "n": 159,
-     "rate": 0.585,
-     "split": "home"
-    },
-    {
-     "hits": 24,
-     "n": 36,
-     "rate": 0.667,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 116,
-     "n": 182,
-     "rate": 0.637,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 70,
-     "n": 114,
-     "rate": 0.614,
-     "split": "opp defence middle"
-    },
-    {
-     "hits": 16,
-     "n": 25,
-     "rate": 0.64,
-     "split": "with Darius Acuff Jr."
-    },
-    {
-     "hits": 16,
-     "n": 25,
-     "rate": 0.64,
-     "split": "with De'Andre Hunter"
-    },
-    {
-     "hits": 31,
-     "n": 50,
-     "rate": 0.62,
-     "split": "with Zach LaVine"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Precious Achiuwa under 6.5 reb (vs DAL): p=0.602 (raw 0.622) vs DraftKings implied 0.595 EV +0.011 @ DraftKings | career 188/302, season 16/25, last5 3/5, last10 6/10, vs DAL 2/8, home 93/159, month 12 past seasons 24/36, rest 1 day 116/182, opp defence middle 70/114, with Darius Acuff Jr. 16/25, with De'Andre Hunter 16/25, with Zach LaVine 31/50"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-23",
-   "ev": -0.1513,
+   "ev": -0.1616,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5175,
    "prob_raw": 0.5148,
    "side": "over",
@@ -24079,22 +24269,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Gordon over 2.5 ast (vs GS): p=0.517 (raw 0.515) vs DraftKings implied 0.610 EV -0.151 @ DraftKings | career 159/301, season 9/24, last5 3/5, last10 6/10, vs GS 8/13, home 78/149, month 12 past seasons 15/34, rest 1 day 94/171, opp defence soft 47/79, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
+   "text": "[research] Aaron Gordon over 2.5 ast (vs GS): p=0.517 (raw 0.515) vs DraftKings implied 0.617 EV -0.162 @ DraftKings | career 159/301, season 9/24, last5 3/5, last10 6/10, vs GS 8/13, home 78/149, month 12 past seasons 15/34, rest 1 day 94/171, opp defence soft 47/79, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1895,
+   "ev": -0.1994,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4942,
    "prob_raw": 0.4852,
    "side": "under",
@@ -24174,22 +24364,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Gordon under 2.5 ast (vs GS): p=0.494 (raw 0.485) vs DraftKings implied 0.610 EV -0.190 @ DraftKings | career 142/301, season 15/24, last5 2/5, last10 4/10, vs GS 5/13, home 71/149, month 12 past seasons 19/34, rest 1 day 77/171, opp defence soft 32/79, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
+   "text": "[research] Aaron Gordon under 2.5 ast (vs GS): p=0.494 (raw 0.485) vs DraftKings implied 0.617 EV -0.199 @ DraftKings | career 142/301, season 15/24, last5 2/5, last10 4/10, vs GS 5/13, home 71/149, month 12 past seasons 19/34, rest 1 day 77/171, opp defence soft 32/79, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1725,
+   "ev": -0.1784,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.7042,
+   "implied": 0.7092,
    "k": 40.0,
    "line": 0.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5827,
    "prob_raw": 0.5976,
    "side": "over",
@@ -24269,22 +24459,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Gordon over 0.5 fg3m (vs GS): p=0.583 (raw 0.598) vs DraftKings implied 0.704 EV -0.172 @ DraftKings | career 183/301, season 15/24, last5 2/5, last10 5/10, vs GS 7/13, home 94/149, month 12 past seasons 17/34, rest 1 day 105/171, opp defence soft 45/82, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
+   "text": "[research] Aaron Gordon over 0.5 fg3m (vs GS): p=0.583 (raw 0.598) vs DraftKings implied 0.709 EV -0.178 @ DraftKings | career 183/301, season 15/24, last5 2/5, last10 5/10, vs GS 7/13, home 94/149, month 12 past seasons 17/34, rest 1 day 105/171, opp defence soft 45/82, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3912,
+   "ev": -0.3955,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.7042,
+   "implied": 0.7092,
    "k": 40.0,
    "line": 0.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4287,
    "prob_raw": 0.4024,
    "side": "under",
@@ -24364,7 +24554,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Gordon under 0.5 fg3m (vs GS): p=0.429 (raw 0.402) vs DraftKings implied 0.704 EV -0.391 @ DraftKings | career 118/301, season 9/24, last5 3/5, last10 5/10, vs GS 6/13, home 55/149, month 12 past seasons 17/34, rest 1 day 66/171, opp defence soft 37/82, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
+   "text": "[research] Aaron Gordon under 0.5 fg3m (vs GS): p=0.429 (raw 0.402) vs DraftKings implied 0.709 EV -0.396 @ DraftKings | career 118/301, season 9/24, last5 3/5, last10 5/10, vs GS 6/13, home 55/149, month 12 past seasons 17/34, rest 1 day 66/171, opp defence soft 37/82, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
   },
   {
    "book": "DraftKings",
@@ -24749,17 +24939,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0531,
+   "ev": -0.0836,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 13.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5091,
    "prob_raw": 0.5041,
    "side": "over",
@@ -24839,22 +25029,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Gordon over 13.5 pts (vs GS): p=0.509 (raw 0.504) vs DraftKings implied 0.538 EV -0.053 @ DraftKings | career 161/301, season 6/24, last5 0/5, last10 1/10, vs GS 9/13, home 78/149, month 12 past seasons 23/34, rest 1 day 97/171, opp defence middle 51/93, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
+   "text": "[research] Aaron Gordon over 13.5 pts (vs GS): p=0.509 (raw 0.504) vs DraftKings implied 0.556 EV -0.084 @ DraftKings | career 161/301, season 6/24, last5 0/5, last10 1/10, vs GS 9/13, home 78/149, month 12 past seasons 23/34, rest 1 day 97/171, opp defence middle 51/93, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0651,
+   "ev": -0.0952,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 13.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5026,
    "prob_raw": 0.4959,
    "side": "under",
@@ -24934,22 +25124,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Gordon under 13.5 pts (vs GS): p=0.503 (raw 0.496) vs DraftKings implied 0.538 EV -0.065 @ DraftKings | career 140/301, season 18/24, last5 5/5, last10 9/10, vs GS 4/13, home 71/149, month 12 past seasons 11/34, rest 1 day 74/171, opp defence middle 42/93, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
+   "text": "[research] Aaron Gordon under 13.5 pts (vs GS): p=0.503 (raw 0.496) vs DraftKings implied 0.556 EV -0.095 @ DraftKings | career 140/301, season 18/24, last5 5/5, last10 9/10, vs GS 4/13, home 71/149, month 12 past seasons 11/34, rest 1 day 74/171, opp defence middle 42/93, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0897,
+   "ev": -0.1054,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 5.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5231,
    "prob_raw": 0.522,
    "side": "over",
@@ -25029,22 +25219,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Aaron Gordon over 5.5 reb (vs GS): p=0.523 (raw 0.522) vs DraftKings implied 0.575 EV -0.090 @ DraftKings | career 167/301, season 9/24, last5 3/5, last10 5/10, vs GS 8/13, home 86/149, month 12 past seasons 20/34, rest 1 day 88/171, opp defence tough 44/86, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
+   "text": "[research] Aaron Gordon over 5.5 reb (vs GS): p=0.523 (raw 0.522) vs DraftKings implied 0.585 EV -0.105 @ DraftKings | career 167/301, season 9/24, last5 3/5, last10 5/10, vs GS 8/13, home 86/149, month 12 past seasons 20/34, rest 1 day 88/171, opp defence tough 44/86, without Darius Garland 1/1, without Rui Hachimura 1/1, with Brandon Ingram 1/1"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1499,
+   "ev": -0.1645,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 5.5,
    "opp": "GS",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4886,
    "prob_raw": 0.478,
    "side": "under",
@@ -25124,7 +25314,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Aaron Gordon under 5.5 reb (vs GS): p=0.489 (raw 0.478) vs DraftKings implied 0.575 EV -0.150 @ DraftKings | career 134/301, season 15/24, last5 2/5, last10 5/10, vs GS 5/13, home 63/149, month 12 past seasons 14/34, rest 1 day 83/171, opp defence tough 42/86, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
+   "text": "[research] Aaron Gordon under 5.5 reb (vs GS): p=0.489 (raw 0.478) vs DraftKings implied 0.585 EV -0.165 @ DraftKings | career 134/301, season 15/24, last5 2/5, last10 5/10, vs GS 5/13, home 63/149, month 12 past seasons 14/34, rest 1 day 83/171, opp defence tough 42/86, without Darius Garland 0/1, without Rui Hachimura 0/1, with Brandon Ingram 0/1"
   },
   {
    "book": "DraftKings",
@@ -25139,7 +25329,7 @@
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.44,
    "prob_raw": 0.4166,
    "side": "over",
@@ -25234,7 +25424,7 @@
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5715,
    "prob_raw": 0.5834,
    "side": "under",
@@ -25319,17 +25509,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1727,
+   "ev": -0.182,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.565,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4674,
    "prob_raw": 0.4511,
    "side": "over",
@@ -25409,22 +25599,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez over 1.5 fg3m (vs GS): p=0.467 (raw 0.451) vs DraftKings implied 0.565 EV -0.173 @ DraftKings | career 165/358, season 12/28, last5 3/5, last10 5/10, vs GS 1/13, home 92/182, month 12 past seasons 21/48, rest 1 day 106/216, opp defence soft 50/103, without Darius Garland 22/57, without Rui Hachimura 32/82, with Brandon Ingram 5/12"
+   "text": "[research] Brook Lopez over 1.5 fg3m (vs GS): p=0.467 (raw 0.451) vs DraftKings implied 0.571 EV -0.182 @ DraftKings | career 165/358, season 12/28, last5 3/5, last10 5/10, vs GS 1/13, home 92/182, month 12 past seasons 21/48, rest 1 day 106/216, opp defence soft 50/103, without Darius Garland 22/57, without Rui Hachimura 32/82, with Brandon Ingram 5/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0367,
+   "ev": -0.0476,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.565,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5443,
    "prob_raw": 0.5489,
    "side": "under",
@@ -25504,22 +25694,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez under 1.5 fg3m (vs GS): p=0.544 (raw 0.549) vs DraftKings implied 0.565 EV -0.037 @ DraftKings | career 193/358, season 16/28, last5 2/5, last10 5/10, vs GS 12/13, home 90/182, month 12 past seasons 27/48, rest 1 day 110/216, opp defence soft 53/103, without Darius Garland 35/57, without Rui Hachimura 50/82, with Brandon Ingram 7/12"
+   "text": "[research] Brook Lopez under 1.5 fg3m (vs GS): p=0.544 (raw 0.549) vs DraftKings implied 0.571 EV -0.048 @ DraftKings | career 193/358, season 16/28, last5 2/5, last10 5/10, vs GS 12/13, home 90/182, month 12 past seasons 27/48, rest 1 day 110/216, opp defence soft 53/103, without Darius Garland 35/57, without Rui Hachimura 50/82, with Brandon Ingram 7/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0193,
+   "ev": -0.0087,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 10.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5301,
    "prob_raw": 0.5309,
    "side": "over",
@@ -25599,22 +25789,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez over 10.5 pts (vs GS): p=0.530 (raw 0.531) vs DraftKings implied 0.540 EV -0.019 @ DraftKings | career 208/358, season 16/28, last5 2/5, last10 4/10, vs GS 5/13, home 107/182, month 12 past seasons 26/48, rest 1 day 130/216, opp defence middle 59/103, without Darius Garland 16/57, without Rui Hachimura 28/82, with Brandon Ingram 4/12"
+   "text": "[research] Brook Lopez over 10.5 pts (vs GS): p=0.530 (raw 0.531) vs DraftKings implied 0.535 EV -0.009 @ DraftKings | career 208/358, season 16/28, last5 2/5, last10 4/10, vs GS 5/13, home 107/182, month 12 past seasons 26/48, rest 1 day 130/216, opp defence middle 59/103, without Darius Garland 16/57, without Rui Hachimura 28/82, with Brandon Ingram 4/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.109,
+   "ev": -0.0994,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 10.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4816,
    "prob_raw": 0.4691,
    "side": "under",
@@ -25694,7 +25884,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez under 10.5 pts (vs GS): p=0.482 (raw 0.469) vs DraftKings implied 0.540 EV -0.109 @ DraftKings | career 150/358, season 12/28, last5 3/5, last10 6/10, vs GS 8/13, home 75/182, month 12 past seasons 22/48, rest 1 day 86/216, opp defence middle 44/103, without Darius Garland 41/57, without Rui Hachimura 54/82, with Brandon Ingram 8/12"
+   "text": "[research] Brook Lopez under 10.5 pts (vs GS): p=0.482 (raw 0.469) vs DraftKings implied 0.535 EV -0.099 @ DraftKings | career 150/358, season 12/28, last5 3/5, last10 6/10, vs GS 8/13, home 75/182, month 12 past seasons 22/48, rest 1 day 86/216, opp defence middle 44/103, without Darius Garland 41/57, without Rui Hachimura 54/82, with Brandon Ingram 8/12"
   },
   {
    "book": "DraftKings",
@@ -25889,17 +26079,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0667,
+   "ev": -0.0824,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5243,
    "prob_raw": 0.5235,
    "side": "over",
@@ -25979,22 +26169,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez over 4.5 reb (vs GS): p=0.524 (raw 0.523) vs DraftKings implied 0.562 EV -0.067 @ DraftKings | career 194/358, season 14/28, last5 1/5, last10 4/10, vs GS 6/13, home 108/182, month 12 past seasons 35/48, rest 1 day 124/216, opp defence tough 69/124, without Darius Garland 17/57, without Rui Hachimura 31/82, with Brandon Ingram 4/12"
+   "text": "[research] Brook Lopez over 4.5 reb (vs GS): p=0.524 (raw 0.523) vs DraftKings implied 0.571 EV -0.082 @ DraftKings | career 194/358, season 14/28, last5 1/5, last10 4/10, vs GS 6/13, home 108/182, month 12 past seasons 35/48, rest 1 day 124/216, opp defence tough 69/124, without Darius Garland 17/57, without Rui Hachimura 31/82, with Brandon Ingram 4/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1324,
+   "ev": -0.147,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4874,
    "prob_raw": 0.4765,
    "side": "under",
@@ -26074,22 +26264,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez under 4.5 reb (vs GS): p=0.487 (raw 0.476) vs DraftKings implied 0.562 EV -0.132 @ DraftKings | career 164/358, season 14/28, last5 4/5, last10 6/10, vs GS 7/13, home 74/182, month 12 past seasons 13/48, rest 1 day 92/216, opp defence tough 55/124, without Darius Garland 40/57, without Rui Hachimura 51/82, with Brandon Ingram 8/12"
+   "text": "[research] Brook Lopez under 4.5 reb (vs GS): p=0.487 (raw 0.476) vs DraftKings implied 0.571 EV -0.147 @ DraftKings | career 164/358, season 14/28, last5 4/5, last10 6/10, vs GS 7/13, home 74/182, month 12 past seasons 13/48, rest 1 day 92/216, opp defence tough 55/124, without Darius Garland 40/57, without Rui Hachimura 51/82, with Brandon Ingram 8/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1399,
+   "ev": 0.1653,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6333,
    "prob_raw": 0.6606,
    "side": "over",
@@ -26169,22 +26359,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Ingram over 3.5 ast (vs GS): p=0.633 (raw 0.661) vs DraftKings implied 0.556 EV +0.140 @ DraftKings | career 155/227, season 7/12, last5 1/5, last10 5/10, vs GS 8/11, home 72/111, month 12 past seasons 19/30, rest 1 day 83/125, opp defence soft 59/82, without Darius Garland 0/1, without Rui Hachimura 0/3, without Derrick Jones Jr. 0/3"
+   "text": "[research] Brandon Ingram over 3.5 ast (vs GS): p=0.633 (raw 0.661) vs DraftKings implied 0.543 EV +0.165 @ DraftKings | career 155/227, season 7/12, last5 1/5, last10 5/10, vs GS 8/11, home 72/111, month 12 past seasons 19/30, rest 1 day 83/125, opp defence soft 59/82, without Darius Garland 0/1, without Rui Hachimura 0/3, without Derrick Jones Jr. 0/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3202,
+   "ev": -0.3051,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3777,
    "prob_raw": 0.3394,
    "side": "under",
@@ -26264,22 +26454,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandon Ingram under 3.5 ast (vs GS): p=0.378 (raw 0.339) vs DraftKings implied 0.556 EV -0.320 @ DraftKings | career 72/227, season 5/12, last5 4/5, last10 5/10, vs GS 3/11, home 39/111, month 12 past seasons 11/30, rest 1 day 42/125, opp defence soft 23/82, without Darius Garland 1/1, without Rui Hachimura 3/3, without Derrick Jones Jr. 3/3"
+   "text": "[research] Brandon Ingram under 3.5 ast (vs GS): p=0.378 (raw 0.339) vs DraftKings implied 0.543 EV -0.305 @ DraftKings | career 72/227, season 5/12, last5 4/5, last10 5/10, vs GS 3/11, home 39/111, month 12 past seasons 11/30, rest 1 day 42/125, opp defence soft 23/82, without Darius Garland 1/1, without Rui Hachimura 3/3, without Derrick Jones Jr. 3/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1827,
+   "ev": -0.1693,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4466,
    "prob_raw": 0.4249,
    "side": "over",
@@ -26359,22 +26549,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram over 1.5 fg3m (vs GS): p=0.447 (raw 0.425) vs DraftKings implied 0.546 EV -0.183 @ DraftKings | career 96/227, season 5/12, last5 1/5, last10 4/10, vs GS 6/11, home 53/111, month 12 past seasons 14/30, rest 1 day 51/125, opp defence soft 32/85, without Darius Garland 0/1, without Rui Hachimura 1/3, without Derrick Jones Jr. 1/3"
+   "text": "[research] Brandon Ingram over 1.5 fg3m (vs GS): p=0.447 (raw 0.425) vs DraftKings implied 0.538 EV -0.169 @ DraftKings | career 96/227, season 5/12, last5 1/5, last10 4/10, vs GS 6/11, home 53/111, month 12 past seasons 14/30, rest 1 day 51/125, opp defence soft 32/85, without Darius Garland 0/1, without Rui Hachimura 1/3, without Derrick Jones Jr. 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.0339,
+   "ev": 0.0508,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.565,
    "prob_raw": 0.5751,
    "side": "under",
@@ -26454,22 +26644,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram under 1.5 fg3m (vs GS): p=0.565 (raw 0.575) vs DraftKings implied 0.546 EV +0.034 @ DraftKings | career 131/227, season 7/12, last5 4/5, last10 6/10, vs GS 5/11, home 58/111, month 12 past seasons 16/30, rest 1 day 74/125, opp defence soft 53/85, without Darius Garland 1/1, without Rui Hachimura 2/3, without Derrick Jones Jr. 2/3"
+   "text": "[research] Brandon Ingram under 1.5 fg3m (vs GS): p=0.565 (raw 0.575) vs DraftKings implied 0.538 EV +0.051 @ DraftKings | career 131/227, season 7/12, last5 4/5, last10 6/10, vs GS 5/11, home 58/111, month 12 past seasons 16/30, rest 1 day 74/125, opp defence soft 53/85, without Darius Garland 1/1, without Rui Hachimura 2/3, without Derrick Jones Jr. 2/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0281,
+   "ev": -0.0439,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 19.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5282,
    "prob_raw": 0.5284,
    "side": "over",
@@ -26549,22 +26739,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brandon Ingram over 19.5 pts (vs GS): p=0.528 (raw 0.528) vs DraftKings implied 0.543 EV -0.028 @ DraftKings | career 127/227, season 3/12, last5 2/5, last10 3/10, vs GS 6/11, home 70/111, month 12 past seasons 20/30, rest 1 day 70/125, opp defence middle 31/68, without Darius Garland 0/1, without Rui Hachimura 1/3, without Derrick Jones Jr. 1/3"
+   "text": "[research] Brandon Ingram over 19.5 pts (vs GS): p=0.528 (raw 0.528) vs DraftKings implied 0.552 EV -0.044 @ DraftKings | career 127/227, season 3/12, last5 2/5, last10 3/10, vs GS 6/11, home 70/111, month 12 past seasons 20/30, rest 1 day 70/125, opp defence middle 31/68, without Darius Garland 0/1, without Rui Hachimura 1/3, without Derrick Jones Jr. 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1103,
+   "ev": -0.1248,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 19.5,
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4835,
    "prob_raw": 0.4716,
    "side": "under",
@@ -26644,7 +26834,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brandon Ingram under 19.5 pts (vs GS): p=0.483 (raw 0.472) vs DraftKings implied 0.543 EV -0.110 @ DraftKings | career 100/227, season 9/12, last5 3/5, last10 7/10, vs GS 5/11, home 41/111, month 12 past seasons 10/30, rest 1 day 55/125, opp defence middle 37/68, without Darius Garland 1/1, without Rui Hachimura 2/3, without Derrick Jones Jr. 2/3"
+   "text": "[research] Brandon Ingram under 19.5 pts (vs GS): p=0.483 (raw 0.472) vs DraftKings implied 0.552 EV -0.125 @ DraftKings | career 100/227, season 9/12, last5 3/5, last10 7/10, vs GS 5/11, home 41/111, month 12 past seasons 10/30, rest 1 day 55/125, opp defence middle 37/68, without Darius Garland 1/1, without Rui Hachimura 2/3, without Derrick Jones Jr. 2/3"
   },
   {
    "book": "DraftKings",
@@ -26659,7 +26849,7 @@
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4621,
    "prob_raw": 0.4444,
    "side": "over",
@@ -26754,7 +26944,7 @@
    "opp": "GS",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5495,
    "prob_raw": 0.5556,
    "side": "under",
@@ -27219,17 +27409,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1624,
+   "ev": -0.1723,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4927,
    "prob_raw": 0.4832,
    "side": "over",
@@ -27309,22 +27499,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephen Curry over 4.5 fg3m (@ LAC): p=0.493 (raw 0.483) vs DraftKings implied 0.588 EV -0.162 @ DraftKings | career 133/284, season 9/16, last5 3/5, last10 6/10, vs LAC 5/13, away 65/148, month 12 past seasons 17/39, rest 2+ days 38/82, opp defence middle 41/79, with Brandin Podziemski 89/189, with Yaxel Lendeborg 9/16, without Draymond Green 23/44"
+   "text": "[research] Stephen Curry over 4.5 fg3m (@ LAC): p=0.493 (raw 0.483) vs DraftKings implied 0.595 EV -0.172 @ DraftKings | career 133/284, season 9/16, last5 3/5, last10 6/10, vs LAC 5/13, away 65/148, month 12 past seasons 17/39, rest 2+ days 38/82, opp defence middle 41/79, with Brandin Podziemski 89/189, with Yaxel Lendeborg 9/16, without Draymond Green 23/44"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1176,
+   "ev": -0.128,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.519,
    "prob_raw": 0.5168,
    "side": "under",
@@ -27404,22 +27594,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Stephen Curry under 4.5 fg3m (@ LAC): p=0.519 (raw 0.517) vs DraftKings implied 0.588 EV -0.118 @ DraftKings | career 151/284, season 7/16, last5 2/5, last10 4/10, vs LAC 8/13, away 83/148, month 12 past seasons 22/39, rest 2+ days 44/82, opp defence middle 38/79, with Brandin Podziemski 100/189, with Yaxel Lendeborg 7/16, without Draymond Green 21/44"
+   "text": "[research] Stephen Curry under 4.5 fg3m (@ LAC): p=0.519 (raw 0.517) vs DraftKings implied 0.595 EV -0.128 @ DraftKings | career 151/284, season 7/16, last5 2/5, last10 4/10, vs LAC 8/13, away 83/148, month 12 past seasons 22/39, rest 2+ days 44/82, opp defence middle 38/79, with Brandin Podziemski 100/189, with Yaxel Lendeborg 7/16, without Draymond Green 21/44"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0231,
+   "ev": -0.0178,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 25.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5367,
    "prob_raw": 0.5393,
    "side": "over",
@@ -27499,22 +27689,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephen Curry over 25.5 pts (@ LAC): p=0.537 (raw 0.539) vs DraftKings implied 0.549 EV -0.023 @ DraftKings | career 160/284, season 8/16, last5 2/5, last10 5/10, vs LAC 7/13, away 80/148, month 12 past seasons 20/39, rest 2+ days 45/82, opp defence soft 51/85, with Brandin Podziemski 98/189, with Yaxel Lendeborg 8/16, without Draymond Green 21/44"
+   "text": "[research] Stephen Curry over 25.5 pts (@ LAC): p=0.537 (raw 0.539) vs DraftKings implied 0.546 EV -0.018 @ DraftKings | career 160/284, season 8/16, last5 2/5, last10 5/10, vs LAC 7/13, away 80/148, month 12 past seasons 20/39, rest 2+ days 45/82, opp defence soft 51/85, with Brandin Podziemski 98/189, with Yaxel Lendeborg 8/16, without Draymond Green 21/44"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1356,
+   "ev": -0.1308,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 25.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.475,
    "prob_raw": 0.4607,
    "side": "under",
@@ -27594,7 +27784,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Stephen Curry under 25.5 pts (@ LAC): p=0.475 (raw 0.461) vs DraftKings implied 0.549 EV -0.136 @ DraftKings | career 124/284, season 8/16, last5 3/5, last10 5/10, vs LAC 6/13, away 68/148, month 12 past seasons 19/39, rest 2+ days 37/82, opp defence soft 34/85, with Brandin Podziemski 91/189, with Yaxel Lendeborg 8/16, without Draymond Green 23/44"
+   "text": "[research] Stephen Curry under 25.5 pts (@ LAC): p=0.475 (raw 0.461) vs DraftKings implied 0.546 EV -0.131 @ DraftKings | career 124/284, season 8/16, last5 3/5, last10 5/10, vs LAC 6/13, away 68/148, month 12 past seasons 19/39, rest 2+ days 37/82, opp defence soft 34/85, with Brandin Podziemski 91/189, with Yaxel Lendeborg 8/16, without Draymond Green 23/44"
   },
   {
    "book": "DraftKings",
@@ -27789,17 +27979,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.0712,
+   "ev": 0.0421,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5822,
    "prob_raw": 0.5969,
    "side": "over",
@@ -27879,22 +28069,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephen Curry over 3.5 reb (@ LAC): p=0.582 (raw 0.597) vs DraftKings implied 0.543 EV +0.071 @ DraftKings | career 181/284, season 8/16, last5 3/5, last10 5/10, vs LAC 9/13, away 98/148, month 12 past seasons 20/39, rest 2+ days 50/82, opp defence soft 48/75, with Brandin Podziemski 107/189, with Yaxel Lendeborg 8/16, without Draymond Green 23/44"
+   "text": "[research] Stephen Curry over 3.5 reb (@ LAC): p=0.582 (raw 0.597) vs DraftKings implied 0.559 EV +0.042 @ DraftKings | career 181/284, season 8/16, last5 3/5, last10 5/10, vs LAC 9/13, away 98/148, month 12 past seasons 20/39, rest 2+ days 50/82, opp defence soft 48/75, with Brandin Podziemski 107/189, with Yaxel Lendeborg 8/16, without Draymond Green 23/44"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2101,
+   "ev": -0.2315,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Stephen Curry",
    "player_id": "3975",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4293,
    "prob_raw": 0.4031,
    "side": "under",
@@ -27974,7 +28164,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Stephen Curry under 3.5 reb (@ LAC): p=0.429 (raw 0.403) vs DraftKings implied 0.543 EV -0.210 @ DraftKings | career 103/284, season 8/16, last5 2/5, last10 5/10, vs LAC 4/13, away 50/148, month 12 past seasons 19/39, rest 2+ days 32/82, opp defence soft 27/75, with Brandin Podziemski 82/189, with Yaxel Lendeborg 8/16, without Draymond Green 21/44"
+   "text": "[research] Stephen Curry under 3.5 reb (@ LAC): p=0.429 (raw 0.403) vs DraftKings implied 0.559 EV -0.232 @ DraftKings | career 103/284, season 8/16, last5 2/5, last10 5/10, vs LAC 4/13, away 50/148, month 12 past seasons 19/39, rest 2+ days 32/82, opp defence soft 27/75, with Brandin Podziemski 82/189, with Yaxel Lendeborg 8/16, without Draymond Green 21/44"
   },
   {
    "book": "DraftKings",
@@ -27989,7 +28179,7 @@
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5123,
    "prob_raw": 0.5082,
    "side": "over",
@@ -28084,7 +28274,7 @@
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4994,
    "prob_raw": 0.4918,
    "side": "under",
@@ -28359,17 +28549,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3535,
+   "ev": -0.3618,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4118,
    "prob_raw": 0.3813,
    "side": "over",
@@ -28449,22 +28639,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Max Strus over 2.5 fg3m (vs GS): p=0.412 (raw 0.381) vs DraftKings implied 0.637 EV -0.353 @ DraftKings | career 115/294, season 7/22, last5 1/5, last10 2/10, vs GS 5/7, home 58/145, month 12 past seasons 13/33, rest 1 day 61/169, opp defence soft 38/84, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 3/12"
+   "text": "[research] Max Strus over 2.5 fg3m (vs GS): p=0.412 (raw 0.381) vs DraftKings implied 0.645 EV -0.362 @ DraftKings | career 115/294, season 7/22, last5 1/5, last10 2/10, vs GS 5/7, home 58/145, month 12 past seasons 13/33, rest 1 day 61/169, opp defence soft 38/84, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 3/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0587,
+   "ev": -0.0707,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5996,
    "prob_raw": 0.6187,
    "side": "under",
@@ -28544,22 +28734,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Max Strus under 2.5 fg3m (vs GS): p=0.600 (raw 0.619) vs DraftKings implied 0.637 EV -0.059 @ DraftKings | career 179/294, season 15/22, last5 4/5, last10 8/10, vs GS 2/7, home 87/145, month 12 past seasons 20/33, rest 1 day 108/169, opp defence soft 46/84, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 9/12"
+   "text": "[research] Max Strus under 2.5 fg3m (vs GS): p=0.600 (raw 0.619) vs DraftKings implied 0.645 EV -0.071 @ DraftKings | career 179/294, season 15/22, last5 4/5, last10 8/10, vs GS 2/7, home 87/145, month 12 past seasons 20/33, rest 1 day 108/169, opp defence soft 46/84, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 9/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0436,
+   "ev": -0.0537,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 9.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5087,
    "prob_raw": 0.5037,
    "side": "over",
@@ -28639,22 +28829,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Strus over 9.5 pts (vs GS): p=0.509 (raw 0.504) vs DraftKings implied 0.532 EV -0.044 @ DraftKings | career 158/294, season 7/22, last5 1/5, last10 3/10, vs GS 6/7, home 77/145, month 12 past seasons 18/33, rest 1 day 91/169, opp defence middle 49/84, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 3/12"
+   "text": "[research] Max Strus over 9.5 pts (vs GS): p=0.509 (raw 0.504) vs DraftKings implied 0.538 EV -0.054 @ DraftKings | career 158/294, season 7/22, last5 1/5, last10 3/10, vs GS 6/7, home 77/145, month 12 past seasons 18/33, rest 1 day 91/169, opp defence middle 49/84, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 3/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0544,
+   "ev": -0.0644,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 9.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.503,
    "prob_raw": 0.4963,
    "side": "under",
@@ -28734,22 +28924,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Max Strus under 9.5 pts (vs GS): p=0.503 (raw 0.496) vs DraftKings implied 0.532 EV -0.054 @ DraftKings | career 136/294, season 15/22, last5 4/5, last10 7/10, vs GS 1/7, home 68/145, month 12 past seasons 15/33, rest 1 day 78/169, opp defence middle 35/84, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 9/12"
+   "text": "[research] Max Strus under 9.5 pts (vs GS): p=0.503 (raw 0.496) vs DraftKings implied 0.538 EV -0.064 @ DraftKings | career 136/294, season 15/22, last5 4/5, last10 7/10, vs GS 1/7, home 68/145, month 12 past seasons 15/33, rest 1 day 78/169, opp defence middle 35/84, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 9/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2593,
+   "ev": -0.2638,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4435,
    "prob_raw": 0.4209,
    "side": "over",
@@ -28829,22 +29019,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Max Strus over 4.5 reb (vs GS): p=0.444 (raw 0.421) vs DraftKings implied 0.599 EV -0.259 @ DraftKings | career 125/294, season 9/22, last5 2/5, last10 4/10, vs GS 3/7, home 66/145, month 12 past seasons 9/33, rest 1 day 74/169, opp defence tough 46/108, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 5/12"
+   "text": "[research] Max Strus over 4.5 reb (vs GS): p=0.444 (raw 0.421) vs DraftKings implied 0.602 EV -0.264 @ DraftKings | career 125/294, season 9/22, last5 2/5, last10 4/10, vs GS 3/7, home 66/145, month 12 past seasons 9/33, rest 1 day 74/169, opp defence tough 46/108, without Darius Garland 0/1, without Rui Hachimura 2/5, with Brandon Ingram 5/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0514,
+   "ev": -0.057,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Max Strus",
    "player_id": "4065778",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.568,
    "prob_raw": 0.5791,
    "side": "under",
@@ -28924,22 +29114,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Max Strus under 4.5 reb (vs GS): p=0.568 (raw 0.579) vs DraftKings implied 0.599 EV -0.051 @ DraftKings | career 169/294, season 13/22, last5 3/5, last10 6/10, vs GS 4/7, home 79/145, month 12 past seasons 24/33, rest 1 day 95/169, opp defence tough 62/108, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 7/12"
+   "text": "[research] Max Strus under 4.5 reb (vs GS): p=0.568 (raw 0.579) vs DraftKings implied 0.602 EV -0.057 @ DraftKings | career 169/294, season 13/22, last5 3/5, last10 6/10, vs GS 4/7, home 79/145, month 12 past seasons 24/33, rest 1 day 95/169, opp defence tough 62/108, without Darius Garland 1/1, without Rui Hachimura 3/5, with Brandon Ingram 7/12"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0292,
+   "ev": -0.0176,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 6.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5813,
    "prob_raw": 0.5958,
    "side": "over",
@@ -29019,22 +29209,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Darius Garland over 6.5 ast (vs GS): p=0.581 (raw 0.596) vs DraftKings implied 0.599 EV -0.029 @ DraftKings | career 165/296, season 18/27, last5 4/5, last10 9/10, vs GS 7/12, home 90/148, month 12 past seasons 23/45, rest 2+ days 43/79, opp defence soft 54/85, without Rui Hachimura 12/25, with Brandon Ingram 9/11, without Derrick Jones Jr. 3/3"
+   "text": "[research] Darius Garland over 6.5 ast (vs GS): p=0.581 (raw 0.596) vs DraftKings implied 0.592 EV -0.018 @ DraftKings | career 165/296, season 18/27, last5 4/5, last10 9/10, vs GS 7/12, home 90/148, month 12 past seasons 23/45, rest 2+ days 43/79, opp defence soft 54/85, without Rui Hachimura 12/25, with Brandon Ingram 9/11, without Derrick Jones Jr. 3/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2816,
+   "ev": -0.273,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 6.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4302,
    "prob_raw": 0.4042,
    "side": "under",
@@ -29114,22 +29304,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Darius Garland under 6.5 ast (vs GS): p=0.430 (raw 0.404) vs DraftKings implied 0.599 EV -0.282 @ DraftKings | career 131/296, season 9/27, last5 1/5, last10 1/10, vs GS 5/12, home 58/148, month 12 past seasons 22/45, rest 2+ days 36/79, opp defence soft 31/85, without Rui Hachimura 13/25, with Brandon Ingram 2/11, without Derrick Jones Jr. 0/3"
+   "text": "[research] Darius Garland under 6.5 ast (vs GS): p=0.430 (raw 0.404) vs DraftKings implied 0.592 EV -0.273 @ DraftKings | career 131/296, season 9/27, last5 1/5, last10 1/10, vs GS 5/12, home 58/148, month 12 past seasons 22/45, rest 2+ days 36/79, opp defence soft 31/85, without Rui Hachimura 13/25, with Brandon Ingram 2/11, without Derrick Jones Jr. 0/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.249,
+   "ev": -0.2445,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4579,
    "prob_raw": 0.4391,
    "side": "over",
@@ -29209,22 +29399,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Garland over 2.5 fg3m (vs GS): p=0.458 (raw 0.439) vs DraftKings implied 0.610 EV -0.249 @ DraftKings | career 127/296, season 12/27, last5 1/5, last10 3/10, vs GS 4/12, home 73/148, month 12 past seasons 18/45, rest 2+ days 32/79, opp defence soft 39/81, without Rui Hachimura 11/25, with Brandon Ingram 4/11, without Derrick Jones Jr. 0/3"
+   "text": "[research] Darius Garland over 2.5 fg3m (vs GS): p=0.458 (raw 0.439) vs DraftKings implied 0.606 EV -0.244 @ DraftKings | career 127/296, season 12/27, last5 1/5, last10 3/10, vs GS 4/12, home 73/148, month 12 past seasons 18/45, rest 2+ days 32/79, opp defence soft 39/81, without Rui Hachimura 11/25, with Brandon Ingram 4/11, without Derrick Jones Jr. 0/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0919,
+   "ev": -0.0863,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5537,
    "prob_raw": 0.5609,
    "side": "under",
@@ -29304,22 +29494,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Garland under 2.5 fg3m (vs GS): p=0.554 (raw 0.561) vs DraftKings implied 0.610 EV -0.092 @ DraftKings | career 169/296, season 15/27, last5 4/5, last10 7/10, vs GS 8/12, home 75/148, month 12 past seasons 27/45, rest 2+ days 47/79, opp defence soft 42/81, without Rui Hachimura 14/25, with Brandon Ingram 7/11, without Derrick Jones Jr. 3/3"
+   "text": "[research] Darius Garland under 2.5 fg3m (vs GS): p=0.554 (raw 0.561) vs DraftKings implied 0.606 EV -0.086 @ DraftKings | career 169/296, season 15/27, last5 4/5, last10 7/10, vs GS 8/12, home 75/148, month 12 past seasons 27/45, rest 2+ days 47/79, opp defence soft 42/81, without Rui Hachimura 14/25, with Brandon Ingram 7/11, without Derrick Jones Jr. 3/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0563,
+   "ev": -0.0459,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 18.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5185,
    "prob_raw": 0.5161,
    "side": "over",
@@ -29399,22 +29589,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Garland over 18.5 pts (vs GS): p=0.518 (raw 0.516) vs DraftKings implied 0.549 EV -0.056 @ DraftKings | career 159/296, season 14/27, last5 2/5, last10 4/10, vs GS 6/12, home 86/148, month 12 past seasons 22/45, rest 2+ days 42/79, opp defence middle 38/88, without Rui Hachimura 11/25, with Brandon Ingram 5/11, without Derrick Jones Jr. 0/3"
+   "text": "[research] Darius Garland over 18.5 pts (vs GS): p=0.518 (raw 0.516) vs DraftKings implied 0.543 EV -0.046 @ DraftKings | career 159/296, season 14/27, last5 2/5, last10 4/10, vs GS 6/12, home 86/148, month 12 past seasons 22/45, rest 2+ days 42/79, opp defence middle 38/88, without Rui Hachimura 11/25, with Brandon Ingram 5/11, without Derrick Jones Jr. 0/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1023,
+   "ev": -0.0925,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 18.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4932,
    "prob_raw": 0.4839,
    "side": "under",
@@ -29494,7 +29684,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Garland under 18.5 pts (vs GS): p=0.493 (raw 0.484) vs DraftKings implied 0.549 EV -0.102 @ DraftKings | career 137/296, season 13/27, last5 3/5, last10 6/10, vs GS 6/12, home 62/148, month 12 past seasons 23/45, rest 2+ days 37/79, opp defence middle 50/88, without Rui Hachimura 14/25, with Brandon Ingram 6/11, without Derrick Jones Jr. 3/3"
+   "text": "[research] Darius Garland under 18.5 pts (vs GS): p=0.493 (raw 0.484) vs DraftKings implied 0.543 EV -0.092 @ DraftKings | career 137/296, season 13/27, last5 3/5, last10 6/10, vs GS 6/12, home 62/148, month 12 past seasons 23/45, rest 2+ days 37/79, opp defence middle 50/88, without Rui Hachimura 14/25, with Brandon Ingram 6/11, without Derrick Jones Jr. 3/3"
   },
   {
    "book": "DraftKings",
@@ -29879,17 +30069,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2225,
+   "ev": -0.2322,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.625,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4859,
    "prob_raw": 0.4746,
    "side": "over",
@@ -29969,22 +30159,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Garland over 2.5 reb (vs GS): p=0.486 (raw 0.475) vs DraftKings implied 0.625 EV -0.223 @ DraftKings | career 141/296, season 11/27, last5 2/5, last10 4/10, vs GS 7/12, home 71/148, month 12 past seasons 21/45, rest 2+ days 48/79, opp defence tough 49/106, without Rui Hachimura 11/25, with Brandon Ingram 4/11, without Derrick Jones Jr. 2/3"
+   "text": "[research] Darius Garland over 2.5 reb (vs GS): p=0.486 (raw 0.475) vs DraftKings implied 0.633 EV -0.232 @ DraftKings | career 141/296, season 11/27, last5 2/5, last10 4/10, vs GS 7/12, home 71/148, month 12 past seasons 21/45, rest 2+ days 48/79, opp defence tough 49/106, without Rui Hachimura 11/25, with Brandon Ingram 4/11, without Derrick Jones Jr. 2/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1587,
+   "ev": -0.1693,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.625,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "GS",
    "player": "Darius Garland",
    "player_id": "4396907",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5258,
    "prob_raw": 0.5254,
    "side": "under",
@@ -30064,22 +30254,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Garland under 2.5 reb (vs GS): p=0.526 (raw 0.525) vs DraftKings implied 0.625 EV -0.159 @ DraftKings | career 155/296, season 16/27, last5 3/5, last10 6/10, vs GS 5/12, home 77/148, month 12 past seasons 24/45, rest 2+ days 31/79, opp defence tough 57/106, without Rui Hachimura 14/25, with Brandon Ingram 7/11, without Derrick Jones Jr. 1/3"
+   "text": "[research] Darius Garland under 2.5 reb (vs GS): p=0.526 (raw 0.525) vs DraftKings implied 0.633 EV -0.169 @ DraftKings | career 155/296, season 16/27, last5 3/5, last10 6/10, vs GS 5/12, home 77/148, month 12 past seasons 24/45, rest 2+ days 31/79, opp defence tough 57/106, without Rui Hachimura 14/25, with Brandon Ingram 7/11, without Derrick Jones Jr. 1/3"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2441,
+   "ev": -0.2391,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6623,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5006,
    "prob_raw": 0.4933,
    "side": "over",
@@ -30159,22 +30349,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kobe Sanders over 1.5 ast (vs GS): p=0.501 (raw 0.493) vs DraftKings implied 0.662 EV -0.244 @ DraftKings | career 46/96, season 13/27, last5 3/5, last10 4/10, vs GS 3/6, home 25/46, month 12 past seasons 5/12, rest 1 day 28/52, opp defence soft 18/33, without Darius Garland 27/54, without Rui Hachimura 37/75, with Brandon Ingram 3/11"
+   "text": "[research] Kobe Sanders over 1.5 ast (vs GS): p=0.501 (raw 0.493) vs DraftKings implied 0.658 EV -0.239 @ DraftKings | career 46/96, season 13/27, last5 3/5, last10 4/10, vs GS 3/6, home 25/46, month 12 past seasons 5/12, rest 1 day 28/52, opp defence soft 18/33, without Darius Garland 27/54, without Rui Hachimura 37/75, with Brandon Ingram 3/11"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2282,
+   "ev": -0.223,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.6623,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5112,
    "prob_raw": 0.5067,
    "side": "under",
@@ -30254,7 +30444,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kobe Sanders under 1.5 ast (vs GS): p=0.511 (raw 0.507) vs DraftKings implied 0.662 EV -0.228 @ DraftKings | career 50/96, season 14/27, last5 2/5, last10 6/10, vs GS 3/6, home 21/46, month 12 past seasons 7/12, rest 1 day 24/52, opp defence soft 15/33, without Darius Garland 27/54, without Rui Hachimura 38/75, with Brandon Ingram 8/11"
+   "text": "[research] Kobe Sanders under 1.5 ast (vs GS): p=0.511 (raw 0.507) vs DraftKings implied 0.658 EV -0.223 @ DraftKings | career 50/96, season 14/27, last5 2/5, last10 6/10, vs GS 3/6, home 21/46, month 12 past seasons 7/12, rest 1 day 24/52, opp defence soft 15/33, without Darius Garland 27/54, without Rui Hachimura 38/75, with Brandon Ingram 8/11"
   },
   {
    "book": "DraftKings",
@@ -30459,7 +30649,7 @@
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3964,
    "prob_raw": 0.3623,
    "side": "over",
@@ -30554,7 +30744,7 @@
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6147,
    "prob_raw": 0.6377,
    "side": "under",
@@ -30639,17 +30829,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2907,
+   "ev": -0.3023,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 8.5,
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3855,
    "prob_raw": 0.3489,
    "side": "over",
@@ -30729,22 +30919,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders over 8.5 pts (vs GS): p=0.386 (raw 0.349) vs DraftKings implied 0.543 EV -0.291 @ DraftKings | career 33/96, season 8/27, last5 2/5, last10 2/10, vs GS 3/6, home 18/46, month 12 past seasons 3/12, rest 1 day 20/52, opp defence middle 14/34, without Darius Garland 21/54, without Rui Hachimura 28/75, with Brandon Ingram 2/11"
+   "text": "[research] Kobe Sanders over 8.5 pts (vs GS): p=0.386 (raw 0.349) vs DraftKings implied 0.552 EV -0.302 @ DraftKings | career 33/96, season 8/27, last5 2/5, last10 2/10, vs GS 3/6, home 18/46, month 12 past seasons 3/12, rest 1 day 20/52, opp defence middle 14/34, without Darius Garland 21/54, without Rui Hachimura 28/75, with Brandon Ingram 2/11"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1511,
+   "ev": 0.1323,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 8.5,
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6256,
    "prob_raw": 0.6511,
    "side": "under",
@@ -30824,7 +31014,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders under 8.5 pts (vs GS): p=0.626 (raw 0.651) vs DraftKings implied 0.543 EV +0.151 @ DraftKings | career 63/96, season 19/27, last5 3/5, last10 8/10, vs GS 3/6, home 28/46, month 12 past seasons 9/12, rest 1 day 32/52, opp defence middle 20/34, without Darius Garland 33/54, without Rui Hachimura 47/75, with Brandon Ingram 9/11"
+   "text": "[research] Kobe Sanders under 8.5 pts (vs GS): p=0.626 (raw 0.651) vs DraftKings implied 0.552 EV +0.132 @ DraftKings | career 63/96, season 19/27, last5 3/5, last10 8/10, vs GS 3/6, home 28/46, month 12 past seasons 9/12, rest 1 day 32/52, opp defence middle 20/34, without Darius Garland 33/54, without Rui Hachimura 47/75, with Brandon Ingram 9/11"
   },
   {
    "book": "DraftKings",
@@ -30839,7 +31029,7 @@
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4323,
    "prob_raw": 0.4069,
    "side": "over",
@@ -30934,7 +31124,7 @@
    "opp": "GS",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5792,
    "prob_raw": 0.5931,
    "side": "under",
@@ -31019,17 +31209,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1063,
+   "ev": -0.0256,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5384,
    "prob_raw": 0.5414,
    "side": "over",
@@ -31109,22 +31299,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 3.5 ast (@ LAC): p=0.538 (raw 0.541) vs DraftKings implied 0.602 EV -0.106 @ DraftKings | career 129/262, season 16/27, last5 4/5, last10 7/10, vs LAC 6/15, away 66/134, month 12 past seasons 20/38, rest b2b 24/42, opp defence soft 49/90, with Yaxel Lendeborg 16/27, without Stephen Curry 44/73, without Draymond Green 31/55"
+   "text": "[research] Brandin Podziemski over 3.5 ast (@ LAC): p=0.538 (raw 0.541) vs DraftKings implied 0.552 EV -0.026 @ DraftKings | career 129/262, season 16/27, last5 4/5, last10 7/10, vs LAC 6/15, away 66/134, month 12 past seasons 20/38, rest b2b 24/42, opp defence soft 49/90, with Yaxel Lendeborg 16/27, without Stephen Curry 44/73, without Draymond Green 31/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2143,
+   "ev": -0.1433,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4733,
    "prob_raw": 0.4586,
    "side": "under",
@@ -31204,22 +31394,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 3.5 ast (@ LAC): p=0.473 (raw 0.459) vs DraftKings implied 0.602 EV -0.214 @ DraftKings | career 133/262, season 11/27, last5 1/5, last10 3/10, vs LAC 9/15, away 68/134, month 12 past seasons 18/38, rest b2b 18/42, opp defence soft 41/90, with Yaxel Lendeborg 11/27, without Stephen Curry 29/73, without Draymond Green 24/55"
+   "text": "[research] Brandin Podziemski under 3.5 ast (@ LAC): p=0.473 (raw 0.459) vs DraftKings implied 0.552 EV -0.143 @ DraftKings | career 133/262, season 11/27, last5 1/5, last10 3/10, vs LAC 9/15, away 68/134, month 12 past seasons 18/38, rest b2b 18/42, opp defence soft 41/90, with Yaxel Lendeborg 11/27, without Stephen Curry 29/73, without Draymond Green 24/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3205,
+   "ev": -0.3558,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3928,
    "prob_raw": 0.3579,
    "side": "over",
@@ -31299,22 +31489,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 2.5 fg3m (@ LAC): p=0.393 (raw 0.358) vs DraftKings implied 0.578 EV -0.321 @ DraftKings | career 70/262, season 17/27, last5 2/5, last10 7/10, vs LAC 3/15, away 32/134, month 12 past seasons 7/38, rest b2b 7/42, opp defence middle 29/76, with Yaxel Lendeborg 17/27, without Stephen Curry 28/73, without Draymond Green 18/55"
+   "text": "[research] Brandin Podziemski over 2.5 fg3m (@ LAC): p=0.393 (raw 0.358) vs DraftKings implied 0.610 EV -0.356 @ DraftKings | career 70/262, season 17/27, last5 2/5, last10 7/10, vs LAC 3/15, away 32/134, month 12 past seasons 7/38, rest b2b 7/42, opp defence middle 29/76, with Yaxel Lendeborg 17/27, without Stephen Curry 28/73, without Draymond Green 18/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.0698,
+   "ev": 0.0141,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6184,
    "prob_raw": 0.6421,
    "side": "under",
@@ -31394,7 +31584,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 2.5 fg3m (@ LAC): p=0.618 (raw 0.642) vs DraftKings implied 0.578 EV +0.070 @ DraftKings | career 192/262, season 10/27, last5 3/5, last10 3/10, vs LAC 12/15, away 102/134, month 12 past seasons 31/38, rest b2b 35/42, opp defence middle 47/76, with Yaxel Lendeborg 10/27, without Stephen Curry 45/73, without Draymond Green 37/55"
+   "text": "[research] Brandin Podziemski under 2.5 fg3m (@ LAC): p=0.618 (raw 0.642) vs DraftKings implied 0.610 EV +0.014 @ DraftKings | career 192/262, season 10/27, last5 3/5, last10 3/10, vs LAC 12/15, away 102/134, month 12 past seasons 31/38, rest b2b 35/42, opp defence middle 47/76, with Yaxel Lendeborg 10/27, without Stephen Curry 45/73, without Draymond Green 37/55"
   },
   {
    "book": "DraftKings",
@@ -31589,17 +31779,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2582,
+   "ev": -0.2976,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 15.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3946,
    "prob_raw": 0.3601,
    "side": "over",
@@ -31679,22 +31869,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 15.5 pts (@ LAC): p=0.395 (raw 0.360) vs DraftKings implied 0.532 EV -0.258 @ DraftKings | career 76/262, season 15/27, last5 2/5, last10 6/10, vs LAC 6/15, away 35/134, month 12 past seasons 8/38, rest b2b 10/42, opp defence soft 28/79, with Yaxel Lendeborg 15/27, without Stephen Curry 34/73, without Draymond Green 15/55"
+   "text": "[research] Brandin Podziemski over 15.5 pts (@ LAC): p=0.395 (raw 0.360) vs DraftKings implied 0.562 EV -0.298 @ DraftKings | career 76/262, season 15/27, last5 2/5, last10 6/10, vs LAC 6/15, away 35/134, month 12 past seasons 8/38, rest b2b 10/42, opp defence soft 28/79, with Yaxel Lendeborg 15/27, without Stephen Curry 34/73, without Draymond Green 15/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1592,
+   "ev": 0.0975,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5618,
    "k": 40.0,
    "line": 15.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6166,
    "prob_raw": 0.6399,
    "side": "under",
@@ -31774,22 +31964,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 15.5 pts (@ LAC): p=0.617 (raw 0.640) vs DraftKings implied 0.532 EV +0.159 @ DraftKings | career 186/262, season 12/27, last5 3/5, last10 4/10, vs LAC 9/15, away 99/134, month 12 past seasons 30/38, rest b2b 32/42, opp defence soft 51/79, with Yaxel Lendeborg 12/27, without Stephen Curry 39/73, without Draymond Green 40/55"
+   "text": "[research] Brandin Podziemski under 15.5 pts (@ LAC): p=0.617 (raw 0.640) vs DraftKings implied 0.562 EV +0.098 @ DraftKings | career 186/262, season 12/27, last5 3/5, last10 4/10, vs LAC 9/15, away 99/134, month 12 past seasons 30/38, rest b2b 32/42, opp defence soft 51/79, with Yaxel Lendeborg 12/27, without Stephen Curry 39/73, without Draymond Green 40/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1996,
+   "ev": -0.2139,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4764,
    "prob_raw": 0.4626,
    "side": "over",
@@ -31869,22 +32059,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandin Podziemski over 5.5 reb (@ LAC): p=0.476 (raw 0.463) vs DraftKings implied 0.595 EV -0.200 @ DraftKings | career 118/262, season 12/27, last5 2/5, last10 5/10, vs LAC 8/15, away 62/134, month 12 past seasons 16/38, rest b2b 19/42, opp defence soft 32/71, with Yaxel Lendeborg 12/27, without Stephen Curry 42/73, without Draymond Green 25/55"
+   "text": "[research] Brandin Podziemski over 5.5 reb (@ LAC): p=0.476 (raw 0.463) vs DraftKings implied 0.606 EV -0.214 @ DraftKings | career 118/262, season 12/27, last5 2/5, last10 5/10, vs LAC 8/15, away 62/134, month 12 past seasons 16/38, rest b2b 19/42, opp defence soft 32/71, with Yaxel Lendeborg 12/27, without Stephen Curry 42/73, without Draymond Green 25/55"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1008,
+   "ev": -0.1168,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Brandin Podziemski",
    "player_id": "4709138",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5353,
    "prob_raw": 0.5374,
    "side": "under",
@@ -31964,7 +32154,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandin Podziemski under 5.5 reb (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.595 EV -0.101 @ DraftKings | career 144/262, season 15/27, last5 3/5, last10 5/10, vs LAC 7/15, away 72/134, month 12 past seasons 22/38, rest b2b 23/42, opp defence soft 39/71, with Yaxel Lendeborg 15/27, without Stephen Curry 31/73, without Draymond Green 30/55"
+   "text": "[research] Brandin Podziemski under 5.5 reb (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.606 EV -0.117 @ DraftKings | career 144/262, season 15/27, last5 3/5, last10 5/10, vs LAC 7/15, away 72/134, month 12 past seasons 22/38, rest b2b 23/42, opp defence soft 39/71, with Yaxel Lendeborg 15/27, without Stephen Curry 31/73, without Draymond Green 30/55"
   },
   {
    "book": "DraftKings",
@@ -32159,17 +32349,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2568,
+   "ev": -0.2258,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.6944,
+   "implied": 0.6667,
    "k": 40.0,
    "line": 0.5,
    "opp": "LAC",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5161,
    "prob_raw": 0.5131,
    "side": "over",
@@ -32249,22 +32439,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Gui Santos over 0.5 fg3m (@ LAC): p=0.516 (raw 0.513) vs DraftKings implied 0.694 EV -0.257 @ DraftKings | career 92/186, season 14/26, last5 2/5, last10 5/10, vs LAC 3/8, away 51/101, month 12 past seasons 5/15, rest b2b 13/25, opp defence middle 27/55, with Brandin Podziemski 81/167, with Yaxel Lendeborg 14/26, without Stephen Curry 40/63"
+   "text": "[research] Gui Santos over 0.5 fg3m (@ LAC): p=0.516 (raw 0.513) vs DraftKings implied 0.667 EV -0.226 @ DraftKings | career 92/186, season 14/26, last5 2/5, last10 5/10, vs LAC 3/8, away 51/101, month 12 past seasons 5/15, rest b2b 13/25, opp defence middle 27/55, with Brandin Podziemski 81/167, with Yaxel Lendeborg 14/26, without Stephen Curry 40/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.2863,
+   "ev": -0.2566,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.6944,
+   "implied": 0.6667,
    "k": 40.0,
    "line": 0.5,
    "opp": "LAC",
    "player": "Gui Santos",
    "player_id": "4997536",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4956,
    "prob_raw": 0.4869,
    "side": "under",
@@ -32344,7 +32534,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Gui Santos under 0.5 fg3m (@ LAC): p=0.496 (raw 0.487) vs DraftKings implied 0.694 EV -0.286 @ DraftKings | career 94/186, season 12/26, last5 3/5, last10 5/10, vs LAC 5/8, away 50/101, month 12 past seasons 10/15, rest b2b 12/25, opp defence middle 28/55, with Brandin Podziemski 86/167, with Yaxel Lendeborg 12/26, without Stephen Curry 23/63"
+   "text": "[research] Gui Santos under 0.5 fg3m (@ LAC): p=0.496 (raw 0.487) vs DraftKings implied 0.667 EV -0.257 @ DraftKings | career 94/186, season 12/26, last5 3/5, last10 5/10, vs LAC 5/8, away 50/101, month 12 past seasons 10/15, rest b2b 12/25, opp defence middle 28/55, with Brandin Podziemski 86/167, with Yaxel Lendeborg 12/26, without Stephen Curry 23/63"
   },
   {
    "book": "DraftKings",
@@ -32919,17 +33109,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.4736,
+   "ev": -0.4768,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3152,
    "prob_raw": 0.2654,
    "side": "over",
@@ -33003,22 +33193,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Baba Miller over 1.5 ast (vs GS): p=0.315 (raw 0.265) vs DraftKings implied 0.599 EV -0.474 @ DraftKings | career 5/22, season 5/22, last5 3/5, last10 4/10, vs GS 0/1, home 4/11, rest 1 day 2/11, opp defence soft 3/6, without Darius Garland 1/1, without Rui Hachimura 4/6, with Brandon Ingram 3/8"
+   "text": "[research] Baba Miller over 1.5 ast (vs GS): p=0.315 (raw 0.265) vs DraftKings implied 0.602 EV -0.477 @ DraftKings | career 5/22, season 5/22, last5 3/5, last10 4/10, vs GS 0/1, home 4/11, rest 1 day 2/11, opp defence soft 3/6, without Darius Garland 1/1, without Rui Hachimura 4/6, with Brandon Ingram 3/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1604,
+   "ev": 0.1535,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6949,
    "prob_raw": 0.7346,
    "side": "under",
@@ -33092,7 +33282,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Baba Miller under 1.5 ast (vs GS): p=0.695 (raw 0.735) vs DraftKings implied 0.599 EV +0.160 @ DraftKings | career 17/22, season 17/22, last5 2/5, last10 6/10, vs GS 1/1, home 7/11, rest 1 day 9/11, opp defence soft 3/6, without Darius Garland 0/1, without Rui Hachimura 2/6, with Brandon Ingram 5/8"
+   "text": "[research] Baba Miller under 1.5 ast (vs GS): p=0.695 (raw 0.735) vs DraftKings implied 0.602 EV +0.153 @ DraftKings | career 17/22, season 17/22, last5 2/5, last10 6/10, vs GS 1/1, home 7/11, rest 1 day 9/11, opp defence soft 3/6, without Darius Garland 0/1, without Rui Hachimura 2/6, with Brandon Ingram 5/8"
   },
   {
    "book": "DraftKings",
@@ -33285,7 +33475,7 @@
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3009,
    "prob_raw": 0.2491,
    "side": "over",
@@ -33374,7 +33564,7 @@
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.7089,
    "prob_raw": 0.7509,
    "side": "under",
@@ -33453,17 +33643,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3687,
+   "ev": -0.3721,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3431,
    "prob_raw": 0.298,
    "side": "over",
@@ -33537,22 +33727,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baba Miller over 4.5 reb (vs GS): p=0.343 (raw 0.298) vs DraftKings implied 0.543 EV -0.369 @ DraftKings | career 6/22, season 6/22, last5 3/5, last10 4/10, vs GS 0/1, home 5/11, rest 1 day 2/11, opp defence tough 1/9, without Darius Garland 1/1, without Rui Hachimura 5/6, with Brandon Ingram 3/8"
+   "text": "[research] Baba Miller over 4.5 reb (vs GS): p=0.343 (raw 0.298) vs DraftKings implied 0.546 EV -0.372 @ DraftKings | career 6/22, season 6/22, last5 3/5, last10 4/10, vs GS 0/1, home 5/11, rest 1 day 2/11, opp defence tough 1/9, without Darius Garland 1/1, without Rui Hachimura 5/6, with Brandon Ingram 3/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.228,
+   "ev": 0.2213,
    "fair": null,
    "game_id": "401910186",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 4.5,
    "opp": "GS",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6674,
    "prob_raw": 0.702,
    "side": "under",
@@ -33626,22 +33816,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baba Miller under 4.5 reb (vs GS): p=0.667 (raw 0.702) vs DraftKings implied 0.543 EV +0.228 @ DraftKings | career 16/22, season 16/22, last5 2/5, last10 6/10, vs GS 1/1, home 6/11, rest 1 day 9/11, opp defence tough 8/9, without Darius Garland 0/1, without Rui Hachimura 1/6, with Brandon Ingram 5/8"
+   "text": "[research] Baba Miller under 4.5 reb (vs GS): p=0.667 (raw 0.702) vs DraftKings implied 0.546 EV +0.221 @ DraftKings | career 16/22, season 16/22, last5 2/5, last10 6/10, vs GS 1/1, home 6/11, rest 1 day 9/11, opp defence tough 8/9, without Darius Garland 0/1, without Rui Hachimura 1/6, with Brandon Ingram 5/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0097,
+   "ev": 0.0665,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.586,
    "prob_raw": 0.6017,
    "side": "over",
@@ -33715,22 +33905,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 3.5 ast (@ LAC): p=0.586 (raw 0.602) vs DraftKings implied 0.592 EV -0.010 @ DraftKings | career 17/29, season 17/29, last5 4/5, last10 8/10, vs LAC 2/2, away 9/16, rest b2b 3/3, opp defence soft 8/10, with Brandin Podziemski 16/27, without Stephen Curry 7/13, without Draymond Green 8/8"
+   "text": "[research] Yaxel Lendeborg over 3.5 ast (@ LAC): p=0.586 (raw 0.602) vs DraftKings implied 0.549 EV +0.067 @ DraftKings | career 17/29, season 17/29, last5 4/5, last10 8/10, vs LAC 2/2, away 9/16, rest b2b 3/3, opp defence soft 8/10, with Brandin Podziemski 16/27, without Stephen Curry 7/13, without Draymond Green 8/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.281,
+   "ev": -0.2257,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5917,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4255,
    "prob_raw": 0.3983,
    "side": "under",
@@ -33804,22 +33994,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 3.5 ast (@ LAC): p=0.425 (raw 0.398) vs DraftKings implied 0.592 EV -0.281 @ DraftKings | career 12/29, season 12/29, last5 1/5, last10 2/10, vs LAC 0/2, away 7/16, rest b2b 0/3, opp defence soft 2/10, with Brandin Podziemski 11/27, without Stephen Curry 6/13, without Draymond Green 0/8"
+   "text": "[research] Yaxel Lendeborg under 3.5 ast (@ LAC): p=0.425 (raw 0.398) vs DraftKings implied 0.549 EV -0.226 @ DraftKings | career 12/29, season 12/29, last5 1/5, last10 2/10, vs LAC 0/2, away 7/16, rest b2b 0/3, opp defence soft 2/10, with Brandin Podziemski 11/27, without Stephen Curry 6/13, without Draymond Green 0/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1716,
+   "ev": -0.1344,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4654,
    "prob_raw": 0.4485,
    "side": "over",
@@ -33893,22 +34083,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 1.5 fg3m (@ LAC): p=0.465 (raw 0.449) vs DraftKings implied 0.562 EV -0.172 @ DraftKings | career 13/29, season 13/29, last5 2/5, last10 5/10, vs LAC 2/2, away 7/16, rest b2b 2/3, opp defence middle 4/10, with Brandin Podziemski 12/27, without Stephen Curry 5/13, without Draymond Green 4/8"
+   "text": "[research] Yaxel Lendeborg over 1.5 fg3m (@ LAC): p=0.465 (raw 0.449) vs DraftKings implied 0.538 EV -0.134 @ DraftKings | career 13/29, season 13/29, last5 2/5, last10 5/10, vs LAC 2/2, away 7/16, rest b2b 2/3, opp defence middle 4/10, with Brandin Podziemski 12/27, without Stephen Curry 5/13, without Draymond Green 4/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0276,
+   "ev": 0.0161,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5463,
    "prob_raw": 0.5515,
    "side": "under",
@@ -33982,22 +34172,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 1.5 fg3m (@ LAC): p=0.546 (raw 0.551) vs DraftKings implied 0.562 EV -0.028 @ DraftKings | career 16/29, season 16/29, last5 3/5, last10 5/10, vs LAC 0/2, away 9/16, rest b2b 1/3, opp defence middle 6/10, with Brandin Podziemski 15/27, without Stephen Curry 8/13, without Draymond Green 4/8"
+   "text": "[research] Yaxel Lendeborg under 1.5 fg3m (@ LAC): p=0.546 (raw 0.551) vs DraftKings implied 0.538 EV +0.016 @ DraftKings | career 16/29, season 16/29, last5 3/5, last10 5/10, vs LAC 0/2, away 9/16, rest b2b 1/3, opp defence middle 6/10, with Brandin Podziemski 15/27, without Stephen Curry 8/13, without Draymond Green 4/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.0613,
+   "ev": -0.0561,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 17.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5186,
    "prob_raw": 0.5162,
    "side": "over",
@@ -34071,22 +34261,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 17.5 pts (@ LAC): p=0.519 (raw 0.516) vs DraftKings implied 0.552 EV -0.061 @ DraftKings | career 15/29, season 15/29, last5 1/5, last10 5/10, vs LAC 2/2, away 8/16, rest b2b 1/3, opp defence soft 6/9, with Brandin Podziemski 14/27, without Stephen Curry 6/13, without Draymond Green 5/8"
+   "text": "[research] Yaxel Lendeborg over 17.5 pts (@ LAC): p=0.519 (raw 0.516) vs DraftKings implied 0.549 EV -0.056 @ DraftKings | career 15/29, season 15/29, last5 1/5, last10 5/10, vs LAC 2/2, away 8/16, rest b2b 1/3, opp defence soft 6/9, with Brandin Podziemski 14/27, without Stephen Curry 6/13, without Draymond Green 5/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1074,
+   "ev": -0.1025,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 17.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4931,
    "prob_raw": 0.4838,
    "side": "under",
@@ -34160,7 +34350,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 17.5 pts (@ LAC): p=0.493 (raw 0.484) vs DraftKings implied 0.552 EV -0.107 @ DraftKings | career 14/29, season 14/29, last5 4/5, last10 5/10, vs LAC 0/2, away 8/16, rest b2b 2/3, opp defence soft 3/9, with Brandin Podziemski 13/27, without Stephen Curry 7/13, without Draymond Green 3/8"
+   "text": "[research] Yaxel Lendeborg under 17.5 pts (@ LAC): p=0.493 (raw 0.484) vs DraftKings implied 0.549 EV -0.102 @ DraftKings | career 14/29, season 14/29, last5 4/5, last10 5/10, vs LAC 0/2, away 8/16, rest b2b 2/3, opp defence soft 3/9, with Brandin Podziemski 13/27, without Stephen Curry 7/13, without Draymond Green 3/8"
   },
   {
    "book": "DraftKings",
@@ -34343,17 +34533,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1101,
+   "ev": 0.1295,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 6.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6454,
    "prob_raw": 0.6754,
    "side": "over",
@@ -34427,22 +34617,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg over 6.5 reb (@ LAC): p=0.645 (raw 0.675) vs DraftKings implied 0.581 EV +0.110 @ DraftKings | career 20/29, season 20/29, last5 1/5, last10 6/10, vs LAC 1/2, away 11/16, rest b2b 2/3, opp defence soft 2/4, with Brandin Podziemski 19/27, without Stephen Curry 9/13, without Draymond Green 4/8"
+   "text": "[research] Yaxel Lendeborg over 6.5 reb (@ LAC): p=0.645 (raw 0.675) vs DraftKings implied 0.571 EV +0.130 @ DraftKings | career 20/29, season 20/29, last5 1/5, last10 6/10, vs LAC 1/2, away 11/16, rest b2b 2/3, opp defence soft 2/4, with Brandin Podziemski 19/27, without Stephen Curry 9/13, without Draymond Green 4/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3715,
+   "ev": -0.3605,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 6.5,
    "opp": "LAC",
    "player": "Yaxel Lendeborg",
    "player_id": "5175737",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3654,
    "prob_raw": 0.3246,
    "side": "under",
@@ -34516,22 +34706,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Yaxel Lendeborg under 6.5 reb (@ LAC): p=0.365 (raw 0.325) vs DraftKings implied 0.581 EV -0.371 @ DraftKings | career 9/29, season 9/29, last5 4/5, last10 4/10, vs LAC 1/2, away 5/16, rest b2b 1/3, opp defence soft 2/4, with Brandin Podziemski 8/27, without Stephen Curry 4/13, without Draymond Green 4/8"
+   "text": "[research] Yaxel Lendeborg under 6.5 reb (@ LAC): p=0.365 (raw 0.325) vs DraftKings implied 0.571 EV -0.360 @ DraftKings | career 9/29, season 9/29, last5 4/5, last10 4/10, vs LAC 1/2, away 5/16, rest b2b 1/3, opp defence soft 2/4, with Brandin Podziemski 8/27, without Stephen Curry 4/13, without Draymond Green 4/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1008,
+   "ev": -0.1062,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5352,
    "prob_raw": 0.5374,
    "side": "over",
@@ -34611,22 +34801,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Draymond Green over 5.5 ast (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.595 EV -0.101 @ DraftKings | career 170/313, season 12/21, last5 2/5, last10 3/10, vs LAC 7/15, away 85/160, month 12 past seasons 15/36, rest 2+ days 54/91, opp defence soft 63/104, with Brandin Podziemski 109/207, with Yaxel Lendeborg 12/21, without Stephen Curry 32/73"
+   "text": "[research] Draymond Green over 5.5 ast (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.599 EV -0.106 @ DraftKings | career 170/313, season 12/21, last5 2/5, last10 3/10, vs LAC 7/15, away 85/160, month 12 past seasons 15/36, rest 2+ days 54/91, opp defence soft 63/104, with Brandin Podziemski 109/207, with Yaxel Lendeborg 12/21, without Stephen Curry 32/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1995,
+   "ev": -0.2043,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5988,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:02:33Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.4765,
    "prob_raw": 0.4626,
    "side": "under",
@@ -34706,7 +34896,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Draymond Green under 5.5 ast (@ LAC): p=0.476 (raw 0.463) vs DraftKings implied 0.595 EV -0.200 @ DraftKings | career 143/313, season 9/21, last5 3/5, last10 7/10, vs LAC 8/15, away 75/160, month 12 past seasons 21/36, rest 2+ days 37/91, opp defence soft 41/104, with Brandin Podziemski 98/207, with Yaxel Lendeborg 9/21, without Stephen Curry 41/73"
+   "text": "[research] Draymond Green under 5.5 ast (@ LAC): p=0.476 (raw 0.463) vs DraftKings implied 0.599 EV -0.204 @ DraftKings | career 143/313, season 9/21, last5 3/5, last10 7/10, vs LAC 8/15, away 75/160, month 12 past seasons 21/36, rest 2+ days 37/91, opp defence soft 41/104, with Brandin Podziemski 98/207, with Yaxel Lendeborg 9/21, without Stephen Curry 41/73"
   },
   {
    "book": "DraftKings",
@@ -34901,17 +35091,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.0371,
+   "ev": 0.0037,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 0.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.5576,
    "prob_raw": 0.5658,
    "side": "over",
@@ -34991,22 +35181,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Draymond Green over 0.5 fg3m (@ LAC): p=0.558 (raw 0.566) vs DraftKings implied 0.538 EV +0.037 @ DraftKings | career 177/313, season 9/21, last5 3/5, last10 6/10, vs LAC 12/15, away 86/160, month 12 past seasons 21/36, rest 2+ days 55/91, opp defence middle 55/102, with Brandin Podziemski 130/207, with Yaxel Lendeborg 9/21, without Stephen Curry 50/73"
+   "text": "[research] Draymond Green over 0.5 fg3m (@ LAC): p=0.558 (raw 0.566) vs DraftKings implied 0.556 EV +0.004 @ DraftKings | career 177/313, season 9/21, last5 3/5, last10 6/10, vs LAC 12/15, away 86/160, month 12 past seasons 21/36, rest 2+ days 55/91, opp defence middle 55/102, with Brandin Podziemski 130/207, with Yaxel Lendeborg 9/21, without Stephen Curry 50/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.1555,
+   "ev": -0.1828,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 0.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.454,
    "prob_raw": 0.4342,
    "side": "under",
@@ -35086,7 +35276,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Draymond Green under 0.5 fg3m (@ LAC): p=0.454 (raw 0.434) vs DraftKings implied 0.538 EV -0.155 @ DraftKings | career 136/313, season 12/21, last5 2/5, last10 4/10, vs LAC 3/15, away 74/160, month 12 past seasons 15/36, rest 2+ days 36/91, opp defence middle 47/102, with Brandin Podziemski 77/207, with Yaxel Lendeborg 12/21, without Stephen Curry 23/73"
+   "text": "[research] Draymond Green under 0.5 fg3m (@ LAC): p=0.454 (raw 0.434) vs DraftKings implied 0.556 EV -0.183 @ DraftKings | career 136/313, season 12/21, last5 2/5, last10 4/10, vs LAC 3/15, away 74/160, month 12 past seasons 15/36, rest 2+ days 36/91, opp defence middle 47/102, with Brandin Podziemski 77/207, with Yaxel Lendeborg 12/21, without Stephen Curry 23/73"
   },
   {
    "book": "DraftKings",
@@ -35281,17 +35471,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.2171,
+   "ev": 0.2303,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6615,
    "prob_raw": 0.6949,
    "side": "over",
@@ -35371,22 +35561,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Draymond Green over 4.5 pts (@ LAC): p=0.661 (raw 0.695) vs DraftKings implied 0.543 EV +0.217 @ DraftKings | career 238/313, season 8/21, last5 4/5, last10 6/10, vs LAC 13/15, away 126/160, month 12 past seasons 23/36, rest 2+ days 68/91, opp defence soft 72/96, with Brandin Podziemski 158/207, with Yaxel Lendeborg 8/21, without Stephen Curry 49/73"
+   "text": "[research] Draymond Green over 4.5 pts (@ LAC): p=0.661 (raw 0.695) vs DraftKings implied 0.538 EV +0.230 @ DraftKings | career 238/313, season 8/21, last5 4/5, last10 6/10, vs LAC 13/15, away 126/160, month 12 past seasons 23/36, rest 2+ days 68/91, opp defence soft 72/96, with Brandin Podziemski 158/207, with Yaxel Lendeborg 8/21, without Stephen Curry 49/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3576,
+   "ev": -0.3506,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3491,
    "prob_raw": 0.3051,
    "side": "under",
@@ -35466,22 +35656,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Draymond Green under 4.5 pts (@ LAC): p=0.349 (raw 0.305) vs DraftKings implied 0.543 EV -0.358 @ DraftKings | career 75/313, season 13/21, last5 1/5, last10 4/10, vs LAC 2/15, away 34/160, month 12 past seasons 13/36, rest 2+ days 23/91, opp defence soft 24/96, with Brandin Podziemski 49/207, with Yaxel Lendeborg 13/21, without Stephen Curry 24/73"
+   "text": "[research] Draymond Green under 4.5 pts (@ LAC): p=0.349 (raw 0.305) vs DraftKings implied 0.538 EV -0.351 @ DraftKings | career 75/313, season 13/21, last5 1/5, last10 4/10, vs LAC 2/15, away 34/160, month 12 past seasons 13/36, rest 2+ days 23/91, opp defence soft 24/96, with Brandin Podziemski 49/207, with Yaxel Lendeborg 13/21, without Stephen Curry 24/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": 0.1224,
+   "ev": 0.1487,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.6564,
    "prob_raw": 0.6888,
    "side": "over",
@@ -35561,22 +35751,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Draymond Green over 4.5 reb (@ LAC): p=0.656 (raw 0.689) vs DraftKings implied 0.585 EV +0.122 @ DraftKings | career 225/313, season 10/21, last5 2/5, last10 5/10, vs LAC 13/15, away 112/160, month 12 past seasons 27/36, rest 2+ days 71/91, opp defence soft 69/86, with Brandin Podziemski 146/207, with Yaxel Lendeborg 10/21, without Stephen Curry 48/73"
+   "text": "[research] Draymond Green over 4.5 reb (@ LAC): p=0.656 (raw 0.689) vs DraftKings implied 0.571 EV +0.149 @ DraftKings | career 225/313, season 10/21, last5 2/5, last10 5/10, vs LAC 13/15, away 112/160, month 12 past seasons 27/36, rest 2+ days 71/91, opp defence soft 69/86, with Brandin Podziemski 146/207, with Yaxel Lendeborg 10/21, without Stephen Curry 48/73"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-23",
-   "ev": -0.3942,
+   "ev": -0.38,
    "fair": null,
    "game_id": "401910186",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "LAC",
    "player": "Draymond Green",
    "player_id": "6589",
-   "price_observed_at": "2026-12-24T02:46:09Z",
+   "price_observed_at": "2026-12-24T02:51:21Z",
    "prob": 0.3543,
    "prob_raw": 0.3112,
    "side": "under",
@@ -35656,10 +35846,770 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Draymond Green under 4.5 reb (@ LAC): p=0.354 (raw 0.311) vs DraftKings implied 0.585 EV -0.394 @ DraftKings | career 88/313, season 11/21, last5 3/5, last10 5/10, vs LAC 2/15, away 48/160, month 12 past seasons 9/36, rest 2+ days 20/91, opp defence soft 17/86, with Brandin Podziemski 61/207, with Yaxel Lendeborg 11/21, without Stephen Curry 25/73"
+   "text": "[research] Draymond Green under 4.5 reb (@ LAC): p=0.354 (raw 0.311) vs DraftKings implied 0.571 EV -0.380 @ DraftKings | career 88/313, season 11/21, last5 3/5, last10 5/10, vs LAC 2/15, away 48/160, month 12 past seasons 9/36, rest 2+ days 20/91, opp defence soft 17/86, with Brandin Podziemski 61/207, with Yaxel Lendeborg 11/21, without Stephen Curry 25/73"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.3044,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:49:00Z",
+   "prob": 0.3908,
+   "prob_raw": 0.3554,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 57,
+     "n": 186,
+     "rate": 0.306,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 26,
+     "rate": 0.423,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 8,
+     "rate": 0.125,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 33,
+     "n": 101,
+     "rate": 0.327,
+     "split": "away"
+    },
+    {
+     "hits": 2,
+     "n": 15,
+     "rate": 0.133,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 8,
+     "n": 25,
+     "rate": 0.32,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 19,
+     "n": 62,
+     "rate": 0.306,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 51,
+     "n": 167,
+     "rate": 0.305,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 11,
+     "n": 26,
+     "rate": 0.423,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 36,
+     "n": 63,
+     "rate": 0.571,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Gui Santos over 8.5 pts (@ LAC): p=0.391 (raw 0.355) vs DraftKings implied 0.562 EV -0.304 @ DraftKings | career 57/186, season 11/26, last5 3/5, last10 6/10, vs LAC 1/8, away 33/101, month 12 past seasons 2/15, rest b2b 8/25, opp defence soft 19/62, with Brandin Podziemski 51/167, with Yaxel Lendeborg 11/26, without Stephen Curry 36/63"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.1042,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:49:00Z",
+   "prob": 0.6204,
+   "prob_raw": 0.6446,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 129,
+     "n": 186,
+     "rate": 0.694,
+     "split": "career"
+    },
+    {
+     "hits": 15,
+     "n": 26,
+     "rate": 0.577,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 7,
+     "n": 8,
+     "rate": 0.875,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 68,
+     "n": 101,
+     "rate": 0.673,
+     "split": "away"
+    },
+    {
+     "hits": 13,
+     "n": 15,
+     "rate": 0.867,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 17,
+     "n": 25,
+     "rate": 0.68,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 43,
+     "n": 62,
+     "rate": 0.694,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 116,
+     "n": 167,
+     "rate": 0.695,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 15,
+     "n": 26,
+     "rate": 0.577,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 27,
+     "n": 63,
+     "rate": 0.429,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Gui Santos under 8.5 pts (@ LAC): p=0.620 (raw 0.645) vs DraftKings implied 0.562 EV +0.104 @ DraftKings | career 129/186, season 15/26, last5 2/5, last10 4/10, vs LAC 7/8, away 68/101, month 12 past seasons 13/15, rest b2b 17/25, opp defence soft 43/62, with Brandin Podziemski 116/167, with Yaxel Lendeborg 15/26, without Stephen Curry 27/63"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": 0.1453,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Stephen Curry",
+   "player_id": "3975",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.6983,
+   "prob_raw": 0.7387,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 214,
+     "n": 284,
+     "rate": 0.754,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 16,
+     "rate": 0.562,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 12,
+     "n": 13,
+     "rate": 0.923,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 112,
+     "n": 148,
+     "rate": 0.757,
+     "split": "away"
+    },
+    {
+     "hits": 31,
+     "n": 39,
+     "rate": 0.795,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 61,
+     "n": 82,
+     "rate": 0.744,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 80,
+     "n": 96,
+     "rate": 0.833,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 140,
+     "n": 189,
+     "rate": 0.741,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 9,
+     "n": 16,
+     "rate": 0.562,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 34,
+     "n": 44,
+     "rate": 0.773,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Stephen Curry over 3.5 ast (@ LAC): p=0.698 (raw 0.739) vs DraftKings implied 0.610 EV +0.145 @ DraftKings | career 214/284, season 9/16, last5 3/5, last10 5/10, vs LAC 12/13, away 112/148, month 12 past seasons 31/39, rest 2+ days 61/82, opp defence soft 80/96, with Brandin Podziemski 140/189, with Yaxel Lendeborg 9/16, without Draymond Green 34/44"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.4889,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6098,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Stephen Curry",
+   "player_id": "3975",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.3116,
+   "prob_raw": 0.2613,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 70,
+     "n": 284,
+     "rate": 0.246,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 16,
+     "rate": 0.438,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 13,
+     "rate": 0.077,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 36,
+     "n": 148,
+     "rate": 0.243,
+     "split": "away"
+    },
+    {
+     "hits": 8,
+     "n": 39,
+     "rate": 0.205,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 21,
+     "n": 82,
+     "rate": 0.256,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 16,
+     "n": 96,
+     "rate": 0.167,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 49,
+     "n": 189,
+     "rate": 0.259,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 7,
+     "n": 16,
+     "rate": 0.438,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 10,
+     "n": 44,
+     "rate": 0.227,
+     "split": "without Draymond Green"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Stephen Curry under 3.5 ast (@ LAC): p=0.312 (raw 0.261) vs DraftKings implied 0.610 EV -0.489 @ DraftKings | career 70/284, season 7/16, last5 2/5, last10 5/10, vs LAC 1/13, away 36/148, month 12 past seasons 8/39, rest 2+ days 21/82, opp defence soft 16/96, with Brandin Podziemski 49/189, with Yaxel Lendeborg 7/16, without Draymond Green 10/44"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.182,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6494,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.5312,
+   "prob_raw": 0.5322,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 88,
+     "n": 186,
+     "rate": 0.473,
+     "split": "career"
+    },
+    {
+     "hits": 15,
+     "n": 26,
+     "rate": 0.577,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 9,
+     "n": 10,
+     "rate": 0.9,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 53,
+     "n": 101,
+     "rate": 0.525,
+     "split": "away"
+    },
+    {
+     "hits": 6,
+     "n": 15,
+     "rate": 0.4,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 14,
+     "n": 25,
+     "rate": 0.56,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 38,
+     "n": 63,
+     "rate": 0.603,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 78,
+     "n": 167,
+     "rate": 0.467,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 15,
+     "n": 26,
+     "rate": 0.577,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 39,
+     "n": 63,
+     "rate": 0.619,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Gui Santos over 1.5 ast (@ LAC): p=0.531 (raw 0.532) vs DraftKings implied 0.649 EV -0.182 @ DraftKings | career 88/186, season 15/26, last5 5/5, last10 9/10, vs LAC 4/8, away 53/101, month 12 past seasons 6/15, rest b2b 14/25, opp defence soft 38/63, with Brandin Podziemski 78/167, with Yaxel Lendeborg 15/26, without Stephen Curry 39/63"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.26,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6494,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:51:21Z",
+   "prob": 0.4806,
+   "prob_raw": 0.4678,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 98,
+     "n": 186,
+     "rate": 0.527,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 26,
+     "rate": 0.423,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 1,
+     "n": 10,
+     "rate": 0.1,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 48,
+     "n": 101,
+     "rate": 0.475,
+     "split": "away"
+    },
+    {
+     "hits": 9,
+     "n": 15,
+     "rate": 0.6,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 11,
+     "n": 25,
+     "rate": 0.44,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 25,
+     "n": 63,
+     "rate": 0.397,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 89,
+     "n": 167,
+     "rate": 0.533,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 11,
+     "n": 26,
+     "rate": 0.423,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 24,
+     "n": 63,
+     "rate": 0.381,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Gui Santos under 1.5 ast (@ LAC): p=0.481 (raw 0.468) vs DraftKings implied 0.649 EV -0.260 @ DraftKings | career 98/186, season 11/26, last5 0/5, last10 1/10, vs LAC 4/8, away 48/101, month 12 past seasons 9/15, rest b2b 11/25, opp defence soft 25/63, with Brandin Podziemski 89/167, with Yaxel Lendeborg 11/26, without Stephen Curry 24/63"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.2511,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6173,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:27:00Z",
+   "prob": 0.4623,
+   "prob_raw": 0.4446,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 77,
+     "n": 186,
+     "rate": 0.414,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 8,
+     "rate": 0.375,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 46,
+     "n": 101,
+     "rate": 0.455,
+     "split": "away"
+    },
+    {
+     "hits": 4,
+     "n": 15,
+     "rate": 0.267,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 9,
+     "n": 25,
+     "rate": 0.36,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 20,
+     "n": 47,
+     "rate": 0.426,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 66,
+     "n": 167,
+     "rate": 0.395,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 36,
+     "n": 63,
+     "rate": 0.571,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Gui Santos over 3.5 reb (@ LAC): p=0.462 (raw 0.445) vs DraftKings implied 0.617 EV -0.251 @ DraftKings | career 77/186, season 13/26, last5 2/5, last10 4/10, vs LAC 3/8, away 46/101, month 12 past seasons 4/15, rest b2b 9/25, opp defence soft 20/47, with Brandin Podziemski 66/167, with Yaxel Lendeborg 13/26, without Stephen Curry 36/63"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-23",
+   "ev": -0.11,
+   "fair": null,
+   "game_id": "401910186",
+   "home": false,
+   "implied": 0.6173,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "LAC",
+   "player": "Gui Santos",
+   "player_id": "4997536",
+   "price_observed_at": "2026-12-24T02:27:00Z",
+   "prob": 0.5494,
+   "prob_raw": 0.5554,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 109,
+     "n": 186,
+     "rate": 0.586,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 8,
+     "rate": 0.625,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 55,
+     "n": 101,
+     "rate": 0.545,
+     "split": "away"
+    },
+    {
+     "hits": 11,
+     "n": 15,
+     "rate": 0.733,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 16,
+     "n": 25,
+     "rate": 0.64,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 27,
+     "n": 47,
+     "rate": 0.574,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 101,
+     "n": 167,
+     "rate": 0.605,
+     "split": "with Brandin Podziemski"
+    },
+    {
+     "hits": 13,
+     "n": 26,
+     "rate": 0.5,
+     "split": "with Yaxel Lendeborg"
+    },
+    {
+     "hits": 27,
+     "n": 63,
+     "rate": 0.429,
+     "split": "without Stephen Curry"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Gui Santos under 3.5 reb (@ LAC): p=0.549 (raw 0.555) vs DraftKings implied 0.617 EV -0.110 @ DraftKings | career 109/186, season 13/26, last5 3/5, last10 6/10, vs LAC 5/8, away 55/101, month 12 past seasons 11/15, rest b2b 16/25, opp defence soft 27/47, with Brandin Podziemski 101/167, with Yaxel Lendeborg 13/26, without Stephen Curry 27/63"
   }
  ],
- "run_id": "run-2026-12-24T02:46:09Z",
+ "run_id": "run-2026-12-24T02:51:21Z",
  "slate": "2026-12-23",
  "status": "research/watchlist only"
 }
