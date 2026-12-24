@@ -1833,3 +1833,4 @@
 {"book": "DraftKings", "game_id": "401909099", "kind": "current", "line": 3.5, "market": "spread", "observed_at": "2026-12-24T10:48:02Z", "price_dec": 1.9345794392523366, "selection": "away", "snap_id": "1c40f92d40a8319b", "source": "espn"}
 {"book": "DraftKings", "game_id": "401909099", "kind": "current", "line": 223.5, "market": "total", "observed_at": "2026-12-24T10:48:02Z", "price_dec": 1.9174311926605505, "selection": "over", "snap_id": "a2f083eb6c022bc1", "source": "espn"}
 {"book": "DraftKings", "game_id": "401909099", "kind": "current", "line": 223.5, "market": "total", "observed_at": "2026-12-24T10:48:02Z", "price_dec": 1.900900900900901, "selection": "under", "snap_id": "804c4acb73d8b1f7", "source": "espn"}
+{"book": "DraftKings", "game_id": "401909099", "kind": "current", "market": "ml", "observed_at": "2026-12-24T11:53:10Z", "price_dec": 1.6756756756756757, "selection": "home", "snap_id": "c41450307ee1a936", "source": "espn"}
