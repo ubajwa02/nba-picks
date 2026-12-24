@@ -2,12 +2,12 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 142-86 on 228 graded posted picks, +7.52u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 136-83 (+5.39u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 89-56 (-2.03u); gap>=15pts 3-1 (+1.44u).
+- 142-87 on 229 graded posted picks, +6.52u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 136-84 (+4.39u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 89-57 (-3.03u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 63-44 (-1.60u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=87254): model Brier 0.1905 vs book 0.1871 (lower is better).
+- By prop split sample: fuller splits 63-45 (-2.60u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=87670): model Brier 0.1909 vs book 0.1874 (lower is better).
 
 ## 2026-12-23
 
@@ -15,6 +15,7 @@ Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/pri
 |---|---|---|---|---|---|---|---|
 | Sam Merrill u2.5 fg3m | win | +0.62 | 0.608 | 0.617 | -0.01 |  | career 152/245, season 19/24, last10 6/10 |
 | Brice Sensabaugh o1.5 fg3m | win | +0.63 | 0.651 | 0.614 | +0.06 |  | career 113/207, season 16/30, last10 7/10 |
+| Ayo Dosunmu o4.5 reb | loss | -1.00 | 0.469 | 0.455 | +0.03 |  | career 65/314, season 10/30, last10 3/10 |
 
 ## 2026-12-22
 
