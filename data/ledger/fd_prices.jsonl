@@ -56,3 +56,4 @@
 {"at": "2026-12-23T23:42:46Z", "dk_price_american": -169, "fd_price_american": -162, "game_id": "401910185", "label": "Zach LaVine u2.5 ast", "line": 2.5, "player_id": "3064440", "side": "under", "slate": "2026-12-23", "stage": "posted", "stat": "ast"}
 {"at": "2026-12-23T23:42:46Z", "dk_price_american": -161, "fd_price_american": -138, "game_id": "401910174", "label": "Sam Merrill u2.5 fg3m", "line": 2.5, "player_id": "4066757", "side": "under", "slate": "2026-12-23", "stage": "posted", "stat": "fg3m"}
 {"at": "2026-12-23T23:42:46Z", "fd_price_american": -138, "game_id": "401910174", "label": "Sam Merrill u2.5 fg3m", "line": 2.5, "player_id": "4066757", "side": "under", "slate": "2026-12-23", "stage": "close", "stat": "fg3m"}
+{"at": "2026-12-24T00:41:30Z", "fd_price_american": 112, "game_id": "401910181", "label": "Ayo Dosunmu o4.5 reb", "line": 4.5, "player_id": "4397002", "side": "over", "slate": "2026-12-23", "stage": "close", "stat": "reb"}
