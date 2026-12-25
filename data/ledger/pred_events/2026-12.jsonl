@@ -42552,3 +42552,10 @@
 {"at": "2026-12-24T10:48:02Z", "data": {"stake": 1.0}, "event_id": "d5bdd83a29866629", "net_units": -1.0, "pred_id": "51c41326b94b4644", "result": "loss", "type": "settled"}
 {"at": "2026-12-24T10:48:02Z", "data": {"stake": 1.0}, "event_id": "10c8b4a3a460dda1", "net_units": 2.034, "pred_id": "294ae0df0deff5a0", "result": "win", "type": "settled"}
 {"at": "2026-12-24T10:48:02Z", "data": {"stake": 1.0}, "event_id": "54ba78c0edb41042", "net_units": -1.0, "pred_id": "55d8ac60812153d6", "result": "loss", "type": "settled"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "8619aa10d51dbd2f", "pred_id": "63e37bb5b541e903", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "e9dad822e9e5033c", "pred_id": "b9b6ada83a67ec63", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "bff022865b84c5be", "pred_id": "dd1f4a1068b191ac", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "a7f11a96f54976bf", "pred_id": "bda5f61960cccd03", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "c0b8e747d39417b6", "pred_id": "5aa11f7c4890522a", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "918b08da86808ab8", "pred_id": "81c834f8059caf67", "type": "note"}
+{"at": "2026-12-25T23:24:20Z", "data": {"paper_record": true}, "event_id": "738d1be89b00c76a", "pred_id": "0ad37418380f9a61", "type": "note"}

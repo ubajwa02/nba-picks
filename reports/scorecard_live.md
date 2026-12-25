@@ -42,7 +42,7 @@ Brier: model 0.1913 vs market-implied 0.1879 (n=88270; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 142-88-0, +5.52u, pending 0.
+Record 142-88-0, +5.52u, pending 1.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -281,6 +281,7 @@ Record 142-88-0, +5.52u, pending 0.
 | 2026-12-23 | Brice Sensabaugh o1.5 fg3m | -159 | 2 | win | +0.63 |
 | 2026-12-23 | Zach LaVine u2.5 ast | -169 | 3 | loss | -1.00 |
 | 2026-12-23 | Sam Merrill u2.5 fg3m | -161 | 2 | win | +0.62 |
+| 2026-12-25 | Jaden McDaniels o5.5 reb | -149 | None | pending | +0.00 |
 
 ## Rows
 
