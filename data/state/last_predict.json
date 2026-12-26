@@ -12,7 +12,7 @@
  },
  "eligible": 0,
  "games": 1,
- "injuries_observed_at": "2026-12-26T01:45:41Z",
+ "injuries_observed_at": "2026-12-26T01:49:50Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -199,8 +199,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2026-12-26T01:45:41Z",
+ "run_id": "run-2026-12-26T01:49:50Z",
  "slate": "2026-12-25",
  "split_cards": 162,
- "written": 8
+ "written": 0
 }
