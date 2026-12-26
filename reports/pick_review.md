@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 142-88 on 230 graded posted picks, +5.52u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 136-85 (+3.39u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 89-58 (-4.03u); gap>=15pts 3-1 (+1.44u).
+- 142-89 on 231 graded posted picks, +4.52u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 136-86 (+2.39u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 89-59 (-5.03u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 63-46 (-3.60u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=88378): model Brier 0.1914 vs book 0.188 (lower is better).
+- By prop split sample: fuller splits 63-47 (-4.60u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=88664): model Brier 0.1916 vs book 0.1882 (lower is better).
+
+## 2026-12-25
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Jaden McDaniels o5.5 reb | loss | -1.00 | 0.641 | 0.598 | +0.07 |  | career 125/377, season 20/30, last10 5/10 |
 
 ## 2026-12-23
 
