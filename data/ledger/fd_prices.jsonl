@@ -65,3 +65,4 @@
 {"at": "2026-12-26T17:59:24Z", "dk_price_american": -132, "fd_price_american": -120, "game_id": "401910193", "label": "Zaccharie Risacher u4.5 reb", "line": 4.5, "player_id": "5211175", "side": "under", "slate": "2026-12-26", "stage": "posted", "stat": "reb"}
 {"at": "2026-12-26T17:59:24Z", "dk_price_american": -156, "fd_price_american": 124, "game_id": "401910190", "label": "Jalen Green u3.5 ast", "line": 3.5, "player_id": "4437244", "side": "under", "slate": "2026-12-26", "stage": "posted", "stat": "ast"}
 {"at": "2026-12-26T17:59:24Z", "fd_price_american": -138, "game_id": "401910187", "label": "Toumani Camara o2.5 fg3m", "line": 2.5, "player_id": "4431736", "side": "over", "slate": "2026-12-26", "stage": "close", "stat": "fg3m"}
+{"at": "2026-12-26T22:43:12Z", "fd_price_american": -111, "game_id": "401910190", "label": "Jalen Green u3.5 ast", "line": 3.5, "player_id": "4437244", "side": "under", "slate": "2026-12-26", "stage": "close", "stat": "ast"}
