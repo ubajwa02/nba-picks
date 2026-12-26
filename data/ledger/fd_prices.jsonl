@@ -59,3 +59,4 @@
 {"at": "2026-12-24T00:41:30Z", "fd_price_american": 112, "game_id": "401910181", "label": "Ayo Dosunmu o4.5 reb", "line": 4.5, "player_id": "4397002", "side": "over", "slate": "2026-12-23", "stage": "close", "stat": "reb"}
 {"at": "2026-12-24T02:46:09Z", "fd_price_american": -138, "game_id": "401910185", "label": "Zach LaVine u2.5 ast", "line": 2.5, "player_id": "3064440", "side": "under", "slate": "2026-12-23", "stage": "close", "stat": "ast"}
 {"at": "2026-12-25T23:24:20Z", "dk_price_american": -149, "fd_price_american": -140, "game_id": "401909100", "label": "Jaden McDaniels o5.5 reb", "line": 5.5, "player_id": "4431671", "side": "over", "slate": "2026-12-25", "stage": "posted", "stat": "reb"}
+{"at": "2026-12-26T00:28:38Z", "fd_price_american": -138, "game_id": "401909100", "label": "Jaden McDaniels o5.5 reb", "line": 5.5, "player_id": "4431671", "side": "over", "slate": "2026-12-25", "stage": "close", "stat": "reb"}
