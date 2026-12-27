@@ -1,4 +1,4 @@
-# Live diagnostics (2026-12-27T11:23:56Z)
+# Live diagnostics (2026-12-27T14:14:34Z)
 
 - **ml**: 1148 settled, calibration error 0.063, log loss 0.6252 (market 0.6067), Brier drift +0.0291
 - **spread**: 1247 settled, calibration error 0.082, log loss 0.7059 (market 0.6928), Brier drift +0.0042
