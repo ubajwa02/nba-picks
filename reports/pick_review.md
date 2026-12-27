@@ -2,18 +2,20 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 143-90 on 233 graded posted picks, +4.16u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 137-87 (+2.03u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 50-29 (+8.11u); gap<5pts 90-60 (-5.39u); gap>=15pts 3-1 (+1.44u).
+- 144-91 on 235 graded posted picks, +3.92u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 138-88 (+1.79u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 50-30 (+7.11u); gap<5pts 91-60 (-4.63u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 64-48 (-4.96u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=89276): model Brier 0.192 vs book 0.1887 (lower is better).
+- By prop split sample: fuller splits 65-49 (-5.20u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=89638): model Brier 0.1922 vs book 0.1889 (lower is better).
 
 ## 2026-12-26
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
+| Zaccharie Risacher u4.5 reb | win | +0.76 | 0.617 | 0.569 | +0.08 |  | career 118/175, season 14/29, last10 8/10 |
 | Toumani Camara o2.5 fg3m | loss | -1.00 | 0.618 | 0.603 | +0.03 |  | career 82/266, season 18/30, last10 9/10 |
+| Kris Murray o3.5 reb | loss | -1.00 | 0.666 | 0.595 | +0.12 |  | career 84/222, season 11/28, last10 7/10 |
 | Jalen Green u3.5 ast | win | +0.64 | 0.620 | 0.609 | +0.02 |  | career 172/313, season 16/29, last10 3/10 |
 
 ## 2026-12-25
