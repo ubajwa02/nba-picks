@@ -193,6 +193,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
+   "ev": 0.2429,
+   "fair": null,
+   "game_id": "401910194",
+   "home": false,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 10.5,
+   "opp": "LAC",
+   "player": "Jerami Grant",
+   "player_id": "2991070",
+   "price_observed_at": "2026-12-27T01:56:27Z",
+   "prob": 0.7022,
+   "prob_raw": 0.7432,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 202,
+     "n": 249,
+     "rate": 0.811,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 22,
+     "rate": 0.545,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 95,
+     "n": 125,
+     "rate": 0.76,
+     "split": "away"
+    },
+    {
+     "hits": 34,
+     "n": 39,
+     "rate": 0.872,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 50,
+     "n": 61,
+     "rate": 0.82,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 67,
+     "n": 81,
+     "rate": 0.827,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 9,
+     "n": 17,
+     "rate": 0.529,
+     "split": "with Cameron Boozer"
+    },
+    {
+     "hits": 12,
+     "n": 21,
+     "rate": 0.571,
+     "split": "with Cedric Coward"
+    },
+    {
+     "hits": 5,
+     "n": 11,
+     "rate": 0.455,
+     "split": "without Ty Jerome"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Jerami Grant over 10.5 pts (@ LAC): p=0.702 (raw 0.743) vs DraftKings implied 0.565 EV +0.243 @ DraftKings | career 202/249, season 12/22, last5 3/5, last10 4/10, vs LAC 4/5, away 95/125, month 12 past seasons 34/39, rest 2+ days 50/61, opp defence soft 67/81, with Cameron Boozer 9/17, with Cedric Coward 12/21, without Ty Jerome 5/11"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": -0.4553,
+   "fair": null,
+   "game_id": "401910194",
+   "home": false,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 10.5,
+   "opp": "LAC",
+   "player": "Jerami Grant",
+   "player_id": "2991070",
+   "price_observed_at": "2026-12-27T01:56:27Z",
+   "prob": 0.3077,
+   "prob_raw": 0.2568,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 47,
+     "n": 249,
+     "rate": 0.189,
+     "split": "career"
+    },
+    {
+     "hits": 10,
+     "n": 22,
+     "rate": 0.455,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "vs LAC"
+    },
+    {
+     "hits": 30,
+     "n": 125,
+     "rate": 0.24,
+     "split": "away"
+    },
+    {
+     "hits": 5,
+     "n": 39,
+     "rate": 0.128,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 11,
+     "n": 61,
+     "rate": 0.18,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 14,
+     "n": 81,
+     "rate": 0.173,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 8,
+     "n": 17,
+     "rate": 0.471,
+     "split": "with Cameron Boozer"
+    },
+    {
+     "hits": 9,
+     "n": 21,
+     "rate": 0.429,
+     "split": "with Cedric Coward"
+    },
+    {
+     "hits": 6,
+     "n": 11,
+     "rate": 0.545,
+     "split": "without Ty Jerome"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Jerami Grant under 10.5 pts (@ LAC): p=0.308 (raw 0.257) vs DraftKings implied 0.565 EV -0.455 @ DraftKings | career 47/249, season 10/22, last5 2/5, last10 6/10, vs LAC 1/5, away 30/125, month 12 past seasons 5/39, rest 2+ days 11/61, opp defence soft 14/81, with Cameron Boozer 8/17, with Cedric Coward 9/21, without Ty Jerome 6/11"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
    "ev": 0.1832,
    "fair": null,
    "game_id": "401910194",
@@ -5143,7 +5333,7 @@
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-27T01:46:02Z",
+   "price_observed_at": "2026-12-27T01:56:27Z",
    "prob": 0.427,
    "prob_raw": 0.4002,
    "side": "over",
@@ -5238,7 +5428,7 @@
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-27T01:46:02Z",
+   "price_observed_at": "2026-12-27T01:56:27Z",
    "prob": 0.5845,
    "prob_raw": 0.5998,
    "side": "under",
@@ -9867,7 +10057,7 @@
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-27T01:46:02Z",
+   "price_observed_at": "2026-12-27T01:56:27Z",
    "prob": 0.183,
    "prob_raw": 0.1261,
    "side": "over",
@@ -9956,7 +10146,7 @@
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-27T01:46:02Z",
+   "price_observed_at": "2026-12-27T01:56:27Z",
    "prob": 0.8239,
    "prob_raw": 0.8739,
    "side": "under",
@@ -10209,199 +10399,9 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Keaton Wagler under 4.5 reb (vs MEM): p=0.709 (raw 0.751) vs DraftKings implied 0.595 EV +0.192 @ DraftKings | career 21/28, season 21/28, last5 4/5, last10 8/10, vs MEM 1/1, home 10/13, rest 2+ days 6/7, opp defence tough 7/10, with Darius Garland 21/27, with Brandon Ingram 10/12, without Rui Hachimura 5/6"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-26",
-   "ev": 0.2429,
-   "fair": null,
-   "game_id": "401910194",
-   "home": false,
-   "implied": 0.565,
-   "k": 40.0,
-   "line": 10.5,
-   "opp": "LAC",
-   "player": "Jerami Grant",
-   "player_id": "2991070",
-   "price_observed_at": "2026-12-27T01:46:02Z",
-   "prob": 0.7022,
-   "prob_raw": 0.7432,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 202,
-     "n": 249,
-     "rate": 0.811,
-     "split": "career"
-    },
-    {
-     "hits": 12,
-     "n": 22,
-     "rate": 0.545,
-     "split": "season"
-    },
-    {
-     "hits": 3,
-     "n": 5,
-     "rate": 0.6,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "vs LAC"
-    },
-    {
-     "hits": 95,
-     "n": 125,
-     "rate": 0.76,
-     "split": "away"
-    },
-    {
-     "hits": 34,
-     "n": 39,
-     "rate": 0.872,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 50,
-     "n": 61,
-     "rate": 0.82,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 67,
-     "n": 81,
-     "rate": 0.827,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 9,
-     "n": 17,
-     "rate": 0.529,
-     "split": "with Cameron Boozer"
-    },
-    {
-     "hits": 12,
-     "n": 21,
-     "rate": 0.571,
-     "split": "with Cedric Coward"
-    },
-    {
-     "hits": 5,
-     "n": 11,
-     "rate": 0.455,
-     "split": "without Ty Jerome"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Jerami Grant over 10.5 pts (@ LAC): p=0.702 (raw 0.743) vs DraftKings implied 0.565 EV +0.243 @ DraftKings | career 202/249, season 12/22, last5 3/5, last10 4/10, vs LAC 4/5, away 95/125, month 12 past seasons 34/39, rest 2+ days 50/61, opp defence soft 67/81, with Cameron Boozer 9/17, with Cedric Coward 12/21, without Ty Jerome 5/11"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-26",
-   "ev": -0.4553,
-   "fair": null,
-   "game_id": "401910194",
-   "home": false,
-   "implied": 0.565,
-   "k": 40.0,
-   "line": 10.5,
-   "opp": "LAC",
-   "player": "Jerami Grant",
-   "player_id": "2991070",
-   "price_observed_at": "2026-12-27T01:46:02Z",
-   "prob": 0.3077,
-   "prob_raw": 0.2568,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 47,
-     "n": 249,
-     "rate": 0.189,
-     "split": "career"
-    },
-    {
-     "hits": 10,
-     "n": 22,
-     "rate": 0.455,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "vs LAC"
-    },
-    {
-     "hits": 30,
-     "n": 125,
-     "rate": 0.24,
-     "split": "away"
-    },
-    {
-     "hits": 5,
-     "n": 39,
-     "rate": 0.128,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 11,
-     "n": 61,
-     "rate": 0.18,
-     "split": "rest 2+ days"
-    },
-    {
-     "hits": 14,
-     "n": 81,
-     "rate": 0.173,
-     "split": "opp defence soft"
-    },
-    {
-     "hits": 8,
-     "n": 17,
-     "rate": 0.471,
-     "split": "with Cameron Boozer"
-    },
-    {
-     "hits": 9,
-     "n": 21,
-     "rate": 0.429,
-     "split": "with Cedric Coward"
-    },
-    {
-     "hits": 6,
-     "n": 11,
-     "rate": 0.545,
-     "split": "without Ty Jerome"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Jerami Grant under 10.5 pts (@ LAC): p=0.308 (raw 0.257) vs DraftKings implied 0.565 EV -0.455 @ DraftKings | career 47/249, season 10/22, last5 2/5, last10 6/10, vs LAC 1/5, away 30/125, month 12 past seasons 5/39, rest 2+ days 11/61, opp defence soft 14/81, with Cameron Boozer 8/17, with Cedric Coward 9/21, without Ty Jerome 6/11"
   }
  ],
- "run_id": "run-2026-12-27T01:46:02Z",
+ "run_id": "run-2026-12-27T01:56:27Z",
  "slate": "2026-12-26",
  "status": "research/watchlist only"
 }
