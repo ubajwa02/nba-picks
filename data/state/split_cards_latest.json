@@ -193,17 +193,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2429,
+   "ev": 0.3061,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "LAC",
    "player": "Jerami Grant",
    "player_id": "2991070",
-   "price_observed_at": "2026-12-27T01:56:27Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.7022,
    "prob_raw": 0.7432,
    "side": "over",
@@ -283,22 +283,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jerami Grant over 10.5 pts (@ LAC): p=0.702 (raw 0.743) vs DraftKings implied 0.565 EV +0.243 @ DraftKings | career 202/249, season 12/22, last5 3/5, last10 4/10, vs LAC 4/5, away 95/125, month 12 past seasons 34/39, rest 2+ days 50/61, opp defence soft 67/81, with Cameron Boozer 9/17, with Cedric Coward 12/21, without Ty Jerome 5/11"
+   "text": "[research] Jerami Grant over 10.5 pts (@ LAC): p=0.702 (raw 0.743) vs DraftKings implied 0.538 EV +0.306 @ DraftKings | career 202/249, season 12/22, last5 3/5, last10 4/10, vs LAC 4/5, away 95/125, month 12 past seasons 34/39, rest 2+ days 50/61, opp defence soft 67/81, with Cameron Boozer 9/17, with Cedric Coward 12/21, without Ty Jerome 5/11"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.4553,
+   "ev": -0.4276,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 10.5,
    "opp": "LAC",
    "player": "Jerami Grant",
    "player_id": "2991070",
-   "price_observed_at": "2026-12-27T01:56:27Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3077,
    "prob_raw": 0.2568,
    "side": "under",
@@ -378,7 +378,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jerami Grant under 10.5 pts (@ LAC): p=0.308 (raw 0.257) vs DraftKings implied 0.565 EV -0.455 @ DraftKings | career 47/249, season 10/22, last5 2/5, last10 6/10, vs LAC 1/5, away 30/125, month 12 past seasons 5/39, rest 2+ days 11/61, opp defence soft 14/81, with Cameron Boozer 8/17, with Cedric Coward 9/21, without Ty Jerome 6/11"
+   "text": "[research] Jerami Grant under 10.5 pts (@ LAC): p=0.308 (raw 0.257) vs DraftKings implied 0.538 EV -0.428 @ DraftKings | career 47/249, season 10/22, last5 2/5, last10 6/10, vs LAC 1/5, away 30/125, month 12 past seasons 5/39, rest 2+ days 11/61, opp defence soft 14/81, with Cameron Boozer 8/17, with Cedric Coward 9/21, without Ty Jerome 6/11"
   },
   {
    "book": "DraftKings",
@@ -573,17 +573,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1654,
+   "ev": -0.1754,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:53:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5028,
    "prob_raw": 0.4961,
    "side": "over",
@@ -663,22 +663,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Gordon over 2.5 ast (vs MEM): p=0.503 (raw 0.496) vs DraftKings implied 0.602 EV -0.165 @ DraftKings | career 160/302, season 10/25, last5 3/5, last10 6/10, vs MEM 4/7, home 79/150, month 12 past seasons 15/34, rest 2+ days 49/98, opp defence tough 55/109, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon over 2.5 ast (vs MEM): p=0.503 (raw 0.496) vs DraftKings implied 0.610 EV -0.175 @ DraftKings | career 160/302, season 10/25, last5 3/5, last10 6/10, vs MEM 4/7, home 79/150, month 12 past seasons 15/34, rest 2+ days 49/98, opp defence tough 55/109, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1551,
+   "ev": -0.1653,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:53:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.509,
    "prob_raw": 0.5039,
    "side": "under",
@@ -758,22 +758,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Aaron Gordon under 2.5 ast (vs MEM): p=0.509 (raw 0.504) vs DraftKings implied 0.602 EV -0.155 @ DraftKings | career 142/302, season 15/25, last5 2/5, last10 4/10, vs MEM 3/7, home 71/150, month 12 past seasons 19/34, rest 2+ days 49/98, opp defence tough 54/109, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon under 2.5 ast (vs MEM): p=0.509 (raw 0.504) vs DraftKings implied 0.610 EV -0.165 @ DraftKings | career 142/302, season 15/25, last5 2/5, last10 4/10, vs MEM 3/7, home 71/150, month 12 past seasons 19/34, rest 2+ days 49/98, opp defence tough 54/109, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.573,
+   "ev": -0.5787,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6711,
+   "implied": 0.6803,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.2866,
    "prob_raw": 0.233,
    "side": "over",
@@ -853,22 +853,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Gordon over 1.5 fg3m (vs MEM): p=0.287 (raw 0.233) vs DraftKings implied 0.671 EV -0.573 @ DraftKings | career 75/302, season 5/25, last5 1/5, last10 1/10, vs MEM 1/7, home 35/150, month 12 past seasons 7/34, rest 2+ days 25/98, opp defence tough 26/108, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon over 1.5 fg3m (vs MEM): p=0.287 (raw 0.233) vs DraftKings implied 0.680 EV -0.579 @ DraftKings | career 75/302, season 5/25, last5 1/5, last10 1/10, vs MEM 1/7, home 35/150, month 12 past seasons 7/34, rest 2+ days 25/98, opp defence tough 26/108, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0772,
+   "ev": 0.0627,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6711,
+   "implied": 0.6803,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.7229,
    "prob_raw": 0.767,
    "side": "under",
@@ -948,22 +948,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Aaron Gordon under 1.5 fg3m (vs MEM): p=0.723 (raw 0.767) vs DraftKings implied 0.671 EV +0.077 @ DraftKings | career 227/302, season 20/25, last5 4/5, last10 9/10, vs MEM 6/7, home 115/150, month 12 past seasons 27/34, rest 2+ days 73/98, opp defence tough 82/108, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon under 1.5 fg3m (vs MEM): p=0.723 (raw 0.767) vs DraftKings implied 0.680 EV +0.063 @ DraftKings | career 227/302, season 20/25, last5 4/5, last10 9/10, vs MEM 6/7, home 115/150, month 12 past seasons 27/34, rest 2+ days 73/98, opp defence tough 82/108, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0773,
+   "ev": -0.0723,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 13.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:40:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4961,
    "prob_raw": 0.4875,
    "side": "over",
@@ -1043,22 +1043,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Gordon over 13.5 pts (vs MEM): p=0.496 (raw 0.487) vs DraftKings implied 0.538 EV -0.077 @ DraftKings | career 162/302, season 7/25, last5 1/5, last10 1/10, vs MEM 3/7, home 79/150, month 12 past seasons 23/34, rest 2+ days 46/98, opp defence tough 58/106, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon over 13.5 pts (vs MEM): p=0.496 (raw 0.487) vs DraftKings implied 0.535 EV -0.072 @ DraftKings | career 162/302, season 7/25, last5 1/5, last10 1/10, vs MEM 3/7, home 79/150, month 12 past seasons 23/34, rest 2+ days 46/98, opp defence tough 58/106, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0409,
+   "ev": -0.0357,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5348,
    "k": 40.0,
    "line": 13.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:40:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5157,
    "prob_raw": 0.5125,
    "side": "under",
@@ -1138,22 +1138,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Aaron Gordon under 13.5 pts (vs MEM): p=0.516 (raw 0.512) vs DraftKings implied 0.538 EV -0.041 @ DraftKings | career 140/302, season 18/25, last5 4/5, last10 9/10, vs MEM 4/7, home 71/150, month 12 past seasons 11/34, rest 2+ days 52/98, opp defence tough 48/106, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon under 13.5 pts (vs MEM): p=0.516 (raw 0.512) vs DraftKings implied 0.535 EV -0.036 @ DraftKings | career 140/302, season 18/25, last5 4/5, last10 9/10, vs MEM 4/7, home 71/150, month 12 past seasons 11/34, rest 2+ days 52/98, opp defence tough 48/106, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0476,
+   "ev": -0.1418,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 5.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:50:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5233,
    "prob_raw": 0.5222,
    "side": "over",
@@ -1233,22 +1233,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Aaron Gordon over 5.5 reb (vs MEM): p=0.523 (raw 0.522) vs DraftKings implied 0.549 EV -0.048 @ DraftKings | career 167/302, season 9/25, last5 2/5, last10 4/10, vs MEM 1/7, home 86/150, month 12 past seasons 20/34, rest 2+ days 58/98, opp defence tough 44/87, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon over 5.5 reb (vs MEM): p=0.523 (raw 0.522) vs DraftKings implied 0.610 EV -0.142 @ DraftKings | career 167/302, season 9/25, last5 2/5, last10 4/10, vs MEM 1/7, home 86/150, month 12 past seasons 20/34, rest 2+ days 58/98, opp defence tough 44/87, with Darius Garland 0/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.111,
+   "ev": -0.1989,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.6098,
    "k": 40.0,
    "line": 5.5,
    "opp": "MEM",
    "player": "Aaron Gordon",
    "player_id": "3064290",
-   "price_observed_at": "2026-12-26T13:50:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4885,
    "prob_raw": 0.4778,
    "side": "under",
@@ -1328,22 +1328,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Aaron Gordon under 5.5 reb (vs MEM): p=0.488 (raw 0.478) vs DraftKings implied 0.549 EV -0.111 @ DraftKings | career 135/302, season 16/25, last5 3/5, last10 6/10, vs MEM 6/7, home 64/150, month 12 past seasons 14/34, rest 2+ days 40/98, opp defence tough 43/87, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
+   "text": "[research] Aaron Gordon under 5.5 reb (vs MEM): p=0.488 (raw 0.478) vs DraftKings implied 0.610 EV -0.199 @ DraftKings | career 135/302, season 16/25, last5 3/5, last10 6/10, vs MEM 6/7, home 64/150, month 12 past seasons 14/34, rest 2+ days 40/98, opp defence tough 43/87, with Darius Garland 1/1, with Brandon Ingram 1/2, without Rui Hachimura 1/2"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2179,
+   "ev": -0.2503,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4628,
    "prob_raw": 0.4452,
    "side": "over",
@@ -1423,22 +1423,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez over 1.5 fg3m (vs MEM): p=0.463 (raw 0.445) vs DraftKings implied 0.592 EV -0.218 @ DraftKings | career 166/359, season 13/29, last5 4/5, last10 6/10, vs MEM 4/7, home 93/183, month 12 past seasons 21/48, rest 2+ days 29/80, opp defence tough 55/124, with Darius Garland 19/48, with Brandon Ingram 6/13, without Rui Hachimura 33/83"
+   "text": "[research] Brook Lopez over 1.5 fg3m (vs MEM): p=0.463 (raw 0.445) vs DraftKings implied 0.617 EV -0.250 @ DraftKings | career 166/359, season 13/29, last5 4/5, last10 6/10, vs MEM 4/7, home 93/183, month 12 past seasons 21/48, rest 2+ days 29/80, opp defence tough 55/124, with Darius Garland 19/48, with Brandon Ingram 6/13, without Rui Hachimura 33/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0724,
+   "ev": -0.1108,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5489,
    "prob_raw": 0.5548,
    "side": "under",
@@ -1518,22 +1518,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brook Lopez under 1.5 fg3m (vs MEM): p=0.549 (raw 0.555) vs DraftKings implied 0.592 EV -0.072 @ DraftKings | career 193/359, season 16/29, last5 1/5, last10 4/10, vs MEM 3/7, home 90/183, month 12 past seasons 27/48, rest 2+ days 51/80, opp defence tough 69/124, with Darius Garland 29/48, with Brandon Ingram 7/13, without Rui Hachimura 50/83"
+   "text": "[research] Brook Lopez under 1.5 fg3m (vs MEM): p=0.549 (raw 0.555) vs DraftKings implied 0.617 EV -0.111 @ DraftKings | career 193/359, season 16/29, last5 1/5, last10 4/10, vs MEM 3/7, home 90/183, month 12 past seasons 27/48, rest 2+ days 51/80, opp defence tough 69/124, with Darius Garland 29/48, with Brandon Ingram 7/13, without Rui Hachimura 50/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.01,
+   "ev": -0.0179,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 9.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-26T13:42:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.558,
    "prob_raw": 0.5663,
    "side": "over",
@@ -1613,22 +1613,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez over 9.5 pts (vs MEM): p=0.558 (raw 0.566) vs DraftKings implied 0.552 EV +0.010 @ DraftKings | career 224/359, season 17/29, last5 3/5, last10 4/10, vs MEM 4/7, home 117/183, month 12 past seasons 27/48, rest 2+ days 42/80, opp defence tough 67/121, with Darius Garland 26/48, with Brandon Ingram 5/13, without Rui Hachimura 33/83"
+   "text": "[research] Brook Lopez over 9.5 pts (vs MEM): p=0.558 (raw 0.566) vs DraftKings implied 0.568 EV -0.018 @ DraftKings | career 224/359, season 17/29, last5 3/5, last10 4/10, vs MEM 4/7, home 117/183, month 12 past seasons 27/48, rest 2+ days 42/80, opp defence tough 67/121, with Darius Garland 26/48, with Brandon Ingram 5/13, without Rui Hachimura 33/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.179,
+   "ev": -0.2016,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 9.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-26T13:42:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4536,
    "prob_raw": 0.4337,
    "side": "under",
@@ -1708,22 +1708,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brook Lopez under 9.5 pts (vs MEM): p=0.454 (raw 0.434) vs DraftKings implied 0.552 EV -0.179 @ DraftKings | career 135/359, season 12/29, last5 2/5, last10 6/10, vs MEM 3/7, home 66/183, month 12 past seasons 21/48, rest 2+ days 38/80, opp defence tough 54/121, with Darius Garland 22/48, with Brandon Ingram 8/13, without Rui Hachimura 50/83"
+   "text": "[research] Brook Lopez under 9.5 pts (vs MEM): p=0.454 (raw 0.434) vs DraftKings implied 0.568 EV -0.202 @ DraftKings | career 135/359, season 12/29, last5 2/5, last10 6/10, vs MEM 3/7, home 66/183, month 12 past seasons 21/48, rest 2+ days 38/80, opp defence tough 54/121, with Darius Garland 22/48, with Brandon Ingram 8/13, without Rui Hachimura 50/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0376,
+   "ev": 0.1364,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-27T00:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6176,
    "prob_raw": 0.6412,
    "side": "over",
@@ -1803,22 +1803,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez over 3.5 reb (vs MEM): p=0.618 (raw 0.641) vs DraftKings implied 0.595 EV +0.038 @ DraftKings | career 236/359, season 19/29, last5 2/5, last10 5/10, vs MEM 2/7, home 128/183, month 12 past seasons 35/48, rest 2+ days 47/80, opp defence tough 86/125, with Darius Garland 32/48, with Brandon Ingram 7/13, without Rui Hachimura 37/83"
+   "text": "[research] Brook Lopez over 3.5 reb (vs MEM): p=0.618 (raw 0.641) vs DraftKings implied 0.543 EV +0.136 @ DraftKings | career 236/359, season 19/29, last5 2/5, last10 5/10, vs MEM 2/7, home 128/183, month 12 past seasons 35/48, rest 2+ days 47/80, opp defence tough 86/125, with Darius Garland 32/48, with Brandon Ingram 7/13, without Rui Hachimura 37/83"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3388,
+   "ev": -0.2759,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "MEM",
    "player": "Brook Lopez",
    "player_id": "3448",
-   "price_observed_at": "2026-12-27T00:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3936,
    "prob_raw": 0.3588,
    "side": "under",
@@ -1898,7 +1898,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brook Lopez under 3.5 reb (vs MEM): p=0.394 (raw 0.359) vs DraftKings implied 0.595 EV -0.339 @ DraftKings | career 123/359, season 10/29, last5 3/5, last10 5/10, vs MEM 5/7, home 55/183, month 12 past seasons 13/48, rest 2+ days 33/80, opp defence tough 39/125, with Darius Garland 16/48, with Brandon Ingram 6/13, without Rui Hachimura 46/83"
+   "text": "[research] Brook Lopez under 3.5 reb (vs MEM): p=0.394 (raw 0.359) vs DraftKings implied 0.543 EV -0.276 @ DraftKings | career 123/359, season 10/29, last5 3/5, last10 5/10, vs MEM 5/7, home 55/183, month 12 past seasons 13/48, rest 2+ days 33/80, opp defence tough 39/125, with Darius Garland 16/48, with Brandon Ingram 6/13, without Rui Hachimura 46/83"
   },
   {
    "book": "DraftKings",
@@ -2103,7 +2103,7 @@
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T13:53:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6421,
    "prob_raw": 0.6714,
    "side": "over",
@@ -2198,7 +2198,7 @@
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T13:53:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3687,
    "prob_raw": 0.3286,
    "side": "under",
@@ -2283,17 +2283,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2148,
+   "ev": -0.2102,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.578,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4539,
    "prob_raw": 0.434,
    "side": "over",
@@ -2373,22 +2373,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram over 1.5 fg3m (vs MEM): p=0.454 (raw 0.434) vs DraftKings implied 0.578 EV -0.215 @ DraftKings | career 96/228, season 5/13, last5 1/5, last10 4/10, vs MEM 5/10, home 53/112, month 12 past seasons 14/30, rest 2+ days 31/67, opp defence tough 27/61, with Darius Garland 5/12, without Rui Hachimura 1/4, without Derrick Jones Jr. 1/4"
+   "text": "[research] Brandon Ingram over 1.5 fg3m (vs MEM): p=0.454 (raw 0.434) vs DraftKings implied 0.575 EV -0.210 @ DraftKings | career 96/228, season 5/13, last5 1/5, last10 4/10, vs MEM 5/10, home 53/112, month 12 past seasons 14/30, rest 2+ days 31/67, opp defence tough 27/61, with Darius Garland 5/12, without Rui Hachimura 1/4, without Derrick Jones Jr. 1/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0351,
+   "ev": -0.0295,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.578,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5577,
    "prob_raw": 0.566,
    "side": "under",
@@ -2468,7 +2468,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brandon Ingram under 1.5 fg3m (vs MEM): p=0.558 (raw 0.566) vs DraftKings implied 0.578 EV -0.035 @ DraftKings | career 132/228, season 8/13, last5 4/5, last10 6/10, vs MEM 5/10, home 59/112, month 12 past seasons 16/30, rest 2+ days 36/67, opp defence tough 34/61, with Darius Garland 7/12, without Rui Hachimura 3/4, without Derrick Jones Jr. 3/4"
+   "text": "[research] Brandon Ingram under 1.5 fg3m (vs MEM): p=0.558 (raw 0.566) vs DraftKings implied 0.575 EV -0.029 @ DraftKings | career 132/228, season 8/13, last5 4/5, last10 6/10, vs MEM 5/10, home 59/112, month 12 past seasons 16/30, rest 2+ days 36/67, opp defence tough 34/61, with Darius Garland 7/12, without Rui Hachimura 3/4, without Derrick Jones Jr. 3/4"
   },
   {
    "book": "DraftKings",
@@ -2483,7 +2483,7 @@
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T11:14:12Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5616,
    "prob_raw": 0.5709,
    "side": "over",
@@ -2578,7 +2578,7 @@
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T11:14:12Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.45,
    "prob_raw": 0.4291,
    "side": "under",
@@ -2853,17 +2853,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0445,
+   "ev": -0.0044,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 4.5,
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T21:41:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5722,
    "prob_raw": 0.5843,
    "side": "over",
@@ -2943,22 +2943,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandon Ingram over 4.5 reb (vs MEM): p=0.572 (raw 0.584) vs DraftKings implied 0.599 EV -0.044 @ DraftKings | career 142/228, season 6/13, last5 0/5, last10 3/10, vs MEM 6/10, home 74/112, month 12 past seasons 18/30, rest 2+ days 40/67, opp defence tough 37/68, with Darius Garland 6/12, without Rui Hachimura 0/4, without Derrick Jones Jr. 0/4"
+   "text": "[research] Brandon Ingram over 4.5 reb (vs MEM): p=0.572 (raw 0.584) vs DraftKings implied 0.575 EV -0.004 @ DraftKings | career 142/228, season 6/13, last5 0/5, last10 3/10, vs MEM 6/10, home 74/112, month 12 past seasons 18/30, rest 2+ days 40/67, opp defence tough 37/68, with Darius Garland 6/12, without Rui Hachimura 0/4, without Derrick Jones Jr. 0/4"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2662,
+   "ev": -0.2355,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5988,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 4.5,
    "opp": "MEM",
    "player": "Brandon Ingram",
    "player_id": "3913176",
-   "price_observed_at": "2026-12-26T21:41:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4394,
    "prob_raw": 0.4157,
    "side": "under",
@@ -3038,7 +3038,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brandon Ingram under 4.5 reb (vs MEM): p=0.439 (raw 0.416) vs DraftKings implied 0.599 EV -0.266 @ DraftKings | career 86/228, season 7/13, last5 5/5, last10 7/10, vs MEM 4/10, home 38/112, month 12 past seasons 12/30, rest 2+ days 27/67, opp defence tough 31/68, with Darius Garland 6/12, without Rui Hachimura 4/4, without Derrick Jones Jr. 4/4"
+   "text": "[research] Brandon Ingram under 4.5 reb (vs MEM): p=0.439 (raw 0.416) vs DraftKings implied 0.575 EV -0.235 @ DraftKings | career 86/228, season 7/13, last5 5/5, last10 7/10, vs MEM 4/10, home 38/112, month 12 past seasons 12/30, rest 2+ days 27/67, opp defence tough 31/68, with Darius Garland 6/12, without Rui Hachimura 4/4, without Derrick Jones Jr. 4/4"
   },
   {
    "book": "DraftKings",
@@ -3993,11 +3993,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3466,
+   "ev": -0.3501,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -4083,16 +4083,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cam Spencer over 3.5 reb (@ LAC): p=0.353 (raw 0.310) vs DraftKings implied 0.540 EV -0.347 @ DraftKings | career 33/129, season 14/32, last5 3/5, last10 6/10, vs LAC 1/6, away 16/62, month 12 past seasons 7/17, rest 2+ days 11/39, opp defence soft 10/38, with Cameron Boozer 5/18, with Cedric Coward 28/89, without Ty Jerome 23/97"
+   "text": "[research] Cam Spencer over 3.5 reb (@ LAC): p=0.353 (raw 0.310) vs DraftKings implied 0.543 EV -0.350 @ DraftKings | career 33/129, season 14/32, last5 3/5, last10 6/10, vs LAC 1/6, away 16/62, month 12 past seasons 7/17, rest 2+ days 11/39, opp defence soft 10/38, with Cameron Boozer 5/18, with Cedric Coward 28/89, without Ty Jerome 23/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2163,
+   "ev": 0.2097,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -4178,16 +4178,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cam Spencer under 3.5 reb (@ LAC): p=0.657 (raw 0.690) vs DraftKings implied 0.540 EV +0.216 @ DraftKings | career 96/129, season 18/32, last5 2/5, last10 4/10, vs LAC 5/6, away 46/62, month 12 past seasons 10/17, rest 2+ days 28/39, opp defence soft 28/38, with Cameron Boozer 13/18, with Cedric Coward 61/89, without Ty Jerome 74/97"
+   "text": "[research] Cam Spencer under 3.5 reb (@ LAC): p=0.657 (raw 0.690) vs DraftKings implied 0.543 EV +0.210 @ DraftKings | career 96/129, season 18/32, last5 2/5, last10 4/10, vs LAC 5/6, away 46/62, month 12 past seasons 10/17, rest 2+ days 28/39, opp defence soft 28/38, with Cameron Boozer 13/18, with Cedric Coward 61/89, without Ty Jerome 74/97"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1707,
+   "ev": -0.1751,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
@@ -4273,16 +4273,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kris Murray over 5.5 pts (@ LAC): p=0.448 (raw 0.427) vs DraftKings implied 0.540 EV -0.171 @ DraftKings | career 97/222, season 12/28, last5 4/5, last10 6/10, vs LAC 6/11, away 47/112, month 12 past seasons 8/26, rest 2+ days 24/59, opp defence soft 31/65, with Cameron Boozer 2/14, with Cedric Coward 12/27, without Ty Jerome 5/13"
+   "text": "[research] Kris Murray over 5.5 pts (@ LAC): p=0.448 (raw 0.427) vs DraftKings implied 0.543 EV -0.175 @ DraftKings | career 97/222, season 12/28, last5 4/5, last10 6/10, vs LAC 6/11, away 47/112, month 12 past seasons 8/26, rest 2+ days 24/59, opp defence soft 31/65, with Cameron Boozer 2/14, with Cedric Coward 12/27, without Ty Jerome 5/13"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0421,
+   "ev": 0.0365,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 5.5,
    "opp": "LAC",
@@ -4368,7 +4368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kris Murray under 5.5 pts (@ LAC): p=0.563 (raw 0.573) vs DraftKings implied 0.540 EV +0.042 @ DraftKings | career 125/222, season 16/28, last5 1/5, last10 4/10, vs LAC 5/11, away 65/112, month 12 past seasons 18/26, rest 2+ days 35/59, opp defence soft 34/65, with Cameron Boozer 12/14, with Cedric Coward 15/27, without Ty Jerome 8/13"
+   "text": "[research] Kris Murray under 5.5 pts (@ LAC): p=0.563 (raw 0.573) vs DraftKings implied 0.543 EV +0.036 @ DraftKings | career 125/222, season 16/28, last5 1/5, last10 4/10, vs LAC 5/11, away 65/112, month 12 past seasons 18/26, rest 2+ days 35/59, opp defence soft 34/65, with Cameron Boozer 12/14, with Cedric Coward 15/27, without Ty Jerome 8/13"
   },
   {
    "book": "DraftKings",
@@ -4753,11 +4753,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2049,
+   "ev": -0.218,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAC",
@@ -4843,16 +4843,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Zach Edey over 9.5 pts (@ LAC): p=0.437 (raw 0.413) vs DraftKings implied 0.549 EV -0.205 @ DraftKings | career 45/109, season 8/26, last5 1/5, last10 3/10, vs LAC 1/6, away 24/57, month 12 past seasons 7/9, rest 2+ days 13/29, opp defence soft 19/29, with Cameron Boozer 6/14, with Cedric Coward 16/36, without Ty Jerome 42/94"
+   "text": "[research] Zach Edey over 9.5 pts (@ LAC): p=0.437 (raw 0.413) vs DraftKings implied 0.559 EV -0.218 @ DraftKings | career 45/109, season 8/26, last5 1/5, last10 3/10, vs LAC 1/6, away 24/57, month 12 past seasons 7/9, rest 2+ days 13/29, opp defence soft 19/29, with Cameron Boozer 6/14, with Cedric Coward 16/36, without Ty Jerome 42/94"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0459,
+   "ev": 0.0286,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5495,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 9.5,
    "opp": "LAC",
@@ -4938,7 +4938,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Zach Edey under 9.5 pts (@ LAC): p=0.575 (raw 0.587) vs DraftKings implied 0.549 EV +0.046 @ DraftKings | career 64/109, season 18/26, last5 4/5, last10 7/10, vs LAC 5/6, away 33/57, month 12 past seasons 2/9, rest 2+ days 16/29, opp defence soft 10/29, with Cameron Boozer 8/14, with Cedric Coward 20/36, without Ty Jerome 52/94"
+   "text": "[research] Zach Edey under 9.5 pts (@ LAC): p=0.575 (raw 0.587) vs DraftKings implied 0.559 EV +0.029 @ DraftKings | career 64/109, season 18/26, last5 4/5, last10 7/10, vs LAC 5/6, away 33/57, month 12 past seasons 2/9, rest 2+ days 16/29, opp defence soft 10/29, with Cameron Boozer 8/14, with Cedric Coward 20/36, without Ty Jerome 52/94"
   },
   {
    "book": "DraftKings",
@@ -5133,17 +5133,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2983,
+   "ev": -0.3227,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5814,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.408,
    "prob_raw": 0.3766,
    "side": "over",
@@ -5223,22 +5223,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kobe Sanders over 1.5 fg3m (vs MEM): p=0.408 (raw 0.377) vs DraftKings implied 0.581 EV -0.298 @ DraftKings | career 37/97, season 10/28, last5 2/5, last10 4/10, vs MEM 1/5, home 18/47, month 12 past seasons 3/12, rest 2+ days 11/28, opp defence tough 14/34, with Darius Garland 16/43, with Brandon Ingram 5/12, without Rui Hachimura 29/76"
+   "text": "[research] Kobe Sanders over 1.5 fg3m (vs MEM): p=0.408 (raw 0.377) vs DraftKings implied 0.602 EV -0.323 @ DraftKings | career 37/97, season 10/28, last5 2/5, last10 4/10, vs MEM 1/5, home 18/47, month 12 past seasons 3/12, rest 2+ days 11/28, opp defence tough 14/34, with Darius Garland 16/43, with Brandon Ingram 5/12, without Rui Hachimura 29/76"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0377,
+   "ev": 0.0015,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5814,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6033,
    "prob_raw": 0.6234,
    "side": "under",
@@ -5318,7 +5318,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kobe Sanders under 1.5 fg3m (vs MEM): p=0.603 (raw 0.623) vs DraftKings implied 0.581 EV +0.038 @ DraftKings | career 60/97, season 18/28, last5 3/5, last10 6/10, vs MEM 4/5, home 29/47, month 12 past seasons 9/12, rest 2+ days 17/28, opp defence tough 20/34, with Darius Garland 27/43, with Brandon Ingram 7/12, without Rui Hachimura 47/76"
+   "text": "[research] Kobe Sanders under 1.5 fg3m (vs MEM): p=0.603 (raw 0.623) vs DraftKings implied 0.602 EV +0.002 @ DraftKings | career 60/97, season 18/28, last5 3/5, last10 6/10, vs MEM 4/5, home 29/47, month 12 past seasons 9/12, rest 2+ days 17/28, opp defence tough 20/34, with Darius Garland 27/43, with Brandon Ingram 7/12, without Rui Hachimura 47/76"
   },
   {
    "book": "DraftKings",
@@ -5513,17 +5513,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3425,
+   "ev": -0.3161,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 8.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T22:43:12Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3779,
    "prob_raw": 0.3396,
    "side": "over",
@@ -5603,22 +5603,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders over 8.5 pts (vs MEM): p=0.378 (raw 0.340) vs DraftKings implied 0.575 EV -0.343 @ DraftKings | career 34/97, season 9/28, last5 3/5, last10 3/10, vs MEM 0/5, home 19/47, month 12 past seasons 3/12, rest 2+ days 9/28, opp defence tough 9/32, with Darius Garland 13/43, with Brandon Ingram 3/12, without Rui Hachimura 29/76"
+   "text": "[research] Kobe Sanders over 8.5 pts (vs MEM): p=0.378 (raw 0.340) vs DraftKings implied 0.552 EV -0.316 @ DraftKings | career 34/97, season 9/28, last5 3/5, last10 3/10, vs MEM 0/5, home 19/47, month 12 past seasons 3/12, rest 2+ days 9/28, opp defence tough 9/32, with Darius Garland 13/43, with Brandon Ingram 3/12, without Rui Hachimura 29/76"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.1016,
+   "ev": 0.146,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 8.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T22:43:12Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6331,
    "prob_raw": 0.6604,
    "side": "under",
@@ -5698,22 +5698,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kobe Sanders under 8.5 pts (vs MEM): p=0.633 (raw 0.660) vs DraftKings implied 0.575 EV +0.102 @ DraftKings | career 63/97, season 19/28, last5 2/5, last10 7/10, vs MEM 5/5, home 28/47, month 12 past seasons 9/12, rest 2+ days 19/28, opp defence tough 23/32, with Darius Garland 30/43, with Brandon Ingram 9/12, without Rui Hachimura 47/76"
+   "text": "[research] Kobe Sanders under 8.5 pts (vs MEM): p=0.633 (raw 0.660) vs DraftKings implied 0.552 EV +0.146 @ DraftKings | career 63/97, season 19/28, last5 2/5, last10 7/10, vs MEM 5/5, home 28/47, month 12 past seasons 9/12, rest 2+ days 19/28, opp defence tough 23/32, with Darius Garland 30/43, with Brandon Ingram 9/12, without Rui Hachimura 47/76"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2911,
+   "ev": -0.2783,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T13:51:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.427,
    "prob_raw": 0.4003,
    "side": "over",
@@ -5793,22 +5793,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kobe Sanders over 2.5 reb (vs MEM): p=0.427 (raw 0.400) vs DraftKings implied 0.602 EV -0.291 @ DraftKings | career 39/97, season 13/28, last5 2/5, last10 4/10, vs MEM 1/5, home 16/47, month 12 past seasons 6/12, rest 2+ days 9/28, opp defence tough 11/31, with Darius Garland 16/43, with Brandon Ingram 3/12, without Rui Hachimura 30/76"
+   "text": "[research] Kobe Sanders over 2.5 reb (vs MEM): p=0.427 (raw 0.400) vs DraftKings implied 0.592 EV -0.278 @ DraftKings | career 39/97, season 13/28, last5 2/5, last10 4/10, vs MEM 1/5, home 16/47, month 12 past seasons 6/12, rest 2+ days 9/28, opp defence tough 11/31, with Darius Garland 16/43, with Brandon Ingram 3/12, without Rui Hachimura 30/76"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0298,
+   "ev": -0.0123,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Kobe Sanders",
    "player_id": "4702352",
-   "price_observed_at": "2026-12-26T13:51:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5844,
    "prob_raw": 0.5997,
    "side": "under",
@@ -5888,16 +5888,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kobe Sanders under 2.5 reb (vs MEM): p=0.584 (raw 0.600) vs DraftKings implied 0.602 EV -0.030 @ DraftKings | career 58/97, season 15/28, last5 3/5, last10 6/10, vs MEM 4/5, home 31/47, month 12 past seasons 6/12, rest 2+ days 19/28, opp defence tough 20/31, with Darius Garland 27/43, with Brandon Ingram 9/12, without Rui Hachimura 46/76"
+   "text": "[research] Kobe Sanders under 2.5 reb (vs MEM): p=0.584 (raw 0.600) vs DraftKings implied 0.592 EV -0.012 @ DraftKings | career 58/97, season 15/28, last5 3/5, last10 6/10, vs MEM 4/5, home 31/47, month 12 past seasons 6/12, rest 2+ days 19/28, opp defence tough 20/31, with Darius Garland 27/43, with Brandon Ingram 9/12, without Rui Hachimura 46/76"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2252,
+   "ev": -0.239,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -5983,16 +5983,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cedric Coward over 3.5 ast (@ LAC): p=0.461 (raw 0.443) vs DraftKings implied 0.595 EV -0.225 @ DraftKings | career 37/93, season 16/31, last5 2/5, last10 5/10, vs LAC 1/5, away 15/43, month 12 past seasons 4/11, rest 2+ days 10/27, opp defence soft 20/32, with Cameron Boozer 10/17, without Ty Jerome 29/66, with Cam Spencer 36/89"
+   "text": "[research] Cedric Coward over 3.5 ast (@ LAC): p=0.461 (raw 0.443) vs DraftKings implied 0.606 EV -0.239 @ DraftKings | career 37/93, season 16/31, last5 2/5, last10 5/10, vs LAC 1/5, away 15/43, month 12 past seasons 4/11, rest 2+ days 10/27, opp defence soft 20/32, with Cameron Boozer 10/17, without Ty Jerome 29/66, with Cam Spencer 36/89"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0752,
+   "ev": -0.0918,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -6078,16 +6078,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cedric Coward under 3.5 ast (@ LAC): p=0.550 (raw 0.557) vs DraftKings implied 0.595 EV -0.075 @ DraftKings | career 56/93, season 15/31, last5 3/5, last10 5/10, vs LAC 4/5, away 28/43, month 12 past seasons 7/11, rest 2+ days 17/27, opp defence soft 12/32, with Cameron Boozer 7/17, without Ty Jerome 37/66, with Cam Spencer 53/89"
+   "text": "[research] Cedric Coward under 3.5 ast (@ LAC): p=0.550 (raw 0.557) vs DraftKings implied 0.606 EV -0.092 @ DraftKings | career 56/93, season 15/31, last5 3/5, last10 5/10, vs LAC 4/5, away 28/43, month 12 past seasons 7/11, rest 2+ days 17/27, opp defence soft 12/32, with Cameron Boozer 7/17, without Ty Jerome 37/66, with Cam Spencer 53/89"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3297,
+   "ev": -0.314,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
@@ -6173,16 +6173,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cedric Coward over 2.5 fg3m (@ LAC): p=0.392 (raw 0.357) vs DraftKings implied 0.585 EV -0.330 @ DraftKings | career 28/93, season 15/31, last5 3/5, last10 6/10, vs LAC 0/5, away 10/43, month 12 past seasons 1/11, rest 2+ days 8/27, opp defence middle 12/24, with Cameron Boozer 9/17, without Ty Jerome 22/66, with Cam Spencer 27/89"
+   "text": "[research] Cedric Coward over 2.5 fg3m (@ LAC): p=0.392 (raw 0.357) vs DraftKings implied 0.571 EV -0.314 @ DraftKings | career 28/93, season 15/31, last5 3/5, last10 6/10, vs LAC 0/5, away 10/43, month 12 past seasons 1/11, rest 2+ days 8/27, opp defence middle 12/24, with Cameron Boozer 9/17, without Ty Jerome 22/66, with Cam Spencer 27/89"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0587,
+   "ev": 0.0835,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
@@ -6268,7 +6268,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cedric Coward under 2.5 fg3m (@ LAC): p=0.619 (raw 0.643) vs DraftKings implied 0.585 EV +0.059 @ DraftKings | career 65/93, season 16/31, last5 2/5, last10 4/10, vs LAC 5/5, away 33/43, month 12 past seasons 10/11, rest 2+ days 19/27, opp defence middle 12/24, with Cameron Boozer 8/17, without Ty Jerome 44/66, with Cam Spencer 62/89"
+   "text": "[research] Cedric Coward under 2.5 fg3m (@ LAC): p=0.619 (raw 0.643) vs DraftKings implied 0.571 EV +0.084 @ DraftKings | career 65/93, season 16/31, last5 2/5, last10 4/10, vs LAC 5/5, away 33/43, month 12 past seasons 10/11, rest 2+ days 19/27, opp defence middle 12/24, with Cameron Boozer 8/17, without Ty Jerome 44/66, with Cam Spencer 62/89"
   },
   {
    "book": "DraftKings",
@@ -6463,11 +6463,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2449,
+   "ev": -0.2493,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 7.5,
    "opp": "LAC",
@@ -6553,16 +6553,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cedric Coward over 7.5 reb (@ LAC): p=0.436 (raw 0.412) vs DraftKings implied 0.578 EV -0.245 @ DraftKings | career 34/93, season 17/31, last5 2/5, last10 6/10, vs LAC 2/5, away 14/43, month 12 past seasons 4/11, rest 2+ days 10/27, opp defence soft 9/22, with Cameron Boozer 9/17, without Ty Jerome 22/66, with Cam Spencer 33/89"
+   "text": "[research] Cedric Coward over 7.5 reb (@ LAC): p=0.436 (raw 0.412) vs DraftKings implied 0.581 EV -0.249 @ DraftKings | career 34/93, season 17/31, last5 2/5, last10 6/10, vs LAC 2/5, away 14/43, month 12 past seasons 4/11, rest 2+ days 10/27, opp defence soft 9/22, with Cameron Boozer 9/17, without Ty Jerome 22/66, with Cam Spencer 33/89"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.0052,
+   "ev": -0.0109,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 7.5,
    "opp": "LAC",
@@ -6648,7 +6648,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cedric Coward under 7.5 reb (@ LAC): p=0.575 (raw 0.588) vs DraftKings implied 0.578 EV -0.005 @ DraftKings | career 59/93, season 14/31, last5 3/5, last10 4/10, vs LAC 3/5, away 29/43, month 12 past seasons 7/11, rest 2+ days 17/27, opp defence soft 13/22, with Cameron Boozer 8/17, without Ty Jerome 44/66, with Cam Spencer 56/89"
+   "text": "[research] Cedric Coward under 7.5 reb (@ LAC): p=0.575 (raw 0.588) vs DraftKings implied 0.581 EV -0.011 @ DraftKings | career 59/93, season 14/31, last5 3/5, last10 4/10, vs LAC 3/5, away 29/43, month 12 past seasons 7/11, rest 2+ days 17/27, opp defence soft 13/22, with Cameron Boozer 8/17, without Ty Jerome 44/66, with Cam Spencer 56/89"
   },
   {
    "book": "DraftKings",
@@ -6819,11 +6819,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2752,
+   "ev": 0.26,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -6897,16 +6897,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cameron Boozer over 3.5 ast (@ LAC): p=0.759 (raw 0.807) vs DraftKings implied 0.595 EV +0.275 @ DraftKings | career 15/18, season 15/18, last5 4/5, last10 8/10, away 7/9, rest 2+ days 2/2, opp defence soft 5/8, with Cedric Coward 14/17, without Ty Jerome 5/7, with Cam Spencer 15/18"
+   "text": "[research] Cameron Boozer over 3.5 ast (@ LAC): p=0.759 (raw 0.807) vs DraftKings implied 0.602 EV +0.260 @ DraftKings | career 15/18, season 15/18, last5 4/5, last10 8/10, away 7/9, rest 2+ days 2/2, opp defence soft 5/8, with Cedric Coward 14/17, without Ty Jerome 5/7, with Cam Spencer 15/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.5806,
+   "ev": -0.5856,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 3.5,
    "opp": "LAC",
@@ -6980,16 +6980,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cameron Boozer under 3.5 ast (@ LAC): p=0.250 (raw 0.193) vs DraftKings implied 0.595 EV -0.581 @ DraftKings | career 3/18, season 3/18, last5 1/5, last10 2/10, away 2/9, rest 2+ days 0/2, opp defence soft 3/8, with Cedric Coward 3/17, without Ty Jerome 2/7, with Cam Spencer 3/18"
+   "text": "[research] Cameron Boozer under 3.5 ast (@ LAC): p=0.250 (raw 0.193) vs DraftKings implied 0.602 EV -0.586 @ DraftKings | career 3/18, season 3/18, last5 1/5, last10 2/10, away 2/9, rest 2+ days 0/2, opp defence soft 3/8, with Cedric Coward 3/17, without Ty Jerome 2/7, with Cam Spencer 3/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.296,
+   "ev": -0.3051,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.641,
+   "implied": 0.6494,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
@@ -7063,16 +7063,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cameron Boozer over 1.5 fg3m (@ LAC): p=0.451 (raw 0.431) vs DraftKings implied 0.641 EV -0.296 @ DraftKings | career 8/18, season 8/18, last5 1/5, last10 2/10, away 4/9, rest 2+ days 1/2, opp defence middle 1/6, with Cedric Coward 7/17, without Ty Jerome 2/7, with Cam Spencer 8/18"
+   "text": "[research] Cameron Boozer over 1.5 fg3m (@ LAC): p=0.451 (raw 0.431) vs DraftKings implied 0.649 EV -0.305 @ DraftKings | career 8/18, season 8/18, last5 1/5, last10 2/10, away 4/9, rest 2+ days 1/2, opp defence middle 1/6, with Cedric Coward 7/17, without Ty Jerome 2/7, with Cam Spencer 8/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1258,
+   "ev": -0.1371,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.641,
+   "implied": 0.6494,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
@@ -7146,16 +7146,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cameron Boozer under 1.5 fg3m (@ LAC): p=0.560 (raw 0.569) vs DraftKings implied 0.641 EV -0.126 @ DraftKings | career 10/18, season 10/18, last5 4/5, last10 8/10, away 5/9, rest 2+ days 1/2, opp defence middle 5/6, with Cedric Coward 10/17, without Ty Jerome 5/7, with Cam Spencer 10/18"
+   "text": "[research] Cameron Boozer under 1.5 fg3m (@ LAC): p=0.560 (raw 0.569) vs DraftKings implied 0.649 EV -0.137 @ DraftKings | career 10/18, season 10/18, last5 4/5, last10 8/10, away 5/9, rest 2+ days 1/2, opp defence middle 5/6, with Cedric Coward 10/17, without Ty Jerome 5/7, with Cam Spencer 10/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.1522,
+   "ev": 0.1333,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5464,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 12.5,
    "opp": "LAC",
@@ -7229,16 +7229,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Boozer over 12.5 pts (@ LAC): p=0.630 (raw 0.656) vs DraftKings implied 0.546 EV +0.152 @ DraftKings | career 12/18, season 12/18, last5 3/5, last10 6/10, away 7/9, rest 2+ days 2/2, opp defence soft 3/6, with Cedric Coward 11/17, without Ty Jerome 5/7, with Cam Spencer 12/18"
+   "text": "[research] Cameron Boozer over 12.5 pts (@ LAC): p=0.630 (raw 0.656) vs DraftKings implied 0.556 EV +0.133 @ DraftKings | career 12/18, season 12/18, last5 3/5, last10 6/10, away 7/9, rest 2+ days 2/2, opp defence soft 3/6, with Cedric Coward 11/17, without Ty Jerome 5/7, with Cam Spencer 12/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.302,
+   "ev": -0.3134,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5464,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 12.5,
    "opp": "LAC",
@@ -7312,7 +7312,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Boozer under 12.5 pts (@ LAC): p=0.381 (raw 0.344) vs DraftKings implied 0.546 EV -0.302 @ DraftKings | career 6/18, season 6/18, last5 2/5, last10 4/10, away 2/9, rest 2+ days 0/2, opp defence soft 3/6, with Cedric Coward 6/17, without Ty Jerome 2/7, with Cam Spencer 6/18"
+   "text": "[research] Cameron Boozer under 12.5 pts (@ LAC): p=0.381 (raw 0.344) vs DraftKings implied 0.556 EV -0.313 @ DraftKings | career 6/18, season 6/18, last5 2/5, last10 4/10, away 2/9, rest 2+ days 0/2, opp defence soft 3/6, with Cedric Coward 6/17, without Ty Jerome 2/7, with Cam Spencer 6/18"
   },
   {
    "book": "DraftKings",
@@ -7483,11 +7483,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2253,
+   "ev": 0.2324,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.578,
    "k": 40.0,
    "line": 6.5,
    "opp": "LAC",
@@ -7561,16 +7561,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cameron Boozer over 6.5 reb (@ LAC): p=0.712 (raw 0.755) vs DraftKings implied 0.581 EV +0.225 @ DraftKings | career 14/18, season 14/18, last5 2/5, last10 7/10, away 8/9, rest 2+ days 2/2, opp defence soft 2/4, with Cedric Coward 13/17, without Ty Jerome 4/7, with Cam Spencer 14/18"
+   "text": "[research] Cameron Boozer over 6.5 reb (@ LAC): p=0.712 (raw 0.755) vs DraftKings implied 0.578 EV +0.232 @ DraftKings | career 14/18, season 14/18, last5 2/5, last10 7/10, away 8/9, rest 2+ days 2/2, opp defence soft 2/4, with Cedric Coward 13/17, without Ty Jerome 4/7, with Cam Spencer 14/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.4886,
+   "ev": -0.4856,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.578,
    "k": 40.0,
    "line": 6.5,
    "opp": "LAC",
@@ -7644,22 +7644,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cameron Boozer under 6.5 reb (@ LAC): p=0.297 (raw 0.245) vs DraftKings implied 0.581 EV -0.489 @ DraftKings | career 4/18, season 4/18, last5 3/5, last10 3/10, away 1/9, rest 2+ days 0/2, opp defence soft 2/4, with Cedric Coward 4/17, without Ty Jerome 3/7, with Cam Spencer 4/18"
+   "text": "[research] Cameron Boozer under 6.5 reb (@ LAC): p=0.297 (raw 0.245) vs DraftKings implied 0.578 EV -0.486 @ DraftKings | career 4/18, season 4/18, last5 3/5, last10 3/10, away 1/9, rest 2+ days 0/2, opp defence soft 2/4, with Cedric Coward 4/17, without Ty Jerome 3/7, with Cam Spencer 4/18"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.4119,
+   "ev": -0.4086,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 8.5,
    "opp": "MEM",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-26T21:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3304,
    "prob_raw": 0.283,
    "side": "over",
@@ -7733,22 +7733,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baba Miller over 8.5 pts (vs MEM): p=0.330 (raw 0.283) vs DraftKings implied 0.562 EV -0.412 @ DraftKings | career 6/23, season 6/23, last5 2/5, last10 4/10, vs MEM 1/1, home 4/12, rest 2+ days 2/7, opp defence tough 2/8, with Darius Garland 6/22, with Brandon Ingram 4/9, without Rui Hachimura 2/7"
+   "text": "[research] Baba Miller over 8.5 pts (vs MEM): p=0.330 (raw 0.283) vs DraftKings implied 0.559 EV -0.409 @ DraftKings | career 6/23, season 6/23, last5 2/5, last10 4/10, vs MEM 1/1, home 4/12, rest 2+ days 2/7, opp defence tough 2/8, with Darius Garland 6/22, with Brandon Ingram 4/9, without Rui Hachimura 2/7"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2102,
+   "ev": 0.217,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 8.5,
    "opp": "MEM",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-26T21:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6799,
    "prob_raw": 0.717,
    "side": "under",
@@ -7822,7 +7822,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baba Miller under 8.5 pts (vs MEM): p=0.680 (raw 0.717) vs DraftKings implied 0.562 EV +0.210 @ DraftKings | career 17/23, season 17/23, last5 3/5, last10 6/10, vs MEM 0/1, home 8/12, rest 2+ days 5/7, opp defence tough 6/8, with Darius Garland 16/22, with Brandon Ingram 5/9, without Rui Hachimura 5/7"
+   "text": "[research] Baba Miller under 8.5 pts (vs MEM): p=0.680 (raw 0.717) vs DraftKings implied 0.559 EV +0.217 @ DraftKings | career 17/23, season 17/23, last5 3/5, last10 6/10, vs MEM 0/1, home 8/12, rest 2+ days 5/7, opp defence tough 6/8, with Darius Garland 16/22, with Brandon Ingram 5/9, without Rui Hachimura 5/7"
   },
   {
    "book": "DraftKings",
@@ -8015,7 +8015,7 @@
    "opp": "MEM",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-26T13:51:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3713,
    "prob_raw": 0.3316,
    "side": "over",
@@ -8104,7 +8104,7 @@
    "opp": "MEM",
    "player": "Baba Miller",
    "player_id": "5075626",
-   "price_observed_at": "2026-12-26T13:51:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6396,
    "prob_raw": 0.6684,
    "side": "under",
@@ -8183,17 +8183,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.4934,
+   "ev": -0.4905,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 7.5,
    "opp": "MEM",
    "player": "Yanic Konan Niederhauser",
    "player_id": "5108024",
-   "price_observed_at": "2026-12-26T21:50:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.2846,
    "prob_raw": 0.2308,
    "side": "over",
@@ -8273,22 +8273,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yanic Konan Niederhauser over 7.5 pts (vs MEM): p=0.285 (raw 0.231) vs DraftKings implied 0.562 EV -0.493 @ DraftKings | career 9/48, season 3/8, last5 3/5, last10 4/10, vs MEM 0/2, home 6/20, month 12 past seasons 1/7, rest 2+ days 4/17, opp defence tough 0/13, with Darius Garland 3/9, with Brandon Ingram 3/6, without Rui Hachimura 9/43"
+   "text": "[research] Yanic Konan Niederhauser over 7.5 pts (vs MEM): p=0.285 (raw 0.231) vs DraftKings implied 0.559 EV -0.490 @ DraftKings | career 9/48, season 3/8, last5 3/5, last10 4/10, vs MEM 0/2, home 6/20, month 12 past seasons 1/7, rest 2+ days 4/17, opp defence tough 0/13, with Darius Garland 3/9, with Brandon Ingram 3/6, without Rui Hachimura 9/43"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.2902,
+   "ev": 0.2975,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 7.5,
    "opp": "MEM",
    "player": "Yanic Konan Niederhauser",
    "player_id": "5108024",
-   "price_observed_at": "2026-12-26T21:50:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.7249,
    "prob_raw": 0.7692,
    "side": "under",
@@ -8368,7 +8368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Yanic Konan Niederhauser under 7.5 pts (vs MEM): p=0.725 (raw 0.769) vs DraftKings implied 0.562 EV +0.290 @ DraftKings | career 39/48, season 5/8, last5 2/5, last10 6/10, vs MEM 2/2, home 14/20, month 12 past seasons 6/7, rest 2+ days 13/17, opp defence tough 13/13, with Darius Garland 6/9, with Brandon Ingram 3/6, without Rui Hachimura 34/43"
+   "text": "[research] Yanic Konan Niederhauser under 7.5 pts (vs MEM): p=0.725 (raw 0.769) vs DraftKings implied 0.559 EV +0.297 @ DraftKings | career 39/48, season 5/8, last5 2/5, last10 6/10, vs MEM 2/2, home 14/20, month 12 past seasons 6/7, rest 2+ days 13/17, opp defence tough 13/13, with Darius Garland 6/9, with Brandon Ingram 3/6, without Rui Hachimura 34/43"
   },
   {
    "book": "DraftKings",
@@ -8753,11 +8753,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1227,
+   "ev": -0.1334,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
@@ -8843,16 +8843,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jaylen Wells over 1.5 fg3m (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.610 EV -0.123 @ DraftKings | career 97/180, season 17/32, last5 1/5, last10 4/10, vs LAC 4/8, away 49/90, month 12 past seasons 15/26, rest 2+ days 21/37, opp defence middle 29/50, with Cameron Boozer 10/18, with Cedric Coward 46/84, without Ty Jerome 74/148"
+   "text": "[research] Jaylen Wells over 1.5 fg3m (@ LAC): p=0.535 (raw 0.537) vs DraftKings implied 0.617 EV -0.133 @ DraftKings | career 97/180, season 17/32, last5 1/5, last10 4/10, vs LAC 4/8, away 49/90, month 12 past seasons 15/26, rest 2+ days 21/37, opp defence middle 29/50, with Cameron Boozer 10/18, with Cedric Coward 46/84, without Ty Jerome 74/148"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2181,
+   "ev": -0.2276,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6173,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAC",
@@ -8938,7 +8938,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jaylen Wells under 1.5 fg3m (@ LAC): p=0.477 (raw 0.463) vs DraftKings implied 0.610 EV -0.218 @ DraftKings | career 83/180, season 15/32, last5 4/5, last10 6/10, vs LAC 4/8, away 41/90, month 12 past seasons 11/26, rest 2+ days 16/37, opp defence middle 21/50, with Cameron Boozer 8/18, with Cedric Coward 38/84, without Ty Jerome 74/148"
+   "text": "[research] Jaylen Wells under 1.5 fg3m (@ LAC): p=0.477 (raw 0.463) vs DraftKings implied 0.617 EV -0.228 @ DraftKings | career 83/180, season 15/32, last5 4/5, last10 6/10, vs LAC 4/8, away 41/90, month 12 past seasons 11/26, rest 2+ days 16/37, opp defence middle 21/50, with Cameron Boozer 8/18, with Cedric Coward 38/84, without Ty Jerome 74/148"
   },
   {
    "book": "DraftKings",
@@ -9133,11 +9133,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0776,
+   "ev": 0.0594,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 8.5,
    "opp": "LAC",
@@ -9223,16 +9223,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaylen Wells over 8.5 pts (@ LAC): p=0.605 (raw 0.626) vs DraftKings implied 0.562 EV +0.078 @ DraftKings | career 114/180, season 17/32, last5 2/5, last10 4/10, vs LAC 5/8, away 59/90, month 12 past seasons 20/26, rest 2+ days 24/37, opp defence soft 38/52, with Cameron Boozer 11/18, with Cedric Coward 56/84, without Ty Jerome 91/148"
+   "text": "[research] Jaylen Wells over 8.5 pts (@ LAC): p=0.605 (raw 0.626) vs DraftKings implied 0.571 EV +0.059 @ DraftKings | career 114/180, season 17/32, last5 2/5, last10 4/10, vs LAC 5/8, away 59/90, month 12 past seasons 20/26, rest 2+ days 24/37, opp defence soft 38/52, with Cameron Boozer 11/18, with Cedric Coward 56/84, without Ty Jerome 91/148"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2775,
+   "ev": -0.2897,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.5618,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 8.5,
    "opp": "LAC",
@@ -9318,16 +9318,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaylen Wells under 8.5 pts (@ LAC): p=0.406 (raw 0.374) vs DraftKings implied 0.562 EV -0.278 @ DraftKings | career 66/180, season 15/32, last5 3/5, last10 6/10, vs LAC 3/8, away 31/90, month 12 past seasons 6/26, rest 2+ days 13/37, opp defence soft 14/52, with Cameron Boozer 7/18, with Cedric Coward 28/84, without Ty Jerome 57/148"
+   "text": "[research] Jaylen Wells under 8.5 pts (@ LAC): p=0.406 (raw 0.374) vs DraftKings implied 0.571 EV -0.290 @ DraftKings | career 66/180, season 15/32, last5 3/5, last10 6/10, vs LAC 3/8, away 31/90, month 12 past seasons 6/26, rest 2+ days 13/37, opp defence soft 14/52, with Cameron Boozer 7/18, with Cedric Coward 28/84, without Ty Jerome 57/148"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.0417,
+   "ev": 0.0607,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
@@ -9413,16 +9413,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jaylen Wells over 2.5 reb (@ LAC): p=0.631 (raw 0.658) vs DraftKings implied 0.606 EV +0.042 @ DraftKings | career 119/180, season 20/32, last5 3/5, last10 7/10, vs LAC 7/8, away 61/90, month 12 past seasons 17/26, rest 2+ days 25/37, opp defence soft 36/55, with Cameron Boozer 9/18, with Cedric Coward 56/84, without Ty Jerome 102/148"
+   "text": "[research] Jaylen Wells over 2.5 reb (@ LAC): p=0.631 (raw 0.658) vs DraftKings implied 0.595 EV +0.061 @ DraftKings | career 119/180, season 20/32, last5 3/5, last10 7/10, vs LAC 7/8, away 61/90, month 12 past seasons 17/26, rest 2+ days 25/37, opp defence soft 36/55, with Cameron Boozer 9/18, with Cedric Coward 56/84, without Ty Jerome 102/148"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3736,
+   "ev": -0.3622,
    "fair": null,
    "game_id": "401910194",
    "home": false,
-   "implied": 0.6061,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAC",
@@ -9508,22 +9508,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jaylen Wells under 2.5 reb (@ LAC): p=0.380 (raw 0.342) vs DraftKings implied 0.606 EV -0.374 @ DraftKings | career 61/180, season 12/32, last5 2/5, last10 3/10, vs LAC 1/8, away 29/90, month 12 past seasons 9/26, rest 2+ days 12/37, opp defence soft 19/55, with Cameron Boozer 9/18, with Cedric Coward 28/84, without Ty Jerome 46/148"
+   "text": "[research] Jaylen Wells under 2.5 reb (@ LAC): p=0.380 (raw 0.342) vs DraftKings implied 0.595 EV -0.362 @ DraftKings | career 61/180, season 12/32, last5 2/5, last10 3/10, vs LAC 1/8, away 29/90, month 12 past seasons 9/26, rest 2+ days 12/37, opp defence soft 19/55, with Cameron Boozer 9/18, with Cedric Coward 28/84, without Ty Jerome 46/148"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.2782,
+   "ev": -0.2737,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T21:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.4597,
    "prob_raw": 0.4414,
    "side": "over",
@@ -9597,22 +9597,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keaton Wagler over 2.5 ast (vs MEM): p=0.460 (raw 0.441) vs DraftKings implied 0.637 EV -0.278 @ DraftKings | career 13/28, season 13/28, last5 1/5, last10 3/10, vs MEM 0/1, home 5/13, rest 2+ days 2/7, opp defence tough 4/12, with Darius Garland 13/27, with Brandon Ingram 2/12, without Rui Hachimura 2/6"
+   "text": "[research] Keaton Wagler over 2.5 ast (vs MEM): p=0.460 (raw 0.441) vs DraftKings implied 0.633 EV -0.274 @ DraftKings | career 13/28, season 13/28, last5 1/5, last10 3/10, vs MEM 0/1, home 5/13, rest 2+ days 2/7, opp defence tough 4/12, with Darius Garland 13/27, with Brandon Ingram 2/12, without Rui Hachimura 2/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.1335,
+   "ev": -0.1279,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.6369,
+   "implied": 0.6329,
    "k": 40.0,
    "line": 2.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T21:46:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.5519,
    "prob_raw": 0.5586,
    "side": "under",
@@ -9686,22 +9686,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keaton Wagler under 2.5 ast (vs MEM): p=0.552 (raw 0.559) vs DraftKings implied 0.637 EV -0.134 @ DraftKings | career 15/28, season 15/28, last5 4/5, last10 7/10, vs MEM 1/1, home 8/13, rest 2+ days 5/7, opp defence tough 8/12, with Darius Garland 14/27, with Brandon Ingram 10/12, without Rui Hachimura 4/6"
+   "text": "[research] Keaton Wagler under 2.5 ast (vs MEM): p=0.552 (raw 0.559) vs DraftKings implied 0.633 EV -0.128 @ DraftKings | career 15/28, season 15/28, last5 4/5, last10 7/10, vs MEM 1/1, home 8/13, rest 2+ days 5/7, opp defence tough 8/12, with Darius Garland 14/27, with Brandon Ingram 10/12, without Rui Hachimura 4/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.3641,
+   "ev": -0.3275,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.3655,
    "prob_raw": 0.3247,
    "side": "over",
@@ -9775,22 +9775,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keaton Wagler over 1.5 fg3m (vs MEM): p=0.365 (raw 0.325) vs DraftKings implied 0.575 EV -0.364 @ DraftKings | career 9/28, season 9/28, last5 1/5, last10 2/10, vs MEM 0/1, home 7/13, rest 2+ days 3/7, opp defence tough 2/9, with Darius Garland 9/27, with Brandon Ingram 1/12, without Rui Hachimura 3/6"
+   "text": "[research] Keaton Wagler over 1.5 fg3m (vs MEM): p=0.365 (raw 0.325) vs DraftKings implied 0.543 EV -0.328 @ DraftKings | career 9/28, season 9/28, last5 1/5, last10 2/10, vs MEM 0/1, home 7/13, rest 2+ days 3/7, opp defence tough 2/9, with Darius Garland 9/27, with Brandon Ingram 1/12, without Rui Hachimura 3/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.1229,
+   "ev": 0.1874,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 1.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T13:38:00Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.6453,
    "prob_raw": 0.6753,
    "side": "under",
@@ -9864,22 +9864,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keaton Wagler under 1.5 fg3m (vs MEM): p=0.645 (raw 0.675) vs DraftKings implied 0.575 EV +0.123 @ DraftKings | career 19/28, season 19/28, last5 4/5, last10 8/10, vs MEM 1/1, home 6/13, rest 2+ days 4/7, opp defence tough 7/9, with Darius Garland 18/27, with Brandon Ingram 11/12, without Rui Hachimura 3/6"
+   "text": "[research] Keaton Wagler under 1.5 fg3m (vs MEM): p=0.645 (raw 0.675) vs DraftKings implied 0.543 EV +0.187 @ DraftKings | career 19/28, season 19/28, last5 4/5, last10 8/10, vs MEM 1/1, home 6/13, rest 2+ days 4/7, opp defence tough 7/9, with Darius Garland 18/27, with Brandon Ingram 11/12, without Rui Hachimura 3/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": -0.498,
+   "ev": -0.5008,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 14.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T20:31:02Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.2789,
    "prob_raw": 0.2244,
    "side": "over",
@@ -9953,22 +9953,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keaton Wagler over 14.5 pts (vs MEM): p=0.279 (raw 0.224) vs DraftKings implied 0.556 EV -0.498 @ DraftKings | career 6/28, season 6/28, last5 1/5, last10 2/10, vs MEM 0/1, home 5/13, rest 2+ days 2/7, opp defence tough 1/11, with Darius Garland 6/27, with Brandon Ingram 1/12, without Rui Hachimura 3/6"
+   "text": "[research] Keaton Wagler over 14.5 pts (vs MEM): p=0.279 (raw 0.224) vs DraftKings implied 0.559 EV -0.501 @ DraftKings | career 6/28, season 6/28, last5 1/5, last10 2/10, vs MEM 0/1, home 5/13, rest 2+ days 2/7, opp defence tough 1/11, with Darius Garland 6/27, with Brandon Ingram 1/12, without Rui Hachimura 3/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-26",
-   "ev": 0.3149,
+   "ev": 0.3076,
    "fair": null,
    "game_id": "401910194",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 14.5,
    "opp": "MEM",
    "player": "Keaton Wagler",
    "player_id": "5254165",
-   "price_observed_at": "2026-12-26T20:31:02Z",
+   "price_observed_at": "2026-12-27T02:36:30Z",
    "prob": 0.7305,
    "prob_raw": 0.7756,
    "side": "under",
@@ -10042,7 +10042,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keaton Wagler under 14.5 pts (vs MEM): p=0.731 (raw 0.776) vs DraftKings implied 0.556 EV +0.315 @ DraftKings | career 22/28, season 22/28, last5 4/5, last10 8/10, vs MEM 1/1, home 8/13, rest 2+ days 5/7, opp defence tough 10/11, with Darius Garland 21/27, with Brandon Ingram 11/12, without Rui Hachimura 3/6"
+   "text": "[research] Keaton Wagler under 14.5 pts (vs MEM): p=0.731 (raw 0.776) vs DraftKings implied 0.559 EV +0.308 @ DraftKings | career 22/28, season 22/28, last5 4/5, last10 8/10, vs MEM 1/1, home 8/13, rest 2+ days 5/7, opp defence tough 10/11, with Darius Garland 21/27, with Brandon Ingram 11/12, without Rui Hachimura 3/6"
   },
   {
    "book": "DraftKings",
@@ -10399,9 +10399,555 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] Keaton Wagler under 4.5 reb (vs MEM): p=0.709 (raw 0.751) vs DraftKings implied 0.595 EV +0.192 @ DraftKings | career 21/28, season 21/28, last5 4/5, last10 8/10, vs MEM 1/1, home 10/13, rest 2+ days 6/7, opp defence tough 7/10, with Darius Garland 21/27, with Brandon Ingram 10/12, without Rui Hachimura 5/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": -0.3957,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "MEM",
+   "player": "Yanic Konan Niederhauser",
+   "player_id": "5108024",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.3414,
+   "prob_raw": 0.2959,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 12,
+     "n": 48,
+     "rate": 0.25,
+     "split": "career"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 2,
+     "rate": 0.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "home"
+    },
+    {
+     "hits": 1,
+     "n": 7,
+     "rate": 0.143,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 4,
+     "n": 17,
+     "rate": 0.235,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 2,
+     "n": 17,
+     "rate": 0.118,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 4,
+     "n": 9,
+     "rate": 0.444,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 11,
+     "n": 43,
+     "rate": 0.256,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Yanic Konan Niederhauser over 4.5 reb (vs MEM): p=0.341 (raw 0.296) vs DraftKings implied 0.565 EV -0.396 @ DraftKings | career 12/48, season 4/8, last5 3/5, last10 5/10, vs MEM 0/2, home 8/20, month 12 past seasons 1/7, rest 2+ days 4/17, opp defence tough 2/17, with Darius Garland 4/9, with Brandon Ingram 3/6, without Rui Hachimura 11/43"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": 0.1843,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.565,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "MEM",
+   "player": "Yanic Konan Niederhauser",
+   "player_id": "5108024",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.6691,
+   "prob_raw": 0.7041,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 36,
+     "n": 48,
+     "rate": 0.75,
+     "split": "career"
+    },
+    {
+     "hits": 4,
+     "n": 8,
+     "rate": 0.5,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 2,
+     "n": 2,
+     "rate": 1.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "home"
+    },
+    {
+     "hits": 6,
+     "n": 7,
+     "rate": 0.857,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 13,
+     "n": 17,
+     "rate": 0.765,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 15,
+     "n": 17,
+     "rate": 0.882,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 5,
+     "n": 9,
+     "rate": 0.556,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 32,
+     "n": 43,
+     "rate": 0.744,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Yanic Konan Niederhauser under 4.5 reb (vs MEM): p=0.669 (raw 0.704) vs DraftKings implied 0.565 EV +0.184 @ DraftKings | career 36/48, season 4/8, last5 2/5, last10 5/10, vs MEM 2/2, home 12/20, month 12 past seasons 6/7, rest 2+ days 13/17, opp defence tough 15/17, with Darius Garland 5/9, with Brandon Ingram 3/6, without Rui Hachimura 32/43"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": -0.1963,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "MEM",
+   "player": "Keaton Wagler",
+   "player_id": "5254165",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.4728,
+   "prob_raw": 0.4579,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 13,
+     "n": 28,
+     "rate": 0.464,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 28,
+     "rate": 0.464,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 1,
+     "rate": 0.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 7,
+     "n": 13,
+     "rate": 0.538,
+     "split": "home"
+    },
+    {
+     "hits": 2,
+     "n": 7,
+     "rate": 0.286,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 12,
+     "n": 27,
+     "rate": 0.444,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 4,
+     "n": 12,
+     "rate": 0.333,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 4,
+     "n": 6,
+     "rate": 0.667,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Keaton Wagler over 3.5 reb (vs MEM): p=0.473 (raw 0.458) vs DraftKings implied 0.588 EV -0.196 @ DraftKings | career 13/28, season 13/28, last5 2/5, last10 3/10, vs MEM 0/1, home 7/13, rest 2+ days 2/7, opp defence tough 5/10, with Darius Garland 12/27, with Brandon Ingram 4/12, without Rui Hachimura 4/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": -0.0839,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "MEM",
+   "player": "Keaton Wagler",
+   "player_id": "5254165",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.5389,
+   "prob_raw": 0.5421,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 15,
+     "n": 28,
+     "rate": 0.536,
+     "split": "career"
+    },
+    {
+     "hits": 15,
+     "n": 28,
+     "rate": 0.536,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 1,
+     "rate": 1.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 6,
+     "n": 13,
+     "rate": 0.462,
+     "split": "home"
+    },
+    {
+     "hits": 5,
+     "n": 7,
+     "rate": 0.714,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 15,
+     "n": 27,
+     "rate": 0.556,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 8,
+     "n": 12,
+     "rate": 0.667,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 2,
+     "n": 6,
+     "rate": 0.333,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Keaton Wagler under 3.5 reb (vs MEM): p=0.539 (raw 0.542) vs DraftKings implied 0.588 EV -0.084 @ DraftKings | career 15/28, season 15/28, last5 3/5, last10 7/10, vs MEM 1/1, home 6/13, rest 2+ days 5/7, opp defence tough 5/10, with Darius Garland 15/27, with Brandon Ingram 8/12, without Rui Hachimura 2/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": -0.4491,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "MEM",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.3241,
+   "prob_raw": 0.2757,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 6,
+     "n": 23,
+     "rate": 0.261,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 23,
+     "rate": 0.261,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 0,
+     "n": 1,
+     "rate": 0.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 4,
+     "n": 12,
+     "rate": 0.333,
+     "split": "home"
+    },
+    {
+     "hits": 0,
+     "n": 7,
+     "rate": 0.0,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 2,
+     "n": 7,
+     "rate": 0.286,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 6,
+     "n": 22,
+     "rate": 0.273,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 2,
+     "n": 9,
+     "rate": 0.222,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Baba Miller over 0.5 fg3m (vs MEM): p=0.324 (raw 0.276) vs DraftKings implied 0.588 EV -0.449 @ DraftKings | career 6/23, season 6/23, last5 2/5, last10 3/10, vs MEM 0/1, home 4/12, rest 2+ days 0/7, opp defence tough 2/7, with Darius Garland 6/22, with Brandon Ingram 2/9, without Rui Hachimura 4/7"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-26",
+   "ev": 0.1664,
+   "fair": null,
+   "game_id": "401910194",
+   "home": true,
+   "implied": 0.5882,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "MEM",
+   "player": "Baba Miller",
+   "player_id": "5075626",
+   "price_observed_at": "2026-12-27T02:36:30Z",
+   "prob": 0.6861,
+   "prob_raw": 0.7243,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 17,
+     "n": 23,
+     "rate": 0.739,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 23,
+     "rate": 0.739,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 1,
+     "rate": 1.0,
+     "split": "vs MEM"
+    },
+    {
+     "hits": 8,
+     "n": 12,
+     "rate": 0.667,
+     "split": "home"
+    },
+    {
+     "hits": 7,
+     "n": 7,
+     "rate": 1.0,
+     "split": "rest 2+ days"
+    },
+    {
+     "hits": 5,
+     "n": 7,
+     "rate": 0.714,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 16,
+     "n": 22,
+     "rate": 0.727,
+     "split": "with Darius Garland"
+    },
+    {
+     "hits": 7,
+     "n": 9,
+     "rate": 0.778,
+     "split": "with Brandon Ingram"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "without Rui Hachimura"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Baba Miller under 0.5 fg3m (vs MEM): p=0.686 (raw 0.724) vs DraftKings implied 0.588 EV +0.166 @ DraftKings | career 17/23, season 17/23, last5 3/5, last10 7/10, vs MEM 1/1, home 8/12, rest 2+ days 7/7, opp defence tough 5/7, with Darius Garland 16/22, with Brandon Ingram 7/9, without Rui Hachimura 3/7"
   }
  ],
- "run_id": "run-2026-12-27T01:56:27Z",
+ "run_id": "run-2026-12-27T02:36:30Z",
  "slate": "2026-12-26",
  "status": "research/watchlist only"
 }
