@@ -42,7 +42,7 @@ Brier: model 0.1922 vs market-implied 0.1889 (n=89638; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 144-91-0, +3.92u, pending 0.
+Record 144-91-0, +3.92u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -286,6 +286,10 @@ Record 144-91-0, +3.92u, pending 0.
 | 2026-12-26 | Kris Murray o3.5 reb | -147 | 3 | loss | -1.00 |
 | 2026-12-26 | Zaccharie Risacher u4.5 reb | -132 | 2 | win | +0.76 |
 | 2026-12-26 | Jalen Green u3.5 ast | -156 | 0 | win | +0.64 |
+| 2026-12-27 | Anthony Black u1.5 fg3m | -149 | None | pending | +0.00 |
+| 2026-12-27 | Evan Mobley u8.5 reb | -125 | None | pending | +0.00 |
+| 2026-12-27 | Brice Sensabaugh o1.5 fg3m | -152 | None | pending | +0.00 |
+| 2026-12-27 | Isaiah Joe u2.5 reb | -149 | None | pending | +0.00 |
 
 ## Rows
 
