@@ -42,7 +42,7 @@ Brier: model 0.1932 vs market-implied 0.19 (n=91088; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 146-93-0, +3.39u, pending 0.
+Record 146-93-0, +3.39u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -290,6 +290,10 @@ Record 146-93-0, +3.39u, pending 0.
 | 2026-12-27 | Evan Mobley u8.5 reb | -125 | 6 | win | +0.80 |
 | 2026-12-27 | Brice Sensabaugh o1.5 fg3m | -152 | 0 | loss | -1.00 |
 | 2026-12-27 | Isaiah Joe u2.5 reb | -149 | 5 | loss | -1.00 |
+| 2026-12-28 | Zion Williamson o4.5 reb | -159 | None | pending | +0.00 |
+| 2026-12-28 | Brandon Williams u2.5 reb | -164 | None | pending | +0.00 |
+| 2026-12-28 | Donte DiVincenzo o2.5 fg3m | -143 | None | pending | +0.00 |
+| 2026-12-28 | Payton Pritchard u14.5 pts | -119 | None | pending | +0.00 |
 
 ## Rows
 
