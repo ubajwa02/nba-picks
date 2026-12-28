@@ -2,17 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 146-92 on 238 graded posted picks, +4.39u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 140-89 (+2.26u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 52-30 (+8.58u); gap<5pts 91-61 (-5.63u); gap>=15pts 3-1 (+1.44u).
+- 146-93 on 239 graded posted picks, +3.39u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 140-90 (+1.26u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 52-30 (+8.58u); gap<5pts 91-62 (-6.63u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 67-50 (-4.73u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=90510): model Brier 0.1928 vs book 0.1896 (lower is better).
+- By prop split sample: fuller splits 67-51 (-5.73u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=90642): model Brier 0.1929 vs book 0.1897 (lower is better).
 
 ## 2026-12-27
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
+| Isaiah Joe u2.5 reb | loss | -1.00 | 0.627 | 0.598 | +0.05 |  | career 211/359, season 13/20, last10 6/10 |
 | Evan Mobley u8.5 reb | win | +0.80 | 0.620 | 0.556 | +0.12 |  | career 153/324, season 11/20, last10 5/10 |
 | Brice Sensabaugh o1.5 fg3m | loss | -1.00 | 0.638 | 0.603 | +0.06 |  | career 114/209, season 17/32, last10 6/10 |
 | Anthony Black u1.5 fg3m | win | +0.67 | 0.683 | 0.598 | +0.14 |  | career 186/252, season 14/26, last10 7/10 |
