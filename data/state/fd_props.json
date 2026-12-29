@@ -1,1922 +1,1417 @@
 {
  "games": {
-  "401910207": [
+  "401910211": [
    "player_assists",
+   "player_rebounds"
+  ],
+  "401910213": [
+   "player_assists"
+  ],
+  "401910214": [
+   "player_threes"
+  ],
+  "401910216": [
+   "player_assists",
+   "player_threes"
+  ],
+  "401910217": [
    "player_rebounds",
    "player_threes"
   ],
-  "401910208": [
-   "player_assists",
-   "player_points",
-   "player_rebounds"
+  "401910218": [
+   "player_assists"
   ],
-  "401910209": [
-   "player_assists",
-   "player_points",
+  "401910219": [
    "player_rebounds"
-  ],
-  "401910210": [
-   "player_assists",
-   "player_threes"
   ]
  },
  "prices": {
-  "allen graves|fg3m|over|1.5": 186,
-  "allen graves|fg3m|under|1.5": -245,
-  "allen graves|reb|over|5.5": 126,
-  "allen graves|reb|under|5.5": -162,
-  "ayo dosunmu|ast|over|4.5": 134,
-  "ayo dosunmu|ast|under|4.5": -180,
-  "ayo dosunmu|fg3m|over|2.5": 162,
-  "ayo dosunmu|fg3m|under|2.5": -220,
-  "baylor scheierman|pts|over|6.5": -125,
-  "baylor scheierman|pts|under|6.5": -102,
-  "baylor scheierman|reb|over|3.5": -120,
-  "baylor scheierman|reb|under|3.5": -106,
-  "brandin podziemski|ast|over|4.5": -138,
-  "brandin podziemski|ast|under|4.5": 108,
-  "brandin podziemski|pts|over|17.5": -113,
-  "brandin podziemski|pts|under|17.5": -113,
-  "brandin podziemski|reb|over|4.5": -156,
-  "brandin podziemski|reb|under|4.5": 122,
-  "brandon williams|ast|over|2.5": -140,
-  "brandon williams|ast|under|2.5": 110,
-  "brandon williams|pts|over|11.5": -111,
-  "brandon williams|pts|under|11.5": -115,
-  "brandon williams|reb|over|2.5": 128,
-  "brandon williams|reb|under|2.5": -164,
-  "cameron johnson|ast|over|2.5": 138,
-  "cameron johnson|ast|under|2.5": -186,
-  "cameron johnson|fg3m|over|1.5": -180,
-  "cameron johnson|fg3m|under|1.5": 134,
-  "charles bassey|pts|over|11.5": -118,
-  "charles bassey|pts|under|11.5": -108,
-  "charles bassey|reb|over|9.5": 106,
-  "charles bassey|reb|under|9.5": -136,
-  "christian braun|ast|over|2.5": 136,
-  "christian braun|ast|under|2.5": -182,
-  "christian braun|fg3m|over|1.5": 142,
-  "christian braun|fg3m|under|1.5": -192,
-  "collin gillespie|ast|over|3.5": -160,
-  "collin gillespie|ast|under|3.5": 124,
-  "collin gillespie|pts|over|10.5": -128,
-  "collin gillespie|pts|under|10.5": 100,
-  "collin gillespie|reb|over|3.5": 116,
-  "collin gillespie|reb|under|3.5": -148,
-  "collin murray boyles|ast|over|2.5": -118,
-  "collin murray boyles|ast|under|2.5": -108,
-  "collin murray boyles|reb|over|7.5": 114,
-  "collin murray boyles|reb|under|7.5": -146,
-  "craig porter|ast|over|2.5": -162,
-  "craig porter|ast|under|2.5": 126,
-  "craig porter|pts|over|3.5": -132,
-  "craig porter|pts|under|3.5": 104,
-  "craig porter|reb|over|3.5": 106,
-  "craig porter|reb|under|3.5": -136,
-  "dejounte murray|ast|over|3.5": -146,
-  "dejounte murray|ast|under|3.5": 114,
-  "dejounte murray|pts|over|12.5": -104,
-  "dejounte murray|pts|under|12.5": -122,
-  "dejounte murray|reb|over|3.5": -130,
-  "dejounte murray|reb|under|3.5": 102,
-  "derik queen|ast|over|2.5": 148,
-  "derik queen|ast|under|2.5": -192,
-  "derik queen|reb|over|5.5": 104,
-  "derik queen|reb|under|5.5": -132,
-  "derrick white|ast|over|5.5": 132,
-  "derrick white|ast|under|5.5": -170,
-  "derrick white|pts|over|14.5": -113,
-  "derrick white|pts|under|14.5": -113,
-  "derrick white|reb|over|3.5": -115,
-  "derrick white|reb|under|3.5": -113,
-  "devin booker|ast|over|4.5": -140,
-  "devin booker|ast|under|4.5": 110,
-  "devin booker|pts|over|29.5": -113,
-  "devin booker|pts|under|29.5": -113,
-  "devin booker|reb|over|3.5": 104,
-  "devin booker|reb|under|3.5": -132,
-  "donovan mitchell|ast|over|4.5": -125,
-  "donovan mitchell|ast|under|4.5": -102,
-  "donovan mitchell|pts|over|22.5": -106,
-  "donovan mitchell|pts|under|22.5": -120,
-  "donovan mitchell|reb|over|4.5": 136,
-  "donovan mitchell|reb|under|4.5": -174,
-  "donte divincenzo|ast|over|2.5": -158,
-  "donte divincenzo|ast|under|2.5": 118,
-  "donte divincenzo|fg3m|over|2.5": 106,
-  "donte divincenzo|fg3m|under|2.5": -140,
-  "evan mobley|ast|over|3.5": 142,
-  "evan mobley|ast|under|3.5": -184,
-  "evan mobley|pts|over|15.5": -113,
-  "evan mobley|pts|under|15.5": -113,
-  "evan mobley|reb|over|7.5": -136,
-  "evan mobley|reb|under|7.5": 106,
-  "gui santos|ast|over|2.5": -158,
-  "gui santos|ast|under|2.5": 124,
-  "gui santos|pts|over|10.5": -118,
-  "gui santos|pts|under|10.5": -108,
-  "gui santos|reb|over|4.5": -104,
-  "gui santos|reb|under|4.5": -122,
-  "immanuel quickley|ast|over|7.5": 120,
-  "immanuel quickley|ast|under|7.5": -154,
-  "immanuel quickley|fg3m|over|2.5": -130,
-  "immanuel quickley|fg3m|under|2.5": 102,
-  "immanuel quickley|reb|over|3.5": -128,
-  "immanuel quickley|reb|under|3.5": 100,
-  "jaden mcdaniels|ast|over|3.5": -102,
-  "jaden mcdaniels|ast|under|3.5": -130,
-  "jaden mcdaniels|fg3m|over|1.5": -104,
-  "jaden mcdaniels|fg3m|under|1.5": -128,
-  "jakob poeltl|reb|over|7.5": -104,
-  "jakob poeltl|reb|under|7.5": -122,
-  "jakobe walter|fg3m|over|2.5": 154,
-  "jakobe walter|fg3m|under|2.5": -200,
-  "jakobe walter|reb|over|3.5": -125,
-  "jakobe walter|reb|under|3.5": -102,
-  "jalen green|ast|over|3.5": 134,
-  "jalen green|ast|under|3.5": -172,
-  "jalen green|fg3m|over|1.5": -113,
-  "jalen green|fg3m|under|1.5": -113,
-  "jalen green|reb|over|3.5": 122,
-  "jalen green|reb|under|3.5": -156,
-  "jamal murray|ast|over|5.5": -106,
-  "jamal murray|ast|under|5.5": -125,
-  "jamal murray|fg3m|over|2.5": -158,
-  "jamal murray|fg3m|under|2.5": 118,
-  "jamal shead|ast|over|4.5": -156,
-  "jamal shead|ast|under|4.5": 122,
-  "jamal shead|reb|over|1.5": -111,
-  "jamal shead|reb|under|1.5": -115,
-  "james harden|ast|over|6.5": -104,
-  "james harden|ast|under|6.5": -120,
-  "james harden|pts|over|17.5": 104,
-  "james harden|pts|under|17.5": -132,
-  "james harden|reb|over|3.5": -162,
-  "james harden|reb|under|3.5": 126,
-  "jarrett allen|pts|over|10.5": -132,
-  "jarrett allen|pts|under|10.5": 104,
-  "jarrett allen|reb|over|7.5": -125,
-  "jarrett allen|reb|under|7.5": -102,
-  "jayson tatum|ast|over|6.5": -122,
-  "jayson tatum|ast|under|6.5": -104,
-  "jayson tatum|pts|over|27.5": -106,
-  "jayson tatum|pts|under|27.5": -120,
-  "jayson tatum|reb|over|7.5": -113,
-  "jayson tatum|reb|under|7.5": -113,
-  "jeremiah fears|ast|over|4.5": -146,
-  "jeremiah fears|ast|under|4.5": 114,
-  "jeremiah fears|fg3m|over|1.5": 200,
-  "jeremiah fears|fg3m|under|1.5": -265,
-  "jeremiah fears|reb|over|3.5": -122,
-  "jeremiah fears|reb|under|3.5": -104,
-  "jordan goodwin|ast|over|2.5": 122,
-  "jordan goodwin|ast|under|2.5": -156,
-  "jordan goodwin|pts|over|8.5": 102,
-  "jordan goodwin|pts|under|8.5": -130,
-  "jordan goodwin|reb|over|4.5": -104,
-  "jordan goodwin|reb|under|4.5": -122,
-  "jordan walsh|pts|over|5.5": -102,
-  "jordan walsh|pts|under|5.5": -125,
-  "jordan walsh|reb|over|3.5": 118,
-  "jordan walsh|reb|under|3.5": -150,
-  "julian strawther|fg3m|over|1.5": -130,
-  "julian strawther|fg3m|under|1.5": -102,
-  "khaman maluach|pts|over|8.5": -106,
-  "khaman maluach|pts|under|8.5": -120,
-  "khaman maluach|reb|over|6.5": -115,
-  "khaman maluach|reb|under|6.5": -111,
-  "kris dunn|ast|over|3.5": 116,
-  "kris dunn|ast|under|3.5": -154,
-  "lamelo ball|ast|over|7.5": 100,
-  "lamelo ball|ast|under|7.5": -132,
-  "lamelo ball|fg3m|over|3.5": -102,
-  "lamelo ball|fg3m|under|3.5": -130,
-  "meleek thomas|pts|over|8.5": 104,
-  "meleek thomas|pts|under|8.5": -132,
-  "meleek thomas|reb|over|2.5": 138,
-  "meleek thomas|reb|under|2.5": -178,
-  "michael porter|fg3m|over|2.5": -113,
-  "michael porter|fg3m|under|2.5": -113,
-  "michael porter|reb|over|6.5": 110,
-  "michael porter|reb|under|6.5": -140,
-  "miles bridges|ast|over|2.5": 100,
-  "miles bridges|ast|under|2.5": -128,
-  "miles bridges|pts|over|17.5": -108,
-  "miles bridges|pts|under|17.5": -118,
-  "miles bridges|reb|over|5.5": -122,
-  "miles bridges|reb|under|5.5": -104,
-  "mitchell robinson|pts|over|5.5": 100,
-  "mitchell robinson|pts|under|5.5": -128,
-  "mitchell robinson|reb|over|6.5": -125,
-  "mitchell robinson|reb|under|6.5": -102,
-  "neemias queta|pts|over|11.5": 102,
-  "neemias queta|pts|under|11.5": -130,
-  "neemias queta|reb|over|7.5": -146,
-  "neemias queta|reb|under|7.5": 114,
-  "nikola jokic|ast|over|9.5": 104,
-  "nikola jokic|ast|under|9.5": -138,
-  "nikola jokic|fg3m|over|1.5": 100,
-  "nikola jokic|fg3m|under|1.5": -132,
-  "oso ighodaro|pts|over|5.5": -122,
-  "oso ighodaro|pts|under|5.5": -104,
-  "oso ighodaro|reb|over|5.5": 126,
-  "oso ighodaro|reb|under|5.5": -162,
-  "paul george|ast|over|3.5": 100,
-  "paul george|ast|under|3.5": -128,
-  "paul george|pts|over|17.5": -130,
-  "paul george|pts|under|17.5": 102,
-  "paul george|reb|over|4.5": -104,
-  "paul george|reb|under|4.5": -122,
-  "payton pritchard|ast|over|4.5": -108,
-  "payton pritchard|ast|under|4.5": -118,
-  "payton pritchard|pts|over|14.5": 102,
-  "payton pritchard|pts|under|14.5": -130,
-  "payton pritchard|reb|over|2.5": -122,
-  "payton pritchard|reb|under|2.5": -104,
-  "peyton watson|pts|over|9.5": -113,
-  "peyton watson|pts|under|9.5": -113,
-  "peyton watson|reb|over|3.5": -128,
-  "peyton watson|reb|under|3.5": 100,
-  "rj barrett|ast|over|4.5": 116,
-  "rj barrett|ast|under|4.5": -148,
-  "rj barrett|fg3m|over|1.5": -130,
-  "rj barrett|fg3m|under|1.5": 102,
-  "rj barrett|reb|over|5.5": -125,
-  "rj barrett|reb|under|5.5": -102,
-  "ryan dunn|pts|over|4.5": -113,
-  "ryan dunn|pts|under|4.5": -113,
-  "ryan dunn|reb|over|4.5": 112,
-  "ryan dunn|reb|under|4.5": -142,
-  "saddiq bey|fg3m|over|1.5": 100,
-  "saddiq bey|fg3m|under|1.5": -128,
-  "saddiq bey|reb|over|3.5": 116,
-  "saddiq bey|reb|under|3.5": -148,
-  "sam merrill|pts|over|9.5": 102,
-  "sam merrill|pts|under|9.5": -130,
-  "sam merrill|reb|over|2.5": -140,
-  "sam merrill|reb|under|2.5": 110,
-  "trey lyles|fg3m|over|1.5": -108,
-  "trey lyles|fg3m|under|1.5": -122,
-  "will richard|pts|over|7.5": -104,
-  "will richard|pts|under|7.5": -122,
-  "will richard|reb|over|2.5": 104,
-  "will richard|reb|under|2.5": -132,
-  "yaxel lendeborg|ast|over|5.5": 124,
-  "yaxel lendeborg|ast|under|5.5": -160,
-  "yaxel lendeborg|pts|over|18.5": -132,
-  "yaxel lendeborg|pts|under|18.5": 104,
-  "yaxel lendeborg|reb|over|6.5": -125,
-  "yaxel lendeborg|reb|under|6.5": -102,
-  "yves missi|reb|over|5.5": -111,
-  "yves missi|reb|under|5.5": -115,
-  "zion williamson|ast|over|2.5": -162,
-  "zion williamson|ast|under|2.5": 126,
-  "zion williamson|reb|over|4.5": -158,
-  "zion williamson|reb|under|4.5": 124
+  "aaron gordon|ast|over|3.5": -111,
+  "aaron gordon|ast|under|3.5": -115,
+  "aj green|fg3m|over|3.5": 136,
+  "aj green|fg3m|under|3.5": -174,
+  "alex caruso|fg3m|over|1.5": 106,
+  "alex caruso|fg3m|under|1.5": -136,
+  "alperen sengun|reb|over|8.5": -130,
+  "alperen sengun|reb|under|8.5": -102,
+  "amen thompson|reb|over|6.5": -102,
+  "amen thompson|reb|under|6.5": -130,
+  "andrew nembhard|ast|over|8.5": 124,
+  "andrew nembhard|ast|under|8.5": -158,
+  "austin reaves|reb|over|3.5": -146,
+  "austin reaves|reb|under|3.5": 110,
+  "bennett stirtz|fg3m|over|1.5": -146,
+  "bennett stirtz|fg3m|under|1.5": 114,
+  "bobby portis|fg3m|over|1.5": 124,
+  "bobby portis|fg3m|under|1.5": -158,
+  "brandon ingram|ast|over|3.5": -136,
+  "brandon ingram|ast|under|3.5": 106,
+  "brayden burries|fg3m|over|1.5": 100,
+  "brayden burries|fg3m|under|1.5": -128,
+  "caleb martin|fg3m|over|1.5": -111,
+  "caleb martin|fg3m|under|1.5": -115,
+  "caleb wilson|reb|over|4.5": -115,
+  "caleb wilson|reb|under|4.5": -111,
+  "cj mccollum|ast|over|2.5": -154,
+  "cj mccollum|ast|under|2.5": 120,
+  "cj mccollum|reb|over|2.5": 140,
+  "cj mccollum|reb|under|2.5": -180,
+  "cooper flagg|fg3m|over|1.5": -122,
+  "cooper flagg|fg3m|under|1.5": -104,
+  "damian lillard|fg3m|over|2.5": -112,
+  "damian lillard|fg3m|under|2.5": -118,
+  "damian lillard|reb|over|2.5": 118,
+  "damian lillard|reb|under|2.5": -158,
+  "danny wolf|fg3m|over|1.5": -102,
+  "danny wolf|fg3m|under|1.5": -130,
+  "danny wolf|reb|over|5.5": 106,
+  "danny wolf|reb|under|5.5": -140,
+  "darius acuff|ast|over|7.5": 120,
+  "darius acuff|ast|under|7.5": -160,
+  "davion mitchell|fg3m|over|1.5": -104,
+  "davion mitchell|fg3m|under|1.5": -122,
+  "dayron sharpe|reb|over|8.5": 100,
+  "dayron sharpe|reb|under|8.5": -132,
+  "deni avdija|fg3m|over|1.5": -130,
+  "deni avdija|fg3m|under|1.5": -102,
+  "deni avdija|reb|over|7.5": 114,
+  "deni avdija|reb|under|7.5": -152,
+  "domantas sabonis|ast|over|3.5": -130,
+  "domantas sabonis|ast|under|3.5": -102,
+  "donovan clingan|fg3m|over|0.5": -130,
+  "donovan clingan|fg3m|under|0.5": -102,
+  "donovan clingan|reb|over|10.5": 110,
+  "donovan clingan|reb|under|10.5": -146,
+  "dyson daniels|ast|over|5.5": -136,
+  "dyson daniels|ast|under|5.5": 106,
+  "dyson daniels|reb|over|8.5": -111,
+  "dyson daniels|reb|under|8.5": -115,
+  "egor demin|fg3m|over|1.5": -154,
+  "egor demin|fg3m|under|1.5": 116,
+  "egor demin|reb|over|1.5": -200,
+  "egor demin|reb|under|1.5": 148,
+  "fred vanvleet|reb|over|2.5": -102,
+  "fred vanvleet|reb|under|2.5": -130,
+  "isaac okoro|reb|over|2.5": -122,
+  "isaac okoro|reb|under|2.5": -104,
+  "isaiah hartenstein|ast|over|3.5": -108,
+  "isaiah hartenstein|ast|under|3.5": -118,
+  "ja morant|fg3m|over|1.5": -102,
+  "ja morant|fg3m|under|1.5": -130,
+  "ja morant|reb|over|3.5": 130,
+  "ja morant|reb|under|3.5": -174,
+  "jabari smith|reb|over|5.5": -120,
+  "jabari smith|reb|under|5.5": -110,
+  "jake laravia|reb|over|3.5": -154,
+  "jake laravia|reb|under|3.5": 116,
+  "jared mccain|fg3m|over|2.5": -156,
+  "jared mccain|fg3m|under|2.5": 122,
+  "joel embiid|ast|over|3.5": -130,
+  "joel embiid|ast|under|3.5": -102,
+  "josh giddey|ast|over|8.5": 100,
+  "josh giddey|ast|under|8.5": -128,
+  "josh giddey|reb|over|7.5": 108,
+  "josh giddey|reb|under|7.5": -138,
+  "jrue holiday|fg3m|over|1.5": -192,
+  "jrue holiday|fg3m|under|1.5": 142,
+  "jrue holiday|reb|over|4.5": 134,
+  "jrue holiday|reb|under|4.5": -180,
+  "julius randle|fg3m|over|1.5": -108,
+  "julius randle|fg3m|under|1.5": -122,
+  "julius randle|reb|over|6.5": -130,
+  "julius randle|reb|under|6.5": -102,
+  "keaton wagler|ast|over|3.5": 116,
+  "keaton wagler|ast|under|3.5": -148,
+  "kelel ware|fg3m|over|1.5": 102,
+  "kelel ware|fg3m|under|1.5": -130,
+  "kenrich williams|fg3m|over|1.5": 106,
+  "kenrich williams|fg3m|under|1.5": -136,
+  "kevin durant|reb|over|4.5": 118,
+  "kevin durant|reb|under|4.5": -158,
+  "kingston flemings|ast|over|5.5": -128,
+  "kingston flemings|ast|under|5.5": 100,
+  "kingston flemings|reb|over|3.5": 104,
+  "kingston flemings|reb|under|3.5": -132,
+  "klay thompson|fg3m|over|3.5": 116,
+  "klay thompson|fg3m|under|3.5": -148,
+  "lebron james|ast|over|6.5": 108,
+  "lebron james|ast|under|6.5": -144,
+  "luguentz dort|reb|over|3.5": -128,
+  "luguentz dort|reb|under|3.5": 100,
+  "luka doncic|reb|over|5.5": -136,
+  "luka doncic|reb|under|5.5": 102,
+  "marcus smart|reb|over|2.5": 106,
+  "marcus smart|reb|under|2.5": -140,
+  "matas buzelis|reb|over|5.5": 126,
+  "matas buzelis|reb|under|5.5": -162,
+  "matisse thybulle|reb|over|2.5": 112,
+  "matisse thybulle|reb|under|2.5": -148,
+  "mikel brown|fg3m|over|2.5": -112,
+  "mikel brown|fg3m|under|2.5": -118,
+  "mikel brown|reb|over|2.5": -114,
+  "mikel brown|reb|under|2.5": -114,
+  "nic claxton|reb|over|7.5": 110,
+  "nic claxton|reb|under|7.5": -140,
+  "nickeil alexander walker|ast|over|2.5": -180,
+  "nickeil alexander walker|ast|under|2.5": 140,
+  "nickeil alexander walker|reb|over|3.5": 106,
+  "nickeil alexander walker|reb|under|3.5": -136,
+  "norman powell|reb|over|2.5": -113,
+  "norman powell|reb|under|2.5": -113,
+  "onyeka okongwu|ast|over|2.5": -136,
+  "onyeka okongwu|ast|under|2.5": 106,
+  "onyeka okongwu|reb|over|8.5": 122,
+  "onyeka okongwu|reb|under|8.5": -156,
+  "ousmane dieng|ast|over|3.5": -125,
+  "ousmane dieng|ast|under|3.5": -102,
+  "ousmane dieng|fg3m|over|1.5": 200,
+  "ousmane dieng|fg3m|under|1.5": -265,
+  "pascal siakam|ast|over|3.5": 130,
+  "pascal siakam|ast|under|3.5": -166,
+  "ryan conwell|fg3m|over|1.5": -146,
+  "ryan conwell|fg3m|under|1.5": 114,
+  "santi aldama|fg3m|over|1.5": 154,
+  "santi aldama|fg3m|under|1.5": -200,
+  "shai gilgeous alexander|ast|over|5.5": -132,
+  "shai gilgeous alexander|ast|under|5.5": 104,
+  "shai gilgeous alexander|fg3m|over|1.5": -186,
+  "shai gilgeous alexander|fg3m|under|1.5": 144,
+  "tari eason|reb|over|5.5": 110,
+  "tari eason|reb|under|5.5": -146,
+  "toumani camara|fg3m|over|2.5": -144,
+  "toumani camara|fg3m|under|2.5": 108,
+  "toumani camara|reb|over|4.5": -136,
+  "toumani camara|reb|under|4.5": 102,
+  "tre jones|ast|over|4.5": -122,
+  "tre jones|ast|under|4.5": -104,
+  "tre jones|reb|over|2.5": 106,
+  "tre jones|reb|under|2.5": -136,
+  "trey murphy|fg3m|over|2.5": 110,
+  "trey murphy|fg3m|under|2.5": -146,
+  "trey murphy|reb|over|3.5": -174,
+  "trey murphy|reb|under|3.5": 130,
+  "tyler herro|ast|over|4.5": -113,
+  "tyler herro|ast|under|4.5": -113,
+  "tyler herro|fg3m|over|2.5": -128,
+  "tyler herro|fg3m|under|2.5": 100,
+  "tyrese maxey|ast|over|5.5": 100,
+  "tyrese maxey|ast|under|5.5": -132,
+  "vj edgecombe|ast|over|4.5": -130,
+  "vj edgecombe|ast|under|4.5": -102,
+  "walker kessler|reb|over|11.5": 116,
+  "walker kessler|reb|under|11.5": -154,
+  "zaccharie risacher|fg3m|over|1.5": 124,
+  "zaccharie risacher|fg3m|under|1.5": -158,
+  "zuby ejiofor|reb|over|4.5": -113,
+  "zuby ejiofor|reb|under|4.5": -113
  },
  "props": [
   [
-   "allen graves",
+   "aaron gordon",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "aaron gordon",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "aj green",
+   "fg3m",
+   "over",
+   3.5
+  ],
+  [
+   "aj green",
+   "fg3m",
+   "under",
+   3.5
+  ],
+  [
+   "alex caruso",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "allen graves",
+   "alex caruso",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "allen graves",
+   "alperen sengun",
    "reb",
-   "over",
-   5.5
-  ],
-  [
-   "allen graves",
-   "reb",
-   "under",
-   5.5
-  ],
-  [
-   "ayo dosunmu",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "ayo dosunmu",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "ayo dosunmu",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "ayo dosunmu",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "baylor scheierman",
-   "pts",
-   "over",
-   6.5
-  ],
-  [
-   "baylor scheierman",
-   "pts",
-   "under",
-   6.5
-  ],
-  [
-   "baylor scheierman",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "baylor scheierman",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "brandin podziemski",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "brandin podziemski",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "brandin podziemski",
-   "pts",
-   "over",
-   17.5
-  ],
-  [
-   "brandin podziemski",
-   "pts",
-   "under",
-   17.5
-  ],
-  [
-   "brandin podziemski",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "brandin podziemski",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "brandon williams",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "brandon williams",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "brandon williams",
-   "pts",
-   "over",
-   11.5
-  ],
-  [
-   "brandon williams",
-   "pts",
-   "under",
-   11.5
-  ],
-  [
-   "brandon williams",
-   "reb",
-   "over",
-   2.5
-  ],
-  [
-   "brandon williams",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "cameron johnson",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "cameron johnson",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "cameron johnson",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "cameron johnson",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "charles bassey",
-   "pts",
-   "over",
-   11.5
-  ],
-  [
-   "charles bassey",
-   "pts",
-   "under",
-   11.5
-  ],
-  [
-   "charles bassey",
-   "reb",
-   "over",
-   9.5
-  ],
-  [
-   "charles bassey",
-   "reb",
-   "under",
-   9.5
-  ],
-  [
-   "christian braun",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "christian braun",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "christian braun",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "christian braun",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "collin gillespie",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "collin gillespie",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "collin gillespie",
-   "pts",
-   "over",
-   10.5
-  ],
-  [
-   "collin gillespie",
-   "pts",
-   "under",
-   10.5
-  ],
-  [
-   "collin gillespie",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "collin gillespie",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "collin murray boyles",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "collin murray boyles",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "collin murray boyles",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "collin murray boyles",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "craig porter",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "craig porter",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "craig porter",
-   "pts",
-   "over",
-   3.5
-  ],
-  [
-   "craig porter",
-   "pts",
-   "under",
-   3.5
-  ],
-  [
-   "craig porter",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "craig porter",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "dejounte murray",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "dejounte murray",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "dejounte murray",
-   "pts",
-   "over",
-   12.5
-  ],
-  [
-   "dejounte murray",
-   "pts",
-   "under",
-   12.5
-  ],
-  [
-   "dejounte murray",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "dejounte murray",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "derik queen",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "derik queen",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "derik queen",
-   "reb",
-   "over",
-   5.5
-  ],
-  [
-   "derik queen",
-   "reb",
-   "under",
-   5.5
-  ],
-  [
-   "derrick white",
-   "ast",
-   "over",
-   5.5
-  ],
-  [
-   "derrick white",
-   "ast",
-   "under",
-   5.5
-  ],
-  [
-   "derrick white",
-   "pts",
-   "over",
-   14.5
-  ],
-  [
-   "derrick white",
-   "pts",
-   "under",
-   14.5
-  ],
-  [
-   "derrick white",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "derrick white",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "devin booker",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "devin booker",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "devin booker",
-   "pts",
-   "over",
-   29.5
-  ],
-  [
-   "devin booker",
-   "pts",
-   "under",
-   29.5
-  ],
-  [
-   "devin booker",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "devin booker",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "donovan mitchell",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "donovan mitchell",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "donovan mitchell",
-   "pts",
-   "over",
-   22.5
-  ],
-  [
-   "donovan mitchell",
-   "pts",
-   "under",
-   22.5
-  ],
-  [
-   "donovan mitchell",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "donovan mitchell",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "donte divincenzo",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "donte divincenzo",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "donte divincenzo",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "donte divincenzo",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "evan mobley",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "evan mobley",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "evan mobley",
-   "pts",
-   "over",
-   15.5
-  ],
-  [
-   "evan mobley",
-   "pts",
-   "under",
-   15.5
-  ],
-  [
-   "evan mobley",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "evan mobley",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "gui santos",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "gui santos",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "gui santos",
-   "pts",
-   "over",
-   10.5
-  ],
-  [
-   "gui santos",
-   "pts",
-   "under",
-   10.5
-  ],
-  [
-   "gui santos",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "gui santos",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "immanuel quickley",
-   "ast",
-   "over",
-   7.5
-  ],
-  [
-   "immanuel quickley",
-   "ast",
-   "under",
-   7.5
-  ],
-  [
-   "immanuel quickley",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "immanuel quickley",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "immanuel quickley",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "immanuel quickley",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "jaden mcdaniels",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "jaden mcdaniels",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "jaden mcdaniels",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "jaden mcdaniels",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "jakob poeltl",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "jakob poeltl",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "jakobe walter",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "jakobe walter",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "jakobe walter",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "jakobe walter",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "jalen green",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "jalen green",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "jalen green",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "jalen green",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "jalen green",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "jalen green",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "jamal murray",
-   "ast",
-   "over",
-   5.5
-  ],
-  [
-   "jamal murray",
-   "ast",
-   "under",
-   5.5
-  ],
-  [
-   "jamal murray",
-   "fg3m",
-   "over",
-   2.5
-  ],
-  [
-   "jamal murray",
-   "fg3m",
-   "under",
-   2.5
-  ],
-  [
-   "jamal shead",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "jamal shead",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "jamal shead",
-   "reb",
-   "over",
-   1.5
-  ],
-  [
-   "jamal shead",
-   "reb",
-   "under",
-   1.5
-  ],
-  [
-   "james harden",
-   "ast",
-   "over",
-   6.5
-  ],
-  [
-   "james harden",
-   "ast",
-   "under",
-   6.5
-  ],
-  [
-   "james harden",
-   "pts",
-   "over",
-   17.5
-  ],
-  [
-   "james harden",
-   "pts",
-   "under",
-   17.5
-  ],
-  [
-   "james harden",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "james harden",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "jarrett allen",
-   "pts",
-   "over",
-   10.5
-  ],
-  [
-   "jarrett allen",
-   "pts",
-   "under",
-   10.5
-  ],
-  [
-   "jarrett allen",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "jarrett allen",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "jayson tatum",
-   "ast",
-   "over",
-   6.5
-  ],
-  [
-   "jayson tatum",
-   "ast",
-   "under",
-   6.5
-  ],
-  [
-   "jayson tatum",
-   "pts",
-   "over",
-   27.5
-  ],
-  [
-   "jayson tatum",
-   "pts",
-   "under",
-   27.5
-  ],
-  [
-   "jayson tatum",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "jayson tatum",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "jeremiah fears",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "jeremiah fears",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "jeremiah fears",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "jeremiah fears",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "jeremiah fears",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "jeremiah fears",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "jordan goodwin",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "jordan goodwin",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "jordan goodwin",
-   "pts",
    "over",
    8.5
   ],
   [
-   "jordan goodwin",
-   "pts",
+   "alperen sengun",
+   "reb",
    "under",
    8.5
   ],
   [
-   "jordan goodwin",
+   "amen thompson",
    "reb",
    "over",
-   4.5
+   6.5
   ],
   [
-   "jordan goodwin",
+   "amen thompson",
    "reb",
    "under",
-   4.5
+   6.5
   ],
   [
-   "jordan walsh",
-   "pts",
+   "andrew nembhard",
+   "ast",
    "over",
-   5.5
+   8.5
   ],
   [
-   "jordan walsh",
-   "pts",
+   "andrew nembhard",
+   "ast",
    "under",
-   5.5
+   8.5
   ],
   [
-   "jordan walsh",
+   "austin reaves",
    "reb",
    "over",
    3.5
   ],
   [
-   "jordan walsh",
+   "austin reaves",
    "reb",
    "under",
    3.5
   ],
   [
-   "julian strawther",
+   "bennett stirtz",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "julian strawther",
+   "bennett stirtz",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "khaman maluach",
-   "pts",
+   "bobby portis",
+   "fg3m",
    "over",
-   8.5
+   1.5
   ],
   [
-   "khaman maluach",
-   "pts",
+   "bobby portis",
+   "fg3m",
    "under",
-   8.5
+   1.5
   ],
   [
-   "khaman maluach",
-   "reb",
-   "over",
-   6.5
-  ],
-  [
-   "khaman maluach",
-   "reb",
-   "under",
-   6.5
-  ],
-  [
-   "kris dunn",
+   "brandon ingram",
    "ast",
    "over",
    3.5
   ],
   [
-   "kris dunn",
+   "brandon ingram",
    "ast",
    "under",
    3.5
   ],
   [
-   "lamelo ball",
+   "brayden burries",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "brayden burries",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "caleb martin",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "caleb martin",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "caleb wilson",
+   "reb",
+   "over",
+   4.5
+  ],
+  [
+   "caleb wilson",
+   "reb",
+   "under",
+   4.5
+  ],
+  [
+   "cj mccollum",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "cj mccollum",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "cj mccollum",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "cj mccollum",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "cooper flagg",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "cooper flagg",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "damian lillard",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "damian lillard",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "damian lillard",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "damian lillard",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "danny wolf",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "danny wolf",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "danny wolf",
+   "reb",
+   "over",
+   5.5
+  ],
+  [
+   "danny wolf",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "darius acuff",
    "ast",
    "over",
    7.5
   ],
   [
-   "lamelo ball",
+   "darius acuff",
    "ast",
    "under",
    7.5
   ],
   [
-   "lamelo ball",
+   "davion mitchell",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "davion mitchell",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "dayron sharpe",
+   "reb",
+   "over",
+   8.5
+  ],
+  [
+   "dayron sharpe",
+   "reb",
+   "under",
+   8.5
+  ],
+  [
+   "deni avdija",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "deni avdija",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "deni avdija",
+   "reb",
+   "over",
+   7.5
+  ],
+  [
+   "deni avdija",
+   "reb",
+   "under",
+   7.5
+  ],
+  [
+   "domantas sabonis",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "domantas sabonis",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "donovan clingan",
+   "fg3m",
+   "over",
+   0.5
+  ],
+  [
+   "donovan clingan",
+   "fg3m",
+   "under",
+   0.5
+  ],
+  [
+   "donovan clingan",
+   "reb",
+   "over",
+   10.5
+  ],
+  [
+   "donovan clingan",
+   "reb",
+   "under",
+   10.5
+  ],
+  [
+   "dyson daniels",
+   "ast",
+   "over",
+   5.5
+  ],
+  [
+   "dyson daniels",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "dyson daniels",
+   "reb",
+   "over",
+   8.5
+  ],
+  [
+   "dyson daniels",
+   "reb",
+   "under",
+   8.5
+  ],
+  [
+   "egor demin",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "egor demin",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "egor demin",
+   "reb",
+   "over",
+   1.5
+  ],
+  [
+   "egor demin",
+   "reb",
+   "under",
+   1.5
+  ],
+  [
+   "fred vanvleet",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "fred vanvleet",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "isaac okoro",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "isaac okoro",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "isaiah hartenstein",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "isaiah hartenstein",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "ja morant",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "ja morant",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "ja morant",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "ja morant",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "jabari smith",
+   "reb",
+   "over",
+   5.5
+  ],
+  [
+   "jabari smith",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "jake laravia",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "jake laravia",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "jared mccain",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "jared mccain",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "joel embiid",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "joel embiid",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "josh giddey",
+   "ast",
+   "over",
+   8.5
+  ],
+  [
+   "josh giddey",
+   "ast",
+   "under",
+   8.5
+  ],
+  [
+   "josh giddey",
+   "reb",
+   "over",
+   7.5
+  ],
+  [
+   "josh giddey",
+   "reb",
+   "under",
+   7.5
+  ],
+  [
+   "jrue holiday",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "jrue holiday",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "jrue holiday",
+   "reb",
+   "over",
+   4.5
+  ],
+  [
+   "jrue holiday",
+   "reb",
+   "under",
+   4.5
+  ],
+  [
+   "julius randle",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "julius randle",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "julius randle",
+   "reb",
+   "over",
+   6.5
+  ],
+  [
+   "julius randle",
+   "reb",
+   "under",
+   6.5
+  ],
+  [
+   "keaton wagler",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "keaton wagler",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "kelel ware",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "kelel ware",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "kenrich williams",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "kenrich williams",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "kevin durant",
+   "reb",
+   "over",
+   4.5
+  ],
+  [
+   "kevin durant",
+   "reb",
+   "under",
+   4.5
+  ],
+  [
+   "kingston flemings",
+   "ast",
+   "over",
+   5.5
+  ],
+  [
+   "kingston flemings",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "kingston flemings",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "kingston flemings",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "klay thompson",
    "fg3m",
    "over",
    3.5
   ],
   [
-   "lamelo ball",
+   "klay thompson",
    "fg3m",
    "under",
    3.5
   ],
   [
-   "meleek thomas",
-   "pts",
+   "lebron james",
+   "ast",
    "over",
-   8.5
+   6.5
   ],
   [
-   "meleek thomas",
-   "pts",
+   "lebron james",
+   "ast",
    "under",
-   8.5
+   6.5
   ],
   [
-   "meleek thomas",
+   "luguentz dort",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "luguentz dort",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "luka doncic",
+   "reb",
+   "over",
+   5.5
+  ],
+  [
+   "luka doncic",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "marcus smart",
    "reb",
    "over",
    2.5
   ],
   [
-   "meleek thomas",
+   "marcus smart",
    "reb",
    "under",
    2.5
   ],
   [
-   "michael porter",
+   "matas buzelis",
+   "reb",
+   "over",
+   5.5
+  ],
+  [
+   "matas buzelis",
+   "reb",
+   "under",
+   5.5
+  ],
+  [
+   "matisse thybulle",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "matisse thybulle",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "mikel brown",
    "fg3m",
    "over",
    2.5
   ],
   [
-   "michael porter",
+   "mikel brown",
    "fg3m",
    "under",
    2.5
   ],
   [
-   "michael porter",
+   "mikel brown",
    "reb",
    "over",
-   6.5
+   2.5
   ],
   [
-   "michael porter",
+   "mikel brown",
    "reb",
    "under",
-   6.5
+   2.5
   ],
   [
-   "miles bridges",
+   "nic claxton",
+   "reb",
+   "over",
+   7.5
+  ],
+  [
+   "nic claxton",
+   "reb",
+   "under",
+   7.5
+  ],
+  [
+   "nickeil alexander walker",
    "ast",
    "over",
    2.5
   ],
   [
-   "miles bridges",
+   "nickeil alexander walker",
    "ast",
    "under",
    2.5
   ],
   [
-   "miles bridges",
-   "pts",
+   "nickeil alexander walker",
+   "reb",
    "over",
-   17.5
+   3.5
   ],
   [
-   "miles bridges",
-   "pts",
+   "nickeil alexander walker",
+   "reb",
    "under",
-   17.5
+   3.5
   ],
   [
-   "miles bridges",
+   "norman powell",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "norman powell",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "onyeka okongwu",
+   "ast",
+   "over",
+   2.5
+  ],
+  [
+   "onyeka okongwu",
+   "ast",
+   "under",
+   2.5
+  ],
+  [
+   "onyeka okongwu",
+   "reb",
+   "over",
+   8.5
+  ],
+  [
+   "onyeka okongwu",
+   "reb",
+   "under",
+   8.5
+  ],
+  [
+   "ousmane dieng",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "ousmane dieng",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "ousmane dieng",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "ousmane dieng",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "pascal siakam",
+   "ast",
+   "over",
+   3.5
+  ],
+  [
+   "pascal siakam",
+   "ast",
+   "under",
+   3.5
+  ],
+  [
+   "ryan conwell",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "ryan conwell",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "santi aldama",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "santi aldama",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "shai gilgeous alexander",
+   "ast",
+   "over",
+   5.5
+  ],
+  [
+   "shai gilgeous alexander",
+   "ast",
+   "under",
+   5.5
+  ],
+  [
+   "shai gilgeous alexander",
+   "fg3m",
+   "over",
+   1.5
+  ],
+  [
+   "shai gilgeous alexander",
+   "fg3m",
+   "under",
+   1.5
+  ],
+  [
+   "tari eason",
    "reb",
    "over",
    5.5
   ],
   [
-   "miles bridges",
+   "tari eason",
    "reb",
    "under",
    5.5
   ],
   [
-   "mitchell robinson",
-   "pts",
+   "toumani camara",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "toumani camara",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "toumani camara",
+   "reb",
+   "over",
+   4.5
+  ],
+  [
+   "toumani camara",
+   "reb",
+   "under",
+   4.5
+  ],
+  [
+   "tre jones",
+   "ast",
+   "over",
+   4.5
+  ],
+  [
+   "tre jones",
+   "ast",
+   "under",
+   4.5
+  ],
+  [
+   "tre jones",
+   "reb",
+   "over",
+   2.5
+  ],
+  [
+   "tre jones",
+   "reb",
+   "under",
+   2.5
+  ],
+  [
+   "trey murphy",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "trey murphy",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "trey murphy",
+   "reb",
+   "over",
+   3.5
+  ],
+  [
+   "trey murphy",
+   "reb",
+   "under",
+   3.5
+  ],
+  [
+   "tyler herro",
+   "ast",
+   "over",
+   4.5
+  ],
+  [
+   "tyler herro",
+   "ast",
+   "under",
+   4.5
+  ],
+  [
+   "tyler herro",
+   "fg3m",
+   "over",
+   2.5
+  ],
+  [
+   "tyler herro",
+   "fg3m",
+   "under",
+   2.5
+  ],
+  [
+   "tyrese maxey",
+   "ast",
    "over",
    5.5
   ],
   [
-   "mitchell robinson",
-   "pts",
+   "tyrese maxey",
+   "ast",
    "under",
    5.5
   ],
   [
-   "mitchell robinson",
-   "reb",
+   "vj edgecombe",
+   "ast",
    "over",
-   6.5
+   4.5
   ],
   [
-   "mitchell robinson",
-   "reb",
+   "vj edgecombe",
+   "ast",
    "under",
-   6.5
+   4.5
   ],
   [
-   "neemias queta",
-   "pts",
+   "walker kessler",
+   "reb",
    "over",
    11.5
   ],
   [
-   "neemias queta",
-   "pts",
+   "walker kessler",
+   "reb",
    "under",
    11.5
   ],
   [
-   "neemias queta",
-   "reb",
-   "over",
-   7.5
-  ],
-  [
-   "neemias queta",
-   "reb",
-   "under",
-   7.5
-  ],
-  [
-   "nikola jokic",
-   "ast",
-   "over",
-   9.5
-  ],
-  [
-   "nikola jokic",
-   "ast",
-   "under",
-   9.5
-  ],
-  [
-   "nikola jokic",
+   "zaccharie risacher",
    "fg3m",
    "over",
    1.5
   ],
   [
-   "nikola jokic",
+   "zaccharie risacher",
    "fg3m",
    "under",
    1.5
   ],
   [
-   "oso ighodaro",
-   "pts",
-   "over",
-   5.5
-  ],
-  [
-   "oso ighodaro",
-   "pts",
-   "under",
-   5.5
-  ],
-  [
-   "oso ighodaro",
-   "reb",
-   "over",
-   5.5
-  ],
-  [
-   "oso ighodaro",
-   "reb",
-   "under",
-   5.5
-  ],
-  [
-   "paul george",
-   "ast",
-   "over",
-   3.5
-  ],
-  [
-   "paul george",
-   "ast",
-   "under",
-   3.5
-  ],
-  [
-   "paul george",
-   "pts",
-   "over",
-   17.5
-  ],
-  [
-   "paul george",
-   "pts",
-   "under",
-   17.5
-  ],
-  [
-   "paul george",
+   "zuby ejiofor",
    "reb",
    "over",
    4.5
   ],
   [
-   "paul george",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "payton pritchard",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "payton pritchard",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "payton pritchard",
-   "pts",
-   "over",
-   14.5
-  ],
-  [
-   "payton pritchard",
-   "pts",
-   "under",
-   14.5
-  ],
-  [
-   "payton pritchard",
-   "reb",
-   "over",
-   2.5
-  ],
-  [
-   "payton pritchard",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "peyton watson",
-   "pts",
-   "over",
-   9.5
-  ],
-  [
-   "peyton watson",
-   "pts",
-   "under",
-   9.5
-  ],
-  [
-   "peyton watson",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "peyton watson",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "rj barrett",
-   "ast",
-   "over",
-   4.5
-  ],
-  [
-   "rj barrett",
-   "ast",
-   "under",
-   4.5
-  ],
-  [
-   "rj barrett",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "rj barrett",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "rj barrett",
-   "reb",
-   "over",
-   5.5
-  ],
-  [
-   "rj barrett",
-   "reb",
-   "under",
-   5.5
-  ],
-  [
-   "ryan dunn",
-   "pts",
-   "over",
-   4.5
-  ],
-  [
-   "ryan dunn",
-   "pts",
-   "under",
-   4.5
-  ],
-  [
-   "ryan dunn",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "ryan dunn",
-   "reb",
-   "under",
-   4.5
-  ],
-  [
-   "saddiq bey",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "saddiq bey",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "saddiq bey",
-   "reb",
-   "over",
-   3.5
-  ],
-  [
-   "saddiq bey",
-   "reb",
-   "under",
-   3.5
-  ],
-  [
-   "sam merrill",
-   "pts",
-   "over",
-   9.5
-  ],
-  [
-   "sam merrill",
-   "pts",
-   "under",
-   9.5
-  ],
-  [
-   "sam merrill",
-   "reb",
-   "over",
-   2.5
-  ],
-  [
-   "sam merrill",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "trey lyles",
-   "fg3m",
-   "over",
-   1.5
-  ],
-  [
-   "trey lyles",
-   "fg3m",
-   "under",
-   1.5
-  ],
-  [
-   "will richard",
-   "pts",
-   "over",
-   7.5
-  ],
-  [
-   "will richard",
-   "pts",
-   "under",
-   7.5
-  ],
-  [
-   "will richard",
-   "reb",
-   "over",
-   2.5
-  ],
-  [
-   "will richard",
-   "reb",
-   "under",
-   2.5
-  ],
-  [
-   "yaxel lendeborg",
-   "ast",
-   "over",
-   5.5
-  ],
-  [
-   "yaxel lendeborg",
-   "ast",
-   "under",
-   5.5
-  ],
-  [
-   "yaxel lendeborg",
-   "pts",
-   "over",
-   18.5
-  ],
-  [
-   "yaxel lendeborg",
-   "pts",
-   "under",
-   18.5
-  ],
-  [
-   "yaxel lendeborg",
-   "reb",
-   "over",
-   6.5
-  ],
-  [
-   "yaxel lendeborg",
-   "reb",
-   "under",
-   6.5
-  ],
-  [
-   "yves missi",
-   "reb",
-   "over",
-   5.5
-  ],
-  [
-   "yves missi",
-   "reb",
-   "under",
-   5.5
-  ],
-  [
-   "zion williamson",
-   "ast",
-   "over",
-   2.5
-  ],
-  [
-   "zion williamson",
-   "ast",
-   "under",
-   2.5
-  ],
-  [
-   "zion williamson",
-   "reb",
-   "over",
-   4.5
-  ],
-  [
-   "zion williamson",
+   "zuby ejiofor",
    "reb",
    "under",
    4.5
   ]
  ],
  "quotes": {
-  "allen graves|fg3m|0.5": {
+  "aaron gordon|ast|3.5": {
    "betmgm": {
-    "over": -225,
-    "under": 165
+    "over": -120,
+    "under": -110
    },
    "betonlineag": {
-    "over": -233,
-    "under": 175
+    "over": -116,
+    "under": -111
    },
    "betrivers": {
-    "over": -225,
-    "under": 160
+    "over": -121,
+    "under": -112
    },
    "bovada": {
-    "over": -200,
-    "under": 150
+    "over": -125,
+    "under": -105
    },
    "draftkings": {
-    "over": -196,
-    "under": 148
+    "over": -127,
+    "under": -104
    },
    "espnbet": {
-    "over": -215,
-    "under": 160
-   }
-  },
-  "allen graves|fg3m|1.5": {
+    "over": -120,
+    "under": -110
+   },
    "fanduel": {
-    "over": 186,
-    "under": -245
-   },
-   "pinnacle": {
-    "over": 182,
-    "under": -250
+    "over": -111,
+    "under": -115
    }
   },
-  "allen graves|reb|4.5": {
+  "aaron gordon|ast|4.5": {
    "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "draftkings": {
-    "over": -156,
-    "under": 118
+    "over": 170,
+    "under": -230
    }
   },
-  "allen graves|reb|5.5": {
+  "aaron nesmith|ast|1.5": {
+   "bovada": {
+    "over": -260,
+    "under": 190
+   }
+  },
+  "aaron nesmith|ast|2.5": {
    "betmgm": {
     "over": 105,
     "under": -140
    },
    "betonlineag": {
-    "over": 118,
-    "under": -154
+    "over": 113,
+    "under": -147
    },
    "betrivers": {
-    "over": 120,
-    "under": -162
+    "over": 125,
+    "under": -175
    },
    "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "espnbet": {
-    "over": 120,
-    "under": -160
-   },
-   "fanduel": {
-    "over": 126,
-    "under": -162
-   },
-   "pinnacle": {
-    "over": 116,
-    "under": -154
-   }
-  },
-  "ayo dosunmu|ast|3.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "ayo dosunmu|ast|4.5": {
-   "betmgm": {
-    "over": 110,
+    "over": 115,
     "under": -150
    },
-   "betonlineag": {
-    "over": 120,
-    "under": -156
-   },
-   "betrivers": {
-    "over": 120,
-    "under": -162
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
    "draftkings": {
-    "over": 108,
-    "under": -143
+    "over": 113,
+    "under": -149
    },
    "espnbet": {
-    "over": 125,
-    "under": -165
-   },
-   "fanduel": {
-    "over": 134,
-    "under": -180
-   },
-   "pinnacle": {
-    "over": 127,
-    "under": -170
+    "over": 115,
+    "under": -150
    }
   },
-  "ayo dosunmu|fg3m|1.5": {
+  "aday mara|ast|1.5": {
+   "bovada": {
+    "over": -220,
+    "under": 165
+   }
+  },
+  "aday mara|ast|2.5": {
    "betmgm": {
-    "over": -160,
-    "under": 120
+    "over": 138,
+    "under": -190
    },
    "betonlineag": {
-    "over": -164,
-    "under": 126
+    "over": 132,
+    "under": -172
    },
    "betrivers": {
-    "over": -182,
-    "under": 133
+    "over": 116,
+    "under": -157
+   },
+   "bovada": {
+    "over": 135,
+    "under": -180
+   },
+   "draftkings": {
+    "over": 133,
+    "under": -176
+   },
+   "espnbet": {
+    "over": 120,
+    "under": -160
+   }
+  },
+  "aj green|ast|1.5": {
+   "betonlineag": {
+    "over": -156,
+    "under": 121
+   },
+   "bovada": {
+    "over": -165,
+    "under": 125
+   },
+   "draftkings": {
+    "over": -165,
+    "under": 125
+   },
+   "espnbet": {
+    "over": -180,
+    "under": 135
+   }
+  },
+  "aj green|ast|2.5": {
+   "bovada": {
+    "over": 180,
+    "under": -245
+   }
+  },
+  "aj green|fg3m|2.5": {
+   "betmgm": {
+    "over": -155,
+    "under": 115
+   },
+   "betonlineag": {
+    "over": -156,
+    "under": 121
+   },
+   "betrivers": {
+    "over": -167,
+    "under": 123
    },
    "bovada": {
     "over": -170,
@@ -1927,1315 +1422,181 @@
     "under": 128
    },
    "espnbet": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "ayo dosunmu|fg3m|2.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   },
-   "fanduel": {
-    "over": 162,
-    "under": -220
+    "over": -170,
+    "under": 130
    },
    "pinnacle": {
-    "over": 158,
-    "under": -215
+    "over": -150,
+    "under": 113
    }
   },
-  "baylor scheierman|ast|1.5": {
-   "betonlineag": {
-    "over": -102,
-    "under": -127
-   },
-   "betrivers": {
-    "over": -103,
-    "under": -132
-   },
+  "aj green|fg3m|3.5": {
    "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -102,
-    "under": -130
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   }
-  },
-  "baylor scheierman|pts|4.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "baylor scheierman|pts|5.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "baylor scheierman|pts|6.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "betonlineag": {
-    "over": -141,
-    "under": 109
-   },
-   "betrivers": {
-    "over": -122,
-    "under": -110
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -108,
-    "under": -118
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
+    "over": 145,
+    "under": -190
    },
    "fanduel": {
-    "over": -125,
-    "under": -102
+    "over": 136,
+    "under": -174
    }
   },
-  "baylor scheierman|pts|7.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "baylor scheierman|pts|8.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "baylor scheierman|reb|3.5": {
-   "betonlineag": {
-    "over": -135,
-    "under": 104
-   },
-   "betrivers": {
-    "over": -143,
-    "under": 107
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -146,
-    "under": 111
-   },
-   "espnbet": {
-    "over": -145,
-    "under": 105
-   },
-   "fanduel": {
-    "over": -120,
-    "under": -106
-   }
-  },
-  "baylor scheierman|reb|4.5": {
+  "alex caruso|ast|2.5": {
    "betmgm": {
-    "over": 130,
-    "under": -175
-   },
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "brandin podziemski|ast|4.5": {
-   "betmgm": {
-    "over": -155,
-    "under": 115
+    "over": -140,
+    "under": 105
    },
    "betonlineag": {
     "over": -145,
     "under": 112
    },
    "betrivers": {
-    "over": -136,
-    "under": 100
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   },
-   "draftkings": {
-    "over": -150,
+    "over": -157,
     "under": 114
    },
-   "espnbet": {
-    "over": -145,
-    "under": 110
+   "bovada": {
+    "over": -150,
+    "under": 115
    },
-   "fanduel": {
-    "over": -138,
-    "under": 108
-   },
-   "pinnacle": {
-    "over": -140,
-    "under": 106
+   "draftkings": {
+    "over": -153,
+    "under": 116
    }
   },
-  "brandin podziemski|ast|5.5": {
+  "alex caruso|ast|3.5": {
    "bovada": {
-    "over": 130,
-    "under": -170
+    "over": 160,
+    "under": -215
    }
   },
-  "brandin podziemski|pts|14.5": {
-   "bovada": {
-    "over": -250,
-    "under": 185
-   }
-  },
-  "brandin podziemski|pts|15.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "brandin podziemski|pts|16.5": {
+  "alex caruso|fg3m|1.5": {
    "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   }
-  },
-  "brandin podziemski|pts|17.5": {
-   "betonlineag": {
-    "over": -128,
-    "under": -101
-   },
-   "betrivers": {
-    "over": -115,
-    "under": -117
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -110,
-    "under": -116
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -122,
-    "under": -108
-   }
-  },
-  "brandin podziemski|pts|18.5": {
-   "bovada": {
-    "over": 110,
-    "under": -145
-   }
-  },
-  "brandin podziemski|pts|19.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "brandin podziemski|pts|20.5": {
-   "bovada": {
-    "over": 170,
-    "under": -230
-   }
-  },
-  "brandin podziemski|reb|4.5": {
-   "betonlineag": {
-    "over": -154,
-    "under": 118
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   },
-   "draftkings": {
-    "over": -151,
-    "under": 114
-   },
-   "espnbet": {
-    "over": -150,
-    "under": 115
-   },
-   "fanduel": {
-    "over": -156,
-    "under": 122
-   }
-  },
-  "brandin podziemski|reb|5.5": {
-   "betmgm": {
-    "over": 125,
-    "under": -165
-   },
-   "betrivers": {
-    "over": 114,
-    "under": -155
-   },
-   "bovada": {
-    "over": 125,
-    "under": -165
-   },
-   "pinnacle": {
-    "over": 142,
-    "under": -191
-   }
-  },
-  "brandon williams|ast|2.5": {
-   "betonlineag": {
-    "over": -154,
-    "under": 118
-   },
-   "betrivers": {
-    "over": -143,
-    "under": 105
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -151,
-    "under": 115
-   },
-   "espnbet": {
-    "over": -150,
-    "under": 115
-   },
-   "fanduel": {
-    "over": -140,
-    "under": 110
-   }
-  },
-  "brandon williams|ast|3.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "brandon williams|pts|10.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "brandon williams|pts|11.5": {
-   "betonlineag": {
-    "over": -118,
-    "under": -110
-   },
-   "betrivers": {
-    "over": -113,
-    "under": -120
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -122,
-    "under": -105
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -111,
-    "under": -115
-   },
-   "pinnacle": {
-    "over": -110,
-    "under": -120
-   }
-  },
-  "brandon williams|pts|12.5": {
-   "bovada": {
     "over": 105,
-    "under": -135
-   }
-  },
-  "brandon williams|pts|13.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "brandon williams|pts|14.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "brandon williams|pts|9.5": {
-   "bovada": {
-    "over": -240,
-    "under": 175
-   }
-  },
-  "brandon williams|reb|1.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "brandon williams|reb|2.5": {
-   "betonlineag": {
-    "over": 124,
-    "under": -161
-   },
-   "betrivers": {
-    "over": 105,
-    "under": -141
-   },
-   "bovada": {
-    "over": 125,
-    "under": -165
-   },
-   "draftkings": {
-    "over": 123,
-    "under": -163
-   },
-   "espnbet": {
-    "over": 125,
-    "under": -165
-   },
-   "fanduel": {
-    "over": 128,
-    "under": -164
-   }
-  },
-  "cameron johnson|ast|1.5": {
-   "betmgm": {
-    "over": -165,
-    "under": 125
-   },
-   "bovada": {
-    "over": -230,
-    "under": 170
-   }
-  },
-  "cameron johnson|ast|2.5": {
-   "betonlineag": {
-    "over": 134,
-    "under": -175
-   },
-   "betrivers": {
-    "over": 138,
-    "under": -190
-   },
-   "bovada": {
-    "over": 130,
-    "under": -170
-   },
-   "draftkings": {
-    "over": 130,
-    "under": -172
-   },
-   "espnbet": {
-    "over": 130,
-    "under": -170
-   },
-   "fanduel": {
-    "over": 138,
-    "under": -186
-   }
-  },
-  "cameron johnson|fg3m|1.5": {
-   "betmgm": {
-    "over": -155,
-    "under": 115
+    "under": -140
    },
    "betonlineag": {
-    "over": -169,
-    "under": 130
+    "over": 113,
+    "under": -147
    },
    "betrivers": {
-    "over": -175,
-    "under": 125
-   },
-   "bovada": {
-    "over": -180,
-    "under": 135
-   },
-   "draftkings": {
-    "over": -180,
-    "under": 136
-   },
-   "espnbet": {
-    "over": -180,
-    "under": 135
-   },
-   "fanduel": {
-    "over": -180,
-    "under": 134
-   },
-   "pinnacle": {
-    "over": -180,
-    "under": 134
-   }
-  },
-  "cameron johnson|fg3m|2.5": {
-   "bovada": {
-    "over": 170,
-    "under": -230
-   }
-  },
-  "charles bassey|pts|10.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "charles bassey|pts|11.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -120,
-    "under": -108
-   },
-   "betrivers": {
-    "over": -108,
-    "under": -127
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -120,
-    "under": -106
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -118,
-    "under": -108
-   },
-   "pinnacle": {
-    "over": -127,
-    "under": -104
-   }
-  },
-  "charles bassey|pts|12.5": {
-   "bovada": {
-    "over": 110,
-    "under": -145
-   }
-  },
-  "charles bassey|pts|13.5": {
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "charles bassey|pts|14.5": {
-   "bovada": {
-    "over": 185,
-    "under": -250
-   }
-  },
-  "charles bassey|pts|9.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "charles bassey|reb|7.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "charles bassey|reb|8.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "pinnacle": {
-    "over": -131,
-    "under": -101
-   }
-  },
-  "charles bassey|reb|9.5": {
-   "betonlineag": {
-    "over": -105,
-    "under": -123
-   },
-   "betrivers": {
-    "over": -118,
-    "under": -114
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 104,
-    "under": -136
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
     "over": 106,
-    "under": -136
-   }
-  },
-  "christian braun|ast|1.5": {
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "christian braun|ast|2.5": {
-   "betmgm": {
-    "over": 145,
-    "under": -200
-   },
-   "betonlineag": {
-    "over": 132,
-    "under": -172
-   },
-   "betrivers": {
-    "over": 148,
-    "under": -205
+    "under": -143
    },
    "bovada": {
     "over": 120,
     "under": -160
    },
    "draftkings": {
-    "over": 120,
-    "under": -158
+    "over": 119,
+    "under": -157
    },
-   "espnbet": {
-    "over": 130,
-    "under": -170
-   },
-   "fanduel": {
-    "over": 136,
-    "under": -182
-   }
-  },
-  "christian braun|fg3m|1.5": {
-   "betmgm": {
-    "over": 150,
-    "under": -200
-   },
-   "betonlineag": {
-    "over": 136,
-    "under": -179
-   },
-   "betrivers": {
-    "over": 112,
-    "under": -152
-   },
-   "bovada": {
-    "over": 125,
-    "under": -165
-   },
-   "draftkings": {
-    "over": 125,
-    "under": -165
-   },
-   "espnbet": {
-    "over": 130,
-    "under": -170
-   },
-   "fanduel": {
-    "over": 142,
-    "under": -192
-   },
-   "pinnacle": {
-    "over": 134,
-    "under": -180
-   }
-  },
-  "collin gillespie|ast|3.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "betonlineag": {
-    "over": -143,
-    "under": 110
-   },
-   "betrivers": {
-    "over": -137,
-    "under": 102
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -139,
-    "under": 105
-   },
-   "espnbet": {
-    "over": -140,
-    "under": 105
-   },
-   "fanduel": {
-    "over": -160,
-    "under": 124
-   },
-   "pinnacle": {
-    "over": -148,
-    "under": 111
-   }
-  },
-  "collin gillespie|ast|4.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "collin gillespie|pts|10.5": {
-   "betmgm": {
-    "over": -125,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -122,
-    "under": -106
-   },
-   "betrivers": {
-    "over": -122,
-    "under": -112
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -122,
-    "under": -104
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -128,
-    "under": 100
-   },
-   "pinnacle": {
-    "over": -124,
-    "under": -107
-   }
-  },
-  "collin gillespie|pts|11.5": {
-   "bovada": {
-    "over": 105,
-    "under": -135
-   }
-  },
-  "collin gillespie|pts|12.5": {
-   "bovada": {
-    "over": 140,
-    "under": -185
-   }
-  },
-  "collin gillespie|pts|13.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "collin gillespie|pts|8.5": {
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "collin gillespie|pts|9.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "collin gillespie|reb|2.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "collin gillespie|reb|3.5": {
-   "betmgm": {
-    "over": 130,
-    "under": -175
-   },
-   "betonlineag": {
-    "over": 118,
-    "under": -154
-   },
-   "betrivers": {
-    "over": 112,
-    "under": -152
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 109,
-    "under": -144
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   },
-   "fanduel": {
-    "over": 116,
-    "under": -148
-   }
-  },
-  "collin murray boyles|ast|2.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -118,
-    "under": -110
-   },
-   "betrivers": {
-    "over": -112,
-    "under": -121
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -128,
-    "under": -103
-   },
-   "espnbet": {
-    "over": -120,
-    "under": -110
-   },
-   "fanduel": {
-    "over": -118,
-    "under": -108
-   },
-   "pinnacle": {
-    "over": -118,
-    "under": -112
-   }
-  },
-  "collin murray boyles|ast|3.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "collin murray boyles|fg3m|0.5": {
-   "betonlineag": {
-    "over": -114,
-    "under": -114
-   },
-   "betrivers": {
-    "over": -125,
-    "under": -108
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   }
-  },
-  "collin murray boyles|reb|6.5": {
-   "betmgm": {
-    "over": -145,
-    "under": 105
-   },
-   "bovada": {
-    "over": -165,
-    "under": 125
-   },
-   "pinnacle": {
-    "over": -155,
-    "under": 116
-   }
-  },
-  "collin murray boyles|reb|7.5": {
-   "betonlineag": {
-    "over": 107,
-    "under": -139
-   },
-   "betrivers": {
-    "over": 110,
-    "under": -150
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 102,
-    "under": -134
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 114,
-    "under": -146
-   }
-  },
-  "collin murray boyles|reb|8.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "craig porter|ast|2.5": {
-   "espnbet": {
-    "over": -165,
-    "under": 125
-   },
-   "fanduel": {
-    "over": -162,
-    "under": 126
-   }
-  },
-  "craig porter|pts|3.5": {
-   "fanduel": {
-    "over": -132,
-    "under": 104
-   }
-  },
-  "craig porter|reb|3.5": {
    "fanduel": {
     "over": 106,
     "under": -136
-   }
-  },
-  "dejounte murray|ast|3.5": {
-   "betmgm": {
-    "over": -160,
-    "under": 120
-   },
-   "betonlineag": {
-    "over": -143,
-    "under": 110
-   },
-   "betrivers": {
-    "over": -152,
-    "under": 112
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -134,
-    "under": 102
-   },
-   "espnbet": {
-    "over": -145,
-    "under": 110
-   },
-   "fanduel": {
-    "over": -146,
-    "under": 114
    },
    "pinnacle": {
-    "over": -146,
-    "under": 110
+    "over": 108,
+    "under": -143
    }
   },
-  "dejounte murray|ast|4.5": {
+  "alperen sengun|reb|7.5": {
    "bovada": {
-    "over": 155,
-    "under": -210
+    "over": -250,
+    "under": 185
    }
   },
-  "dejounte murray|pts|10.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "dejounte murray|pts|11.5": {
-   "bovada": {
-    "over": -135,
-    "under": 105
-   }
-  },
-  "dejounte murray|pts|12.5": {
+  "alperen sengun|reb|8.5": {
    "betmgm": {
     "over": -130,
     "under": -105
    },
    "betonlineag": {
-    "over": -109,
-    "under": -119
+    "over": -130,
+    "under": 101
    },
    "betrivers": {
-    "over": -110,
-    "under": -122
+    "over": -127,
+    "under": -108
    },
    "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -105,
-    "under": -121
+    "over": -145,
+    "under": 110
    },
    "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   },
-   "pinnacle": {
-    "over": -108,
-    "under": -122
-   }
-  },
-  "dejounte murray|pts|13.5": {
-   "bovada": {
-    "over": 125,
-    "under": -165
-   }
-  },
-  "dejounte murray|pts|14.5": {
-   "bovada": {
-    "over": 160,
-    "under": -215
-   }
-  },
-  "dejounte murray|pts|15.5": {
-   "bovada": {
-    "over": 205,
-    "under": -280
-   }
-  },
-  "dejounte murray|pts|9.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "dejounte murray|reb|3.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -128,
-    "under": -101
-   },
-   "betrivers": {
-    "over": -141,
-    "under": 105
-   },
-   "bovada": {
-    "over": -130,
-    "under": 100
-   },
-   "draftkings": {
-    "over": -132,
-    "under": 100
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
+    "over": -125,
+    "under": -105
    },
    "fanduel": {
     "over": -130,
-    "under": 102
+    "under": -102
    },
    "pinnacle": {
     "over": -134,
     "under": 101
    }
   },
-  "dejounte murray|reb|4.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "derik queen|ast|1.5": {
-   "betmgm": {
-    "over": -190,
-    "under": 140
-   },
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "derik queen|ast|2.5": {
-   "betonlineag": {
-    "over": 144,
-    "under": -189
-   },
-   "betrivers": {
-    "over": 138,
-    "under": -190
-   },
-   "bovada": {
-    "over": 145,
-    "under": -190
-   },
-   "draftkings": {
-    "over": 143,
-    "under": -190
-   },
-   "espnbet": {
-    "over": 140,
-    "under": -190
-   },
-   "fanduel": {
-    "over": 148,
-    "under": -192
-   }
-  },
-  "derik queen|reb|4.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "derik queen|reb|5.5": {
-   "betmgm": {
-    "over": 110,
-    "under": -150
-   },
-   "betonlineag": {
-    "over": 106,
-    "under": -137
-   },
-   "betrivers": {
-    "over": -112,
-    "under": -121
-   },
+  "alperen sengun|reb|9.5": {
    "bovada": {
     "over": 110,
     "under": -145
    },
    "draftkings": {
-    "over": 110,
-    "under": -145
-   },
-   "espnbet": {
-    "over": 110,
-    "under": -145
-   },
-   "fanduel": {
-    "over": 104,
-    "under": -132
-   },
-   "pinnacle": {
-    "over": -105,
-    "under": -126
+    "over": 108,
+    "under": -142
    }
   },
-  "derik queen|reb|6.5": {
+  "amen thompson|reb|5.5": {
    "bovada": {
-    "over": 200,
-    "under": -275
+    "over": -210,
+    "under": 155
    }
   },
-  "derrick white|ast|4.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "derrick white|ast|5.5": {
-   "betmgm": {
-    "over": 120,
-    "under": -160
-   },
-   "betonlineag": {
-    "over": 122,
-    "under": -159
-   },
-   "betrivers": {
-    "over": 118,
-    "under": -159
-   },
-   "bovada": {
-    "over": 115,
-    "under": -150
-   },
-   "draftkings": {
-    "over": 119,
-    "under": -157
-   },
-   "espnbet": {
-    "over": 120,
-    "under": -160
-   },
-   "fanduel": {
-    "over": 132,
-    "under": -170
-   },
-   "pinnacle": {
-    "over": 125,
-    "under": -167
-   }
-  },
-  "derrick white|pts|11.5": {
-   "bovada": {
-    "over": -240,
-    "under": 175
-   }
-  },
-  "derrick white|pts|12.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "derrick white|pts|13.5": {
-   "bovada": {
-    "over": -130,
-    "under": 100
-   },
-   "draftkings": {
-    "over": -127,
-    "under": -101
-   }
-  },
-  "derrick white|pts|14.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -120,
-    "under": -108
-   },
-   "betrivers": {
-    "over": -132,
-    "under": -103
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -118,
-    "under": -112
-   }
-  },
-  "derrick white|pts|15.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "derrick white|pts|16.5": {
-   "bovada": {
-    "over": 165,
-    "under": -220
-   }
-  },
-  "derrick white|pts|17.5": {
-   "bovada": {
-    "over": 205,
-    "under": -280
-   }
-  },
-  "derrick white|reb|3.5": {
+  "amen thompson|reb|6.5": {
    "betmgm": {
     "over": -110,
     "under": -120
    },
    "betonlineag": {
-    "over": -120,
-    "under": -108
+    "over": -108,
+    "under": -120
    },
    "betrivers": {
-    "over": -120,
-    "under": -113
+    "over": 104,
+    "under": -141
    },
    "bovada": {
-    "over": -125,
-    "under": -105
+    "over": -115,
+    "under": -115
    },
    "draftkings": {
-    "over": -127,
-    "under": -104
+    "over": -117,
+    "under": -113
    },
    "espnbet": {
-    "over": -120,
-    "under": -110
+    "over": -105,
+    "under": -125
    },
    "fanduel": {
-    "over": -115,
-    "under": -113
+    "over": -102,
+    "under": -130
+   },
+   "pinnacle": {
+    "over": 106,
+    "under": -140
    }
   },
-  "derrick white|reb|4.5": {
+  "amen thompson|reb|7.5": {
    "bovada": {
-    "over": 165,
-    "under": -220
+    "over": 150,
+    "under": -200
    }
   },
-  "devin booker|ast|4.5": {
-   "betonlineag": {
-    "over": -145,
-    "under": 111
-   },
-   "betrivers": {
-    "over": -152,
-    "under": 112
-   },
+  "andrew nembhard|ast|6.5": {
+   "bovada": {
+    "over": -280,
+    "under": 205
+   }
+  },
+  "andrew nembhard|ast|7.5": {
    "bovada": {
     "over": -150,
     "under": 115
@@ -3245,3700 +1606,152 @@
     "under": 113
    },
    "espnbet": {
-    "over": -145,
-    "under": 110
-   },
-   "fanduel": {
-    "over": -140,
-    "under": 110
-   },
-   "pinnacle": {
-    "over": -148,
-    "under": 112
+    "over": -150,
+    "under": 115
    }
   },
-  "devin booker|ast|5.5": {
+  "andrew nembhard|ast|8.5": {
    "betmgm": {
-    "over": 115,
-    "under": -155
-   },
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "devin booker|pts|26.5": {
-   "bovada": {
-    "over": -215,
-    "under": 160
-   }
-  },
-  "devin booker|pts|27.5": {
-   "bovada": {
-    "over": -180,
-    "under": 135
-   }
-  },
-  "devin booker|pts|28.5": {
-   "bovada": {
-    "over": -145,
-    "under": 110
-   }
-  },
-  "devin booker|pts|29.5": {
-   "betonlineag": {
-    "over": -118,
-    "under": -110
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -117,
-    "under": -109
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -122,
-    "under": -108
-   }
-  },
-  "devin booker|pts|30.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betrivers": {
-    "over": -114,
-    "under": -118
-   },
-   "bovada": {
     "over": 100,
-    "under": -130
-   }
-  },
-  "devin booker|pts|31.5": {
-   "bovada": {
-    "over": 120,
-    "under": -160
-   }
-  },
-  "devin booker|pts|32.5": {
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "devin booker|reb|2.5": {
-   "bovada": {
-    "over": -230,
-    "under": 170
-   }
-  },
-  "devin booker|reb|3.5": {
-   "betmgm": {
-    "over": 115,
-    "under": -155
+    "under": -135
    },
    "betonlineag": {
-    "over": 106,
-    "under": -137
+    "over": 113,
+    "under": -147
    },
    "betrivers": {
-    "over": 110,
+    "over": 106,
+    "under": -143
+   },
+   "bovada": {
+    "over": 115,
     "under": -150
    },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": 101,
-    "under": -133
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
    "fanduel": {
-    "over": 104,
-    "under": -132
+    "over": 124,
+    "under": -158
    },
    "pinnacle": {
-    "over": -102,
-    "under": -129
+    "over": 115,
+    "under": -153
    }
   },
-  "devin booker|reb|4.5": {
-   "bovada": {
-    "over": 205,
-    "under": -280
-   }
-  },
-  "donovan mitchell|ast|3.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "donovan mitchell|ast|4.5": {
+  "austin reaves|reb|3.5": {
    "betmgm": {
-    "over": -115,
-    "under": -115
-   },
-   "betonlineag": {
-    "over": -119,
-    "under": -109
-   },
-   "betrivers": {
-    "over": -137,
-    "under": 102
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -119,
-    "under": -111
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -125,
-    "under": -102
-   },
-   "pinnacle": {
-    "over": -126,
-    "under": -105
-   }
-  },
-  "donovan mitchell|ast|5.5": {
-   "bovada": {
-    "over": 165,
-    "under": -220
-   }
-  },
-  "donovan mitchell|pts|18.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "donovan mitchell|pts|19.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "donovan mitchell|pts|20.5": {
-   "bovada": {
     "over": -160,
     "under": 120
-   }
-  },
-  "donovan mitchell|pts|21.5": {
-   "bovada": {
-    "over": -130,
-    "under": 100
-   }
-  },
-  "donovan mitchell|pts|22.5": {
-   "betmgm": {
-    "over": -125,
-    "under": -105
    },
    "betonlineag": {
-    "over": -108,
-    "under": -120
+    "over": -154,
+    "under": 119
    },
    "betrivers": {
-    "over": -117,
-    "under": -115
+    "over": -157,
+    "under": 115
    },
    "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -105,
-    "under": -121
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -106,
-    "under": -120
-   }
-  },
-  "donovan mitchell|pts|23.5": {
-   "bovada": {
-    "over": 115,
-    "under": -150
-   },
-   "pinnacle": {
-    "over": 116,
-    "under": -154
-   }
-  },
-  "donovan mitchell|pts|24.5": {
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "donovan mitchell|reb|3.5": {
-   "betmgm": {
     "over": -165,
     "under": 125
    },
-   "betonlineag": {
-    "over": -161,
-    "under": 123
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
    "draftkings": {
-    "over": -154,
-    "under": 117
+    "over": -164,
+    "under": 124
    },
    "espnbet": {
-    "over": -160,
-    "under": 120
+    "over": -150,
+    "under": 115
+   },
+   "fanduel": {
+    "over": -146,
+    "under": 110
    }
   },
-  "donovan mitchell|reb|4.5": {
-   "betrivers": {
-    "over": 120,
+  "austin reaves|reb|4.5": {
+   "bovada": {
+    "over": 125,
     "under": -165
    },
-   "bovada": {
-    "over": 130,
-    "under": -170
-   },
-   "fanduel": {
-    "over": 136,
-    "under": -174
-   },
    "pinnacle": {
-    "over": 135,
-    "under": -182
+    "over": 137,
+    "under": -184
    }
   },
-  "donte divincenzo|ast|2.5": {
-   "betonlineag": {
-    "over": -154,
-    "under": 118
+  "bam adebayo|fg3m|0.5": {
+   "betrivers": {
+    "over": -240,
+    "under": 170
    },
-   "fanduel": {
-    "over": -158,
-    "under": 118
-   }
-  },
-  "donte divincenzo|ast|3.5": {
-   "draftkings": {
-    "over": 131,
-    "under": -174
-   }
-  },
-  "donte divincenzo|fg3m|1.5": {
    "bovada": {
-    "over": -280,
-    "under": 205
+    "over": -275,
+    "under": 200
    }
   },
-  "donte divincenzo|fg3m|2.5": {
+  "bam adebayo|fg3m|1.5": {
    "betmgm": {
-    "over": -105,
-    "under": -125
+    "over": 155,
+    "under": -210
    },
    "betonlineag": {
-    "over": 107,
-    "under": -139
+    "over": 171,
+    "under": -227
+   },
+   "bovada": {
+    "over": 175,
+    "under": -240
+   },
+   "draftkings": {
+    "over": 177,
+    "under": -237
+   },
+   "espnbet": {
+    "over": 175,
+    "under": -240
+   }
+  },
+  "bennett stirtz|ast|1.5": {
+   "bovada": {
+    "over": -245,
+    "under": 180
+   }
+  },
+  "bennett stirtz|ast|2.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": 117,
+    "under": -152
    },
    "betrivers": {
     "over": 123,
     "under": -167
    },
    "bovada": {
-    "over": 110,
-    "under": -145
+    "over": 120,
+    "under": -160
    },
    "draftkings": {
-    "over": 107,
-    "under": -141
+    "over": 117,
+    "under": -154
    },
-   "fanduel": {
-    "over": 106,
-    "under": -140
+   "espnbet": {
+    "over": 110,
+    "under": -150
    }
   },
-  "evan mobley|ast|2.5": {
+  "bennett stirtz|fg3m|1.5": {
    "betmgm": {
-    "over": -165,
-    "under": 125
-   },
-   "betonlineag": {
-    "over": -149,
+    "over": -155,
     "under": 115
    },
-   "betrivers": {
-    "over": -167,
-    "under": 123
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   },
-   "draftkings": {
+   "betonlineag": {
     "over": -147,
-    "under": 111
-   },
-   "espnbet": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "evan mobley|ast|3.5": {
-   "bovada": {
-    "over": 165,
-    "under": -220
-   },
-   "fanduel": {
-    "over": 142,
-    "under": -184
-   },
-   "pinnacle": {
-    "over": 142,
-    "under": -192
-   }
-  },
-  "evan mobley|pts|11.5": {
-   "bovada": {
-    "over": -290,
-    "under": 210
-   }
-  },
-  "evan mobley|pts|12.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "evan mobley|pts|13.5": {
-   "bovada": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "evan mobley|pts|14.5": {
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -115,
-    "under": -111
-   }
-  },
-  "evan mobley|pts|15.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -111,
-    "under": -116
+    "under": 113
    },
    "betrivers": {
-    "over": -121,
-    "under": -112
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -117,
-    "under": -113
-   }
-  },
-  "evan mobley|pts|16.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "evan mobley|pts|17.5": {
-   "bovada": {
-    "over": 170,
-    "under": -230
-   }
-  },
-  "evan mobley|reb|6.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "evan mobley|reb|7.5": {
-   "betmgm": {
-    "over": -140,
-    "under": 105
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   },
-   "fanduel": {
-    "over": -136,
-    "under": 106
-   }
-  },
-  "evan mobley|reb|8.5": {
-   "betonlineag": {
-    "over": 112,
-    "under": -145
-   },
-   "betrivers": {
-    "over": 104,
-    "under": -141
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 110,
-    "under": -145
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   },
-   "pinnacle": {
-    "over": 110,
-    "under": -146
-   }
-  },
-  "gui santos|ast|2.5": {
-   "betmgm": {
-    "over": -165,
-    "under": 125
-   },
-   "betonlineag": {
-    "over": -156,
-    "under": 121
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "draftkings": {
-    "over": -162,
-    "under": 122
-   },
-   "espnbet": {
-    "over": -165,
-    "under": 125
-   },
-   "fanduel": {
-    "over": -158,
-    "under": 124
-   }
-  },
-  "gui santos|ast|3.5": {
-   "betrivers": {
-    "over": 125,
-    "under": -175
-   },
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "gui santos|pts|10.5": {
-   "betmgm": {
-    "over": -125,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -123,
-    "under": -105
-   },
-   "betrivers": {
-    "over": -120,
-    "under": -113
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -126,
-    "under": -102
-   },
-   "espnbet": {
-    "over": -120,
-    "under": -110
-   },
-   "fanduel": {
-    "over": -118,
+    "over": -127,
     "under": -108
-   },
-   "pinnacle": {
-    "over": -120,
-    "under": -110
-   }
-  },
-  "gui santos|pts|11.5": {
-   "bovada": {
-    "over": 105,
-    "under": -135
-   }
-  },
-  "gui santos|pts|12.5": {
-   "bovada": {
-    "over": 140,
-    "under": -185
-   }
-  },
-  "gui santos|pts|13.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "gui santos|pts|8.5": {
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "gui santos|pts|9.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "gui santos|reb|3.5": {
-   "bovada": {
-    "over": -230,
-    "under": 170
-   }
-  },
-  "gui santos|reb|4.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -111,
-    "under": -116
-   },
-   "betrivers": {
-    "over": -108,
-    "under": -125
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -112,
-    "under": -118
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   },
-   "pinnacle": {
-    "over": -116,
-    "under": -114
-   }
-  },
-  "gui santos|reb|5.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "immanuel quickley|ast|6.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "immanuel quickley|ast|7.5": {
-   "betonlineag": {
-    "over": 113,
-    "under": -147
-   },
-   "betrivers": {
-    "over": 105,
-    "under": -141
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 107,
-    "under": -141
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   },
-   "fanduel": {
-    "over": 120,
-    "under": -154
-   },
-   "pinnacle": {
-    "over": 113,
-    "under": -150
-   }
-  },
-  "immanuel quickley|ast|8.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "immanuel quickley|fg3m|2.5": {
-   "betmgm": {
-    "over": -145,
-    "under": 105
-   },
-   "betonlineag": {
-    "over": -127,
-    "under": -102
-   },
-   "betrivers": {
-    "over": -143,
-    "under": 106
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -116,
-    "under": -113
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -130,
-    "under": 102
-   },
-   "pinnacle": {
-    "over": -135,
-    "under": 102
-   }
-  },
-  "immanuel quickley|reb|3.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "betonlineag": {
-    "over": -132,
-    "under": 102
-   },
-   "betrivers": {
-    "over": -143,
-    "under": 107
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -134,
-    "under": 102
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -128,
-    "under": 100
-   },
-   "pinnacle": {
-    "over": -134,
-    "under": 101
-   }
-  },
-  "immanuel quickley|reb|4.5": {
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "jaden mcdaniels|ast|2.5": {
-   "bovada": {
-    "over": -290,
-    "under": 210
-   }
-  },
-  "jaden mcdaniels|ast|3.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -106,
-    "under": -122
-   },
-   "betrivers": {
-    "over": -124,
-    "under": -109
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -115,
-    "under": -114
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -102,
-    "under": -130
-   },
-   "pinnacle": {
-    "over": 100,
-    "under": -132
-   }
-  },
-  "jaden mcdaniels|ast|4.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "jaden mcdaniels|fg3m|1.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -145
-   },
-   "betonlineag": {
-    "over": -103,
-    "under": -125
-   },
-   "betrivers": {
-    "over": -106,
-    "under": -129
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -112,
-    "under": -117
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -128
-   },
-   "pinnacle": {
-    "over": -108,
-    "under": -123
-   }
-  },
-  "jakob poeltl|ast|1.5": {
-   "betrivers": {
-    "over": 102,
-    "under": -137
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -123,
-    "under": -107
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   }
-  },
-  "jakob poeltl|reb|6.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "jakob poeltl|reb|7.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": 100,
-    "under": -130
-   },
-   "betrivers": {
-    "over": 107,
-    "under": -148
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 102,
-    "under": -134
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   },
-   "pinnacle": {
-    "over": 101,
-    "under": -134
-   }
-  },
-  "jakob poeltl|reb|8.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "jakobe walter|ast|1.5": {
-   "betmgm": {
-    "over": -185,
-    "under": 135
-   },
-   "betrivers": {
-    "over": -167,
-    "under": 123
-   },
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "jakobe walter|ast|2.5": {
-   "betonlineag": {
-    "over": 144,
-    "under": -189
-   },
-   "bovada": {
-    "over": 145,
-    "under": -190
-   },
-   "draftkings": {
-    "over": 142,
-    "under": -189
-   },
-   "espnbet": {
-    "over": 140,
-    "under": -190
-   }
-  },
-  "jakobe walter|fg3m|1.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "jakobe walter|fg3m|2.5": {
-   "betmgm": {
-    "over": 135,
-    "under": -185
-   },
-   "betonlineag": {
-    "over": 149,
-    "under": -196
-   },
-   "betrivers": {
-    "over": 138,
-    "under": -190
-   },
-   "bovada": {
-    "over": 140,
-    "under": -185
-   },
-   "draftkings": {
-    "over": 141,
-    "under": -187
-   },
-   "espnbet": {
-    "over": 145,
-    "under": -195
-   },
-   "fanduel": {
-    "over": 154,
-    "under": -200
-   },
-   "pinnacle": {
-    "over": 153,
-    "under": -207
-   }
-  },
-  "jakobe walter|reb|2.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "jakobe walter|reb|3.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -112,
-    "under": -115
-   },
-   "betrivers": {
-    "over": -115,
-    "under": -118
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -109,
-    "under": -121
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -125,
-    "under": -102
-   }
-  },
-  "jakobe walter|reb|4.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "jalen green|ast|2.5": {
-   "betmgm": {
-    "over": -185,
-    "under": 135
-   },
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "jalen green|ast|3.5": {
-   "betonlineag": {
-    "over": 124,
-    "under": -161
-   },
-   "betrivers": {
-    "over": 114,
-    "under": -155
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "draftkings": {
-    "over": 118,
-    "under": -156
-   },
-   "espnbet": {
-    "over": 130,
-    "under": -170
-   },
-   "fanduel": {
-    "over": 134,
-    "under": -172
-   }
-  },
-  "jalen green|fg3m|1.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -109,
-    "under": -119
-   },
-   "betrivers": {
-    "over": -129,
-    "under": -106
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -112,
-    "under": -118
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -111,
-    "under": -119
-   }
-  },
-  "jalen green|reb|2.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "jalen green|reb|3.5": {
-   "betmgm": {
-    "over": 135,
-    "under": -185
-   },
-   "betonlineag": {
-    "over": 126,
-    "under": -164
-   },
-   "betrivers": {
-    "over": 102,
-    "under": -139
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "draftkings": {
-    "over": 120,
-    "under": -159
-   },
-   "espnbet": {
-    "over": 120,
-    "under": -160
-   },
-   "fanduel": {
-    "over": 122,
-    "under": -156
-   }
-  },
-  "jamal murray|ast|4.5": {
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "jamal murray|ast|5.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -140
-   },
-   "betonlineag": {
-    "over": -108,
-    "under": -120
-   },
-   "betrivers": {
-    "over": -108,
-    "under": -125
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -121,
-    "under": -109
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -106,
-    "under": -125
-   },
-   "pinnacle": {
-    "over": -106,
-    "under": -125
-   }
-  },
-  "jamal murray|ast|6.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "jamal murray|fg3m|2.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "betonlineag": {
-    "over": -152,
-    "under": 116
-   },
-   "betrivers": {
-    "over": -134,
-    "under": 100
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "draftkings": {
-    "over": -159,
-    "under": 121
-   },
-   "espnbet": {
-    "over": -160,
-    "under": 120
-   },
-   "fanduel": {
-    "over": -158,
-    "under": 118
-   },
-   "pinnacle": {
-    "over": -146,
-    "under": 110
-   }
-  },
-  "jamal murray|fg3m|3.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "jamal shead|ast|4.5": {
-   "bovada": {
-    "over": -180,
-    "under": 135
-   },
-   "fanduel": {
-    "over": -156,
-    "under": 122
-   },
-   "pinnacle": {
-    "over": -167,
-    "under": 125
-   }
-  },
-  "jamal shead|ast|5.5": {
-   "betmgm": {
-    "over": 115,
-    "under": -155
-   },
-   "betonlineag": {
-    "over": 113,
-    "under": -147
-   },
-   "betrivers": {
-    "over": 118,
-    "under": -159
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 107,
-    "under": -141
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   }
-  },
-  "jamal shead|fg3m|0.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "betonlineag": {
-    "over": -169,
-    "under": 129
-   },
-   "betrivers": {
-    "over": -165,
-    "under": 120
-   },
-   "bovada": {
-    "over": -185,
-    "under": 140
-   },
-   "draftkings": {
-    "over": -185,
-    "under": 140
-   },
-   "espnbet": {
-    "over": -190,
-    "under": 140
-   }
-  },
-  "jamal shead|reb|1.5": {
-   "betmgm": {
-    "over": -125,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -119,
-    "under": -109
-   },
-   "betrivers": {
-    "over": -124,
-    "under": -109
-   },
-   "espnbet": {
-    "over": -120,
-    "under": -110
-   },
-   "fanduel": {
-    "over": -111,
-    "under": -115
-   }
-  },
-  "james harden|ast|5.5": {
-   "bovada": {
-    "over": -185,
-    "under": 140
-   }
-  },
-  "james harden|ast|6.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -103,
-    "under": -125
-   },
-   "betrivers": {
-    "over": -130,
-    "under": -105
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 103,
-    "under": -135
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -120
-   },
-   "pinnacle": {
-    "over": -113,
-    "under": -117
-   }
-  },
-  "james harden|ast|7.5": {
-   "bovada": {
-    "over": 185,
-    "under": -250
-   }
-  },
-  "james harden|pts|13.5": {
-   "bovada": {
-    "over": -280,
-    "under": 205
-   }
-  },
-  "james harden|pts|14.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "james harden|pts|15.5": {
-   "bovada": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "james harden|pts|16.5": {
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -124,
-    "under": -103
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   }
-  },
-  "james harden|pts|17.5": {
-   "betmgm": {
-    "over": -111,
-    "under": -118
-   },
-   "betonlineag": {
-    "over": -105,
-    "under": -123
-   },
-   "betrivers": {
-    "over": -106,
-    "under": -129
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 104,
-    "under": -132
-   },
-   "pinnacle": {
-    "over": -103,
-    "under": -128
-   }
-  },
-  "james harden|pts|18.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "james harden|pts|19.5": {
-   "bovada": {
-    "over": 160,
-    "under": -215
-   }
-  },
-  "james harden|reb|3.5": {
-   "betonlineag": {
-    "over": -164,
-    "under": 125
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "draftkings": {
-    "over": -156,
-    "under": 119
-   },
-   "espnbet": {
-    "over": -160,
-    "under": 120
-   },
-   "fanduel": {
-    "over": -162,
-    "under": 126
-   }
-  },
-  "james harden|reb|4.5": {
-   "betmgm": {
-    "over": 135,
-    "under": -185
-   },
-   "betrivers": {
-    "over": 120,
-    "under": -162
-   },
-   "bovada": {
-    "over": 130,
-    "under": -170
-   },
-   "pinnacle": {
-    "over": 138,
-    "under": -185
-   }
-  },
-  "jarrett allen|ast|1.5": {
-   "betonlineag": {
-    "over": 102,
-    "under": -132
-   },
-   "betrivers": {
-    "over": -115,
-    "under": -117
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": 101,
-    "under": -133
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   }
-  },
-  "jarrett allen|pts|10.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -125,
-    "under": -103
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -132,
-    "under": 104
-   },
-   "pinnacle": {
-    "over": -136,
-    "under": 103
-   }
-  },
-  "jarrett allen|pts|11.5": {
-   "betrivers": {
-    "over": 102,
-    "under": -139
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -103,
-    "under": -123
-   }
-  },
-  "jarrett allen|pts|12.5": {
-   "bovada": {
-    "over": 125,
-    "under": -165
-   }
-  },
-  "jarrett allen|pts|13.5": {
-   "bovada": {
-    "over": 165,
-    "under": -220
-   }
-  },
-  "jarrett allen|pts|14.5": {
-   "bovada": {
-    "over": 210,
-    "under": -290
-   }
-  },
-  "jarrett allen|pts|8.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "jarrett allen|pts|9.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "jarrett allen|reb|6.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "jarrett allen|reb|7.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -119,
-    "under": -109
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -114,
-    "under": -115
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -125,
-    "under": -102
-   },
-   "pinnacle": {
-    "over": -123,
-    "under": -107
-   }
-  },
-  "jarrett allen|reb|8.5": {
-   "betrivers": {
-    "over": 110,
-    "under": -150
-   },
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "jayson tatum|ast|5.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "jayson tatum|ast|6.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -123,
-    "under": -104
-   },
-   "betrivers": {
-    "over": -137,
-    "under": 102
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -136,
-    "under": 103
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -122,
-    "under": -104
-   },
-   "pinnacle": {
-    "over": -121,
-    "under": -109
-   }
-  },
-  "jayson tatum|ast|7.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "jayson tatum|pts|23.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "jayson tatum|pts|24.5": {
-   "bovada": {
-    "over": -180,
-    "under": 135
-   }
-  },
-  "jayson tatum|pts|25.5": {
-   "bovada": {
-    "over": -145,
-    "under": 110
-   }
-  },
-  "jayson tatum|pts|26.5": {
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -115,
-    "under": -110
-   }
-  },
-  "jayson tatum|pts|27.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -111,
-    "under": -116
-   },
-   "betrivers": {
-    "over": -108,
-    "under": -125
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -106,
-    "under": -120
-   },
-   "pinnacle": {
-    "over": -106,
-    "under": -125
-   }
-  },
-  "jayson tatum|pts|28.5": {
-   "bovada": {
-    "over": 120,
-    "under": -160
-   }
-  },
-  "jayson tatum|pts|29.5": {
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "jayson tatum|reb|6.5": {
-   "bovada": {
-    "over": -230,
-    "under": 170
-   }
-  },
-  "jayson tatum|reb|7.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -118,
-    "under": -110
-   },
-   "betrivers": {
-    "over": -114,
-    "under": -118
-   },
-   "bovada": {
-    "over": -130,
-    "under": 100
-   },
-   "draftkings": {
-    "over": -132,
-    "under": 100
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -114,
-    "under": -116
-   }
-  },
-  "jayson tatum|reb|8.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "jeremiah fears|ast|4.5": {
-   "betonlineag": {
-    "over": -143,
-    "under": 110
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   },
-   "draftkings": {
-    "over": -140,
-    "under": 107
-   },
-   "espnbet": {
-    "over": -150,
-    "under": 115
-   },
-   "fanduel": {
-    "over": -146,
-    "under": 114
-   }
-  },
-  "jeremiah fears|ast|5.5": {
-   "betmgm": {
-    "over": 120,
-    "under": -160
-   },
-   "betrivers": {
-    "over": 114,
-    "under": -155
-   },
-   "bovada": {
-    "over": 135,
-    "under": -180
-   },
-   "pinnacle": {
-    "over": 123,
-    "under": -164
-   }
-  },
-  "jeremiah fears|fg3m|0.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "jeremiah fears|fg3m|1.5": {
-   "betmgm": {
-    "over": 155,
-    "under": -210
-   },
-   "betonlineag": {
-    "over": 178,
-    "under": -238
-   },
-   "betrivers": {
-    "over": 160,
-    "under": -225
-   },
-   "bovada": {
-    "over": 175,
-    "under": -240
-   },
-   "draftkings": {
-    "over": 174,
-    "under": -233
-   },
-   "espnbet": {
-    "over": 175,
-    "under": -240
-   },
-   "fanduel": {
-    "over": 200,
-    "under": -265
-   },
-   "pinnacle": {
-    "over": 194,
-    "under": -270
-   }
-  },
-  "jeremiah fears|reb|3.5": {
-   "betmgm": {
-    "over": -140,
-    "under": 105
-   },
-   "betonlineag": {
-    "over": -130,
-    "under": 100
-   },
-   "betrivers": {
-    "over": -134,
-    "under": 100
-   },
-   "bovada": {
-    "over": -130,
-    "under": 100
-   },
-   "draftkings": {
-    "over": -131,
-    "under": -101
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -122,
-    "under": -104
-   }
-  },
-  "jeremiah fears|reb|4.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "jordan goodwin|ast|1.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "jordan goodwin|ast|2.5": {
-   "betonlineag": {
-    "over": 130,
-    "under": -169
-   },
-   "betrivers": {
-    "over": 130,
-    "under": -180
-   },
-   "bovada": {
-    "over": 135,
-    "under": -180
-   },
-   "draftkings": {
-    "over": 136,
-    "under": -180
-   },
-   "espnbet": {
-    "over": 125,
-    "under": -165
-   },
-   "fanduel": {
-    "over": 122,
-    "under": -156
-   }
-  },
-  "jordan goodwin|pts|10.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "jordan goodwin|pts|6.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "jordan goodwin|pts|7.5": {
-   "betrivers": {
-    "over": -132,
-    "under": -103
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -132,
-    "under": 103
-   },
-   "pinnacle": {
-    "over": -157,
-    "under": 118
-   }
-  },
-  "jordan goodwin|pts|8.5": {
-   "betonlineag": {
-    "over": 104,
-    "under": -135
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 102,
-    "under": -130
-   }
-  },
-  "jordan goodwin|pts|9.5": {
-   "bovada": {
-    "over": 140,
-    "under": -185
-   }
-  },
-  "jordan goodwin|reb|3.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "jordan goodwin|reb|4.5": {
-   "betonlineag": {
-    "over": 102,
-    "under": -132
-   },
-   "betrivers": {
-    "over": -103,
-    "under": -134
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 106,
-    "under": -140
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   },
-   "pinnacle": {
-    "over": 100,
-    "under": -132
-   }
-  },
-  "jordan goodwin|reb|5.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "jordan walsh|pts|3.5": {
-   "bovada": {
-    "over": -280,
-    "under": 205
-   }
-  },
-  "jordan walsh|pts|4.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "jordan walsh|pts|5.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -106,
-    "under": -122
-   },
-   "betrivers": {
-    "over": -118,
-    "under": -115
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -107,
-    "under": -119
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -102,
-    "under": -125
-   }
-  },
-  "jordan walsh|pts|6.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "jordan walsh|reb|2.5": {
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "jordan walsh|reb|3.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": 102,
-    "under": -132
-   },
-   "betrivers": {
-    "over": 115,
-    "under": -157
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -103,
-    "under": -128
-   },
-   "espnbet": {
-    "over": 110,
-    "under": -145
-   },
-   "fanduel": {
-    "over": 118,
-    "under": -150
-   }
-  },
-  "jordan walsh|reb|4.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "julian strawther|ast|1.5": {
-   "betrivers": {
-    "over": -134,
-    "under": 100
-   }
-  },
-  "julian strawther|fg3m|1.5": {
-   "betmgm": {
-    "over": -130,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -130,
-    "under": 101
-   },
-   "betrivers": {
-    "over": -124,
-    "under": -109
-   },
-   "bovada": {
-    "over": -130,
-    "under": 100
-   },
-   "draftkings": {
-    "over": -132,
-    "under": 101
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -130,
-    "under": -102
-   }
-  },
-  "khaman maluach|pts|10.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "khaman maluach|pts|6.5": {
-   "bovada": {
-    "over": -215,
-    "under": 160
-   }
-  },
-  "khaman maluach|pts|7.5": {
-   "bovada": {
-    "over": -145,
-    "under": 110
-   }
-  },
-  "khaman maluach|pts|8.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -106,
-    "under": -122
-   },
-   "betrivers": {
-    "over": -130,
-    "under": -104
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -104,
-    "under": -122
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": -106,
-    "under": -120
-   },
-   "pinnacle": {
-    "over": -105,
-    "under": -126
-   }
-  },
-  "khaman maluach|pts|9.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "khaman maluach|reb|5.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "khaman maluach|reb|6.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -114,
-    "under": -114
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -112,
-    "under": -118
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -115,
-    "under": -111
-   },
-   "pinnacle": {
-    "over": -115,
-    "under": -115
-   }
-  },
-  "khaman maluach|reb|7.5": {
-   "betrivers": {
-    "over": 116,
-    "under": -157
-   },
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "kris dunn|ast|2.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "kris dunn|ast|3.5": {
-   "betmgm": {
-    "over": 125,
-    "under": -165
-   },
-   "betonlineag": {
-    "over": 117,
-    "under": -152
-   },
-   "betrivers": {
-    "over": 120,
-    "under": -162
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 110,
-    "under": -145
-   },
-   "espnbet": {
-    "over": 110,
-    "under": -150
-   },
-   "fanduel": {
-    "over": 116,
-    "under": -154
-   }
-  },
-  "lamelo ball|ast|6.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "lamelo ball|ast|7.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": 103,
-    "under": -133
-   },
-   "betrivers": {
-    "over": -121,
-    "under": -112
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 104,
-    "under": -136
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -132
-   },
-   "pinnacle": {
-    "over": 100,
-    "under": -132
-   }
-  },
-  "lamelo ball|ast|8.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "lamelo ball|fg3m|2.5": {
-   "bovada": {
-    "over": -280,
-    "under": 205
-   }
-  },
-  "lamelo ball|fg3m|3.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -105,
-    "under": -123
-   },
-   "betrivers": {
-    "over": 102,
-    "under": -137
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -106,
-    "under": -124
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -102,
-    "under": -130
-   },
-   "pinnacle": {
-    "over": 100,
-    "under": -132
-   }
-  },
-  "lamelo ball|fg3m|4.5": {
-   "bovada": {
-    "over": 205,
-    "under": -280
-   }
-  },
-  "meleek thomas|ast|1.5": {
-   "betmgm": {
-    "over": 130,
-    "under": -175
-   },
-   "betonlineag": {
-    "over": 126,
-    "under": -164
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "draftkings": {
-    "over": 120,
-    "under": -159
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   }
-  },
-  "meleek thomas|pts|10.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "meleek thomas|pts|6.5": {
-   "bovada": {
-    "over": -215,
-    "under": 160
-   }
-  },
-  "meleek thomas|pts|7.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   }
-  },
-  "meleek thomas|pts|8.5": {
-   "betonlineag": {
-    "over": -102,
-    "under": -127
-   },
-   "betrivers": {
-    "over": -103,
-    "under": -132
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -103,
-    "under": -123
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 104,
-    "under": -132
-   },
-   "pinnacle": {
-    "over": -103,
-    "under": -128
-   }
-  },
-  "meleek thomas|pts|9.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "meleek thomas|reb|1.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "meleek thomas|reb|2.5": {
-   "betmgm": {
-    "over": 130,
-    "under": -175
-   },
-   "betonlineag": {
-    "over": 136,
-    "under": -179
-   },
-   "betrivers": {
-    "over": 128,
-    "under": -177
-   },
-   "bovada": {
-    "over": 140,
-    "under": -185
-   },
-   "draftkings": {
-    "over": 137,
-    "under": -181
-   },
-   "espnbet": {
-    "over": 135,
-    "under": -180
-   },
-   "fanduel": {
-    "over": 138,
-    "under": -178
-   }
-  },
-  "michael porter|ast|1.5": {
-   "betmgm": {
-    "over": -175,
-    "under": 130
-   },
-   "betonlineag": {
-    "over": -156,
-    "under": 120
-   },
-   "betrivers": {
-    "over": -167,
-    "under": 123
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   },
-   "draftkings": {
-    "over": -151,
-    "under": 114
-   },
-   "espnbet": {
-    "over": -170,
-    "under": 130
-   }
-  },
-  "michael porter|ast|2.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "michael porter|fg3m|2.5": {
-   "betmgm": {
-    "over": -130,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -114,
-    "under": -114
-   },
-   "betrivers": {
-    "over": -118,
-    "under": -114
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -116,
-    "under": -114
-   },
-   "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   },
-   "pinnacle": {
-    "over": -114,
-    "under": -116
-   }
-  },
-  "michael porter|reb|5.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "michael porter|reb|6.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -140
-   },
-   "betonlineag": {
-    "over": 110,
-    "under": -143
-   },
-   "betrivers": {
-    "over": -107,
-    "under": -127
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 111,
-    "under": -147
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": 110,
-    "under": -140
-   },
-   "pinnacle": {
-    "over": 103,
-    "under": -136
-   }
-  },
-  "michael porter|reb|7.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "miles bridges|ast|2.5": {
-   "betmgm": {
-    "over": -111,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -105,
-    "under": -123
-   },
-   "betrivers": {
-    "over": 106,
-    "under": -143
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -105,
-    "under": -125
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -128
-   }
-  },
-  "miles bridges|pts|14.5": {
-   "bovada": {
-    "over": -250,
-    "under": 185
-   }
-  },
-  "miles bridges|pts|15.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "miles bridges|pts|16.5": {
-   "bovada": {
-    "over": -150,
-    "under": 115
-   }
-  },
-  "miles bridges|pts|17.5": {
-   "betonlineag": {
-    "over": -114,
-    "under": -114
-   },
-   "betrivers": {
-    "over": -120,
-    "under": -113
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -112,
-    "under": -113
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -108,
-    "under": -118
-   },
-   "pinnacle": {
-    "over": -117,
-    "under": -113
-   }
-  },
-  "miles bridges|pts|18.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   }
-  },
-  "miles bridges|pts|19.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "miles bridges|pts|20.5": {
-   "bovada": {
-    "over": 170,
-    "under": -230
-   }
-  },
-  "miles bridges|reb|4.5": {
-   "bovada": {
-    "over": -295,
-    "under": 215
-   }
-  },
-  "miles bridges|reb|5.5": {
-   "betonlineag": {
-    "over": -135,
-    "under": 104
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   },
-   "draftkings": {
-    "over": -141,
-    "under": 107
-   },
-   "espnbet": {
-    "over": -130,
-    "under": 100
-   },
-   "fanduel": {
-    "over": -122,
-    "under": -104
-   },
-   "pinnacle": {
-    "over": -138,
-    "under": 104
-   }
-  },
-  "miles bridges|reb|6.5": {
-   "betmgm": {
-    "over": 140,
-    "under": -190
-   },
-   "betrivers": {
-    "over": 120,
-    "under": -162
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   }
-  },
-  "mitchell robinson|pts|3.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "mitchell robinson|pts|4.5": {
-   "betrivers": {
-    "over": -110,
-    "under": -122
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   },
-   "pinnacle": {
-    "over": -132,
-    "under": 100
-   }
-  },
-  "mitchell robinson|pts|5.5": {
-   "betmgm": {
-    "over": -115,
-    "under": -115
-   },
-   "betonlineag": {
-    "over": -105,
-    "under": -123
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -110,
-    "under": -116
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -128
-   }
-  },
-  "mitchell robinson|pts|6.5": {
-   "bovada": {
-    "over": 140,
-    "under": -185
-   }
-  },
-  "mitchell robinson|pts|7.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "mitchell robinson|reb|5.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "mitchell robinson|reb|6.5": {
-   "betmgm": {
-    "over": -120,
-    "under": -110
-   },
-   "betonlineag": {
-    "over": -116,
-    "under": -111
-   },
-   "betrivers": {
-    "over": -110,
-    "under": -124
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -116,
-    "under": -113
-   },
-   "espnbet": {
-    "over": -120,
-    "under": -110
-   },
-   "fanduel": {
-    "over": -125,
-    "under": -102
-   },
-   "pinnacle": {
-    "over": -120,
-    "under": -110
-   }
-  },
-  "mitchell robinson|reb|7.5": {
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "neemias queta|ast|1.5": {
-   "betmgm": {
-    "over": -200,
-    "under": 145
-   },
-   "bovada": {
-    "over": -245,
-    "under": 180
-   }
-  },
-  "neemias queta|ast|2.5": {
-   "betonlineag": {
-    "over": 130,
-    "under": -169
-   },
-   "betrivers": {
-    "over": 145,
-    "under": -200
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "draftkings": {
-    "over": 121,
-    "under": -160
-   },
-   "espnbet": {
-    "over": 135,
-    "under": -180
-   },
-   "pinnacle": {
-    "over": 142,
-    "under": -191
-   }
-  },
-  "neemias queta|pts|10.5": {
-   "betrivers": {
-    "over": -117,
-    "under": -115
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   }
-  },
-  "neemias queta|pts|11.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -103,
-    "under": -125
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -108,
-    "under": -118
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 102,
-    "under": -130
-   },
-   "pinnacle": {
-    "over": -102,
-    "under": -130
-   }
-  },
-  "neemias queta|pts|12.5": {
-   "bovada": {
-    "over": 120,
-    "under": -160
-   }
-  },
-  "neemias queta|pts|13.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "neemias queta|pts|14.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "neemias queta|pts|8.5": {
-   "bovada": {
-    "over": -290,
-    "under": 210
-   }
-  },
-  "neemias queta|pts|9.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "neemias queta|reb|7.5": {
-   "bovada": {
-    "over": -170,
-    "under": 130
-   },
-   "fanduel": {
-    "over": -146,
-    "under": 114
-   },
-   "pinnacle": {
-    "over": -157,
-    "under": 118
-   }
-  },
-  "neemias queta|reb|8.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -145
-   },
-   "betonlineag": {
-    "over": 103,
-    "under": -133
-   },
-   "betrivers": {
-    "over": 108,
-    "under": -148
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": -101,
-    "under": -131
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   }
-  },
-  "neemias queta|reb|9.5": {
-   "bovada": {
-    "over": 160,
-    "under": -215
-   }
-  },
-  "nikola jokic|ast|7.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "nikola jokic|ast|8.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "betrivers": {
-    "over": -157,
-    "under": 115
-   },
-   "bovada": {
-    "over": -150,
-    "under": 115
-   }
-  },
-  "nikola jokic|ast|9.5": {
-   "betonlineag": {
-    "over": 109,
-    "under": -141
-   },
-   "bovada": {
-    "over": 110,
-    "under": -145
-   },
-   "draftkings": {
-    "over": 107,
-    "under": -140
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": 104,
-    "under": -138
-   },
-   "pinnacle": {
-    "over": 106,
-    "under": -141
-   }
-  },
-  "nikola jokic|fg3m|1.5": {
-   "betmgm": {
-    "over": 110,
-    "under": -150
-   },
-   "betonlineag": {
-    "over": 103,
-    "under": -133
-   },
-   "betrivers": {
-    "over": 100,
-    "under": -137
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -104,
-    "under": -126
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -132
-   },
-   "pinnacle": {
-    "over": 103,
-    "under": -136
-   }
-  },
-  "oso ighodaro|ast|2.5": {
-   "betrivers": {
-    "over": -103,
-    "under": -132
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   }
-  },
-  "oso ighodaro|pts|4.5": {
-   "bovada": {
-    "over": -180,
-    "under": 135
-   }
-  },
-  "oso ighodaro|pts|5.5": {
-   "betonlineag": {
-    "over": -114,
-    "under": -114
-   },
-   "betrivers": {
-    "over": -132,
-    "under": -103
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -114,
-    "under": -112
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -122,
-    "under": -104
-   },
-   "pinnacle": {
-    "over": -115,
-    "under": -115
-   }
-  },
-  "oso ighodaro|pts|6.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "oso ighodaro|pts|7.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "oso ighodaro|reb|4.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "oso ighodaro|reb|5.5": {
-   "betonlineag": {
-    "over": 118,
-    "under": -154
-   },
-   "betrivers": {
-    "over": -108,
-    "under": -125
-   },
-   "bovada": {
-    "over": 115,
-    "under": -150
-   },
-   "draftkings": {
-    "over": 115,
-    "under": -151
-   },
-   "espnbet": {
-    "over": 115,
-    "under": -150
-   },
-   "fanduel": {
-    "over": 126,
-    "under": -162
-   }
-  },
-  "oso ighodaro|reb|6.5": {
-   "bovada": {
-    "over": 205,
-    "under": -280
-   }
-  },
-  "paul george|ast|2.5": {
-   "bovada": {
-    "over": -240,
-    "under": 175
-   }
-  },
-  "paul george|ast|3.5": {
-   "betmgm": {
-    "over": 120,
-    "under": -160
-   },
-   "betonlineag": {
-    "over": 109,
-    "under": -141
-   },
-   "betrivers": {
-    "over": 116,
-    "under": -157
-   },
-   "bovada": {
-    "over": 105,
-    "under": -135
-   },
-   "draftkings": {
-    "over": 102,
-    "under": -134
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -128
-   },
-   "pinnacle": {
-    "over": 110,
-    "under": -146
-   }
-  },
-  "paul george|pts|14.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "paul george|pts|15.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "paul george|pts|16.5": {
-   "bovada": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "paul george|pts|17.5": {
-   "betonlineag": {
-    "over": -127,
-    "under": -102
-   },
-   "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -121,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -130,
-    "under": 102
-   }
-  },
-  "paul george|pts|18.5": {
-   "betmgm": {
-    "over": -125,
-    "under": -105
-   },
-   "betrivers": {
-    "over": -120,
-    "under": -113
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "pinnacle": {
-    "over": -118,
-    "under": -112
-   }
-  },
-  "paul george|pts|19.5": {
-   "bovada": {
-    "over": 125,
-    "under": -165
-   }
-  },
-  "paul george|pts|20.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "paul george|reb|3.5": {
-   "bovada": {
-    "over": -210,
-    "under": 155
-   }
-  },
-  "paul george|reb|4.5": {
-   "betmgm": {
-    "over": -115,
-    "under": -115
-   },
-   "betonlineag": {
-    "over": -106,
-    "under": -122
-   },
-   "betrivers": {
-    "over": -124,
-    "under": -109
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": -114,
-    "under": -115
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   },
-   "pinnacle": {
-    "over": -104,
-    "under": -127
-   }
-  },
-  "paul george|reb|5.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "payton pritchard|ast|3.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "payton pritchard|ast|4.5": {
-   "betmgm": {
-    "over": 100,
-    "under": -135
-   },
-   "betonlineag": {
-    "over": -101,
-    "under": -128
-   },
-   "betrivers": {
-    "over": -113,
-    "under": -120
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": 101,
-    "under": -133
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": -108,
-    "under": -118
-   },
-   "pinnacle": {
-    "over": -108,
-    "under": -123
-   }
-  },
-  "payton pritchard|ast|5.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "payton pritchard|pts|11.5": {
-   "bovada": {
-    "over": -260,
-    "under": 190
-   }
-  },
-  "payton pritchard|pts|12.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "payton pritchard|pts|13.5": {
-   "bovada": {
-    "over": -145,
-    "under": 110
-   }
-  },
-  "payton pritchard|pts|14.5": {
-   "betmgm": {
-    "over": -110,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -102,
-    "under": -127
-   },
-   "betrivers": {
-    "over": -113,
-    "under": -120
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -108,
-    "under": -118
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 102,
-    "under": -130
-   },
-   "pinnacle": {
-    "over": 105,
-    "under": -140
-   }
-  },
-  "payton pritchard|pts|15.5": {
-   "bovada": {
-    "over": 115,
-    "under": -150
-   }
-  },
-  "payton pritchard|pts|16.5": {
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "payton pritchard|pts|17.5": {
-   "bovada": {
-    "over": 185,
-    "under": -250
-   }
-  },
-  "payton pritchard|reb|2.5": {
-   "betmgm": {
-    "over": -150,
-    "under": 110
-   },
-   "betonlineag": {
-    "over": -127,
-    "under": -102
-   },
-   "betrivers": {
-    "over": -132,
-    "under": -103
-   },
-   "bovada": {
-    "over": -115,
-    "under": -115
-   },
-   "draftkings": {
-    "over": -114,
-    "under": -116
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -122,
-    "under": -104
-   },
-   "pinnacle": {
-    "over": -140,
-    "under": 106
-   }
-  },
-  "payton pritchard|reb|3.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "peyton watson|ast|1.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -140
-   },
-   "betonlineag": {
-    "over": 117,
-    "under": -152
-   },
-   "bovada": {
-    "over": 120,
-    "under": -160
-   },
-   "draftkings": {
-    "over": 118,
-    "under": -156
-   },
-   "espnbet": {
-    "over": 110,
-    "under": -145
-   }
-  },
-  "peyton watson|pts|10.5": {
-   "betrivers": {
-    "over": -107,
-    "under": -127
-   },
-   "bovada": {
-    "over": 115,
-    "under": -150
-   },
-   "pinnacle": {
-    "over": 108,
-    "under": -143
-   }
-  },
-  "peyton watson|pts|11.5": {
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "peyton watson|pts|12.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "peyton watson|pts|7.5": {
-   "bovada": {
-    "over": -240,
-    "under": 175
-   }
-  },
-  "peyton watson|pts|8.5": {
-   "bovada": {
-    "over": -165,
-    "under": 125
-   }
-  },
-  "peyton watson|pts|9.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "betonlineag": {
-    "over": -119,
-    "under": -109
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -115,
-    "under": -110
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -113,
-    "under": -113
-   }
-  },
-  "peyton watson|reb|3.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "betonlineag": {
-    "over": -130,
-    "under": 100
-   },
-   "betrivers": {
-    "over": -148,
-    "under": 107
-   },
-   "bovada": {
-    "over": -135,
-    "under": 105
-   },
-   "draftkings": {
-    "over": -134,
-    "under": 101
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -128,
-    "under": 100
-   }
-  },
-  "peyton watson|reb|4.5": {
-   "bovada": {
-    "over": 150,
-    "under": -200
-   }
-  },
-  "rj barrett|ast|3.5": {
-   "bovada": {
-    "over": -230,
-    "under": 170
-   }
-  },
-  "rj barrett|ast|4.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": 102,
-    "under": -132
-   },
-   "betrivers": {
-    "over": 106,
-    "under": -143
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -106,
-    "under": -124
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
-   },
-   "fanduel": {
-    "over": 116,
-    "under": -148
-   },
-   "pinnacle": {
-    "over": 102,
-    "under": -135
-   }
-  },
-  "rj barrett|ast|5.5": {
-   "bovada": {
-    "over": 190,
-    "under": -260
-   }
-  },
-  "rj barrett|fg3m|1.5": {
-   "betmgm": {
-    "over": -111,
-    "under": -120
-   },
-   "betonlineag": {
-    "over": -123,
-    "under": -104
-   },
-   "betrivers": {
-    "over": -132,
-    "under": -103
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
-   },
-   "draftkings": {
-    "over": -121,
-    "under": -109
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   },
-   "fanduel": {
-    "over": -130,
-    "under": 102
-   },
-   "pinnacle": {
-    "over": -132,
-    "under": 100
-   }
-  },
-  "rj barrett|reb|4.5": {
-   "bovada": {
-    "over": -295,
-    "under": 215
-   }
-  },
-  "rj barrett|reb|5.5": {
-   "betmgm": {
-    "over": -130,
-    "under": -105
-   },
-   "betonlineag": {
-    "over": -143,
-    "under": 110
    },
    "bovada": {
     "over": -145,
@@ -6949,42 +1762,28 @@
     "under": 108
    },
    "espnbet": {
-    "over": -130,
-    "under": 100
+    "over": -145,
+    "under": 110
    },
    "fanduel": {
-    "over": -125,
-    "under": -102
+    "over": -146,
+    "under": 114
    },
    "pinnacle": {
-    "over": -141,
-    "under": 107
+    "over": -152,
+    "under": 114
    }
   },
-  "rj barrett|reb|6.5": {
-   "betrivers": {
-    "over": 108,
-    "under": -148
-   },
+  "bennett stirtz|fg3m|2.5": {
    "bovada": {
-    "over": 120,
-    "under": -160
+    "over": 210,
+    "under": -290
    }
   },
-  "rudy gobert|ast|1.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "rudy gobert|ast|2.5": {
-   "betmgm": {
-    "over": 135,
-    "under": -185
-   },
+  "bobby portis|fg3m|1.5": {
    "betonlineag": {
-    "over": 139,
-    "under": -182
+    "over": 128,
+    "under": -167
    },
    "betrivers": {
     "over": 138,
@@ -6995,32 +1794,144 @@
     "under": -180
    },
    "draftkings": {
-    "over": 136,
-    "under": -181
+    "over": 133,
+    "under": -176
    },
    "espnbet": {
+    "over": 120,
+    "under": -160
+   },
+   "fanduel": {
+    "over": 124,
+    "under": -158
+   },
+   "pinnacle": {
+    "over": 120,
+    "under": -160
+   }
+  },
+  "brandon ingram|ast|3.5": {
+   "betmgm": {
+    "over": -135,
+    "under": 100
+   },
+   "betonlineag": {
+    "over": -141,
+    "under": 109
+   },
+   "betrivers": {
+    "over": -157,
+    "under": 115
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -147,
+    "under": 112
+   },
+   "espnbet": {
+    "over": -140,
+    "under": 105
+   },
+   "fanduel": {
+    "over": -136,
+    "under": 106
+   },
+   "pinnacle": {
+    "over": -145,
+    "under": 109
+   }
+  },
+  "brandon ingram|ast|4.5": {
+   "bovada": {
+    "over": 150,
+    "under": -200
+   }
+  },
+  "brayden burries|ast|3.5": {
+   "betmgm": {
+    "over": -140,
+    "under": 105
+   },
+   "betonlineag": {
+    "over": -145,
+    "under": 112
+   },
+   "betrivers": {
+    "over": -136,
+    "under": 100
+   },
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "draftkings": {
+    "over": -154,
+    "under": 117
+   },
+   "espnbet": {
+    "over": -165,
+    "under": 125
+   },
+   "pinnacle": {
+    "over": -138,
+    "under": 104
+   }
+  },
+  "brayden burries|ast|4.5": {
+   "bovada": {
     "over": 135,
     "under": -180
    }
   },
-  "ryan dunn|pts|3.5": {
+  "brayden burries|fg3m|1.5": {
+   "betmgm": {
+    "over": 100,
+    "under": -135
+   },
+   "betonlineag": {
+    "over": -103,
+    "under": -125
+   },
+   "betrivers": {
+    "over": -106,
+    "under": -129
+   },
    "bovada": {
-    "over": -180,
-    "under": 135
+    "over": -115,
+    "under": -115
+   },
+   "draftkings": {
+    "over": -113,
+    "under": -117
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 100,
+    "under": -128
+   },
+   "pinnacle": {
+    "over": 100,
+    "under": -132
    }
   },
-  "ryan dunn|pts|4.5": {
+  "caleb martin|fg3m|1.5": {
    "betmgm": {
-    "over": -120,
-    "under": -110
+    "over": -135,
+    "under": 100
    },
    "betonlineag": {
     "over": -111,
     "under": -116
    },
    "betrivers": {
-    "over": -109,
-    "under": -124
+    "over": -127,
+    "under": -108
    },
    "bovada": {
     "over": -110,
@@ -7028,47 +1939,1641 @@
    },
    "draftkings": {
     "over": -108,
-    "under": -118
+    "under": -122
    },
    "espnbet": {
     "over": -115,
     "under": -115
    },
    "fanduel": {
-    "over": -113,
-    "under": -113
+    "over": -111,
+    "under": -115
+   },
+   "pinnacle": {
+    "over": -108,
+    "under": -123
    }
   },
-  "ryan dunn|pts|5.5": {
+  "caleb wilson|ast|1.5": {
+   "betonlineag": {
+    "over": -102,
+    "under": -127
+   },
+   "betrivers": {
+    "over": -118,
+    "under": -115
+   },
    "bovada": {
+    "over": -105,
+    "under": -125
+   },
+   "draftkings": {
+    "over": -105,
+    "under": -125
+   },
+   "espnbet": {
+    "over": -115,
+    "under": -115
+   }
+  },
+  "caleb wilson|reb|3.5": {
+   "bovada": {
+    "over": -280,
+    "under": 205
+   }
+  },
+  "caleb wilson|reb|4.5": {
+   "betmgm": {
+    "over": -125,
+    "under": -105
+   },
+   "betonlineag": {
+    "over": -122,
+    "under": -106
+   },
+   "bovada": {
+    "over": -130,
+    "under": 100
+   },
+   "draftkings": {
+    "over": -130,
+    "under": -101
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -115,
+    "under": -111
+   },
+   "pinnacle": {
+    "over": -120,
+    "under": -110
+   }
+  },
+  "caleb wilson|reb|5.5": {
+   "betrivers": {
+    "over": 123,
+    "under": -167
+   },
+   "bovada": {
+    "over": 145,
+    "under": -190
+   }
+  },
+  "cj mccollum|ast|2.5": {
+   "betmgm": {
+    "over": -160,
+    "under": 120
+   },
+   "betonlineag": {
+    "over": -164,
+    "under": 126
+   },
+   "betrivers": {
+    "over": -155,
+    "under": 114
+   },
+   "bovada": {
+    "over": -170,
+    "under": 130
+   },
+   "draftkings": {
+    "over": -172,
+    "under": 130
+   },
+   "espnbet": {
+    "over": -165,
+    "under": 125
+   },
+   "fanduel": {
+    "over": -154,
+    "under": 120
+   }
+  },
+  "cj mccollum|ast|3.5": {
+   "bovada": {
+    "over": 140,
+    "under": -185
+   }
+  },
+  "cj mccollum|reb|2.5": {
+   "betonlineag": {
+    "over": 136,
+    "under": -179
+   },
+   "espnbet": {
     "over": 135,
+    "under": -180
+   },
+   "fanduel": {
+    "over": 140,
     "under": -180
    }
   },
-  "ryan dunn|pts|6.5": {
+  "cooper flagg|fg3m|1.5": {
+   "betmgm": {
+    "over": -125,
+    "under": -105
+   },
+   "betonlineag": {
+    "over": -123,
+    "under": -104
+   },
+   "betrivers": {
+    "over": -115,
+    "under": -117
+   },
+   "bovada": {
+    "over": -130,
+    "under": 100
+   },
+   "draftkings": {
+    "over": -130,
+    "under": -101
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -122,
+    "under": -104
+   },
+   "pinnacle": {
+    "over": -120,
+    "under": -110
+   }
+  },
+  "damian lillard|fg3m|2.5": {
+   "betmgm": {
+    "over": 100,
+    "under": -135
+   },
+   "betonlineag": {
+    "over": 102,
+    "under": -132
+   },
+   "betrivers": {
+    "over": 100,
+    "under": -136
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": 101,
+    "under": -133
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -112,
+    "under": -118
+   },
+   "pinnacle": {
+    "over": 108,
+    "under": -143
+   }
+  },
+  "damian lillard|reb|1.5": {
+   "bovada": {
+    "over": -275,
+    "under": 200
+   }
+  },
+  "damian lillard|reb|2.5": {
+   "betmgm": {
+    "over": 110,
+    "under": -150
+   },
+   "betonlineag": {
+    "over": 112,
+    "under": -145
+   },
+   "betrivers": {
+    "over": 108,
+    "under": -148
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 103,
+    "under": -136
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   },
+   "fanduel": {
+    "over": 118,
+    "under": -158
+   }
+  },
+  "daniel gafford|fg3m|0.5": {
+   "betonlineag": {
+    "over": 190,
+    "under": -256
+   },
+   "bovada": {
+    "over": 190,
+    "under": -260
+   },
+   "draftkings": {
+    "over": 192,
+    "under": -258
+   },
+   "espnbet": {
+    "over": 210,
+    "under": -285
+   }
+  },
+  "danny wolf|fg3m|1.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": -102,
+    "under": -127
+   },
+   "betrivers": {
+    "over": -103,
+    "under": -132
+   },
+   "bovada": {
+    "over": -110,
+    "under": -120
+   },
+   "draftkings": {
+    "over": -110,
+    "under": -120
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -102,
+    "under": -130
+   },
+   "pinnacle": {
+    "over": -102,
+    "under": -130
+   }
+  },
+  "danny wolf|reb|4.5": {
+   "bovada": {
+    "over": -165,
+    "under": 125
+   }
+  },
+  "danny wolf|reb|5.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": 112,
+    "under": -145
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 113,
+    "under": -149
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   },
+   "fanduel": {
+    "over": 106,
+    "under": -140
+   },
+   "pinnacle": {
+    "over": 104,
+    "under": -138
+   }
+  },
+  "danny wolf|reb|6.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "darius acuff|ast|6.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "pinnacle": {
+    "over": -140,
+    "under": 106
+   }
+  },
+  "darius acuff|ast|7.5": {
+   "betonlineag": {
+    "over": 120,
+    "under": -156
+   },
+   "betrivers": {
+    "over": 110,
+    "under": -150
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 115,
+    "under": -152
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -150
+   },
+   "fanduel": {
+    "over": 120,
+    "under": -160
+   }
+  },
+  "darius acuff|ast|8.5": {
    "bovada": {
     "over": 200,
     "under": -275
    }
   },
-  "ryan dunn|reb|3.5": {
+  "davion mitchell|fg3m|1.5": {
    "betmgm": {
-    "over": -165,
-    "under": 125
+    "over": -115,
+    "under": -115
+   },
+   "betonlineag": {
+    "over": -103,
+    "under": -125
+   },
+   "betrivers": {
+    "over": -103,
+    "under": -132
    },
    "bovada": {
-    "over": -200,
-    "under": 150
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -102,
+    "under": -129
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -104,
+    "under": -122
+   },
+   "pinnacle": {
+    "over": -106,
+    "under": -125
    }
   },
-  "ryan dunn|reb|4.5": {
+  "dayron sharpe|reb|6.5": {
+   "bovada": {
+    "over": -240,
+    "under": 175
+   }
+  },
+  "dayron sharpe|reb|7.5": {
+   "bovada": {
+    "over": -135,
+    "under": 105
+   },
+   "draftkings": {
+    "over": -139,
+    "under": 106
+   }
+  },
+  "dayron sharpe|reb|8.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": 100,
+    "under": -130
+   },
+   "betrivers": {
+    "over": -115,
+    "under": -117
+   },
+   "bovada": {
+    "over": 120,
+    "under": -160
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 100,
+    "under": -132
+   },
+   "pinnacle": {
+    "over": -101,
+    "under": -132
+   }
+  },
+  "deandre hunter|ast|1.5": {
+   "betmgm": {
+    "over": -155,
+    "under": 115
+   },
+   "betonlineag": {
+    "over": -143,
+    "under": 110
+   },
+   "betrivers": {
+    "over": -148,
+    "under": 108
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -147,
+    "under": 111
+   },
+   "espnbet": {
+    "over": -145,
+    "under": 110
+   }
+  },
+  "deandre hunter|ast|2.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "deni avdija|fg3m|1.5": {
+   "betmgm": {
+    "over": -125,
+    "under": -105
+   },
+   "betonlineag": {
+    "over": -128,
+    "under": -101
+   },
+   "betrivers": {
+    "over": -124,
+    "under": -109
+   },
+   "bovada": {
+    "over": -135,
+    "under": 105
+   },
+   "draftkings": {
+    "over": -135,
+    "under": 103
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   },
+   "pinnacle": {
+    "over": -120,
+    "under": -110
+   }
+  },
+  "deni avdija|reb|6.5": {
+   "bovada": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "deni avdija|reb|7.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
    "betonlineag": {
     "over": 107,
     "under": -139
    },
    "betrivers": {
+    "over": 110,
+    "under": -150
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": 101,
+    "under": -133
+   },
+   "espnbet": {
+    "over": 105,
+    "under": -140
+   },
+   "fanduel": {
+    "over": 114,
+    "under": -152
+   },
+   "pinnacle": {
+    "over": 110,
+    "under": -146
+   }
+  },
+  "deni avdija|reb|8.5": {
+   "bovada": {
+    "over": 165,
+    "under": -220
+   }
+  },
+  "domantas sabonis|ast|3.5": {
+   "betmgm": {
+    "over": -125,
+    "under": -105
+   },
+   "betonlineag": {
+    "over": -123,
+    "under": -104
+   },
+   "betrivers": {
+    "over": -136,
+    "under": 100
+   },
+   "bovada": {
+    "over": -125,
+    "under": -105
+   },
+   "draftkings": {
+    "over": -126,
+    "under": -104
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   },
+   "pinnacle": {
+    "over": -123,
+    "under": -107
+   }
+  },
+  "domantas sabonis|ast|4.5": {
+   "bovada": {
+    "over": 170,
+    "under": -230
+   }
+  },
+  "donovan clingan|fg3m|0.5": {
+   "betonlineag": {
+    "over": -135,
+    "under": 105
+   },
+   "betrivers": {
+    "over": -148,
+    "under": 107
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -141,
+    "under": 107
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   }
+  },
+  "donovan clingan|reb|10.5": {
+   "betonlineag": {
+    "over": 112,
+    "under": -145
+   },
+   "betrivers": {
+    "over": 112,
+    "under": -152
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 106,
+    "under": -140
+   },
+   "fanduel": {
+    "over": 110,
+    "under": -146
+   },
+   "pinnacle": {
+    "over": 118,
+    "under": -157
+   }
+  },
+  "donovan clingan|reb|8.5": {
+   "bovada": {
+    "over": -250,
+    "under": 185
+   }
+  },
+  "donovan clingan|reb|9.5": {
+   "bovada": {
+    "over": -150,
+    "under": 115
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   }
+  },
+  "dyson daniels|ast|5.5": {
+   "betmgm": {
+    "over": -140,
+    "under": 105
+   },
+   "betonlineag": {
+    "over": -135,
+    "under": 105
+   },
+   "bovada": {
+    "over": -165,
+    "under": 125
+   },
+   "espnbet": {
+    "over": -145,
+    "under": 110
+   },
+   "fanduel": {
+    "over": -136,
+    "under": 106
+   },
+   "pinnacle": {
+    "over": -141,
+    "under": 106
+   }
+  },
+  "dyson daniels|ast|6.5": {
+   "betrivers": {
+    "over": 115,
+    "under": -157
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 101,
+    "under": -133
+   }
+  },
+  "dyson daniels|ast|7.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "dyson daniels|reb|7.5": {
+   "bovada": {
+    "over": -180,
+    "under": 135
+   }
+  },
+  "dyson daniels|reb|8.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": -102,
+    "under": -127
+   },
+   "betrivers": {
+    "over": -110,
+    "under": -122
+   },
+   "bovada": {
+    "over": -105,
+    "under": -125
+   },
+   "draftkings": {
+    "over": -107,
+    "under": -123
+   },
+   "espnbet": {
+    "over": -110,
+    "under": -120
+   },
+   "fanduel": {
+    "over": -111,
+    "under": -115
+   },
+   "pinnacle": {
+    "over": -104,
+    "under": -127
+   }
+  },
+  "dyson daniels|reb|9.5": {
+   "bovada": {
+    "over": 155,
+    "under": -210
+   }
+  },
+  "egor demin|fg3m|1.5": {
+   "betonlineag": {
+    "over": -154,
+    "under": 118
+   },
+   "betrivers": {
+    "over": -157,
+    "under": 114
+   },
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "draftkings": {
+    "over": -160,
+    "under": 122
+   },
+   "espnbet": {
+    "over": -160,
+    "under": 120
+   },
+   "fanduel": {
+    "over": -154,
+    "under": 116
+   },
+   "pinnacle": {
+    "over": -158,
+    "under": 118
+   }
+  },
+  "egor demin|fg3m|2.5": {
+   "bovada": {
+    "over": 190,
+    "under": -260
+   }
+  },
+  "egor demin|reb|1.5": {
+   "betonlineag": {
+    "over": -200,
+    "under": 152
+   },
+   "fanduel": {
+    "over": -200,
+    "under": 148
+   }
+  },
+  "egor demin|reb|2.5": {
+   "betrivers": {
+    "over": 138,
+    "under": -190
+   },
+   "espnbet": {
+    "over": 140,
+    "under": -190
+   }
+  },
+  "fred vanvleet|reb|1.5": {
+   "bovada": {
+    "over": -275,
+    "under": 200
+   }
+  },
+  "fred vanvleet|reb|2.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": 102,
+    "under": -132
+   },
+   "betrivers": {
+    "over": -114,
+    "under": -118
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 105,
+    "under": -138
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -102,
+    "under": -130
+   }
+  },
+  "giannis antetokounmpo|fg3m|0.5": {
+   "betonlineag": {
+    "over": -116,
+    "under": -111
+   },
+   "bovada": {
+    "over": -120,
+    "under": -110
+   },
+   "draftkings": {
+    "over": -118,
+    "under": -112
+   },
+   "espnbet": {
+    "over": -120,
+    "under": -110
+   }
+  },
+  "isaac okoro|ast|1.5": {
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   }
+  },
+  "isaac okoro|reb|2.5": {
+   "betonlineag": {
+    "over": -119,
+    "under": -109
+   },
+   "betrivers": {
+    "over": -130,
+    "under": -104
+   },
+   "bovada": {
+    "over": -120,
+    "under": -110
+   },
+   "draftkings": {
+    "over": -118,
+    "under": -112
+   },
+   "espnbet": {
+    "over": -120,
+    "under": -110
+   },
+   "fanduel": {
+    "over": -122,
+    "under": -104
+   }
+  },
+  "isaac okoro|reb|3.5": {
+   "bovada": {
+    "over": 190,
+    "under": -260
+   }
+  },
+  "isaiah hartenstein|ast|2.5": {
+   "bovada": {
+    "over": -275,
+    "under": 200
+   }
+  },
+  "isaiah hartenstein|ast|3.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": -102,
+    "under": -127
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": -110,
+    "under": -120
+   },
+   "draftkings": {
+    "over": -110,
+    "under": -120
+   },
+   "espnbet": {
+    "over": -110,
+    "under": -120
+   },
+   "fanduel": {
+    "over": -108,
+    "under": -118
+   },
+   "pinnacle": {
+    "over": -104,
+    "under": -128
+   }
+  },
+  "isaiah hartenstein|ast|4.5": {
+   "bovada": {
+    "over": 200,
+    "under": -275
+   }
+  },
+  "ivica zubac|ast|1.5": {
+   "betrivers": {
+    "over": -180,
+    "under": 130
+   },
+   "espnbet": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "ja morant|fg3m|1.5": {
+   "betmgm": {
+    "over": -110,
+    "under": -120
+   },
+   "betonlineag": {
+    "over": 102,
+    "under": -132
+   },
+   "betrivers": {
+    "over": 108,
+    "under": -148
+   },
+   "bovada": {
+    "over": 110,
+    "under": -145
+   },
+   "draftkings": {
+    "over": 110,
+    "under": -145
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -102,
+    "under": -130
+   },
+   "pinnacle": {
+    "over": -102,
+    "under": -130
+   }
+  },
+  "ja morant|reb|2.5": {
+   "bovada": {
+    "over": -185,
+    "under": 140
+   }
+  },
+  "ja morant|reb|3.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -145
+   },
+   "betonlineag": {
+    "over": 122,
+    "under": -159
+   },
+   "betrivers": {
+    "over": 125,
+    "under": -175
+   },
+   "bovada": {
+    "over": 125,
+    "under": -165
+   },
+   "draftkings": {
+    "over": 126,
+    "under": -167
+   },
+   "espnbet": {
+    "over": 125,
+    "under": -165
+   },
+   "fanduel": {
+    "over": 130,
+    "under": -174
+   }
+  },
+  "jabari smith|reb|4.5": {
+   "bovada": {
+    "over": -190,
+    "under": 145
+   }
+  },
+  "jabari smith|reb|5.5": {
+   "betmgm": {
+    "over": -111,
+    "under": -118
+   },
+   "betonlineag": {
+    "over": -108,
+    "under": -120
+   },
+   "betrivers": {
+    "over": -118,
+    "under": -114
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -102,
+    "under": -129
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -120,
+    "under": -110
+   },
+   "pinnacle": {
     "over": -112,
-    "under": -121
+    "under": -118
+   }
+  },
+  "jabari smith|reb|6.5": {
+   "bovada": {
+    "over": 175,
+    "under": -240
+   }
+  },
+  "jake laravia|reb|3.5": {
+   "betmgm": {
+    "over": -165,
+    "under": 125
+   },
+   "bovada": {
+    "over": -180,
+    "under": 135
+   },
+   "espnbet": {
+    "over": -150,
+    "under": 115
+   },
+   "fanduel": {
+    "over": -154,
+    "under": 116
+   }
+  },
+  "jake laravia|reb|4.5": {
+   "betonlineag": {
+    "over": 117,
+    "under": -152
+   },
+   "betrivers": {
+    "over": 128,
+    "under": -175
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 116,
+    "under": -153
+   }
+  },
+  "jared mccain|ast|1.5": {
+   "betrivers": {
+    "over": -190,
+    "under": 138
+   },
+   "bovada": {
+    "over": -230,
+    "under": 170
+   }
+  },
+  "jared mccain|ast|2.5": {
+   "betonlineag": {
+    "over": 132,
+    "under": -172
+   },
+   "bovada": {
+    "over": 130,
+    "under": -170
+   },
+   "draftkings": {
+    "over": 132,
+    "under": -174
+   },
+   "espnbet": {
+    "over": 130,
+    "under": -170
+   }
+  },
+  "jared mccain|fg3m|2.5": {
+   "betmgm": {
+    "over": -145,
+    "under": 105
+   },
+   "betonlineag": {
+    "over": -147,
+    "under": 114
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -144,
+    "under": 109
+   },
+   "espnbet": {
+    "over": -160,
+    "under": 120
+   },
+   "fanduel": {
+    "over": -156,
+    "under": 122
+   },
+   "pinnacle": {
+    "over": -159,
+    "under": 119
+   }
+  },
+  "jared mccain|fg3m|3.5": {
+   "betrivers": {
+    "over": 120,
+    "under": -165
+   },
+   "bovada": {
+    "over": 170,
+    "under": -230
+   }
+  },
+  "joel embiid|ast|3.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "betonlineag": {
+    "over": -147,
+    "under": 113
+   },
+   "betrivers": {
+    "over": -139,
+    "under": 102
+   },
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "draftkings": {
+    "over": -160,
+    "under": 121
+   },
+   "espnbet": {
+    "over": -140,
+    "under": 105
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   },
+   "pinnacle": {
+    "over": -146,
+    "under": 110
+   }
+  },
+  "joel embiid|ast|4.5": {
+   "bovada": {
+    "over": 135,
+    "under": -180
+   }
+  },
+  "josh giddey|ast|7.5": {
+   "bovada": {
+    "over": -165,
+    "under": 125
+   }
+  },
+  "josh giddey|ast|8.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": 104,
+    "under": -135
+   },
+   "betrivers": {
+    "over": -113,
+    "under": -120
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 105,
+    "under": -138
+   },
+   "espnbet": {
+    "over": 105,
+    "under": -140
+   },
+   "fanduel": {
+    "over": 100,
+    "under": -128
+   },
+   "pinnacle": {
+    "over": 101,
+    "under": -134
+   }
+  },
+  "josh giddey|ast|9.5": {
+   "bovada": {
+    "over": 175,
+    "under": -240
+   }
+  },
+  "josh giddey|reb|6.5": {
+   "bovada": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "josh giddey|reb|7.5": {
+   "betmgm": {
+    "over": 100,
+    "under": -135
+   },
+   "betonlineag": {
+    "over": 104,
+    "under": -135
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -102,
+    "under": -129
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -150
+   },
+   "fanduel": {
+    "over": 108,
+    "under": -138
+   },
+   "pinnacle": {
+    "over": 106,
+    "under": -141
+   }
+  },
+  "josh giddey|reb|8.5": {
+   "bovada": {
+    "over": 165,
+    "under": -220
+   }
+  },
+  "jrue holiday|fg3m|1.5": {
+   "betonlineag": {
+    "over": -192,
+    "under": 147
+   },
+   "bovada": {
+    "over": -185,
+    "under": 140
+   },
+   "draftkings": {
+    "over": -185,
+    "under": 140
+   },
+   "espnbet": {
+    "over": -190,
+    "under": 140
+   },
+   "fanduel": {
+    "over": -192,
+    "under": 142
+   }
+  },
+  "jrue holiday|fg3m|2.5": {
+   "bovada": {
+    "over": 165,
+    "under": -220
+   }
+  },
+  "jrue holiday|reb|3.5": {
+   "betonlineag": {
+    "over": -164,
+    "under": 125
+   },
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "draftkings": {
+    "over": -157,
+    "under": 119
+   },
+   "espnbet": {
+    "over": -145,
+    "under": 110
+   }
+  },
+  "jrue holiday|reb|4.5": {
+   "bovada": {
+    "over": 130,
+    "under": -170
+   },
+   "fanduel": {
+    "over": 134,
+    "under": -180
+   }
+  },
+  "julius randle|fg3m|1.5": {
+   "betmgm": {
+    "over": -120,
+    "under": -110
+   },
+   "betonlineag": {
+    "over": -114,
+    "under": -114
+   },
+   "betrivers": {
+    "over": -120,
+    "under": -113
+   },
+   "bovada": {
+    "over": -115,
+    "under": -115
+   },
+   "draftkings": {
+    "over": -114,
+    "under": -115
+   },
+   "espnbet": {
+    "over": -110,
+    "under": -120
+   },
+   "fanduel": {
+    "over": -108,
+    "under": -122
+   },
+   "pinnacle": {
+    "over": -114,
+    "under": -116
+   }
+  },
+  "julius randle|reb|5.5": {
+   "bovada": {
+    "over": -230,
+    "under": 170
+   }
+  },
+  "julius randle|reb|6.5": {
+   "betmgm": {
+    "over": -135,
+    "under": 100
+   },
+   "betonlineag": {
+    "over": -125,
+    "under": -103
+   },
+   "betrivers": {
+    "over": -132,
+    "under": -103
+   },
+   "bovada": {
+    "over": -125,
+    "under": -105
+   },
+   "draftkings": {
+    "over": -123,
+    "under": -107
+   },
+   "espnbet": {
+    "over": -140,
+    "under": 105
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   },
+   "pinnacle": {
+    "over": -129,
+    "under": -102
+   }
+  },
+  "julius randle|reb|7.5": {
+   "bovada": {
+    "over": 140,
+    "under": -185
+   }
+  },
+  "kasparas jakucionis|ast|2.5": {
+   "bovada": {
+    "over": -200,
+    "under": 150
+   }
+  },
+  "kasparas jakucionis|ast|3.5": {
+   "betonlineag": {
+    "over": 126,
+    "under": -164
+   },
+   "bovada": {
+    "over": 125,
+    "under": -165
+   },
+   "draftkings": {
+    "over": 123,
+    "under": -163
+   }
+  },
+  "kasparas jakucionis|fg3m|1.5": {
+   "betonlineag": {
+    "over": 136,
+    "under": -179
+   },
+   "bovada": {
+    "over": 135,
+    "under": -180
+   },
+   "draftkings": {
+    "over": 135,
+    "under": -179
+   }
+  },
+  "keaton wagler|ast|2.5": {
+   "bovada": {
+    "over": -200,
+    "under": 150
+   }
+  },
+  "keaton wagler|ast|3.5": {
+   "betmgm": {
+    "over": 110,
+    "under": -150
+   },
+   "betonlineag": {
+    "over": 118,
+    "under": -154
+   },
+   "betrivers": {
+    "over": 117,
+    "under": -159
+   },
+   "bovada": {
+    "over": 120,
+    "under": -160
+   },
+   "draftkings": {
+    "over": 120,
+    "under": -159
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -150
+   },
+   "fanduel": {
+    "over": 116,
+    "under": -148
+   }
+  },
+  "kelel ware|ast|1.5": {
+   "betonlineag": {
+    "over": -115,
+    "under": -112
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": -115,
+    "under": -115
+   },
+   "draftkings": {
+    "over": -114,
+    "under": -115
+   },
+   "espnbet": {
+    "over": 105,
+    "under": -140
+   }
+  },
+  "kelel ware|fg3m|1.5": {
+   "betmgm": {
+    "over": 100,
+    "under": -135
+   },
+   "betonlineag": {
+    "over": 103,
+    "under": -133
+   },
+   "betrivers": {
+    "over": 104,
+    "under": -141
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 102,
+    "under": -135
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -160
+   },
+   "fanduel": {
+    "over": 102,
+    "under": -130
+   },
+   "pinnacle": {
+    "over": 101,
+    "under": -133
+   }
+  },
+  "kenrich williams|ast|1.5": {
+   "betmgm": {
+    "over": -185,
+    "under": 135
+   },
+   "betonlineag": {
+    "over": -172,
+    "under": 132
+   },
+   "betrivers": {
+    "over": -186,
+    "under": 135
+   },
+   "bovada": {
+    "over": -170,
+    "under": 130
+   },
+   "draftkings": {
+    "over": -171,
+    "under": 129
+   },
+   "espnbet": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "kenrich williams|ast|2.5": {
+   "bovada": {
+    "over": 170,
+    "under": -230
+   }
+  },
+  "kenrich williams|fg3m|1.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": 104,
+    "under": -135
+   },
+   "betrivers": {
+    "over": -103,
+    "under": -132
    },
    "bovada": {
     "over": 105,
@@ -7083,362 +3588,300 @@
     "under": -130
    },
    "fanduel": {
-    "over": 112,
-    "under": -142
-   }
-  },
-  "ryan dunn|reb|5.5": {
-   "bovada": {
-    "over": 200,
-    "under": -275
-   }
-  },
-  "saddiq bey|fg3m|1.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -140
-   },
-   "betonlineag": {
-    "over": 102,
-    "under": -132
-   },
-   "betrivers": {
-    "over": -120,
-    "under": -113
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": 100,
-    "under": -131
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": 100,
-    "under": -128
+    "over": 106,
+    "under": -136
    },
    "pinnacle": {
-    "over": -109,
-    "under": -122
+    "over": 104,
+    "under": -138
    }
   },
-  "saddiq bey|reb|2.5": {
+  "kevin durant|reb|3.5": {
    "bovada": {
-    "over": -220,
-    "under": 165
+    "over": -180,
+    "under": 135
+   },
+   "espnbet": {
+    "over": -165,
+    "under": 125
    }
   },
-  "saddiq bey|reb|3.5": {
+  "kevin durant|reb|4.5": {
    "betmgm": {
-    "over": 110,
-    "under": -150
+    "over": 115,
+    "under": -155
    },
    "betonlineag": {
     "over": 118,
     "under": -154
    },
    "betrivers": {
+    "over": 107,
+    "under": -148
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 114,
+    "under": -151
+   },
+   "fanduel": {
+    "over": 118,
+    "under": -158
+   },
+   "pinnacle": {
+    "over": 114,
+    "under": -152
+   }
+  },
+  "kingston flemings|ast|4.5": {
+   "bovada": {
+    "over": -275,
+    "under": 200
+   }
+  },
+  "kingston flemings|ast|5.5": {
+   "betmgm": {
+    "over": -135,
+    "under": 100
+   },
+   "betonlineag": {
+    "over": -133,
+    "under": 103
+   },
+   "betrivers": {
+    "over": -152,
+    "under": 112
+   },
+   "bovada": {
+    "over": -130,
+    "under": 100
+   },
+   "draftkings": {
+    "over": -128,
+    "under": -102
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -128,
+    "under": 100
+   },
+   "pinnacle": {
+    "over": -145,
+    "under": 109
+   }
+  },
+  "kingston flemings|ast|6.5": {
+   "bovada": {
+    "over": 140,
+    "under": -185
+   }
+  },
+  "kingston flemings|reb|2.5": {
+   "bovada": {
+    "over": -230,
+    "under": 170
+   }
+  },
+  "kingston flemings|reb|3.5": {
+   "betmgm": {
+    "over": -115,
+    "under": -115
+   },
+   "betonlineag": {
+    "over": -102,
+    "under": -127
+   },
+   "betrivers": {
+    "over": -105,
+    "under": -129
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -101,
+    "under": -131
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 104,
+    "under": -132
+   }
+  },
+  "kingston flemings|reb|4.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "klay thompson|fg3m|2.5": {
+   "bovada": {
+    "over": -230,
+    "under": 170
+   }
+  },
+  "klay thompson|fg3m|3.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": 113,
+    "under": -147
+   },
+   "betrivers": {
     "over": 112,
     "under": -152
    },
    "bovada": {
-    "over": 105,
-    "under": -135
+    "over": 110,
+    "under": -145
    },
    "draftkings": {
-    "over": 104,
-    "under": -137
+    "over": 108,
+    "under": -143
    },
    "espnbet": {
-    "over": 115,
-    "under": -150
+    "over": 110,
+    "under": -145
    },
    "fanduel": {
     "over": 116,
     "under": -148
+   },
+   "pinnacle": {
+    "over": 116,
+    "under": -154
    }
   },
-  "saddiq bey|reb|4.5": {
+  "lebron james|ast|5.5": {
+   "bovada": {
+    "over": -160,
+    "under": 120
+   },
+   "draftkings": {
+    "over": -155,
+    "under": 118
+   }
+  },
+  "lebron james|ast|6.5": {
+   "betonlineag": {
+    "over": 112,
+    "under": -145
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": 120,
+    "under": -160
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   },
+   "fanduel": {
+    "over": 108,
+    "under": -144
+   },
+   "pinnacle": {
+    "over": 110,
+    "under": -146
+   }
+  },
+  "lebron james|ast|7.5": {
    "bovada": {
     "over": 215,
     "under": -295
    }
   },
-  "sam hauser|pts|4.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
+  "luguentz dort|ast|1.5": {
+   "betrivers": {
+    "over": -137,
+    "under": 102
+   },
+   "espnbet": {
+    "over": -140,
+    "under": 105
    }
   },
-  "sam hauser|pts|5.5": {
+  "luguentz dort|reb|3.5": {
    "betmgm": {
-    "over": -150,
-    "under": 110
+    "over": -155,
+    "under": 115
+   },
+   "betonlineag": {
+    "over": -137,
+    "under": 106
+   },
+   "betrivers": {
+    "over": -152,
+    "under": 112
+   },
+   "bovada": {
+    "over": -135,
+    "under": 105
+   },
+   "draftkings": {
+    "over": -134,
+    "under": 101
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   },
+   "fanduel": {
+    "over": -128,
+    "under": 100
+   }
+  },
+  "luguentz dort|reb|4.5": {
+   "bovada": {
+    "over": 150,
+    "under": -200
+   }
+  },
+  "luka doncic|reb|5.5": {
+   "betmgm": {
+    "over": -140,
+    "under": 105
    },
    "betonlineag": {
     "over": -132,
     "under": 102
    },
    "bovada": {
-    "over": -125,
-    "under": -105
-   },
-   "draftkings": {
-    "over": -120,
-    "under": -106
-   },
-   "espnbet": {
-    "over": -125,
-    "under": -105
-   }
-  },
-  "sam hauser|pts|6.5": {
-   "bovada": {
-    "over": 115,
-    "under": -150
-   }
-  },
-  "sam hauser|pts|7.5": {
-   "bovada": {
-    "over": 165,
-    "under": -220
-   }
-  },
-  "sam merrill|ast|1.5": {
-   "betmgm": {
-    "over": -175,
+    "over": -170,
     "under": 130
    },
-   "betonlineag": {
-    "over": -179,
-    "under": 137
-   },
-   "betrivers": {
-    "over": -190,
-    "under": 138
-   },
-   "bovada": {
-    "over": -185,
-    "under": 140
-   },
-   "draftkings": {
-    "over": -187,
-    "under": 141
-   },
    "espnbet": {
-    "over": -190,
-    "under": 140
-   }
-  },
-  "sam merrill|ast|2.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "sam merrill|pts|10.5": {
-   "bovada": {
-    "over": 135,
-    "under": -180
-   }
-  },
-  "sam merrill|pts|11.5": {
-   "bovada": {
-    "over": 180,
-    "under": -245
-   }
-  },
-  "sam merrill|pts|6.5": {
-   "bovada": {
-    "over": -290,
-    "under": 210
-   }
-  },
-  "sam merrill|pts|7.5": {
-   "bovada": {
-    "over": -190,
-    "under": 145
-   }
-  },
-  "sam merrill|pts|8.5": {
-   "bovada": {
-    "over": -135,
+    "over": -140,
     "under": 105
-   }
-  },
-  "sam merrill|pts|9.5": {
-   "betmgm": {
-    "over": -105,
-    "under": -125
-   },
-   "betonlineag": {
-    "over": -103,
-    "under": -125
-   },
-   "betrivers": {
-    "over": -112,
-    "under": -121
-   },
-   "bovada": {
-    "over": 100,
-    "under": -130
-   },
-   "draftkings": {
-    "over": 104,
-    "under": -133
-   },
-   "espnbet": {
-    "over": 100,
-    "under": -130
    },
    "fanduel": {
-    "over": 102,
-    "under": -130
+    "over": -136,
+    "under": 102
    },
    "pinnacle": {
-    "over": -108,
-    "under": -123
-   }
-  },
-  "sam merrill|reb|2.5": {
-   "betmgm": {
-    "over": -135,
+    "over": -132,
     "under": 100
-   },
-   "betonlineag": {
-    "over": -135,
-    "under": 105
-   },
+   }
+  },
+  "luka doncic|reb|6.5": {
    "betrivers": {
-    "over": -150,
-    "under": 110
-   },
-   "bovada": {
-    "over": -145,
-    "under": 110
-   },
-   "draftkings": {
-    "over": -141,
-    "under": 107
-   },
-   "espnbet": {
-    "over": -140,
-    "under": 105
-   },
-   "fanduel": {
-    "over": -140,
-    "under": 110
-   }
-  },
-  "sam merrill|reb|3.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "trey lyles|fg3m|1.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -140
-   },
-   "betonlineag": {
-    "over": -102,
-    "under": -127
-   },
-   "bovada": {
-    "over": -105,
-    "under": -125
-   },
-   "draftkings": {
-    "over": -106,
-    "under": -124
-   },
-   "espnbet": {
-    "over": -110,
-    "under": -120
-   },
-   "fanduel": {
-    "over": -108,
-    "under": -122
-   }
-  },
-  "will richard|pts|5.5": {
-   "bovada": {
-    "over": -240,
-    "under": 175
-   }
-  },
-  "will richard|pts|6.5": {
-   "betmgm": {
-    "over": -135,
-    "under": 100
-   },
-   "betrivers": {
-    "over": -137,
-    "under": 100
-   },
-   "bovada": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "will richard|pts|7.5": {
-   "betonlineag": {
-    "over": -109,
-    "under": -119
-   },
-   "bovada": {
-    "over": -110,
-    "under": -120
-   },
-   "draftkings": {
-    "over": -109,
-    "under": -117
-   },
-   "espnbet": {
-    "over": -105,
-    "under": -125
-   },
-   "fanduel": {
-    "over": -104,
-    "under": -122
-   }
-  },
-  "will richard|pts|8.5": {
-   "bovada": {
-    "over": 130,
-    "under": -170
-   }
-  },
-  "will richard|pts|9.5": {
-   "bovada": {
-    "over": 175,
-    "under": -240
-   }
-  },
-  "will richard|reb|1.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "will richard|reb|2.5": {
-   "betmgm": {
-    "over": 105,
-    "under": -145
-   },
-   "betonlineag": {
-    "over": 106,
-    "under": -137
-   },
-   "betrivers": {
-    "over": -103,
-    "under": -132
+    "over": 118,
+    "under": -159
    },
    "bovada": {
     "over": 105,
@@ -7447,34 +3890,82 @@
    "draftkings": {
     "over": 106,
     "under": -139
-   },
-   "espnbet": {
-    "over": 105,
-    "under": -140
-   },
-   "fanduel": {
-    "over": 104,
-    "under": -132
    }
   },
-  "yaxel lendeborg|ast|4.5": {
+  "luka doncic|reb|7.5": {
    "bovada": {
-    "over": -180,
-    "under": 135
+    "over": 180,
+    "under": -245
    }
   },
-  "yaxel lendeborg|ast|5.5": {
-   "betmgm": {
-    "over": 125,
-    "under": -165
-   },
+  "marcus smart|reb|2.5": {
    "betonlineag": {
-    "over": 110,
-    "under": -143
+    "over": 117,
+    "under": -152
    },
    "betrivers": {
-    "over": 118,
-    "under": -159
+    "over": 116,
+    "under": -157
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -150
+   },
+   "fanduel": {
+    "over": 106,
+    "under": -140
+   }
+  },
+  "matas buzelis|ast|1.5": {
+   "betmgm": {
+    "over": -190,
+    "under": 140
+   },
+   "betonlineag": {
+    "over": -179,
+    "under": 137
+   },
+   "betrivers": {
+    "over": -162,
+    "under": 120
+   },
+   "bovada": {
+    "over": -170,
+    "under": 130
+   },
+   "draftkings": {
+    "over": -175,
+    "under": 132
+   },
+   "espnbet": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "matas buzelis|ast|2.5": {
+   "bovada": {
+    "over": 170,
+    "under": -230
+   }
+  },
+  "matas buzelis|reb|4.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "bovada": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "matas buzelis|reb|5.5": {
+   "betonlineag": {
+    "over": 117,
+    "under": -152
+   },
+   "betrivers": {
+    "over": 120,
+    "under": -165
    },
    "bovada": {
     "over": 110,
@@ -7485,54 +3976,66 @@
     "under": -147
    },
    "espnbet": {
-    "over": 120,
-    "under": -160
+    "over": 115,
+    "under": -150
    },
    "fanduel": {
-    "over": 124,
-    "under": -160
+    "over": 126,
+    "under": -162
    },
    "pinnacle": {
-    "over": 119,
-    "under": -158
+    "over": 118,
+    "under": -157
    }
   },
-  "yaxel lendeborg|ast|6.5": {
+  "matas buzelis|reb|6.5": {
    "bovada": {
-    "over": 210,
-    "under": -290
+    "over": 200,
+    "under": -275
    }
   },
-  "yaxel lendeborg|pts|15.5": {
-   "bovada": {
-    "over": -275,
-    "under": 200
-   }
-  },
-  "yaxel lendeborg|pts|16.5": {
-   "bovada": {
-    "over": -200,
-    "under": 150
-   }
-  },
-  "yaxel lendeborg|pts|17.5": {
-   "bovada": {
-    "over": -160,
-    "under": 120
-   }
-  },
-  "yaxel lendeborg|pts|18.5": {
+  "matisse thybulle|reb|2.5": {
    "betmgm": {
-    "over": -125,
-    "under": -105
+    "over": 105,
+    "under": -145
    },
    "betonlineag": {
-    "over": -123,
-    "under": -104
+    "over": 103,
+    "under": -133
    },
    "betrivers": {
-    "over": -130,
-    "under": -104
+    "over": 100,
+    "under": -136
+   },
+   "bovada": {
+    "over": -105,
+    "under": -125
+   },
+   "draftkings": {
+    "over": -103,
+    "under": -128
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 112,
+    "under": -148
+   }
+  },
+  "mikel brown|fg3m|2.5": {
+   "betmgm": {
+    "over": -115,
+    "under": -115
+   },
+   "betonlineag": {
+    "over": -116,
+    "under": -111
+   },
+   "betrivers": {
+    "over": -110,
+    "under": -122
    },
    "bovada": {
     "over": -125,
@@ -7540,99 +4043,79 @@
    },
    "draftkings": {
     "over": -123,
-    "under": -104
+    "under": -107
+   },
+   "espnbet": {
+    "over": -120,
+    "under": -110
    },
    "fanduel": {
-    "over": -132,
-    "under": 104
+    "over": -112,
+    "under": -118
+   },
+   "pinnacle": {
+    "over": -112,
+    "under": -118
    }
   },
-  "yaxel lendeborg|pts|19.5": {
+  "mikel brown|fg3m|3.5": {
    "bovada": {
+    "over": 200,
+    "under": -275
+   }
+  },
+  "mikel brown|reb|2.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -145
+   },
+   "betonlineag": {
+    "over": -101,
+    "under": -128
+   },
+   "betrivers": {
     "over": 100,
-    "under": -130
+    "under": -136
+   },
+   "bovada": {
+    "over": -105,
+    "under": -125
+   },
+   "draftkings": {
+    "over": -103,
+    "under": -128
    },
    "espnbet": {
     "over": -105,
     "under": -125
    },
-   "pinnacle": {
-    "over": 108,
-    "under": -143
+   "fanduel": {
+    "over": -114,
+    "under": -114
    }
   },
-  "yaxel lendeborg|pts|20.5": {
+  "morez johnson|fg3m|0.5": {
    "bovada": {
-    "over": 125,
-    "under": -165
-   }
-  },
-  "yaxel lendeborg|pts|21.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "yaxel lendeborg|reb|5.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "yaxel lendeborg|reb|6.5": {
-   "betonlineag": {
-    "over": -123,
-    "under": -105
-   },
-   "betrivers": {
-    "over": -134,
-    "under": 100
-   },
-   "bovada": {
-    "over": -120,
-    "under": -110
+    "over": 210,
+    "under": -290
    },
    "draftkings": {
-    "over": -119,
-    "under": -110
+    "over": 210,
+    "under": -285
    },
    "espnbet": {
-    "over": -120,
-    "under": -110
-   },
-   "fanduel": {
-    "over": -125,
-    "under": -102
-   },
-   "pinnacle": {
-    "over": -128,
-    "under": -104
+    "over": 210,
+    "under": -285
    }
   },
-  "yaxel lendeborg|reb|7.5": {
-   "betmgm": {
-    "over": 110,
-    "under": -150
-   },
-   "bovada": {
-    "over": 145,
-    "under": -190
-   }
-  },
-  "yves missi|reb|4.5": {
-   "bovada": {
-    "over": -220,
-    "under": 165
-   }
-  },
-  "yves missi|reb|5.5": {
+  "naji marshall|fg3m|0.5": {
    "betonlineag": {
-    "over": -112,
-    "under": -115
+    "over": -114,
+    "under": -114
    },
    "betrivers": {
-    "over": -118,
-    "under": -115
+    "over": -127,
+    "under": -107
    },
    "bovada": {
     "over": -115,
@@ -7640,103 +4123,1217 @@
    },
    "draftkings": {
     "over": -114,
-    "under": -116
+    "under": -115
    },
    "espnbet": {
-    "over": -115,
-    "under": -115
-   },
-   "fanduel": {
-    "over": -111,
-    "under": -115
-   },
-   "pinnacle": {
-    "over": -115,
-    "under": -115
+    "over": -125,
+    "under": -105
    }
   },
-  "yves missi|reb|6.5": {
-   "bovada": {
-    "over": 155,
-    "under": -210
-   }
-  },
-  "zion williamson|ast|2.5": {
+  "nate ament|fg3m|0.5": {
    "betonlineag": {
-    "over": -169,
-    "under": 129
-   },
-   "betrivers": {
-    "over": -177,
-    "under": 130
+    "over": -196,
+    "under": 149
    },
    "bovada": {
-    "over": -170,
-    "under": 130
+    "over": -200,
+    "under": 150
    },
    "draftkings": {
-    "over": -174,
-    "under": 132
+    "over": -196,
+    "under": 147
    },
    "espnbet": {
-    "over": -165,
-    "under": 125
-   },
-   "fanduel": {
-    "over": -162,
-    "under": 126
+    "over": -195,
+    "under": 145
    }
   },
-  "zion williamson|ast|3.5": {
+  "nic claxton|ast|1.5": {
    "betmgm": {
-    "over": 130,
-    "under": -175
-   },
-   "bovada": {
-    "over": 140,
-    "under": -185
-   }
-  },
-  "zion williamson|reb|4.5": {
-   "betonlineag": {
-    "over": -154,
-    "under": 119
-   },
-   "betrivers": {
     "over": -150,
     "under": 110
    },
+   "betonlineag": {
+    "over": -141,
+    "under": 109
+   },
+   "betrivers": {
+    "over": -159,
+    "under": 118
+   },
    "bovada": {
-    "over": -160,
-    "under": 120
+    "over": -145,
+    "under": 110
    },
    "draftkings": {
-    "over": -158,
-    "under": 119
+    "over": -147,
+    "under": 111
    },
    "espnbet": {
-    "over": -160,
-    "under": 120
-   },
-   "fanduel": {
-    "over": -158,
-    "under": 124
-   },
-   "pinnacle": {
-    "over": -158,
-    "under": 119
+    "over": -150,
+    "under": 115
    }
   },
-  "zion williamson|reb|5.5": {
+  "nic claxton|ast|2.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "nic claxton|reb|6.5": {
+   "bovada": {
+    "over": -165,
+    "under": 125
+   }
+  },
+  "nic claxton|reb|7.5": {
    "betmgm": {
+    "over": 100,
+    "under": -135
+   },
+   "betonlineag": {
+    "over": 107,
+    "under": -139
+   },
+   "betrivers": {
+    "over": 112,
+    "under": -152
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 103,
+    "under": -136
+   },
+   "espnbet": {
+    "over": 105,
+    "under": -140
+   },
+   "fanduel": {
+    "over": 110,
+    "under": -140
+   },
+   "pinnacle": {
+    "over": 112,
+    "under": -149
+   }
+  },
+  "nic claxton|reb|8.5": {
+   "bovada": {
+    "over": 175,
+    "under": -240
+   }
+  },
+  "nickeil alexander walker|ast|2.5": {
+   "betrivers": {
+    "over": -167,
+    "under": 123
+   },
+   "bovada": {
+    "over": -220,
+    "under": 165
+   },
+   "fanduel": {
+    "over": -180,
+    "under": 140
+   }
+  },
+  "nickeil alexander walker|ast|3.5": {
+   "betmgm": {
+    "over": 120,
+    "under": -160
+   },
+   "betonlineag": {
+    "over": 115,
+    "under": -149
+   },
+   "bovada": {
+    "over": 110,
+    "under": -145
+   },
+   "draftkings": {
+    "over": 110,
+    "under": -145
+   },
+   "espnbet": {
     "over": 125,
     "under": -165
+   }
+  },
+  "nickeil alexander walker|reb|2.5": {
+   "bovada": {
+    "over": -200,
+    "under": 150
+   }
+  },
+  "nickeil alexander walker|reb|3.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": 107,
+    "under": -139
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -137
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 114,
+    "under": -150
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   },
+   "fanduel": {
+    "over": 106,
+    "under": -136
+   }
+  },
+  "norman powell|ast|1.5": {
+   "betonlineag": {
+    "over": -192,
+    "under": 145
+   },
+   "betrivers": {
+    "over": -195,
+    "under": 140
+   },
+   "bovada": {
+    "over": -190,
+    "under": 145
+   },
+   "draftkings": {
+    "over": -192,
+    "under": 144
+   },
+   "espnbet": {
+    "over": -195,
+    "under": 145
+   }
+  },
+  "norman powell|ast|2.5": {
+   "betmgm": {
+    "over": 160,
+    "under": -220
+   },
+   "bovada": {
+    "over": 150,
+    "under": -200
+   }
+  },
+  "norman powell|reb|2.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": -114,
+    "under": -114
+   },
+   "betrivers": {
+    "over": -121,
+    "under": -112
+   },
+   "bovada": {
+    "over": -120,
+    "under": -110
+   },
+   "draftkings": {
+    "over": -121,
+    "under": -108
+   },
+   "espnbet": {
+    "over": -115,
+    "under": -115
+   },
+   "fanduel": {
+    "over": -113,
+    "under": -113
+   }
+  },
+  "norman powell|reb|3.5": {
+   "bovada": {
+    "over": 190,
+    "under": -260
+   }
+  },
+  "onyeka okongwu|ast|2.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "betonlineag": {
+    "over": -141,
+    "under": 109
+   },
+   "betrivers": {
+    "over": -137,
+    "under": 102
+   },
+   "bovada": {
+    "over": -150,
+    "under": 115
+   },
+   "draftkings": {
+    "over": -148,
+    "under": 112
+   },
+   "espnbet": {
+    "over": -140,
+    "under": 105
+   },
+   "fanduel": {
+    "over": -136,
+    "under": 106
+   }
+  },
+  "onyeka okongwu|ast|3.5": {
+   "bovada": {
+    "over": 160,
+    "under": -215
+   }
+  },
+  "onyeka okongwu|reb|6.5": {
+   "bovada": {
+    "over": -260,
+    "under": 190
+   }
+  },
+  "onyeka okongwu|reb|7.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "betonlineag": {
+    "over": -143,
+    "under": 110
+   },
+   "betrivers": {
+    "over": -136,
+    "under": 100
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -146,
+    "under": 111
+   }
+  },
+  "onyeka okongwu|reb|8.5": {
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -150
+   },
+   "fanduel": {
+    "over": 122,
+    "under": -156
+   },
+   "pinnacle": {
+    "over": 118,
+    "under": -157
+   }
+  },
+  "ousmane dieng|ast|3.5": {
+   "betonlineag": {
+    "over": -120,
+    "under": -108
+   },
+   "betrivers": {
+    "over": -121,
+    "under": -113
+   },
+   "bovada": {
+    "over": -125,
+    "under": -105
+   },
+   "draftkings": {
+    "over": -124,
+    "under": -106
+   },
+   "espnbet": {
+    "over": -125,
+    "under": -105
+   },
+   "fanduel": {
+    "over": -125,
+    "under": -102
+   }
+  },
+  "ousmane dieng|ast|4.5": {
+   "bovada": {
+    "over": 170,
+    "under": -230
+   }
+  },
+  "ousmane dieng|fg3m|1.5": {
+   "betonlineag": {
+    "over": 167,
+    "under": -222
+   },
+   "betrivers": {
+    "over": 160,
+    "under": -225
+   },
+   "bovada": {
+    "over": 155,
+    "under": -210
+   },
+   "draftkings": {
+    "over": 155,
+    "under": -206
+   },
+   "espnbet": {
+    "over": 160,
+    "under": -215
+   },
+   "fanduel": {
+    "over": 200,
+    "under": -265
+   }
+  },
+  "pascal siakam|ast|2.5": {
+   "bovada": {
+    "over": -200,
+    "under": 150
+   }
+  },
+  "pascal siakam|ast|3.5": {
+   "betmgm": {
+    "over": 115,
+    "under": -155
+   },
+   "betonlineag": {
+    "over": 120,
+    "under": -156
+   },
+   "betrivers": {
+    "over": 128,
+    "under": -177
    },
    "bovada": {
     "over": 120,
     "under": -160
+   },
+   "draftkings": {
+    "over": 119,
+    "under": -157
+   },
+   "espnbet": {
+    "over": 120,
+    "under": -160
+   },
+   "fanduel": {
+    "over": 130,
+    "under": -166
+   },
+   "pinnacle": {
+    "over": 110,
+    "under": -146
+   }
+  },
+  "pelle larsson|fg3m|0.5": {
+   "betonlineag": {
+    "over": -233,
+    "under": 173
+   },
+   "bovada": {
+    "over": -230,
+    "under": 170
+   },
+   "draftkings": {
+    "over": -227,
+    "under": 170
+   },
+   "espnbet": {
+    "over": -225,
+    "under": 165
+   }
+  },
+  "pelle larsson|fg3m|1.5": {
+   "bovada": {
+    "over": 205,
+    "under": -280
+   }
+  },
+  "precious achiuwa|ast|1.5": {
+   "betmgm": {
+    "over": 115,
+    "under": -155
+   },
+   "betonlineag": {
+    "over": 110,
+    "under": -143
+   },
+   "bovada": {
+    "over": 110,
+    "under": -145
+   },
+   "draftkings": {
+    "over": 111,
+    "under": -147
+   },
+   "espnbet": {
+    "over": 115,
+    "under": -150
+   }
+  },
+  "ryan conwell|fg3m|1.5": {
+   "betonlineag": {
+    "over": -149,
+    "under": 115
+   },
+   "betrivers": {
+    "over": -129,
+    "under": -106
+   },
+   "bovada": {
+    "over": -135,
+    "under": 105
+   },
+   "draftkings": {
+    "over": -136,
+    "under": 103
+   },
+   "espnbet": {
+    "over": -145,
+    "under": 110
+   },
+   "fanduel": {
+    "over": -146,
+    "under": 114
+   }
+  },
+  "santi aldama|fg3m|0.5": {
+   "bovada": {
+    "over": -295,
+    "under": 215
+   }
+  },
+  "santi aldama|fg3m|1.5": {
+   "betonlineag": {
+    "over": 158,
+    "under": -208
+   },
+   "betrivers": {
+    "over": 148,
+    "under": -205
+   },
+   "bovada": {
+    "over": 160,
+    "under": -215
+   },
+   "draftkings": {
+    "over": 161,
+    "under": -215
+   },
+   "espnbet": {
+    "over": 150,
+    "under": -200
+   },
+   "fanduel": {
+    "over": 154,
+    "under": -200
+   },
+   "pinnacle": {
+    "over": 144,
+    "under": -194
+   }
+  },
+  "shai gilgeous alexander|ast|5.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "betonlineag": {
+    "over": -143,
+    "under": 110
+   },
+   "betrivers": {
+    "over": -136,
+    "under": 100
+   },
+   "bovada": {
+    "over": -145,
+    "under": 110
+   },
+   "draftkings": {
+    "over": -132,
+    "under": 101
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   },
+   "fanduel": {
+    "over": -132,
+    "under": 104
+   },
+   "pinnacle": {
+    "over": -148,
+    "under": 111
+   }
+  },
+  "shai gilgeous alexander|ast|6.5": {
+   "bovada": {
+    "over": 125,
+    "under": -165
+   }
+  },
+  "shai gilgeous alexander|fg3m|1.5": {
+   "betmgm": {
+    "over": -190,
+    "under": 140
+   },
+   "betonlineag": {
+    "over": -179,
+    "under": 136
+   },
+   "betrivers": {
+    "over": -180,
+    "under": 130
+   },
+   "bovada": {
+    "over": -165,
+    "under": 125
+   },
+   "draftkings": {
+    "over": -162,
+    "under": 123
+   },
+   "espnbet": {
+    "over": -190,
+    "under": 140
+   },
+   "fanduel": {
+    "over": -186,
+    "under": 144
+   },
+   "pinnacle": {
+    "over": -191,
+    "under": 142
+   }
+  },
+  "shai gilgeous alexander|fg3m|2.5": {
+   "bovada": {
+    "over": 185,
+    "under": -250
+   }
+  },
+  "tari eason|reb|4.5": {
+   "bovada": {
+    "over": -185,
+    "under": 140
+   }
+  },
+  "tari eason|reb|5.5": {
+   "betonlineag": {
+    "over": 109,
+    "under": -141
+   },
+   "betrivers": {
+    "over": 100,
+    "under": -136
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 103,
+    "under": -136
+   },
+   "espnbet": {
+    "over": 105,
+    "under": -140
+   },
+   "fanduel": {
+    "over": 110,
+    "under": -146
+   },
+   "pinnacle": {
+    "over": 116,
+    "under": -154
+   }
+  },
+  "tari eason|reb|6.5": {
+   "bovada": {
+    "over": 190,
+    "under": -260
+   }
+  },
+  "toumani camara|fg3m|2.5": {
+   "betmgm": {
+    "over": -150,
+    "under": 110
+   },
+   "betonlineag": {
+    "over": -135,
+    "under": 104
+   },
+   "betrivers": {
+    "over": -125,
+    "under": -108
+   },
+   "bovada": {
+    "over": -125,
+    "under": -105
+   },
+   "draftkings": {
+    "over": -124,
+    "under": -106
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   },
+   "fanduel": {
+    "over": -144,
+    "under": 108
+   },
+   "pinnacle": {
+    "over": -147,
+    "under": 111
+   }
+  },
+  "toumani camara|fg3m|3.5": {
+   "bovada": {
+    "over": 200,
+    "under": -275
+   }
+  },
+  "toumani camara|reb|4.5": {
+   "betmgm": {
+    "over": -140,
+    "under": 105
+   },
+   "betonlineag": {
+    "over": -141,
+    "under": 108
+   },
+   "betrivers": {
+    "over": -130,
+    "under": -104
+   },
+   "bovada": {
+    "over": -150,
+    "under": 115
+   },
+   "draftkings": {
+    "over": -152,
+    "under": 115
+   },
+   "espnbet": {
+    "over": -150,
+    "under": 115
+   },
+   "fanduel": {
+    "over": -136,
+    "under": 102
+   },
+   "pinnacle": {
+    "over": -136,
+    "under": 103
+   }
+  },
+  "toumani camara|reb|5.5": {
+   "bovada": {
+    "over": 125,
+    "under": -165
+   }
+  },
+  "tre jones|ast|3.5": {
+   "bovada": {
+    "over": -260,
+    "under": 190
+   }
+  },
+  "tre jones|ast|4.5": {
+   "betonlineag": {
+    "over": -116,
+    "under": -111
+   },
+   "betrivers": {
+    "over": -110,
+    "under": -122
+   },
+   "bovada": {
+    "over": -120,
+    "under": -110
+   },
+   "draftkings": {
+    "over": -119,
+    "under": -111
+   },
+   "espnbet": {
+    "over": -120,
+    "under": -110
+   },
+   "fanduel": {
+    "over": -122,
+    "under": -104
+   },
+   "pinnacle": {
+    "over": -112,
+    "under": -118
+   }
+  },
+  "tre jones|ast|5.5": {
+   "bovada": {
+    "over": 165,
+    "under": -220
+   }
+  },
+  "tre jones|reb|1.5": {
+   "bovada": {
+    "over": -280,
+    "under": 205
+   }
+  },
+  "tre jones|reb|2.5": {
+   "betonlineag": {
+    "over": 103,
+    "under": -133
+   },
+   "betrivers": {
+    "over": 112,
+    "under": -152
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -101,
+    "under": -130
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": 106,
+    "under": -136
+   }
+  },
+  "trey murphy|fg3m|2.5": {
+   "betmgm": {
+    "over": 105,
+    "under": -140
+   },
+   "betonlineag": {
+    "over": 107,
+    "under": -139
+   },
+   "betrivers": {
+    "over": 108,
+    "under": -148
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 104,
+    "under": -137
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 110,
+    "under": -146
+   },
+   "pinnacle": {
+    "over": 110,
+    "under": -146
+   }
+  },
+  "trey murphy|reb|3.5": {
+   "betmgm": {
+    "over": -155,
+    "under": 115
+   },
+   "betonlineag": {
+    "over": -152,
+    "under": 117
+   },
+   "betrivers": {
+    "over": -152,
+    "under": 112
+   },
+   "bovada": {
+    "over": -150,
+    "under": 115
+   },
+   "draftkings": {
+    "over": -150,
+    "under": 114
+   },
+   "espnbet": {
+    "over": -150,
+    "under": 115
+   },
+   "fanduel": {
+    "over": -174,
+    "under": 130
+   },
+   "pinnacle": {
+    "over": -158,
+    "under": 118
+   }
+  },
+  "trey murphy|reb|4.5": {
+   "bovada": {
+    "over": 135,
+    "under": -180
+   }
+  },
+  "tyler herro|ast|3.5": {
+   "bovada": {
+    "over": -220,
+    "under": 165
+   }
+  },
+  "tyler herro|ast|4.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": -105,
+    "under": -123
+   },
+   "betrivers": {
+    "over": -108,
+    "under": -127
+   },
+   "bovada": {
+    "over": 100,
+    "under": -130
+   },
+   "draftkings": {
+    "over": -102,
+    "under": -129
+   },
+   "espnbet": {
+    "over": -105,
+    "under": -125
+   },
+   "fanduel": {
+    "over": -113,
+    "under": -113
+   },
+   "pinnacle": {
+    "over": -110,
+    "under": -120
+   }
+  },
+  "tyler herro|ast|5.5": {
+   "bovada": {
+    "over": 200,
+    "under": -275
+   }
+  },
+  "tyler herro|fg3m|2.5": {
+   "betmgm": {
+    "over": -115,
+    "under": -115
+   },
+   "betonlineag": {
+    "over": -128,
+    "under": -101
+   },
+   "betrivers": {
+    "over": -136,
+    "under": 100
+   },
+   "bovada": {
+    "over": -150,
+    "under": 115
+   },
+   "draftkings": {
+    "over": -145,
+    "under": 110
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   },
+   "fanduel": {
+    "over": -128,
+    "under": 100
+   },
+   "pinnacle": {
+    "over": -117,
+    "under": -113
+   }
+  },
+  "tyler herro|fg3m|3.5": {
+   "bovada": {
+    "over": 160,
+    "under": -215
+   }
+  },
+  "tyrese maxey|ast|4.5": {
+   "bovada": {
+    "over": -190,
+    "under": 145
+   }
+  },
+  "tyrese maxey|ast|5.5": {
+   "betmgm": {
+    "over": -105,
+    "under": -125
+   },
+   "betonlineag": {
+    "over": -101,
+    "under": -128
+   },
+   "betrivers": {
+    "over": 100,
+    "under": -136
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 105,
+    "under": -138
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   },
+   "fanduel": {
+    "over": 100,
+    "under": -132
+   },
+   "pinnacle": {
+    "over": -108,
+    "under": -122
+   }
+  },
+  "tyrese maxey|ast|6.5": {
+   "bovada": {
+    "over": 200,
+    "under": -275
+   }
+  },
+  "vj edgecombe|ast|3.5": {
+   "bovada": {
+    "over": -280,
+    "under": 205
+   }
+  },
+  "vj edgecombe|ast|4.5": {
+   "betmgm": {
+    "over": -115,
+    "under": -115
+   },
+   "betonlineag": {
+    "over": -122,
+    "under": -106
+   },
+   "betrivers": {
+    "over": -125,
+    "under": -108
+   },
+   "bovada": {
+    "over": -125,
+    "under": -105
+   },
+   "draftkings": {
+    "over": -122,
+    "under": -107
+   },
+   "espnbet": {
+    "over": -130,
+    "under": 100
+   },
+   "fanduel": {
+    "over": -130,
+    "under": -102
+   },
+   "pinnacle": {
+    "over": -122,
+    "under": -108
+   }
+  },
+  "vj edgecombe|ast|5.5": {
+   "bovada": {
+    "over": 160,
+    "under": -215
+   }
+  },
+  "walker kessler|reb|10.5": {
+   "betmgm": {
+    "over": -140,
+    "under": 105
+   },
+   "betonlineag": {
+    "over": -119,
+    "under": -109
+   },
+   "betrivers": {
+    "over": -125,
+    "under": -108
+   },
+   "bovada": {
+    "over": -110,
+    "under": -120
+   },
+   "draftkings": {
+    "over": -120,
+    "under": -110
+   },
+   "espnbet": {
+    "over": -120,
+    "under": -110
+   }
+  },
+  "walker kessler|reb|11.5": {
+   "fanduel": {
+    "over": 116,
+    "under": -154
+   },
+   "pinnacle": {
+    "over": 113,
+    "under": -150
+   }
+  },
+  "walker kessler|reb|8.5": {
+   "bovada": {
+    "over": -295,
+    "under": 215
+   }
+  },
+  "walker kessler|reb|9.5": {
+   "bovada": {
+    "over": -170,
+    "under": 130
+   }
+  },
+  "zaccharie risacher|fg3m|1.5": {
+   "betmgm": {
+    "over": 115,
+    "under": -155
+   },
+   "betonlineag": {
+    "over": 117,
+    "under": -152
+   },
+   "betrivers": {
+    "over": 125,
+    "under": -175
+   },
+   "bovada": {
+    "over": 115,
+    "under": -150
+   },
+   "draftkings": {
+    "over": 114,
+    "under": -150
+   },
+   "espnbet": {
+    "over": 110,
+    "under": -145
+   },
+   "fanduel": {
+    "over": 124,
+    "under": -158
+   },
+   "pinnacle": {
+    "over": 112,
+    "under": -149
+   }
+  },
+  "zach lavine|ast|1.5": {
+   "bovada": {
+    "over": -290,
+    "under": 210
+   }
+  },
+  "zach lavine|ast|2.5": {
+   "betmgm": {
+    "over": -110,
+    "under": -120
+   },
+   "betonlineag": {
+    "over": 100,
+    "under": -130
+   },
+   "betrivers": {
+    "over": 102,
+    "under": -139
+   },
+   "bovada": {
+    "over": 105,
+    "under": -135
+   },
+   "draftkings": {
+    "over": 105,
+    "under": -138
+   },
+   "espnbet": {
+    "over": 100,
+    "under": -130
+   }
+  },
+  "zuby ejiofor|reb|3.5": {
+   "bovada": {
+    "over": -230,
+    "under": 170
+   }
+  },
+  "zuby ejiofor|reb|4.5": {
+   "betonlineag": {
+    "over": -111,
+    "under": -116
+   },
+   "betrivers": {
+    "over": -124,
+    "under": -109
+   },
+   "bovada": {
+    "over": -110,
+    "under": -120
+   },
+   "draftkings": {
+    "over": -110,
+    "under": -119
+   },
+   "espnbet": {
+    "over": -115,
+    "under": -115
+   },
+   "fanduel": {
+    "over": -113,
+    "under": -113
+   }
+  },
+  "zuby ejiofor|reb|5.5": {
+   "bovada": {
+    "over": 175,
+    "under": -240
    }
   }
  },
- "slate": "2026-12-28"
+ "slate": "2026-12-29"
 }

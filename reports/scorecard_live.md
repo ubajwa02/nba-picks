@@ -42,7 +42,7 @@ Brier: model 0.1935 vs market-implied 0.1904 (n=91642; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 146-97-0, -0.61u, pending 0.
+Record 146-97-0, -0.61u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -294,6 +294,10 @@ Record 146-97-0, -0.61u, pending 0.
 | 2026-12-28 | Brandon Williams u2.5 reb | -164 | 5 | loss | -1.00 |
 | 2026-12-28 | Donte DiVincenzo o2.5 fg3m | -143 | 2 | loss | -1.00 |
 | 2026-12-28 | Payton Pritchard u14.5 pts | -119 | 28 | loss | -1.00 |
+| 2026-12-29 | Austin Reaves o3.5 reb | -161 | None | pending | +0.00 |
+| 2026-12-29 | Onyeka Okongwu u8.5 reb | -147 | None | pending | +0.00 |
+| 2026-12-29 | Ja Morant u3.5 reb | -169 | None | pending | +0.00 |
+| 2026-12-29 | Pascal Siakam u3.5 ast | -159 | None | pending | +0.00 |
 
 ## Rows
 
