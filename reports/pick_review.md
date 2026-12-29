@@ -2,12 +2,12 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 146-95 on 241 graded posted picks, +1.39u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 140-92 (-0.74u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 91-63 (-7.63u); gap>=15pts 3-1 (+1.44u).
+- 146-96 on 242 graded posted picks, +0.39u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 140-93 (-1.74u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 91-64 (-8.63u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 67-53 (-7.73u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=91384): model Brier 0.1934 vs book 0.1902 (lower is better).
+- By prop split sample: fuller splits 67-54 (-8.73u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=91510): model Brier 0.1935 vs book 0.1903 (lower is better).
 
 ## 2026-12-28
 
@@ -15,6 +15,7 @@ Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/pri
 |---|---|---|---|---|---|---|---|
 | Zion Williamson o4.5 reb | loss | -1.00 | 0.662 | 0.614 | +0.08 |  | career 156/221, season 19/29, last10 6/10 |
 | Payton Pritchard u14.5 pts | loss | -1.00 | 0.610 | 0.543 | +0.12 |  | career 236/363, season 17/29, last10 4/10 |
+| Brandon Williams u2.5 reb | loss | -1.00 | 0.659 | 0.621 | +0.06 |  | career 86/142, season 13/25, last10 5/10 |
 
 ## 2026-12-27
 

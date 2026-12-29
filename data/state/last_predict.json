@@ -3,7 +3,7 @@
  "decisions": {},
  "eligible": 0,
  "games": 0,
- "injuries_observed_at": "2026-12-29T04:24:30Z",
+ "injuries_observed_at": "2026-12-29T04:40:04Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -11,7 +11,7 @@
  "pred_ids": [],
  "prop_model": "props-v0",
  "prop_side_check": {},
- "run_id": "run-2026-12-29T04:24:30Z",
+ "run_id": "run-2026-12-29T04:40:04Z",
  "slate": "2026-12-28",
  "split_cards": 0,
  "written": 0
