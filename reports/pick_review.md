@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 146-93 on 239 graded posted picks, +3.39u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 140-90 (+1.26u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 52-30 (+8.58u); gap<5pts 91-62 (-6.63u); gap>=15pts 3-1 (+1.44u).
+- 146-94 on 240 graded posted picks, +2.39u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 140-91 (+0.26u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 52-30 (+8.58u); gap<5pts 91-63 (-7.63u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 67-51 (-5.73u); small-sample splits 57-25 (+9.74u).
-- Wider settled predictions (n=91088): model Brier 0.1932 vs book 0.19 (lower is better).
+- By prop split sample: fuller splits 67-52 (-6.73u); small-sample splits 57-25 (+9.74u).
+- Wider settled predictions (n=91224): model Brier 0.1933 vs book 0.1901 (lower is better).
+
+## 2026-12-28
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Zion Williamson o4.5 reb | loss | -1.00 | 0.662 | 0.614 | +0.08 |  | career 156/221, season 19/29, last10 6/10 |
 
 ## 2026-12-27
 

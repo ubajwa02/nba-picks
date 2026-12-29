@@ -3,11 +3,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1799,
+   "ev": -0.1849,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "MIN",
@@ -93,16 +93,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kris Dunn over 3.5 ast (vs MIN): p=0.494 (raw 0.485) vs DraftKings implied 0.602 EV -0.180 @ DraftKings | career 129/281, season 17/30, last5 3/5, last10 5/10, vs MIN 7/12, home 59/137, month 12 past seasons 18/36, rest b2b 20/45, opp defence tough 39/82, with Jamal Murray 3/5, with Nikola Jokic 3/5, with Christian Braun 3/5"
+   "text": "[research] Kris Dunn over 3.5 ast (vs MIN): p=0.494 (raw 0.485) vs DraftKings implied 0.606 EV -0.185 @ DraftKings | career 129/281, season 17/30, last5 3/5, last10 5/10, vs MIN 7/12, home 59/137, month 12 past seasons 18/36, rest b2b 20/45, opp defence tough 39/82, with Jamal Murray 3/5, with Nikola Jokic 3/5, with Christian Braun 3/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1406,
+   "ev": -0.1457,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 3.5,
    "opp": "MIN",
@@ -188,7 +188,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Kris Dunn under 3.5 ast (vs MIN): p=0.518 (raw 0.515) vs DraftKings implied 0.602 EV -0.141 @ DraftKings | career 152/281, season 13/30, last5 2/5, last10 5/10, vs MIN 5/12, home 78/137, month 12 past seasons 18/36, rest b2b 25/45, opp defence tough 43/82, with Jamal Murray 2/5, with Nikola Jokic 2/5, with Christian Braun 2/5"
+   "text": "[research] Kris Dunn under 3.5 ast (vs MIN): p=0.518 (raw 0.515) vs DraftKings implied 0.606 EV -0.146 @ DraftKings | career 152/281, season 13/30, last5 2/5, last10 5/10, vs MIN 5/12, home 78/137, month 12 past seasons 18/36, rest b2b 25/45, opp defence tough 43/82, with Jamal Murray 2/5, with Nikola Jokic 2/5, with Christian Braun 2/5"
   },
   {
    "book": "DraftKings",
@@ -383,11 +383,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.284,
+   "ev": -0.2796,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 3.5,
    "opp": "MIN",
@@ -473,16 +473,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kris Dunn over 3.5 reb (vs MIN): p=0.442 (raw 0.419) vs DraftKings implied 0.617 EV -0.284 @ DraftKings | career 116/281, season 15/30, last5 1/5, last10 2/10, vs MIN 7/12, home 48/137, month 12 past seasons 15/36, rest b2b 23/45, opp defence tough 31/84, with Jamal Murray 1/5, with Nikola Jokic 1/5, with Christian Braun 1/5"
+   "text": "[research] Kris Dunn over 3.5 reb (vs MIN): p=0.442 (raw 0.419) vs DraftKings implied 0.614 EV -0.280 @ DraftKings | career 116/281, season 15/30, last5 1/5, last10 2/10, vs MIN 7/12, home 48/137, month 12 past seasons 15/36, rest b2b 23/45, opp defence tough 31/84, with Jamal Murray 1/5, with Nikola Jokic 1/5, with Christian Braun 1/5"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.0773,
+   "ev": -0.0716,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 3.5,
    "opp": "MIN",
@@ -568,7 +568,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Kris Dunn under 3.5 reb (vs MIN): p=0.570 (raw 0.581) vs DraftKings implied 0.617 EV -0.077 @ DraftKings | career 165/281, season 15/30, last5 4/5, last10 8/10, vs MIN 5/12, home 89/137, month 12 past seasons 21/36, rest b2b 22/45, opp defence tough 53/84, with Jamal Murray 4/5, with Nikola Jokic 4/5, with Christian Braun 4/5"
+   "text": "[research] Kris Dunn under 3.5 reb (vs MIN): p=0.570 (raw 0.581) vs DraftKings implied 0.614 EV -0.072 @ DraftKings | career 165/281, season 15/30, last5 4/5, last10 8/10, vs MIN 5/12, home 89/137, month 12 past seasons 21/36, rest b2b 22/45, opp defence tough 53/84, with Jamal Murray 4/5, with Nikola Jokic 4/5, with Christian Braun 4/5"
   },
   {
    "book": "DraftKings",
@@ -583,7 +583,7 @@
    "opp": "DEN",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:48:00Z",
    "prob": 0.3059,
    "prob_raw": 0.2547,
    "side": "over",
@@ -678,7 +678,7 @@
    "opp": "DEN",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:48:00Z",
    "prob": 0.704,
    "prob_raw": 0.7453,
    "side": "under",
@@ -953,11 +953,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1194,
+   "ev": -0.1382,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 11.5,
    "opp": "DEN",
@@ -1043,16 +1043,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Rudy Gobert over 11.5 pts (@ DEN): p=0.471 (raw 0.456) vs DraftKings implied 0.535 EV -0.119 @ DraftKings | career 186/371, season 10/31, last5 4/5, last10 5/10, vs DEN 13/30, away 85/181, month 12 past seasons 23/51, rest b2b 22/43, opp defence soft 70/118, with Jaden McDaniels 167/343, with Ayo Dosunmu 21/62, with Jonathan Kuminga 10/29"
+   "text": "[research] Rudy Gobert over 11.5 pts (@ DEN): p=0.471 (raw 0.456) vs DraftKings implied 0.546 EV -0.138 @ DraftKings | career 186/371, season 10/31, last5 4/5, last10 5/10, vs DEN 13/30, away 85/181, month 12 past seasons 23/51, rest b2b 22/43, opp defence soft 70/118, with Jaden McDaniels 167/343, with Ayo Dosunmu 21/62, with Jonathan Kuminga 10/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.0112,
+   "ev": -0.0104,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 11.5,
    "opp": "DEN",
@@ -1138,7 +1138,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Rudy Gobert under 11.5 pts (@ DEN): p=0.541 (raw 0.544) vs DraftKings implied 0.535 EV +0.011 @ DraftKings | career 185/371, season 21/31, last5 1/5, last10 5/10, vs DEN 17/30, away 96/181, month 12 past seasons 28/51, rest b2b 21/43, opp defence soft 48/118, with Jaden McDaniels 176/343, with Ayo Dosunmu 41/62, with Jonathan Kuminga 19/29"
+   "text": "[research] Rudy Gobert under 11.5 pts (@ DEN): p=0.541 (raw 0.544) vs DraftKings implied 0.546 EV -0.010 @ DraftKings | career 185/371, season 21/31, last5 1/5, last10 5/10, vs DEN 17/30, away 96/181, month 12 past seasons 28/51, rest b2b 21/43, opp defence soft 48/118, with Jaden McDaniels 176/343, with Ayo Dosunmu 41/62, with Jonathan Kuminga 19/29"
   },
   {
    "book": "DraftKings",
@@ -1343,7 +1343,7 @@
    "opp": "DEN",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5015,
    "prob_raw": 0.4945,
    "side": "over",
@@ -1438,7 +1438,7 @@
    "opp": "DEN",
    "player": "Rudy Gobert",
    "player_id": "3032976",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5102,
    "prob_raw": 0.5055,
    "side": "under",
@@ -1903,11 +1903,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.2716,
+   "ev": -0.2586,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 1.5,
    "opp": "MIN",
@@ -1993,16 +1993,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic over 1.5 fg3m (vs MIN): p=0.431 (raw 0.405) vs DraftKings implied 0.592 EV -0.272 @ DraftKings | career 147/364, season 11/30, last5 1/5, last10 4/10, vs MIN 16/32, home 66/185, month 12 past seasons 24/56, rest b2b 18/45, opp defence tough 61/136, with Jamal Murray 131/318, with Christian Braun 130/331, without Aaron Gordon 39/87"
+   "text": "[research] Nikola Jokic over 1.5 fg3m (vs MIN): p=0.431 (raw 0.405) vs DraftKings implied 0.581 EV -0.259 @ DraftKings | career 147/364, season 11/30, last5 1/5, last10 4/10, vs MIN 16/32, home 66/185, month 12 past seasons 24/56, rest b2b 18/45, opp defence tough 61/136, with Jamal Murray 131/318, with Christian Braun 130/331, without Aaron Gordon 39/87"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.019,
+   "ev": -0.0016,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5917,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 1.5,
    "opp": "MIN",
@@ -2088,7 +2088,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Nikola Jokic under 1.5 fg3m (vs MIN): p=0.581 (raw 0.595) vs DraftKings implied 0.592 EV -0.019 @ DraftKings | career 217/364, season 19/30, last5 4/5, last10 6/10, vs MIN 16/32, home 119/185, month 12 past seasons 32/56, rest b2b 27/45, opp defence tough 75/136, with Jamal Murray 187/318, with Christian Braun 201/331, without Aaron Gordon 48/87"
+   "text": "[research] Nikola Jokic under 1.5 fg3m (vs MIN): p=0.581 (raw 0.595) vs DraftKings implied 0.581 EV -0.002 @ DraftKings | career 217/364, season 19/30, last5 4/5, last10 6/10, vs MIN 16/32, home 119/185, month 12 past seasons 32/56, rest b2b 27/45, opp defence tough 75/136, with Jamal Murray 187/318, with Christian Braun 201/331, without Aaron Gordon 48/87"
   },
   {
    "book": "DraftKings",
@@ -2283,11 +2283,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.027,
+   "ev": 0.0215,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5348,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 25.5,
    "opp": "MIN",
@@ -2373,16 +2373,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Jokic over 25.5 pts (vs MIN): p=0.549 (raw 0.555) vs DraftKings implied 0.535 EV +0.027 @ DraftKings | career 205/364, season 12/30, last5 0/5, last10 3/10, vs MIN 19/32, home 114/185, month 12 past seasons 33/56, rest b2b 33/45, opp defence tough 72/127, with Jamal Murray 171/318, with Christian Braun 186/331, without Aaron Gordon 51/87"
+   "text": "[research] Nikola Jokic over 25.5 pts (vs MIN): p=0.549 (raw 0.555) vs DraftKings implied 0.538 EV +0.021 @ DraftKings | career 205/364, season 12/30, last5 0/5, last10 3/10, vs MIN 19/32, home 114/185, month 12 past seasons 33/56, rest b2b 33/45, opp defence tough 72/127, with Jamal Murray 171/318, with Christian Braun 186/331, without Aaron Gordon 51/87"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1352,
+   "ev": -0.1398,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5348,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 25.5,
    "opp": "MIN",
@@ -2468,22 +2468,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Nikola Jokic under 25.5 pts (vs MIN): p=0.463 (raw 0.445) vs DraftKings implied 0.535 EV -0.135 @ DraftKings | career 159/364, season 18/30, last5 5/5, last10 7/10, vs MIN 13/32, home 71/185, month 12 past seasons 23/56, rest b2b 12/45, opp defence tough 55/127, with Jamal Murray 147/318, with Christian Braun 145/331, without Aaron Gordon 36/87"
+   "text": "[research] Nikola Jokic under 25.5 pts (vs MIN): p=0.463 (raw 0.445) vs DraftKings implied 0.538 EV -0.140 @ DraftKings | career 159/364, season 18/30, last5 5/5, last10 7/10, vs MIN 13/32, home 71/185, month 12 past seasons 23/56, rest b2b 12/45, opp defence tough 55/127, with Jamal Murray 147/318, with Christian Braun 145/331, without Aaron Gordon 36/87"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.0765,
+   "ev": 0.0111,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 10.5,
    "opp": "MIN",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-28T12:57:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5947,
    "prob_raw": 0.6127,
    "side": "over",
@@ -2563,22 +2563,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Jokic over 10.5 reb (vs MIN): p=0.595 (raw 0.613) vs DraftKings implied 0.552 EV +0.076 @ DraftKings | career 238/364, season 13/30, last5 1/5, last10 3/10, vs MIN 20/32, home 127/185, month 12 past seasons 32/56, rest b2b 27/45, opp defence tough 61/113, with Jamal Murray 205/318, with Christian Braun 221/331, without Aaron Gordon 61/87"
+   "text": "[research] Nikola Jokic over 10.5 reb (vs MIN): p=0.595 (raw 0.613) vs DraftKings implied 0.588 EV +0.011 @ DraftKings | career 238/364, season 13/30, last5 1/5, last10 3/10, vs MIN 20/32, home 127/185, month 12 past seasons 32/56, rest b2b 27/45, opp defence tough 61/113, with Jamal Murray 205/318, with Christian Braun 221/331, without Aaron Gordon 61/87"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.2459,
+   "ev": -0.2917,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 10.5,
    "opp": "MIN",
    "player": "Nikola Jokic",
    "player_id": "3112335",
-   "price_observed_at": "2026-12-28T12:57:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.4166,
    "prob_raw": 0.3873,
    "side": "under",
@@ -2658,7 +2658,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Nikola Jokic under 10.5 reb (vs MIN): p=0.417 (raw 0.387) vs DraftKings implied 0.552 EV -0.246 @ DraftKings | career 126/364, season 17/30, last5 4/5, last10 7/10, vs MIN 12/32, home 58/185, month 12 past seasons 24/56, rest b2b 18/45, opp defence tough 52/113, with Jamal Murray 113/318, with Christian Braun 110/331, without Aaron Gordon 26/87"
+   "text": "[research] Nikola Jokic under 10.5 reb (vs MIN): p=0.417 (raw 0.387) vs DraftKings implied 0.588 EV -0.292 @ DraftKings | career 126/364, season 17/30, last5 4/5, last10 7/10, vs MIN 12/32, home 58/185, month 12 past seasons 24/56, rest b2b 18/45, opp defence tough 52/113, with Jamal Murray 113/318, with Christian Braun 110/331, without Aaron Gordon 26/87"
   },
   {
    "book": "DraftKings",
@@ -2853,11 +2853,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.3235,
+   "ev": -0.3272,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -2943,16 +2943,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Trey Lyles over 1.5 fg3m (@ DEN): p=0.368 (raw 0.327) vs DraftKings implied 0.543 EV -0.324 @ DraftKings | career 75/244, season 12/33, last5 1/5, last10 5/10, vs DEN 3/10, away 30/120, month 12 past seasons 8/31, rest b2b 13/39, opp defence soft 28/72, with Jaden McDaniels 11/32, with Ayo Dosunmu 12/33, with Jonathan Kuminga 11/31"
+   "text": "[research] Trey Lyles over 1.5 fg3m (@ DEN): p=0.368 (raw 0.327) vs DraftKings implied 0.546 EV -0.327 @ DraftKings | career 75/244, season 12/33, last5 1/5, last10 5/10, vs DEN 3/10, away 30/120, month 12 past seasons 8/31, rest b2b 13/39, opp defence soft 28/72, with Jaden McDaniels 11/32, with Ayo Dosunmu 12/33, with Jonathan Kuminga 11/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.1835,
+   "ev": 0.1771,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5464,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -3038,22 +3038,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Trey Lyles under 1.5 fg3m (@ DEN): p=0.643 (raw 0.673) vs DraftKings implied 0.543 EV +0.183 @ DraftKings | career 169/244, season 21/33, last5 4/5, last10 5/10, vs DEN 7/10, away 90/120, month 12 past seasons 23/31, rest b2b 26/39, opp defence soft 44/72, with Jaden McDaniels 21/32, with Ayo Dosunmu 21/33, with Jonathan Kuminga 20/31"
+   "text": "[research] Trey Lyles under 1.5 fg3m (@ DEN): p=0.643 (raw 0.673) vs DraftKings implied 0.546 EV +0.177 @ DraftKings | career 169/244, season 21/33, last5 4/5, last10 5/10, vs DEN 7/10, away 90/120, month 12 past seasons 23/31, rest b2b 26/39, opp defence soft 44/72, with Jaden McDaniels 21/32, with Ayo Dosunmu 21/33, with Jonathan Kuminga 20/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.4531,
+   "ev": -0.4469,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 9.5,
    "opp": "DEN",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.309,
    "prob_raw": 0.2583,
    "side": "over",
@@ -3133,22 +3133,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Trey Lyles over 9.5 pts (@ DEN): p=0.309 (raw 0.258) vs DraftKings implied 0.565 EV -0.453 @ DraftKings | career 71/244, season 7/33, last5 0/5, last10 4/10, vs DEN 4/10, away 26/120, month 12 past seasons 9/31, rest b2b 12/39, opp defence soft 26/76, with Jaden McDaniels 6/32, with Ayo Dosunmu 7/33, with Jonathan Kuminga 7/31"
+   "text": "[research] Trey Lyles over 9.5 pts (@ DEN): p=0.309 (raw 0.258) vs DraftKings implied 0.559 EV -0.447 @ DraftKings | career 71/244, season 7/33, last5 0/5, last10 4/10, vs DEN 4/10, away 26/120, month 12 past seasons 9/31, rest b2b 12/39, opp defence soft 26/76, with Jaden McDaniels 6/32, with Ayo Dosunmu 7/33, with Jonathan Kuminga 7/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.2407,
+   "ev": 0.2547,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 9.5,
    "opp": "DEN",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.701,
    "prob_raw": 0.7417,
    "side": "under",
@@ -3228,22 +3228,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Trey Lyles under 9.5 pts (@ DEN): p=0.701 (raw 0.742) vs DraftKings implied 0.565 EV +0.241 @ DraftKings | career 173/244, season 26/33, last5 5/5, last10 6/10, vs DEN 6/10, away 94/120, month 12 past seasons 22/31, rest b2b 27/39, opp defence soft 50/76, with Jaden McDaniels 26/32, with Ayo Dosunmu 26/33, with Jonathan Kuminga 24/31"
+   "text": "[research] Trey Lyles under 9.5 pts (@ DEN): p=0.701 (raw 0.742) vs DraftKings implied 0.559 EV +0.255 @ DraftKings | career 173/244, season 26/33, last5 5/5, last10 6/10, vs DEN 6/10, away 94/120, month 12 past seasons 22/31, rest b2b 27/39, opp defence soft 50/76, with Jaden McDaniels 26/32, with Ayo Dosunmu 26/33, with Jonathan Kuminga 24/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.3091,
+   "ev": -0.301,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 5.5,
    "opp": "DEN",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.4041,
    "prob_raw": 0.3717,
    "side": "over",
@@ -3323,22 +3323,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Trey Lyles over 5.5 reb (@ DEN): p=0.404 (raw 0.372) vs DraftKings implied 0.585 EV -0.309 @ DraftKings | career 79/244, season 15/33, last5 2/5, last10 6/10, vs DEN 5/10, away 37/120, month 12 past seasons 12/31, rest b2b 12/39, opp defence middle 27/86, with Jaden McDaniels 14/32, with Ayo Dosunmu 15/33, with Jonathan Kuminga 13/31"
+   "text": "[research] Trey Lyles over 5.5 reb (@ DEN): p=0.404 (raw 0.372) vs DraftKings implied 0.578 EV -0.301 @ DraftKings | career 79/244, season 15/33, last5 2/5, last10 6/10, vs DEN 5/10, away 37/120, month 12 past seasons 12/31, rest b2b 12/39, opp defence middle 27/86, with Jaden McDaniels 14/32, with Ayo Dosunmu 15/33, with Jonathan Kuminga 13/31"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.0383,
+   "ev": 0.0505,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5848,
+   "implied": 0.578,
    "k": 40.0,
    "line": 5.5,
    "opp": "DEN",
    "player": "Trey Lyles",
    "player_id": "3136196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.6072,
    "prob_raw": 0.6283,
    "side": "under",
@@ -3418,7 +3418,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Trey Lyles under 5.5 reb (@ DEN): p=0.607 (raw 0.628) vs DraftKings implied 0.585 EV +0.038 @ DraftKings | career 165/244, season 18/33, last5 3/5, last10 4/10, vs DEN 5/10, away 83/120, month 12 past seasons 19/31, rest b2b 27/39, opp defence middle 59/86, with Jaden McDaniels 18/32, with Ayo Dosunmu 18/33, with Jonathan Kuminga 18/31"
+   "text": "[research] Trey Lyles under 5.5 reb (@ DEN): p=0.607 (raw 0.628) vs DraftKings implied 0.578 EV +0.051 @ DraftKings | career 165/244, season 18/33, last5 3/5, last10 4/10, vs DEN 5/10, away 83/120, month 12 past seasons 19/31, rest b2b 27/39, opp defence middle 59/86, with Jaden McDaniels 18/32, with Ayo Dosunmu 18/33, with Jonathan Kuminga 18/31"
   },
   {
    "book": "DraftKings",
@@ -3803,6 +3803,196 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
+   "ev": -0.4455,
+   "fair": null,
+   "game_id": "401910210",
+   "home": true,
+   "implied": 0.6494,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Cameron Johnson",
+   "player_id": "3138196",
+   "price_observed_at": "2026-12-29T03:10:44Z",
+   "prob": 0.36,
+   "prob_raw": 0.3181,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 99,
+     "n": 247,
+     "rate": 0.401,
+     "split": "career"
+    },
+    {
+     "hits": 6,
+     "n": 27,
+     "rate": 0.222,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 1,
+     "n": 10,
+     "rate": 0.1,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 12,
+     "rate": 0.083,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 49,
+     "n": 125,
+     "rate": 0.392,
+     "split": "home"
+    },
+    {
+     "hits": 18,
+     "n": 34,
+     "rate": 0.529,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 12,
+     "n": 29,
+     "rate": 0.414,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 26,
+     "n": 87,
+     "rate": 0.299,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 23,
+     "n": 84,
+     "rate": 0.274,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 23,
+     "n": 86,
+     "rate": 0.267,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 15,
+     "n": 68,
+     "rate": 0.221,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Cameron Johnson over 2.5 fg3m (vs MIN): p=0.360 (raw 0.318) vs DraftKings implied 0.649 EV -0.446 @ DraftKings | career 99/247, season 6/27, last5 0/5, last10 1/10, vs MIN 1/12, home 49/125, month 12 past seasons 18/34, rest b2b 12/29, opp defence tough 26/87, with Jamal Murray 23/84, with Nikola Jokic 23/86, with Christian Braun 15/68"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-28",
+   "ev": 0.0021,
+   "fair": null,
+   "game_id": "401910210",
+   "home": true,
+   "implied": 0.6494,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "MIN",
+   "player": "Cameron Johnson",
+   "player_id": "3138196",
+   "price_observed_at": "2026-12-29T03:10:44Z",
+   "prob": 0.6507,
+   "prob_raw": 0.6819,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 148,
+     "n": 247,
+     "rate": 0.599,
+     "split": "career"
+    },
+    {
+     "hits": 21,
+     "n": 27,
+     "rate": 0.778,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 9,
+     "n": 10,
+     "rate": 0.9,
+     "split": "last10"
+    },
+    {
+     "hits": 11,
+     "n": 12,
+     "rate": 0.917,
+     "split": "vs MIN"
+    },
+    {
+     "hits": 76,
+     "n": 125,
+     "rate": 0.608,
+     "split": "home"
+    },
+    {
+     "hits": 16,
+     "n": 34,
+     "rate": 0.471,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 17,
+     "n": 29,
+     "rate": 0.586,
+     "split": "rest b2b"
+    },
+    {
+     "hits": 61,
+     "n": 87,
+     "rate": 0.701,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 61,
+     "n": 84,
+     "rate": 0.726,
+     "split": "with Jamal Murray"
+    },
+    {
+     "hits": 63,
+     "n": 86,
+     "rate": 0.733,
+     "split": "with Nikola Jokic"
+    },
+    {
+     "hits": 53,
+     "n": 68,
+     "rate": 0.779,
+     "split": "with Christian Braun"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Cameron Johnson under 2.5 fg3m (vs MIN): p=0.651 (raw 0.682) vs DraftKings implied 0.649 EV +0.002 @ DraftKings | career 148/247, season 21/27, last5 5/5, last10 9/10, vs MIN 11/12, home 76/125, month 12 past seasons 16/34, rest b2b 17/29, opp defence tough 61/87, with Jamal Murray 61/84, with Nikola Jokic 63/86, with Christian Braun 53/68"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-28",
    "ev": 0.0823,
    "fair": null,
    "game_id": "401910210",
@@ -3993,17 +4183,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.0407,
+   "ev": -0.0248,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 12.5,
    "opp": "MIN",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.53,
    "prob_raw": 0.5307,
    "side": "over",
@@ -4083,22 +4273,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Johnson over 12.5 pts (vs MIN): p=0.530 (raw 0.531) vs DraftKings implied 0.552 EV -0.041 @ DraftKings | career 154/247, season 11/27, last5 2/5, last10 4/10, vs MIN 5/12, home 78/125, month 12 past seasons 24/34, rest b2b 18/29, opp defence tough 47/82, with Jamal Murray 38/84, with Nikola Jokic 39/86, with Christian Braun 27/68"
+   "text": "[research] Cameron Johnson over 12.5 pts (vs MIN): p=0.530 (raw 0.531) vs DraftKings implied 0.543 EV -0.025 @ DraftKings | career 154/247, season 11/27, last5 2/5, last10 4/10, vs MIN 5/12, home 78/125, month 12 past seasons 24/34, rest b2b 18/29, opp defence tough 47/82, with Jamal Murray 38/84, with Nikola Jokic 39/86, with Christian Braun 27/68"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1281,
+   "ev": -0.1136,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5525,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 12.5,
    "opp": "MIN",
    "player": "Cameron Johnson",
    "player_id": "3138196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.4817,
    "prob_raw": 0.4693,
    "side": "under",
@@ -4178,7 +4368,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cameron Johnson under 12.5 pts (vs MIN): p=0.482 (raw 0.469) vs DraftKings implied 0.552 EV -0.128 @ DraftKings | career 93/247, season 16/27, last5 3/5, last10 6/10, vs MIN 7/12, home 47/125, month 12 past seasons 10/34, rest b2b 11/29, opp defence tough 35/82, with Jamal Murray 46/84, with Nikola Jokic 47/86, with Christian Braun 41/68"
+   "text": "[research] Cameron Johnson under 12.5 pts (vs MIN): p=0.482 (raw 0.469) vs DraftKings implied 0.543 EV -0.114 @ DraftKings | career 93/247, season 16/27, last5 3/5, last10 6/10, vs MIN 7/12, home 47/125, month 12 past seasons 10/34, rest b2b 11/29, opp defence tough 35/82, with Jamal Murray 46/84, with Nikola Jokic 47/86, with Christian Braun 41/68"
   },
   {
    "book": "DraftKings",
@@ -4383,7 +4573,7 @@
    "opp": "DEN",
    "player": "Donte DiVincenzo",
    "player_id": "3934673",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5904,
    "prob_raw": 0.6073,
    "side": "over",
@@ -4472,7 +4662,7 @@
    "opp": "DEN",
    "player": "Donte DiVincenzo",
    "player_id": "3934673",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.421,
    "prob_raw": 0.3927,
    "side": "under",
@@ -4729,11 +4919,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.0771,
+   "ev": -0.0825,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -4813,16 +5003,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Donte DiVincenzo over 2.5 fg3m (@ DEN): p=0.536 (raw 0.539) vs DraftKings implied 0.581 EV -0.077 @ DraftKings | career 180/343, season 1/1, last5 4/5, last10 7/10, vs DEN 8/15, away 86/169, month 12 past seasons 28/54, rest 2+ days 38/78, opp defence soft 58/104, with Jaden McDaniels 90/155, with Ayo Dosunmu 17/29"
+   "text": "[research] Donte DiVincenzo over 2.5 fg3m (@ DEN): p=0.536 (raw 0.539) vs DraftKings implied 0.585 EV -0.083 @ DraftKings | career 180/343, season 1/1, last5 4/5, last10 7/10, vs DEN 8/15, away 86/169, month 12 past seasons 28/54, rest 2+ days 38/78, opp defence soft 58/104, with Jaden McDaniels 90/155, with Ayo Dosunmu 17/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1827,
+   "ev": -0.1875,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5814,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -4902,22 +5092,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Donte DiVincenzo under 2.5 fg3m (@ DEN): p=0.475 (raw 0.461) vs DraftKings implied 0.581 EV -0.183 @ DraftKings | career 163/343, season 0/1, last5 1/5, last10 3/10, vs DEN 7/15, away 83/169, month 12 past seasons 26/54, rest 2+ days 40/78, opp defence soft 46/104, with Jaden McDaniels 65/155, with Ayo Dosunmu 12/29"
+   "text": "[research] Donte DiVincenzo under 2.5 fg3m (@ DEN): p=0.475 (raw 0.461) vs DraftKings implied 0.585 EV -0.188 @ DraftKings | career 163/343, season 0/1, last5 1/5, last10 3/10, vs DEN 7/15, away 83/169, month 12 past seasons 26/54, rest 2+ days 40/78, opp defence soft 46/104, with Jaden McDaniels 65/155, with Ayo Dosunmu 12/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.0078,
+   "ev": -0.0187,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 10.5,
    "opp": "DEN",
    "player": "Donte DiVincenzo",
    "player_id": "3934673",
-   "price_observed_at": "2026-12-29T01:53:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5482,
    "prob_raw": 0.5539,
    "side": "over",
@@ -4991,22 +5181,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Donte DiVincenzo over 10.5 pts (@ DEN): p=0.548 (raw 0.554) vs DraftKings implied 0.552 EV -0.008 @ DraftKings | career 191/343, season 1/1, last5 4/5, last10 7/10, vs DEN 10/15, away 89/169, month 12 past seasons 28/54, rest 2+ days 37/78, opp defence soft 67/116, with Jaden McDaniels 90/155, with Ayo Dosunmu 15/29"
+   "text": "[research] Donte DiVincenzo over 10.5 pts (@ DEN): p=0.548 (raw 0.554) vs DraftKings implied 0.559 EV -0.019 @ DraftKings | career 191/343, season 1/1, last5 4/5, last10 7/10, vs DEN 10/15, away 89/169, month 12 past seasons 28/54, rest 2+ days 37/78, opp defence soft 67/116, with Jaden McDaniels 90/155, with Ayo Dosunmu 15/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1611,
+   "ev": -0.1704,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 10.5,
    "opp": "DEN",
    "player": "Donte DiVincenzo",
    "player_id": "3934673",
-   "price_observed_at": "2026-12-29T01:53:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.4635,
    "prob_raw": 0.4461,
    "side": "under",
@@ -5080,16 +5270,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Donte DiVincenzo under 10.5 pts (@ DEN): p=0.464 (raw 0.446) vs DraftKings implied 0.552 EV -0.161 @ DraftKings | career 152/343, season 0/1, last5 1/5, last10 3/10, vs DEN 5/15, away 80/169, month 12 past seasons 26/54, rest 2+ days 41/78, opp defence soft 49/116, with Jaden McDaniels 65/155, with Ayo Dosunmu 14/29"
+   "text": "[research] Donte DiVincenzo under 10.5 pts (@ DEN): p=0.464 (raw 0.446) vs DraftKings implied 0.559 EV -0.170 @ DraftKings | career 152/343, season 0/1, last5 1/5, last10 3/10, vs DEN 5/15, away 80/169, month 12 past seasons 26/54, rest 2+ days 41/78, opp defence soft 49/116, with Jaden McDaniels 65/155, with Ayo Dosunmu 14/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.112,
+   "ev": 0.1052,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -5169,16 +5359,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Donte DiVincenzo over 2.5 reb (@ DEN): p=0.678 (raw 0.715) vs DraftKings implied 0.610 EV +0.112 @ DraftKings | career 246/343, season 0/1, last5 3/5, last10 5/10, vs DEN 11/15, away 122/169, month 12 past seasons 39/54, rest 2+ days 58/78, opp defence middle 86/121, with Jaden McDaniels 116/155, with Ayo Dosunmu 20/29"
+   "text": "[research] Donte DiVincenzo over 2.5 reb (@ DEN): p=0.678 (raw 0.715) vs DraftKings implied 0.614 EV +0.105 @ DraftKings | career 246/343, season 0/1, last5 3/5, last10 5/10, vs DEN 11/15, away 122/169, month 12 past seasons 39/54, rest 2+ days 58/78, opp defence middle 86/121, with Jaden McDaniels 116/155, with Ayo Dosunmu 20/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.455,
+   "ev": -0.4583,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "DEN",
@@ -5258,7 +5448,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Donte DiVincenzo under 2.5 reb (@ DEN): p=0.332 (raw 0.285) vs DraftKings implied 0.610 EV -0.455 @ DraftKings | career 97/343, season 1/1, last5 2/5, last10 5/10, vs DEN 4/15, away 47/169, month 12 past seasons 15/54, rest 2+ days 20/78, opp defence middle 35/121, with Jaden McDaniels 39/155, with Ayo Dosunmu 9/29"
+   "text": "[research] Donte DiVincenzo under 2.5 reb (@ DEN): p=0.332 (raw 0.285) vs DraftKings implied 0.614 EV -0.458 @ DraftKings | career 97/343, season 1/1, last5 2/5, last10 5/10, vs DEN 4/15, away 47/169, month 12 past seasons 15/54, rest 2+ days 20/78, opp defence middle 35/121, with Jaden McDaniels 39/155, with Ayo Dosunmu 9/29"
   },
   {
    "book": "DraftKings",
@@ -5273,7 +5463,7 @@
    "opp": "MIN",
    "player": "Derrick Jones Jr.",
    "player_id": "3936099",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:47:00Z",
    "prob": 0.3418,
    "prob_raw": 0.2964,
    "side": "over",
@@ -5368,7 +5558,7 @@
    "opp": "MIN",
    "player": "Derrick Jones Jr.",
    "player_id": "3936099",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:47:00Z",
    "prob": 0.6687,
    "prob_raw": 0.7036,
    "side": "under",
@@ -6023,17 +6213,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1948,
+   "ev": -0.2097,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "MIN",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-28T23:15:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.497,
    "prob_raw": 0.4887,
    "side": "over",
@@ -6113,22 +6303,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray over 2.5 fg3m (vs MIN): p=0.497 (raw 0.489) vs DraftKings implied 0.617 EV -0.195 @ DraftKings | career 163/346, season 16/29, last5 4/5, last10 6/10, vs MIN 11/29, home 91/176, month 12 past seasons 23/49, rest b2b 19/37, opp defence tough 60/128, with Nikola Jokic 149/318, with Christian Braun 139/304, without Aaron Gordon 46/88"
+   "text": "[research] Jamal Murray over 2.5 fg3m (vs MIN): p=0.497 (raw 0.489) vs DraftKings implied 0.629 EV -0.210 @ DraftKings | career 163/346, season 16/29, last5 4/5, last10 6/10, vs MIN 11/29, home 91/176, month 12 past seasons 23/49, rest b2b 19/37, opp defence tough 60/128, with Nikola Jokic 149/318, with Christian Braun 139/304, without Aaron Gordon 46/88"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1662,
+   "ev": -0.1816,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 2.5,
    "opp": "MIN",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-28T23:15:00Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5147,
    "prob_raw": 0.5113,
    "side": "under",
@@ -6208,7 +6398,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Jamal Murray under 2.5 fg3m (vs MIN): p=0.515 (raw 0.511) vs DraftKings implied 0.617 EV -0.166 @ DraftKings | career 183/346, season 13/29, last5 1/5, last10 4/10, vs MIN 18/29, home 85/176, month 12 past seasons 26/49, rest b2b 18/37, opp defence tough 68/128, with Nikola Jokic 169/318, with Christian Braun 165/304, without Aaron Gordon 42/88"
+   "text": "[research] Jamal Murray under 2.5 fg3m (vs MIN): p=0.515 (raw 0.511) vs DraftKings implied 0.629 EV -0.182 @ DraftKings | career 183/346, season 13/29, last5 1/5, last10 4/10, vs MIN 18/29, home 85/176, month 12 past seasons 26/49, rest b2b 18/37, opp defence tough 68/128, with Nikola Jokic 169/318, with Christian Braun 165/304, without Aaron Gordon 42/88"
   },
   {
    "book": "DraftKings",
@@ -6403,17 +6593,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.287,
+   "ev": -0.2986,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 25.5,
    "opp": "MIN",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-28T23:18:46Z",
+   "price_observed_at": "2026-12-29T02:47:00Z",
    "prob": 0.3875,
    "prob_raw": 0.3514,
    "side": "over",
@@ -6493,22 +6683,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jamal Murray over 25.5 pts (vs MIN): p=0.388 (raw 0.351) vs DraftKings implied 0.543 EV -0.287 @ DraftKings | career 113/346, season 15/29, last5 4/5, last10 6/10, vs MIN 9/29, home 59/176, month 12 past seasons 16/49, rest b2b 11/37, opp defence tough 35/122, with Nikola Jokic 101/318, with Christian Braun 95/304, without Aaron Gordon 35/88"
+   "text": "[research] Jamal Murray over 25.5 pts (vs MIN): p=0.388 (raw 0.351) vs DraftKings implied 0.552 EV -0.299 @ DraftKings | career 113/346, season 15/29, last5 4/5, last10 6/10, vs MIN 9/29, home 59/176, month 12 past seasons 16/49, rest b2b 11/37, opp defence tough 35/122, with Nikola Jokic 101/318, with Christian Braun 95/304, without Aaron Gordon 35/88"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.1474,
+   "ev": 0.1287,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 25.5,
    "opp": "MIN",
    "player": "Jamal Murray",
    "player_id": "3936299",
-   "price_observed_at": "2026-12-28T23:18:46Z",
+   "price_observed_at": "2026-12-29T02:47:00Z",
    "prob": 0.6236,
    "prob_raw": 0.6486,
    "side": "under",
@@ -6588,7 +6778,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jamal Murray under 25.5 pts (vs MIN): p=0.624 (raw 0.649) vs DraftKings implied 0.543 EV +0.147 @ DraftKings | career 233/346, season 14/29, last5 1/5, last10 4/10, vs MIN 20/29, home 117/176, month 12 past seasons 33/49, rest b2b 26/37, opp defence tough 87/122, with Nikola Jokic 217/318, with Christian Braun 209/304, without Aaron Gordon 53/88"
+   "text": "[research] Jamal Murray under 25.5 pts (vs MIN): p=0.624 (raw 0.649) vs DraftKings implied 0.552 EV +0.129 @ DraftKings | career 233/346, season 14/29, last5 1/5, last10 4/10, vs MIN 20/29, home 117/176, month 12 past seasons 33/49, rest b2b 26/37, opp defence tough 87/122, with Nikola Jokic 217/318, with Christian Braun 209/304, without Aaron Gordon 53/88"
   },
   {
    "book": "DraftKings",
@@ -7733,11 +7923,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.2814,
+   "ev": -0.2722,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -7823,16 +8013,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Ayo Dosunmu over 1.5 fg3m (@ DEN): p=0.458 (raw 0.439) vs DraftKings implied 0.637 EV -0.281 @ DraftKings | career 129/317, season 18/33, last5 2/5, last10 5/10, vs DEN 4/11, away 61/158, month 12 past seasons 18/47, rest b2b 16/50, opp defence soft 37/88, with Jaden McDaniels 28/60, with Jonathan Kuminga 16/31, with Rudy Gobert 29/62"
+   "text": "[research] Ayo Dosunmu over 1.5 fg3m (@ DEN): p=0.458 (raw 0.439) vs DraftKings implied 0.629 EV -0.272 @ DraftKings | career 129/317, season 18/33, last5 2/5, last10 5/10, vs DEN 4/11, away 61/158, month 12 past seasons 18/47, rest b2b 16/50, opp defence soft 37/88, with Jaden McDaniels 28/60, with Jonathan Kuminga 16/31, with Rudy Gobert 29/62"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.1304,
+   "ev": -0.1193,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.6369,
+   "implied": 0.6289,
    "k": 40.0,
    "line": 1.5,
    "opp": "DEN",
@@ -7918,7 +8108,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Ayo Dosunmu under 1.5 fg3m (@ DEN): p=0.554 (raw 0.561) vs DraftKings implied 0.637 EV -0.130 @ DraftKings | career 188/317, season 15/33, last5 3/5, last10 5/10, vs DEN 7/11, away 97/158, month 12 past seasons 29/47, rest b2b 34/50, opp defence soft 51/88, with Jaden McDaniels 32/60, with Jonathan Kuminga 15/31, with Rudy Gobert 33/62"
+   "text": "[research] Ayo Dosunmu under 1.5 fg3m (@ DEN): p=0.554 (raw 0.561) vs DraftKings implied 0.629 EV -0.119 @ DraftKings | career 188/317, season 15/33, last5 3/5, last10 5/10, vs DEN 7/11, away 97/158, month 12 past seasons 29/47, rest b2b 34/50, opp defence soft 51/88, with Jaden McDaniels 32/60, with Jonathan Kuminga 15/31, with Rudy Gobert 33/62"
   },
   {
    "book": "DraftKings",
@@ -8123,7 +8313,7 @@
    "opp": "DEN",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.3147,
    "prob_raw": 0.2648,
    "side": "over",
@@ -8218,7 +8408,7 @@
    "opp": "DEN",
    "player": "Ayo Dosunmu",
    "player_id": "4397002",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.6953,
    "prob_raw": 0.7352,
    "side": "under",
@@ -9063,17 +9253,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.4718,
+   "ev": -0.4804,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 18.5,
    "opp": "DEN",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.2871,
    "prob_raw": 0.2336,
    "side": "over",
@@ -9153,22 +9343,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaden McDaniels over 18.5 pts (@ DEN): p=0.287 (raw 0.234) vs DraftKings implied 0.543 EV -0.472 @ DraftKings | career 75/379, season 12/32, last5 3/5, last10 4/10, vs DEN 8/28, away 35/192, month 12 past seasons 6/51, rest b2b 12/56, opp defence soft 24/122, with Ayo Dosunmu 18/60, with Jonathan Kuminga 10/30, with Rudy Gobert 66/343"
+   "text": "[research] Jaden McDaniels over 18.5 pts (@ DEN): p=0.287 (raw 0.234) vs DraftKings implied 0.552 EV -0.480 @ DraftKings | career 75/379, season 12/32, last5 3/5, last10 4/10, vs DEN 8/28, away 35/192, month 12 past seasons 6/51, rest b2b 12/56, opp defence soft 24/122, with Ayo Dosunmu 18/60, with Jonathan Kuminga 10/30, with Rudy Gobert 66/343"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.3293,
+   "ev": 0.3076,
    "fair": null,
    "game_id": "401910210",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 18.5,
    "opp": "DEN",
    "player": "Jaden McDaniels",
    "player_id": "4431671",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.7224,
    "prob_raw": 0.7664,
    "side": "under",
@@ -9248,7 +9438,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaden McDaniels under 18.5 pts (@ DEN): p=0.722 (raw 0.766) vs DraftKings implied 0.543 EV +0.329 @ DraftKings | career 304/379, season 20/32, last5 2/5, last10 6/10, vs DEN 20/28, away 157/192, month 12 past seasons 45/51, rest b2b 44/56, opp defence soft 98/122, with Ayo Dosunmu 42/60, with Jonathan Kuminga 20/30, with Rudy Gobert 277/343"
+   "text": "[research] Jaden McDaniels under 18.5 pts (@ DEN): p=0.722 (raw 0.766) vs DraftKings implied 0.552 EV +0.308 @ DraftKings | career 304/379, season 20/32, last5 2/5, last10 6/10, vs DEN 20/28, away 157/192, month 12 past seasons 45/51, rest b2b 44/56, opp defence soft 98/122, with Ayo Dosunmu 42/60, with Jonathan Kuminga 20/30, with Rudy Gobert 277/343"
   },
   {
    "book": "DraftKings",
@@ -9833,7 +10023,7 @@
    "opp": "MIN",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:46:00Z",
    "prob": 0.4477,
    "prob_raw": 0.4262,
    "side": "over",
@@ -9928,7 +10118,7 @@
    "opp": "MIN",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T02:46:00Z",
    "prob": 0.5639,
    "prob_raw": 0.5738,
    "side": "under",
@@ -10403,7 +10593,7 @@
    "opp": "MIN",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.5254,
    "prob_raw": 0.5249,
    "side": "over",
@@ -10498,7 +10688,7 @@
    "opp": "MIN",
    "player": "Christian Braun",
    "player_id": "4431767",
-   "price_observed_at": "2026-12-29T02:19:02Z",
+   "price_observed_at": "2026-12-29T03:10:44Z",
    "prob": 0.4863,
    "prob_raw": 0.4751,
    "side": "under",
@@ -10773,11 +10963,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.3473,
+   "ev": -0.3549,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5814,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 1.5,
    "opp": "MIN",
@@ -10863,16 +11053,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Julian Strawther over 1.5 fg3m (vs MIN): p=0.380 (raw 0.342) vs DraftKings implied 0.581 EV -0.347 @ DraftKings | career 65/200, season 7/14, last5 2/5, last10 6/10, vs MIN 0/14, home 35/96, month 12 past seasons 13/36, rest b2b 16/34, opp defence tough 19/76, with Jamal Murray 51/163, with Nikola Jokic 58/183, with Christian Braun 59/178"
+   "text": "[research] Julian Strawther over 1.5 fg3m (vs MIN): p=0.380 (raw 0.342) vs DraftKings implied 0.588 EV -0.355 @ DraftKings | career 65/200, season 7/14, last5 2/5, last10 6/10, vs MIN 0/14, home 35/96, month 12 past seasons 13/36, rest b2b 16/34, opp defence tough 19/76, with Jamal Murray 51/163, with Nikola Jokic 58/183, with Christian Braun 59/178"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.0862,
+   "ev": 0.0736,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5814,
+   "implied": 0.5882,
    "k": 40.0,
    "line": 1.5,
    "opp": "MIN",
@@ -10958,16 +11148,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Julian Strawther under 1.5 fg3m (vs MIN): p=0.631 (raw 0.658) vs DraftKings implied 0.581 EV +0.086 @ DraftKings | career 135/200, season 7/14, last5 3/5, last10 4/10, vs MIN 14/14, home 61/96, month 12 past seasons 23/36, rest b2b 18/34, opp defence tough 57/76, with Jamal Murray 112/163, with Nikola Jokic 125/183, with Christian Braun 119/178"
+   "text": "[research] Julian Strawther under 1.5 fg3m (vs MIN): p=0.631 (raw 0.658) vs DraftKings implied 0.588 EV +0.074 @ DraftKings | career 135/200, season 7/14, last5 3/5, last10 4/10, vs MIN 14/14, home 61/96, month 12 past seasons 23/36, rest b2b 18/34, opp defence tough 57/76, with Jamal Murray 112/163, with Nikola Jokic 125/183, with Christian Braun 119/178"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.3919,
+   "ev": -0.3952,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "MIN",
@@ -11053,16 +11243,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Strawther over 11.5 pts (vs MIN): p=0.329 (raw 0.281) vs DraftKings implied 0.540 EV -0.392 @ DraftKings | career 51/200, season 8/14, last5 4/5, last10 6/10, vs MIN 0/14, home 24/96, month 12 past seasons 11/36, rest b2b 9/34, opp defence tough 16/66, with Jamal Murray 39/163, with Nikola Jokic 45/183, with Christian Braun 44/178"
+   "text": "[research] Julian Strawther over 11.5 pts (vs MIN): p=0.329 (raw 0.281) vs DraftKings implied 0.543 EV -0.395 @ DraftKings | career 51/200, season 8/14, last5 4/5, last10 6/10, vs MIN 0/14, home 24/96, month 12 past seasons 11/36, rest b2b 9/34, opp defence tough 16/66, with Jamal Murray 39/163, with Nikola Jokic 45/183, with Christian Braun 44/178"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.2609,
+   "ev": 0.2541,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 11.5,
    "opp": "MIN",
@@ -11148,16 +11338,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Julian Strawther under 11.5 pts (vs MIN): p=0.682 (raw 0.719) vs DraftKings implied 0.540 EV +0.261 @ DraftKings | career 149/200, season 6/14, last5 1/5, last10 4/10, vs MIN 14/14, home 72/96, month 12 past seasons 25/36, rest b2b 25/34, opp defence tough 50/66, with Jamal Murray 124/163, with Nikola Jokic 138/183, with Christian Braun 134/178"
+   "text": "[research] Julian Strawther under 11.5 pts (vs MIN): p=0.682 (raw 0.719) vs DraftKings implied 0.543 EV +0.254 @ DraftKings | career 149/200, season 6/14, last5 1/5, last10 4/10, vs MIN 14/14, home 72/96, month 12 past seasons 25/36, rest b2b 25/34, opp defence tough 50/66, with Jamal Murray 124/163, with Nikola Jokic 138/183, with Christian Braun 134/178"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": -0.3953,
+   "ev": -0.3917,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6061,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 2.5,
    "opp": "MIN",
@@ -11243,16 +11433,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Julian Strawther over 2.5 reb (vs MIN): p=0.366 (raw 0.326) vs DraftKings implied 0.606 EV -0.395 @ DraftKings | career 60/200, season 9/14, last5 4/5, last10 7/10, vs MIN 2/14, home 25/96, month 12 past seasons 11/36, rest b2b 12/34, opp defence tough 17/61, with Jamal Murray 47/163, with Nikola Jokic 52/183, with Christian Braun 52/178"
+   "text": "[research] Julian Strawther over 2.5 reb (vs MIN): p=0.366 (raw 0.326) vs DraftKings implied 0.602 EV -0.392 @ DraftKings | career 60/200, season 9/14, last5 4/5, last10 7/10, vs MIN 2/14, home 25/96, month 12 past seasons 11/36, rest b2b 12/34, opp defence tough 17/61, with Jamal Murray 47/163, with Nikola Jokic 52/183, with Christian Braun 52/178"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-28",
-   "ev": 0.0632,
+   "ev": 0.0697,
    "fair": null,
    "game_id": "401910210",
    "home": true,
-   "implied": 0.6061,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 2.5,
    "opp": "MIN",
@@ -11338,7 +11528,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Julian Strawther under 2.5 reb (vs MIN): p=0.644 (raw 0.674) vs DraftKings implied 0.606 EV +0.063 @ DraftKings | career 140/200, season 5/14, last5 1/5, last10 3/10, vs MIN 12/14, home 71/96, month 12 past seasons 25/36, rest b2b 22/34, opp defence tough 44/61, with Jamal Murray 116/163, with Nikola Jokic 131/183, with Christian Braun 126/178"
+   "text": "[research] Julian Strawther under 2.5 reb (vs MIN): p=0.644 (raw 0.674) vs DraftKings implied 0.602 EV +0.070 @ DraftKings | career 140/200, season 5/14, last5 1/5, last10 3/10, vs MIN 12/14, home 71/96, month 12 past seasons 25/36, rest b2b 22/34, opp defence tough 44/61, with Jamal Murray 116/163, with Nikola Jokic 131/183, with Christian Braun 126/178"
   },
   {
    "book": "DraftKings",
@@ -12289,199 +12479,9 @@
    "stat": "reb",
    "status": "research",
    "text": "[research] LaMelo Ball under 4.5 reb (@ DEN): p=0.470 (raw 0.454) vs DraftKings implied 0.578 EV -0.187 @ DraftKings | career 87/205, season 13/26, last5 2/5, last10 4/10, vs DEN 1/3, away 46/102, month 12 past seasons 9/24, rest b2b 10/26, opp defence middle 31/68, with Jaden McDaniels 13/26, with Ayo Dosunmu 13/26, with Jonathan Kuminga 13/24"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-28",
-   "ev": -0.4527,
-   "fair": null,
-   "game_id": "401910210",
-   "home": true,
-   "implied": 0.6579,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Cameron Johnson",
-   "player_id": "3138196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
-   "prob": 0.36,
-   "prob_raw": 0.3181,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 99,
-     "n": 247,
-     "rate": 0.401,
-     "split": "career"
-    },
-    {
-     "hits": 6,
-     "n": 27,
-     "rate": 0.222,
-     "split": "season"
-    },
-    {
-     "hits": 0,
-     "n": 5,
-     "rate": 0.0,
-     "split": "last5"
-    },
-    {
-     "hits": 1,
-     "n": 10,
-     "rate": 0.1,
-     "split": "last10"
-    },
-    {
-     "hits": 1,
-     "n": 12,
-     "rate": 0.083,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 49,
-     "n": 125,
-     "rate": 0.392,
-     "split": "home"
-    },
-    {
-     "hits": 18,
-     "n": 34,
-     "rate": 0.529,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 12,
-     "n": 29,
-     "rate": 0.414,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 26,
-     "n": 87,
-     "rate": 0.299,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 23,
-     "n": 84,
-     "rate": 0.274,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 23,
-     "n": 86,
-     "rate": 0.267,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 15,
-     "n": 68,
-     "rate": 0.221,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Cameron Johnson over 2.5 fg3m (vs MIN): p=0.360 (raw 0.318) vs DraftKings implied 0.658 EV -0.453 @ DraftKings | career 99/247, season 6/27, last5 0/5, last10 1/10, vs MIN 1/12, home 49/125, month 12 past seasons 18/34, rest b2b 12/29, opp defence tough 26/87, with Jamal Murray 23/84, with Nikola Jokic 23/86, with Christian Braun 15/68"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-28",
-   "ev": -0.0109,
-   "fair": null,
-   "game_id": "401910210",
-   "home": true,
-   "implied": 0.6579,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "MIN",
-   "player": "Cameron Johnson",
-   "player_id": "3138196",
-   "price_observed_at": "2026-12-29T02:19:02Z",
-   "prob": 0.6507,
-   "prob_raw": 0.6819,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 148,
-     "n": 247,
-     "rate": 0.599,
-     "split": "career"
-    },
-    {
-     "hits": 21,
-     "n": 27,
-     "rate": 0.778,
-     "split": "season"
-    },
-    {
-     "hits": 5,
-     "n": 5,
-     "rate": 1.0,
-     "split": "last5"
-    },
-    {
-     "hits": 9,
-     "n": 10,
-     "rate": 0.9,
-     "split": "last10"
-    },
-    {
-     "hits": 11,
-     "n": 12,
-     "rate": 0.917,
-     "split": "vs MIN"
-    },
-    {
-     "hits": 76,
-     "n": 125,
-     "rate": 0.608,
-     "split": "home"
-    },
-    {
-     "hits": 16,
-     "n": 34,
-     "rate": 0.471,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 17,
-     "n": 29,
-     "rate": 0.586,
-     "split": "rest b2b"
-    },
-    {
-     "hits": 61,
-     "n": 87,
-     "rate": 0.701,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 61,
-     "n": 84,
-     "rate": 0.726,
-     "split": "with Jamal Murray"
-    },
-    {
-     "hits": 63,
-     "n": 86,
-     "rate": 0.733,
-     "split": "with Nikola Jokic"
-    },
-    {
-     "hits": 53,
-     "n": 68,
-     "rate": 0.779,
-     "split": "with Christian Braun"
-    }
-   ],
-   "stat": "fg3m",
-   "status": "research",
-   "text": "[research] Cameron Johnson under 2.5 fg3m (vs MIN): p=0.651 (raw 0.682) vs DraftKings implied 0.658 EV -0.011 @ DraftKings | career 148/247, season 21/27, last5 5/5, last10 9/10, vs MIN 11/12, home 76/125, month 12 past seasons 16/34, rest b2b 17/29, opp defence tough 61/87, with Jamal Murray 61/84, with Nikola Jokic 63/86, with Christian Braun 53/68"
   }
  ],
- "run_id": "run-2026-12-29T02:19:02Z",
+ "run_id": "run-2026-12-29T03:10:44Z",
  "slate": "2026-12-28",
  "status": "research/watchlist only"
 }
