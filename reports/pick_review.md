@@ -2,12 +2,19 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 146-97 on 243 graded posted picks, -0.61u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 140-94 (-2.74u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 91-65 (-9.63u); gap>=15pts 3-1 (+1.44u).
+- 148-97 on 245 graded posted picks, +0.70u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 142-94 (-1.43u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 93-65 (-8.32u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 67-54 (-8.73u); small-sample splits 57-26 (+8.74u).
-- Wider settled predictions (n=91642): model Brier 0.1935 vs book 0.1904 (lower is better).
+- By prop split sample: fuller splits 69-54 (-7.42u); small-sample splits 57-26 (+8.74u).
+- Wider settled predictions (n=92004): model Brier 0.1939 vs book 0.1907 (lower is better).
+
+## 2026-12-29
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Pascal Siakam u3.5 ast | win | +0.63 | 0.618 | 0.614 | +0.01 |  | career 151/362, season 18/30, last10 8/10 |
+| Onyeka Okongwu u8.5 reb | win | +0.68 | 0.638 | 0.595 | +0.07 |  | career 204/328, season 16/31, last10 7/10 |
 
 ## 2026-12-28
 
