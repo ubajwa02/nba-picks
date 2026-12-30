@@ -963,7 +963,7 @@
    "opp": "BKN",
    "player": "Jrue Holiday",
    "player_id": "3995",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6819,
    "prob_raw": 0.7194,
    "side": "over",
@@ -1058,7 +1058,7 @@
    "opp": "BKN",
    "player": "Jrue Holiday",
    "player_id": "3995",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3283,
    "prob_raw": 0.2806,
    "side": "under",
@@ -1723,7 +1723,7 @@
    "opp": "BKN",
    "player": "Jrue Holiday",
    "player_id": "3995",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6355,
    "prob_raw": 0.6633,
    "side": "over",
@@ -1818,7 +1818,7 @@
    "opp": "BKN",
    "player": "Jrue Holiday",
    "player_id": "3995",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3754,
    "prob_raw": 0.3367,
    "side": "under",
@@ -2483,7 +2483,7 @@
    "opp": "BKN",
    "player": "Robert Williams III",
    "player_id": "4066211",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.579,
    "prob_raw": 0.5929,
    "side": "over",
@@ -2578,7 +2578,7 @@
    "opp": "BKN",
    "player": "Robert Williams III",
    "player_id": "4066211",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4325,
    "prob_raw": 0.4071,
    "side": "under",
@@ -2673,7 +2673,7 @@
    "opp": "BKN",
    "player": "Robert Williams III",
    "player_id": "4066211",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5206,
    "prob_raw": 0.5188,
    "side": "over",
@@ -2768,7 +2768,7 @@
    "opp": "BKN",
    "player": "Robert Williams III",
    "player_id": "4066211",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4911,
    "prob_raw": 0.4812,
    "side": "under",
@@ -7803,7 +7803,7 @@
    "opp": "BKN",
    "player": "Deni Avdija",
    "player_id": "4683021",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5167,
    "prob_raw": 0.5138,
    "side": "over",
@@ -7898,7 +7898,7 @@
    "opp": "BKN",
    "player": "Deni Avdija",
    "player_id": "4683021",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.495,
    "prob_raw": 0.4862,
    "side": "under",
@@ -8183,7 +8183,7 @@
    "opp": "BKN",
    "player": "Scoot Henderson",
    "player_id": "4683678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4875,
    "prob_raw": 0.4766,
    "side": "over",
@@ -8278,7 +8278,7 @@
    "opp": "BKN",
    "player": "Scoot Henderson",
    "player_id": "4683678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5242,
    "prob_raw": 0.5234,
    "side": "under",
@@ -8373,7 +8373,7 @@
    "opp": "BKN",
    "player": "Scoot Henderson",
    "player_id": "4683678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.7187,
    "prob_raw": 0.7622,
    "side": "over",
@@ -8468,7 +8468,7 @@
    "opp": "BKN",
    "player": "Scoot Henderson",
    "player_id": "4683678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.2909,
    "prob_raw": 0.2378,
    "side": "under",
@@ -8563,7 +8563,7 @@
    "opp": "POR",
    "player": "Mikel Brown Jr.",
    "player_id": "5101761",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6105,
    "prob_raw": 0.6324,
    "side": "over",
@@ -8646,7 +8646,7 @@
    "opp": "POR",
    "player": "Mikel Brown Jr.",
    "player_id": "5101761",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4007,
    "prob_raw": 0.3676,
    "side": "under",
@@ -10129,7 +10129,7 @@
    "opp": "BKN",
    "player": "Donovan Clingan",
    "player_id": "5105565",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4895,
    "prob_raw": 0.4792,
    "side": "over",
@@ -10224,7 +10224,7 @@
    "opp": "BKN",
    "player": "Donovan Clingan",
    "player_id": "5105565",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5222,
    "prob_raw": 0.5208,
    "side": "under",
@@ -11839,7 +11839,7 @@
    "opp": "POR",
    "player": "Egor Demin",
    "player_id": "5175643",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6103,
    "prob_raw": 0.6321,
    "side": "over",
@@ -11934,7 +11934,7 @@
    "opp": "POR",
    "player": "Egor Demin",
    "player_id": "5175643",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.401,
    "prob_raw": 0.3679,
    "side": "under",
@@ -12931,7 +12931,7 @@
    "opp": "BKN",
    "player": "Damian Lillard",
    "player_id": "6606",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.763,
    "prob_raw": 0.8114,
    "side": "over",
@@ -13020,7 +13020,7 @@
    "opp": "BKN",
    "player": "Damian Lillard",
    "player_id": "6606",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.2456,
    "prob_raw": 0.1886,
    "side": "under",
@@ -13467,17 +13467,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1142,
+   "ev": -0.0664,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 6.5,
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5304,
    "prob_raw": 0.5313,
    "side": "over",
@@ -13557,22 +13557,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] LeBron James over 6.5 ast (@ SAC): p=0.530 (raw 0.531) vs DraftKings implied 0.599 EV -0.114 @ DraftKings | career 191/319, season 9/24, last5 1/5, last10 3/10, vs SAC 9/13, away 84/157, month 12 past seasons 28/48, rest 2+ days 66/108, opp defence middle 57/101, with Tyrese Maxey 9/23, with VJ Edgecombe 9/23, with Jaylen Brown 7/15"
+   "text": "[research] LeBron James over 6.5 ast (@ SAC): p=0.530 (raw 0.531) vs DraftKings implied 0.568 EV -0.066 @ DraftKings | career 191/319, season 9/24, last5 1/5, last10 3/10, vs SAC 9/13, away 84/157, month 12 past seasons 28/48, rest 2+ days 66/108, opp defence middle 57/101, with Tyrese Maxey 9/23, with VJ Edgecombe 9/23, with Jaylen Brown 7/15"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1963,
+   "ev": -0.1529,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5988,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 6.5,
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4813,
    "prob_raw": 0.4687,
    "side": "under",
@@ -13652,7 +13652,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] LeBron James under 6.5 ast (@ SAC): p=0.481 (raw 0.469) vs DraftKings implied 0.599 EV -0.196 @ DraftKings | career 128/319, season 15/24, last5 4/5, last10 7/10, vs SAC 4/13, away 73/157, month 12 past seasons 20/48, rest 2+ days 42/108, opp defence middle 44/101, with Tyrese Maxey 14/23, with VJ Edgecombe 14/23, with Jaylen Brown 8/15"
+   "text": "[research] LeBron James under 6.5 ast (@ SAC): p=0.481 (raw 0.469) vs DraftKings implied 0.568 EV -0.153 @ DraftKings | career 128/319, season 15/24, last5 4/5, last10 7/10, vs SAC 4/13, away 73/157, month 12 past seasons 20/48, rest 2+ days 42/108, opp defence middle 44/101, with Tyrese Maxey 14/23, with VJ Edgecombe 14/23, with Jaylen Brown 8/15"
   },
   {
    "book": "DraftKings",
@@ -14047,7 +14047,7 @@
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6872,
    "prob_raw": 0.7256,
    "side": "over",
@@ -14142,7 +14142,7 @@
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.323,
    "prob_raw": 0.2744,
    "side": "under",
@@ -14807,7 +14807,7 @@
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5903,
    "prob_raw": 0.6072,
    "side": "over",
@@ -14902,7 +14902,7 @@
    "opp": "SAC",
    "player": "LeBron James",
    "player_id": "1966",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4211,
    "prob_raw": 0.3928,
    "side": "under",
@@ -14987,17 +14987,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.3018,
+   "ev": -0.293,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.6329,
+   "implied": 0.625,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
    "player": "Kentavious Caldwell-Pope",
    "player_id": "2581018",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4419,
    "prob_raw": 0.4189,
    "side": "over",
@@ -15077,22 +15077,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kentavious Caldwell-Pope over 1.5 fg3m (@ SAC): p=0.442 (raw 0.419) vs DraftKings implied 0.633 EV -0.302 @ DraftKings | career 155/350, season 12/32, last5 1/5, last10 3/10, vs SAC 3/9, away 71/170, month 12 past seasons 23/51, rest 1 day 102/213, opp defence middle 38/97, with Tyrese Maxey 11/31, with VJ Edgecombe 12/31, without LeBron James 4/8"
+   "text": "[research] Kentavious Caldwell-Pope over 1.5 fg3m (@ SAC): p=0.442 (raw 0.419) vs DraftKings implied 0.625 EV -0.293 @ DraftKings | career 155/350, season 12/32, last5 1/5, last10 3/10, vs SAC 3/9, away 71/170, month 12 past seasons 23/51, rest 1 day 102/213, opp defence middle 38/97, with Tyrese Maxey 11/31, with VJ Edgecombe 12/31, without LeBron James 4/8"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0999,
+   "ev": -0.0885,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.6329,
+   "implied": 0.625,
    "k": 40.0,
    "line": 1.5,
    "opp": "SAC",
    "player": "Kentavious Caldwell-Pope",
    "player_id": "2581018",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5697,
    "prob_raw": 0.5811,
    "side": "under",
@@ -15172,7 +15172,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Kentavious Caldwell-Pope under 1.5 fg3m (@ SAC): p=0.570 (raw 0.581) vs DraftKings implied 0.633 EV -0.100 @ DraftKings | career 195/350, season 20/32, last5 4/5, last10 7/10, vs SAC 6/9, away 99/170, month 12 past seasons 28/51, rest 1 day 111/213, opp defence middle 59/97, with Tyrese Maxey 20/31, with VJ Edgecombe 19/31, without LeBron James 4/8"
+   "text": "[research] Kentavious Caldwell-Pope under 1.5 fg3m (@ SAC): p=0.570 (raw 0.581) vs DraftKings implied 0.625 EV -0.088 @ DraftKings | career 195/350, season 20/32, last5 4/5, last10 7/10, vs SAC 6/9, away 99/170, month 12 past seasons 28/51, rest 1 day 111/213, opp defence middle 59/97, with Tyrese Maxey 20/31, with VJ Edgecombe 19/31, without LeBron James 4/8"
   },
   {
    "book": "DraftKings",
@@ -15187,7 +15187,7 @@
    "opp": "SAC",
    "player": "Kentavious Caldwell-Pope",
    "player_id": "2581018",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.573,
    "prob_raw": 0.5853,
    "side": "over",
@@ -15282,7 +15282,7 @@
    "opp": "SAC",
    "player": "Kentavious Caldwell-Pope",
    "player_id": "2581018",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4386,
    "prob_raw": 0.4147,
    "side": "under",
@@ -15567,7 +15567,7 @@
    "opp": "SAC",
    "player": "Joel Embiid",
    "player_id": "3059318",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.7075,
    "prob_raw": 0.7493,
    "side": "over",
@@ -15662,7 +15662,7 @@
    "opp": "SAC",
    "player": "Joel Embiid",
    "player_id": "3059318",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3023,
    "prob_raw": 0.2507,
    "side": "under",
@@ -16317,17 +16317,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0346,
+   "ev": -0.0233,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 8.5,
    "opp": "SAC",
    "player": "Joel Embiid",
    "player_id": "3059318",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5679,
    "prob_raw": 0.5788,
    "side": "over",
@@ -16407,22 +16407,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Joel Embiid over 8.5 reb (@ SAC): p=0.568 (raw 0.579) vs DraftKings implied 0.588 EV -0.035 @ DraftKings | career 123/207, season 11/22, last5 3/5, last10 6/10, vs SAC 0/2, away 49/94, month 12 past seasons 23/36, rest 1 day 71/104, opp defence middle 36/61, with Tyrese Maxey 111/181, with VJ Edgecombe 29/66, without LeBron James 114/189"
+   "text": "[research] Joel Embiid over 8.5 reb (@ SAC): p=0.568 (raw 0.579) vs DraftKings implied 0.581 EV -0.023 @ DraftKings | career 123/207, season 11/22, last5 3/5, last10 6/10, vs SAC 0/2, away 49/94, month 12 past seasons 23/36, rest 1 day 71/104, opp defence middle 36/61, with Tyrese Maxey 111/181, with VJ Edgecombe 29/66, without LeBron James 114/189"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.2457,
+   "ev": -0.2368,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5882,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 8.5,
    "opp": "SAC",
    "player": "Joel Embiid",
    "player_id": "3059318",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4437,
    "prob_raw": 0.4212,
    "side": "under",
@@ -16502,7 +16502,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Joel Embiid under 8.5 reb (@ SAC): p=0.444 (raw 0.421) vs DraftKings implied 0.588 EV -0.246 @ DraftKings | career 84/207, season 11/22, last5 2/5, last10 4/10, vs SAC 2/2, away 45/94, month 12 past seasons 13/36, rest 1 day 33/104, opp defence middle 25/61, with Tyrese Maxey 70/181, with VJ Edgecombe 37/66, without LeBron James 75/189"
+   "text": "[research] Joel Embiid under 8.5 reb (@ SAC): p=0.444 (raw 0.421) vs DraftKings implied 0.581 EV -0.237 @ DraftKings | career 84/207, season 11/22, last5 2/5, last10 4/10, vs SAC 2/2, away 45/94, month 12 past seasons 13/36, rest 1 day 33/104, opp defence middle 25/61, with Tyrese Maxey 70/181, with VJ Edgecombe 37/66, without LeBron James 75/189"
   },
   {
    "book": "DraftKings",
@@ -16697,11 +16697,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0602,
+   "ev": -0.0764,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
@@ -16787,16 +16787,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Zach LaVine over 2.5 fg3m (vs PHI): p=0.537 (raw 0.540) vs DraftKings implied 0.571 EV -0.060 @ DraftKings | career 121/241, season 14/23, last5 3/5, last10 5/10, vs PHI 2/7, home 61/125, month 12 past seasons 16/29, rest 1 day 76/140, opp defence middle 36/68, with Darius Acuff Jr. 14/23, with De'Andre Hunter 14/24, with Domantas Sabonis 37/63"
+   "text": "[research] Zach LaVine over 2.5 fg3m (vs PHI): p=0.537 (raw 0.540) vs DraftKings implied 0.581 EV -0.076 @ DraftKings | career 121/241, season 14/23, last5 3/5, last10 5/10, vs PHI 2/7, home 61/125, month 12 past seasons 16/29, rest 1 day 76/140, opp defence middle 36/68, with Darius Acuff Jr. 14/23, with De'Andre Hunter 14/24, with Domantas Sabonis 37/63"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1693,
+   "ev": -0.1835,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5814,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
@@ -16882,7 +16882,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Zach LaVine under 2.5 fg3m (vs PHI): p=0.475 (raw 0.460) vs DraftKings implied 0.571 EV -0.169 @ DraftKings | career 120/241, season 9/23, last5 2/5, last10 5/10, vs PHI 5/7, home 64/125, month 12 past seasons 13/29, rest 1 day 64/140, opp defence middle 32/68, with Darius Acuff Jr. 9/23, with De'Andre Hunter 10/24, with Domantas Sabonis 26/63"
+   "text": "[research] Zach LaVine under 2.5 fg3m (vs PHI): p=0.475 (raw 0.460) vs DraftKings implied 0.581 EV -0.183 @ DraftKings | career 120/241, season 9/23, last5 2/5, last10 5/10, vs PHI 5/7, home 64/125, month 12 past seasons 13/29, rest 1 day 64/140, opp defence middle 32/68, with Darius Acuff Jr. 9/23, with De'Andre Hunter 10/24, with Domantas Sabonis 26/63"
   },
   {
    "book": "DraftKings",
@@ -18037,7 +18037,7 @@
    "opp": "PHI",
    "player": "Domantas Sabonis",
    "player_id": "3155942",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6234,
    "prob_raw": 0.6484,
    "side": "over",
@@ -18132,7 +18132,7 @@
    "opp": "PHI",
    "player": "Domantas Sabonis",
    "player_id": "3155942",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3877,
    "prob_raw": 0.3516,
    "side": "under",
@@ -18417,7 +18417,7 @@
    "opp": "SAC",
    "player": "Dean Wade",
    "player_id": "3912848",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6525,
    "prob_raw": 0.6841,
    "side": "over",
@@ -18512,7 +18512,7 @@
    "opp": "SAC",
    "player": "Dean Wade",
    "player_id": "3912848",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3582,
    "prob_raw": 0.3159,
    "side": "under",
@@ -18597,17 +18597,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.0504,
+   "ev": 0.0392,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
    "player": "Dean Wade",
    "player_id": "3912848",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5587,
    "prob_raw": 0.5672,
    "side": "over",
@@ -18687,22 +18687,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dean Wade over 4.5 pts (@ SAC): p=0.559 (raw 0.567) vs DraftKings implied 0.532 EV +0.050 @ DraftKings | career 143/264, season 12/20, last5 4/5, last10 8/10, vs SAC 3/6, away 74/131, month 12 past seasons 25/38, rest 1 day 82/148, opp defence soft 37/72, with Tyrese Maxey 12/20, with VJ Edgecombe 11/19, without LeBron James 5/6"
+   "text": "[research] Dean Wade over 4.5 pts (@ SAC): p=0.559 (raw 0.567) vs DraftKings implied 0.538 EV +0.039 @ DraftKings | career 143/264, season 12/20, last5 4/5, last10 8/10, vs SAC 3/6, away 74/131, month 12 past seasons 25/38, rest 1 day 82/148, opp defence soft 37/72, with Tyrese Maxey 12/20, with VJ Edgecombe 11/19, without LeBron James 5/6"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1485,
+   "ev": -0.1576,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5319,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
    "player": "Dean Wade",
    "player_id": "3912848",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4529,
    "prob_raw": 0.4328,
    "side": "under",
@@ -18782,7 +18782,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Dean Wade under 4.5 pts (@ SAC): p=0.453 (raw 0.433) vs DraftKings implied 0.532 EV -0.148 @ DraftKings | career 121/264, season 8/20, last5 1/5, last10 2/10, vs SAC 3/6, away 57/131, month 12 past seasons 13/38, rest 1 day 66/148, opp defence soft 35/72, with Tyrese Maxey 8/20, with VJ Edgecombe 8/19, without LeBron James 1/6"
+   "text": "[research] Dean Wade under 4.5 pts (@ SAC): p=0.453 (raw 0.433) vs DraftKings implied 0.538 EV -0.158 @ DraftKings | career 121/264, season 8/20, last5 1/5, last10 2/10, vs SAC 3/6, away 57/131, month 12 past seasons 13/38, rest 1 day 66/148, opp defence soft 35/72, with Tyrese Maxey 8/20, with VJ Edgecombe 8/19, without LeBron James 1/6"
   },
   {
    "book": "DraftKings",
@@ -20887,7 +20887,7 @@
    "opp": "SAC",
    "player": "Anfernee Simons",
    "player_id": "4351851",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6631,
    "prob_raw": 0.6969,
    "side": "over",
@@ -20982,7 +20982,7 @@
    "opp": "SAC",
    "player": "Anfernee Simons",
    "player_id": "4351851",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3475,
    "prob_raw": 0.3031,
    "side": "under",
@@ -21077,7 +21077,7 @@
    "opp": "SAC",
    "player": "Anfernee Simons",
    "player_id": "4351851",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6733,
    "prob_raw": 0.7092,
    "side": "over",
@@ -21172,7 +21172,7 @@
    "opp": "SAC",
    "player": "Anfernee Simons",
    "player_id": "4351851",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3371,
    "prob_raw": 0.2908,
    "side": "under",
@@ -21457,7 +21457,7 @@
    "opp": "SAC",
    "player": "Tyrese Maxey",
    "player_id": "4431678",
-   "price_observed_at": "2026-12-29T23:55:00Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4952,
    "prob_raw": 0.4864,
    "side": "over",
@@ -21552,7 +21552,7 @@
    "opp": "SAC",
    "player": "Tyrese Maxey",
    "player_id": "4431678",
-   "price_observed_at": "2026-12-29T23:55:00Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5165,
    "prob_raw": 0.5136,
    "side": "under",
@@ -22217,7 +22217,7 @@
    "opp": "SAC",
    "player": "Tyrese Maxey",
    "player_id": "4431678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4934,
    "prob_raw": 0.4841,
    "side": "over",
@@ -22312,7 +22312,7 @@
    "opp": "SAC",
    "player": "Tyrese Maxey",
    "player_id": "4431678",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5184,
    "prob_raw": 0.5159,
    "side": "under",
@@ -22777,11 +22777,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.4493,
+   "ev": -0.4422,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 1.5,
    "opp": "PHI",
@@ -22867,16 +22867,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Precious Achiuwa over 1.5 ast (vs PHI): p=0.355 (raw 0.312) vs DraftKings implied 0.645 EV -0.449 @ DraftKings | career 94/304, season 9/27, last5 2/5, last10 3/10, vs PHI 6/16, home 46/161, month 12 past seasons 13/36, rest 1 day 52/183, opp defence middle 29/92, with Darius Acuff Jr. 9/27, with De'Andre Hunter 9/27, with Zach LaVine 16/52"
+   "text": "[research] Precious Achiuwa over 1.5 ast (vs PHI): p=0.355 (raw 0.312) vs DraftKings implied 0.637 EV -0.442 @ DraftKings | career 94/304, season 9/27, last5 2/5, last10 3/10, vs PHI 6/16, home 46/161, month 12 past seasons 13/36, rest 1 day 52/183, opp defence middle 29/92, with Darius Acuff Jr. 9/27, with De'Andre Hunter 9/27, with Zach LaVine 16/52"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.0159,
+   "ev": 0.029,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6369,
    "k": 40.0,
    "line": 1.5,
    "opp": "PHI",
@@ -22962,7 +22962,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Precious Achiuwa under 1.5 ast (vs PHI): p=0.655 (raw 0.688) vs DraftKings implied 0.645 EV +0.016 @ DraftKings | career 210/304, season 18/27, last5 3/5, last10 7/10, vs PHI 10/16, home 115/161, month 12 past seasons 23/36, rest 1 day 131/183, opp defence middle 63/92, with Darius Acuff Jr. 18/27, with De'Andre Hunter 18/27, with Zach LaVine 36/52"
+   "text": "[research] Precious Achiuwa under 1.5 ast (vs PHI): p=0.655 (raw 0.688) vs DraftKings implied 0.637 EV +0.029 @ DraftKings | career 210/304, season 18/27, last5 3/5, last10 7/10, vs PHI 10/16, home 115/161, month 12 past seasons 23/36, rest 1 day 131/183, opp defence middle 63/92, with Darius Acuff Jr. 18/27, with De'Andre Hunter 18/27, with Zach LaVine 36/52"
   },
   {
    "book": "DraftKings",
@@ -23357,7 +23357,7 @@
    "opp": "PHI",
    "player": "Maxime Raynaud",
    "player_id": "4898371",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6392,
    "prob_raw": 0.6678,
    "side": "over",
@@ -23452,7 +23452,7 @@
    "opp": "PHI",
    "player": "Maxime Raynaud",
    "player_id": "4898371",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3717,
    "prob_raw": 0.3322,
    "side": "under",
@@ -23537,11 +23537,11 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.1406,
+   "ev": 0.1469,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "PHI",
@@ -23627,16 +23627,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Maxime Raynaud over 4.5 reb (vs PHI): p=0.634 (raw 0.661) vs DraftKings implied 0.556 EV +0.141 @ DraftKings | career 60/84, season 4/10, last5 2/5, last10 4/10, vs PHI 1/2, home 32/42, month 12 past seasons 12/12, rest 1 day 31/45, opp defence soft 19/25, with Darius Acuff Jr. 4/10, with De'Andre Hunter 6/12, with Zach LaVine 23/38"
+   "text": "[research] Maxime Raynaud over 4.5 reb (vs PHI): p=0.634 (raw 0.661) vs DraftKings implied 0.552 EV +0.147 @ DraftKings | career 60/84, season 4/10, last5 2/5, last10 4/10, vs PHI 1/2, home 32/42, month 12 past seasons 12/12, rest 1 day 31/45, opp defence soft 19/25, with Darius Acuff Jr. 4/10, with De'Andre Hunter 6/12, with Zach LaVine 23/38"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.3208,
+   "ev": -0.3171,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 4.5,
    "opp": "PHI",
@@ -23722,16 +23722,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Maxime Raynaud under 4.5 reb (vs PHI): p=0.377 (raw 0.339) vs DraftKings implied 0.556 EV -0.321 @ DraftKings | career 24/84, season 6/10, last5 3/5, last10 6/10, vs PHI 1/2, home 10/42, month 12 past seasons 0/12, rest 1 day 14/45, opp defence soft 6/25, with Darius Acuff Jr. 6/10, with De'Andre Hunter 6/12, with Zach LaVine 15/38"
+   "text": "[research] Maxime Raynaud under 4.5 reb (vs PHI): p=0.377 (raw 0.339) vs DraftKings implied 0.552 EV -0.317 @ DraftKings | career 24/84, season 6/10, last5 3/5, last10 6/10, vs PHI 1/2, home 10/42, month 12 past seasons 0/12, rest 1 day 14/45, opp defence soft 6/25, with Darius Acuff Jr. 6/10, with De'Andre Hunter 6/12, with Zach LaVine 15/38"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.2804,
+   "ev": -0.2604,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
@@ -23817,16 +23817,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] VJ Edgecombe over 4.5 ast (@ SAC): p=0.400 (raw 0.366) vs DraftKings implied 0.556 EV -0.280 @ DraftKings | career 42/118, season 15/31, last5 1/5, last10 3/10, vs SAC 1/2, away 15/59, month 12 past seasons 4/11, rest 1 day 26/73, opp defence middle 15/38, with Tyrese Maxey 36/106, without LeBron James 29/95, with Jaylen Brown 8/20"
+   "text": "[research] VJ Edgecombe over 4.5 ast (@ SAC): p=0.400 (raw 0.366) vs DraftKings implied 0.540 EV -0.260 @ DraftKings | career 42/118, season 15/31, last5 1/5, last10 3/10, vs SAC 1/2, away 15/59, month 12 past seasons 4/11, rest 1 day 26/73, opp defence middle 15/38, with Tyrese Maxey 36/106, without LeBron James 29/95, with Jaylen Brown 8/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.1006,
+   "ev": 0.1311,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 4.5,
    "opp": "SAC",
@@ -23912,7 +23912,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] VJ Edgecombe under 4.5 ast (@ SAC): p=0.611 (raw 0.633) vs DraftKings implied 0.556 EV +0.101 @ DraftKings | career 76/118, season 16/31, last5 4/5, last10 7/10, vs SAC 1/2, away 44/59, month 12 past seasons 7/11, rest 1 day 47/73, opp defence middle 23/38, with Tyrese Maxey 70/106, without LeBron James 66/95, with Jaylen Brown 12/20"
+   "text": "[research] VJ Edgecombe under 4.5 ast (@ SAC): p=0.611 (raw 0.633) vs DraftKings implied 0.540 EV +0.131 @ DraftKings | career 76/118, season 16/31, last5 4/5, last10 7/10, vs SAC 1/2, away 44/59, month 12 past seasons 7/11, rest 1 day 47/73, opp defence middle 23/38, with Tyrese Maxey 70/106, without LeBron James 66/95, with Jaylen Brown 12/20"
   },
   {
    "book": "DraftKings",
@@ -24297,17 +24297,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1443,
+   "ev": -0.1582,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 14.5,
    "opp": "SAC",
    "player": "VJ Edgecombe",
    "player_id": "5124612",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4651,
    "prob_raw": 0.4481,
    "side": "over",
@@ -24387,22 +24387,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] VJ Edgecombe over 14.5 pts (@ SAC): p=0.465 (raw 0.448) vs DraftKings implied 0.543 EV -0.144 @ DraftKings | career 54/118, season 12/31, last5 3/5, last10 5/10, vs SAC 1/2, away 28/59, month 12 past seasons 6/11, rest 1 day 32/73, opp defence soft 20/34, with Tyrese Maxey 44/106, without LeBron James 46/95, with Jaylen Brown 8/20"
+   "text": "[research] VJ Edgecombe over 14.5 pts (@ SAC): p=0.465 (raw 0.448) vs DraftKings implied 0.552 EV -0.158 @ DraftKings | career 54/118, season 12/31, last5 3/5, last10 5/10, vs SAC 1/2, away 28/59, month 12 past seasons 6/11, rest 1 day 32/73, opp defence soft 20/34, with Tyrese Maxey 44/106, without LeBron James 46/95, with Jaylen Brown 8/20"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.0058,
+   "ev": -0.0106,
    "fair": null,
    "game_id": "401910218",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 14.5,
    "opp": "SAC",
    "player": "VJ Edgecombe",
    "player_id": "5124612",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5466,
    "prob_raw": 0.5519,
    "side": "under",
@@ -24482,7 +24482,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] VJ Edgecombe under 14.5 pts (@ SAC): p=0.547 (raw 0.552) vs DraftKings implied 0.543 EV +0.006 @ DraftKings | career 64/118, season 19/31, last5 2/5, last10 5/10, vs SAC 1/2, away 31/59, month 12 past seasons 5/11, rest 1 day 41/73, opp defence soft 14/34, with Tyrese Maxey 62/106, without LeBron James 49/95, with Jaylen Brown 12/20"
+   "text": "[research] VJ Edgecombe under 14.5 pts (@ SAC): p=0.547 (raw 0.552) vs DraftKings implied 0.552 EV -0.011 @ DraftKings | career 64/118, season 19/31, last5 2/5, last10 5/10, vs SAC 1/2, away 31/59, month 12 past seasons 5/11, rest 1 day 41/73, opp defence soft 14/34, with Tyrese Maxey 62/106, without LeBron James 49/95, with Jaylen Brown 12/20"
   },
   {
    "book": "DraftKings",
@@ -25033,17 +25033,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.3591,
+   "ev": -0.3667,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 7.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3815,
    "prob_raw": 0.3441,
    "side": "over",
@@ -25111,22 +25111,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. over 7.5 ast (vs PHI): p=0.382 (raw 0.344) vs DraftKings implied 0.595 EV -0.359 @ DraftKings | career 10/30, season 10/30, last5 3/5, last10 3/10, home 5/17, rest 1 day 9/18, opp defence middle 3/9, with De'Andre Hunter 9/28, with Zach LaVine 9/23, with Domantas Sabonis 9/29"
+   "text": "[research] Darius Acuff Jr. over 7.5 ast (vs PHI): p=0.382 (raw 0.344) vs DraftKings implied 0.602 EV -0.367 @ DraftKings | career 10/30, season 10/30, last5 3/5, last10 3/10, home 5/17, rest 1 day 9/18, opp defence middle 3/9, with De'Andre Hunter 9/28, with Zach LaVine 9/23, with Domantas Sabonis 9/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.0576,
+   "ev": 0.045,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5952,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 7.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6295,
    "prob_raw": 0.6559,
    "side": "under",
@@ -25194,16 +25194,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. under 7.5 ast (vs PHI): p=0.629 (raw 0.656) vs DraftKings implied 0.595 EV +0.058 @ DraftKings | career 20/30, season 20/30, last5 2/5, last10 7/10, home 12/17, rest 1 day 9/18, opp defence middle 6/9, with De'Andre Hunter 19/28, with Zach LaVine 14/23, with Domantas Sabonis 20/29"
+   "text": "[research] Darius Acuff Jr. under 7.5 ast (vs PHI): p=0.629 (raw 0.656) vs DraftKings implied 0.602 EV +0.045 @ DraftKings | career 20/30, season 20/30, last5 2/5, last10 7/10, home 12/17, rest 1 day 9/18, opp defence middle 6/9, with De'Andre Hunter 19/28, with Zach LaVine 14/23, with Domantas Sabonis 20/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.048,
+   "ev": -0.0319,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
@@ -25277,16 +25277,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. over 2.5 fg3m (vs PHI): p=0.535 (raw 0.537) vs DraftKings implied 0.562 EV -0.048 @ DraftKings | career 16/30, season 16/30, last5 2/5, last10 5/10, home 11/17, rest 1 day 11/18, opp defence middle 5/6, with De'Andre Hunter 14/28, with Zach LaVine 12/23, with Domantas Sabonis 15/29"
+   "text": "[research] Darius Acuff Jr. over 2.5 fg3m (vs PHI): p=0.535 (raw 0.537) vs DraftKings implied 0.552 EV -0.032 @ DraftKings | career 16/30, season 16/30, last5 2/5, last10 5/10, home 11/17, rest 1 day 11/18, opp defence middle 5/6, with De'Andre Hunter 14/28, with Zach LaVine 12/23, with Domantas Sabonis 15/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1512,
+   "ev": -0.1369,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
@@ -25360,22 +25360,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. under 2.5 fg3m (vs PHI): p=0.477 (raw 0.463) vs DraftKings implied 0.562 EV -0.151 @ DraftKings | career 14/30, season 14/30, last5 3/5, last10 5/10, home 6/17, rest 1 day 7/18, opp defence middle 1/6, with De'Andre Hunter 14/28, with Zach LaVine 11/23, with Domantas Sabonis 14/29"
+   "text": "[research] Darius Acuff Jr. under 2.5 fg3m (vs PHI): p=0.477 (raw 0.463) vs DraftKings implied 0.552 EV -0.137 @ DraftKings | career 14/30, season 14/30, last5 3/5, last10 5/10, home 6/17, rest 1 day 7/18, opp defence middle 1/6, with De'Andre Hunter 14/28, with Zach LaVine 11/23, with Domantas Sabonis 14/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0567,
+   "ev": -0.0821,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 23.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-29T23:53:00Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5071,
    "prob_raw": 0.5016,
    "side": "over",
@@ -25443,22 +25443,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. over 23.5 pts (vs PHI): p=0.507 (raw 0.502) vs DraftKings implied 0.538 EV -0.057 @ DraftKings | career 15/30, season 15/30, last5 3/5, last10 5/10, home 11/17, rest 1 day 9/18, opp defence middle 2/7, with De'Andre Hunter 14/28, with Zach LaVine 11/23, with Domantas Sabonis 14/29"
+   "text": "[research] Darius Acuff Jr. over 23.5 pts (vs PHI): p=0.507 (raw 0.502) vs DraftKings implied 0.552 EV -0.082 @ DraftKings | career 15/30, season 15/30, last5 3/5, last10 5/10, home 11/17, rest 1 day 9/18, opp defence middle 2/7, with De'Andre Hunter 14/28, with Zach LaVine 11/23, with Domantas Sabonis 14/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0614,
+   "ev": -0.0867,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 23.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-29T23:53:00Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5046,
    "prob_raw": 0.4984,
    "side": "under",
@@ -25526,7 +25526,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. under 23.5 pts (vs PHI): p=0.505 (raw 0.498) vs DraftKings implied 0.538 EV -0.061 @ DraftKings | career 15/30, season 15/30, last5 2/5, last10 5/10, home 6/17, rest 1 day 9/18, opp defence middle 5/7, with De'Andre Hunter 14/28, with Zach LaVine 12/23, with Domantas Sabonis 15/29"
+   "text": "[research] Darius Acuff Jr. under 23.5 pts (vs PHI): p=0.505 (raw 0.498) vs DraftKings implied 0.552 EV -0.087 @ DraftKings | career 15/30, season 15/30, last5 2/5, last10 5/10, home 6/17, rest 1 day 9/18, opp defence middle 5/7, with De'Andre Hunter 14/28, with Zach LaVine 12/23, with Domantas Sabonis 15/29"
   },
   {
    "book": "DraftKings",
@@ -25697,17 +25697,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.1629,
+   "ev": 0.1486,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.625,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.7179,
    "prob_raw": 0.7612,
    "side": "over",
@@ -25775,22 +25775,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. over 2.5 reb (vs PHI): p=0.718 (raw 0.761) vs DraftKings implied 0.617 EV +0.163 @ DraftKings | career 23/30, season 23/30, last5 3/5, last10 8/10, home 12/17, rest 1 day 14/18, opp defence soft 7/8, with De'Andre Hunter 22/28, with Zach LaVine 18/23, with Domantas Sabonis 22/29"
+   "text": "[research] Darius Acuff Jr. over 2.5 reb (vs PHI): p=0.718 (raw 0.761) vs DraftKings implied 0.625 EV +0.149 @ DraftKings | career 23/30, season 23/30, last5 3/5, last10 8/10, home 12/17, rest 1 day 14/18, opp defence soft 7/8, with De'Andre Hunter 22/28, with Zach LaVine 18/23, with Domantas Sabonis 22/29"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.5274,
+   "ev": -0.5332,
    "fair": null,
    "game_id": "401910218",
    "home": true,
-   "implied": 0.6173,
+   "implied": 0.625,
    "k": 40.0,
    "line": 2.5,
    "opp": "PHI",
    "player": "Darius Acuff Jr.",
    "player_id": "5142620",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.2918,
    "prob_raw": 0.2388,
    "side": "under",
@@ -25858,7 +25858,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Darius Acuff Jr. under 2.5 reb (vs PHI): p=0.292 (raw 0.239) vs DraftKings implied 0.617 EV -0.527 @ DraftKings | career 7/30, season 7/30, last5 2/5, last10 2/10, home 5/17, rest 1 day 4/18, opp defence soft 1/8, with De'Andre Hunter 6/28, with Zach LaVine 5/23, with Domantas Sabonis 7/29"
+   "text": "[research] Darius Acuff Jr. under 2.5 reb (vs PHI): p=0.292 (raw 0.239) vs DraftKings implied 0.625 EV -0.533 @ DraftKings | career 7/30, season 7/30, last5 2/5, last10 2/10, home 5/17, rest 1 day 4/18, opp defence soft 1/8, with De'Andre Hunter 6/28, with Zach LaVine 5/23, with Domantas Sabonis 7/29"
   },
   {
    "book": "DraftKings",
@@ -26029,6 +26029,576 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
+   "ev": -0.285,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.6289,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "SAC",
+   "player": "Joel Embiid",
+   "player_id": "3059318",
+   "price_observed_at": "2026-12-29T13:11:00Z",
+   "prob": 0.4497,
+   "prob_raw": 0.4287,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 93,
+     "n": 207,
+     "rate": 0.449,
+     "split": "career"
+    },
+    {
+     "hits": 9,
+     "n": 22,
+     "rate": 0.409,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 38,
+     "n": 94,
+     "rate": 0.404,
+     "split": "away"
+    },
+    {
+     "hits": 13,
+     "n": 36,
+     "rate": 0.361,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 45,
+     "n": 104,
+     "rate": 0.433,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 29,
+     "n": 66,
+     "rate": 0.439,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 80,
+     "n": 181,
+     "rate": 0.442,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 26,
+     "n": 66,
+     "rate": 0.394,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 85,
+     "n": 189,
+     "rate": 0.45,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Joel Embiid over 4.5 ast (@ SAC): p=0.450 (raw 0.429) vs DraftKings implied 0.629 EV -0.285 @ DraftKings | career 93/207, season 9/22, last5 1/5, last10 5/10, vs SAC 1/2, away 38/94, month 12 past seasons 13/36, rest 1 day 45/104, opp defence middle 29/66, with Tyrese Maxey 80/181, with VJ Edgecombe 26/66, without LeBron James 85/189"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1065,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.6289,
+   "k": 40.0,
+   "line": 4.5,
+   "opp": "SAC",
+   "player": "Joel Embiid",
+   "player_id": "3059318",
+   "price_observed_at": "2026-12-29T13:11:00Z",
+   "prob": 0.5619,
+   "prob_raw": 0.5713,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 114,
+     "n": 207,
+     "rate": 0.551,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 22,
+     "rate": 0.591,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 2,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 56,
+     "n": 94,
+     "rate": 0.596,
+     "split": "away"
+    },
+    {
+     "hits": 23,
+     "n": 36,
+     "rate": 0.639,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 59,
+     "n": 104,
+     "rate": 0.567,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 37,
+     "n": 66,
+     "rate": 0.561,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 101,
+     "n": 181,
+     "rate": 0.558,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 40,
+     "n": 66,
+     "rate": 0.606,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 104,
+     "n": 189,
+     "rate": 0.55,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Joel Embiid under 4.5 ast (@ SAC): p=0.562 (raw 0.571) vs DraftKings implied 0.629 EV -0.106 @ DraftKings | career 114/207, season 13/22, last5 4/5, last10 5/10, vs SAC 1/2, away 56/94, month 12 past seasons 23/36, rest 1 day 59/104, opp defence middle 37/66, with Tyrese Maxey 101/181, with VJ Edgecombe 40/66, without LeBron James 104/189"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.2515,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.6173,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "SAC",
+   "player": "Kentavious Caldwell-Pope",
+   "player_id": "2581018",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.462,
+   "prob_raw": 0.4443,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 163,
+     "n": 350,
+     "rate": 0.466,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 32,
+     "rate": 0.438,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 9,
+     "rate": 0.667,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 79,
+     "n": 170,
+     "rate": 0.465,
+     "split": "away"
+    },
+    {
+     "hits": 19,
+     "n": 51,
+     "rate": 0.373,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 95,
+     "n": 213,
+     "rate": 0.446,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 45,
+     "n": 103,
+     "rate": 0.437,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 13,
+     "n": 31,
+     "rate": 0.419,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 13,
+     "n": 31,
+     "rate": 0.419,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 3,
+     "n": 8,
+     "rate": 0.375,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kentavious Caldwell-Pope over 2.5 reb (@ SAC): p=0.462 (raw 0.444) vs DraftKings implied 0.617 EV -0.252 @ DraftKings | career 163/350, season 14/32, last5 3/5, last10 4/10, vs SAC 6/9, away 79/170, month 12 past seasons 19/51, rest 1 day 95/213, opp defence middle 45/103, with Tyrese Maxey 13/31, with VJ Edgecombe 13/31, without LeBron James 3/8"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1096,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.6173,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "SAC",
+   "player": "Kentavious Caldwell-Pope",
+   "player_id": "2581018",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.5496,
+   "prob_raw": 0.5557,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 187,
+     "n": 350,
+     "rate": 0.534,
+     "split": "career"
+    },
+    {
+     "hits": 18,
+     "n": 32,
+     "rate": 0.562,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 9,
+     "rate": 0.333,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 91,
+     "n": 170,
+     "rate": 0.535,
+     "split": "away"
+    },
+    {
+     "hits": 32,
+     "n": 51,
+     "rate": 0.627,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 118,
+     "n": 213,
+     "rate": 0.554,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 58,
+     "n": 103,
+     "rate": 0.563,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 18,
+     "n": 31,
+     "rate": 0.581,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 18,
+     "n": 31,
+     "rate": 0.581,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 5,
+     "n": 8,
+     "rate": 0.625,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Kentavious Caldwell-Pope under 2.5 reb (@ SAC): p=0.550 (raw 0.556) vs DraftKings implied 0.617 EV -0.110 @ DraftKings | career 187/350, season 18/32, last5 2/5, last10 6/10, vs SAC 3/9, away 91/170, month 12 past seasons 32/51, rest 1 day 118/213, opp defence middle 58/103, with Tyrese Maxey 18/31, with VJ Edgecombe 18/31, without LeBron James 5/8"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.0404,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "SAC",
+   "player": "Dean Wade",
+   "player_id": "3912848",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.5515,
+   "prob_raw": 0.5581,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 135,
+     "n": 264,
+     "rate": 0.511,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 66,
+     "n": 131,
+     "rate": 0.504,
+     "split": "away"
+    },
+    {
+     "hits": 30,
+     "n": 38,
+     "rate": 0.789,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 83,
+     "n": 148,
+     "rate": 0.561,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 35,
+     "n": 66,
+     "rate": 0.53,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 11,
+     "n": 19,
+     "rate": 0.579,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 4,
+     "n": 6,
+     "rate": 0.667,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Dean Wade over 3.5 reb (@ SAC): p=0.551 (raw 0.558) vs DraftKings implied 0.575 EV -0.040 @ DraftKings | career 135/264, season 12/20, last5 3/5, last10 7/10, vs SAC 3/6, away 66/131, month 12 past seasons 30/38, rest 1 day 83/148, opp defence middle 35/66, with Tyrese Maxey 12/20, with VJ Edgecombe 11/19, without LeBron James 4/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1994,
+   "fair": null,
+   "game_id": "401910218",
+   "home": false,
+   "implied": 0.5747,
+   "k": 40.0,
+   "line": 3.5,
+   "opp": "SAC",
+   "player": "Dean Wade",
+   "player_id": "3912848",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.4601,
+   "prob_raw": 0.4419,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 129,
+     "n": 264,
+     "rate": 0.489,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "vs SAC"
+    },
+    {
+     "hits": 65,
+     "n": 131,
+     "rate": 0.496,
+     "split": "away"
+    },
+    {
+     "hits": 8,
+     "n": 38,
+     "rate": 0.211,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 65,
+     "n": 148,
+     "rate": 0.439,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 31,
+     "n": 66,
+     "rate": 0.47,
+     "split": "opp defence middle"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "with Tyrese Maxey"
+    },
+    {
+     "hits": 8,
+     "n": 19,
+     "rate": 0.421,
+     "split": "with VJ Edgecombe"
+    },
+    {
+     "hits": 2,
+     "n": 6,
+     "rate": 0.333,
+     "split": "without LeBron James"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Dean Wade under 3.5 reb (@ SAC): p=0.460 (raw 0.442) vs DraftKings implied 0.575 EV -0.199 @ DraftKings | career 129/264, season 8/20, last5 2/5, last10 3/10, vs SAC 3/6, away 65/131, month 12 past seasons 8/38, rest 1 day 65/148, opp defence middle 31/66, with Tyrese Maxey 8/20, with VJ Edgecombe 8/19, without LeBron James 2/6"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
    "ev": 0.0992,
    "fair": null,
    "game_id": "401910219",
@@ -26039,7 +26609,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6391,
    "prob_raw": 0.6677,
    "side": "over",
@@ -26134,7 +26704,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3718,
    "prob_raw": 0.3323,
    "side": "under",
@@ -26229,7 +26799,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4573,
    "prob_raw": 0.4383,
    "side": "over",
@@ -26324,7 +26894,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5544,
    "prob_raw": 0.5617,
    "side": "under",
@@ -26609,7 +27179,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5627,
    "prob_raw": 0.5723,
    "side": "over",
@@ -26704,7 +27274,7 @@
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4489,
    "prob_raw": 0.4277,
    "side": "under",
@@ -26789,17 +27359,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0211,
+   "ev": -0.0316,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5263,
    "prob_raw": 0.526,
    "side": "over",
@@ -26879,22 +27449,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Marcus Smart over 2.5 reb (@ LAL): p=0.526 (raw 0.526) vs DraftKings implied 0.538 EV -0.021 @ DraftKings | career 127/232, season 12/25, last5 2/5, last10 6/10, vs LAL 2/6, away 62/117, month 12 past seasons 19/32, rest 1 day 74/135, opp defence tough 43/81, with Alperen Sengun 11/23, with Kevin Durant 12/25, with Amen Thompson 12/25"
+   "text": "[research] Marcus Smart over 2.5 reb (@ LAL): p=0.526 (raw 0.526) vs DraftKings implied 0.543 EV -0.032 @ DraftKings | career 127/232, season 12/25, last5 2/5, last10 6/10, vs LAL 2/6, away 62/117, month 12 past seasons 19/32, rest 1 day 74/135, opp defence tough 43/81, with Alperen Sengun 11/23, with Kevin Durant 12/25, with Amen Thompson 12/25"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0971,
+   "ev": -0.1068,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5376,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Marcus Smart",
    "player_id": "2990992",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4854,
    "prob_raw": 0.474,
    "side": "under",
@@ -26974,7 +27544,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Marcus Smart under 2.5 reb (@ LAL): p=0.485 (raw 0.474) vs DraftKings implied 0.538 EV -0.097 @ DraftKings | career 105/232, season 13/25, last5 3/5, last10 4/10, vs LAL 4/6, away 55/117, month 12 past seasons 13/32, rest 1 day 61/135, opp defence tough 38/81, with Alperen Sengun 12/23, with Kevin Durant 13/25, with Amen Thompson 13/25"
+   "text": "[research] Marcus Smart under 2.5 reb (@ LAL): p=0.485 (raw 0.474) vs DraftKings implied 0.543 EV -0.107 @ DraftKings | career 105/232, season 13/25, last5 3/5, last10 4/10, vs LAL 4/6, away 55/117, month 12 past seasons 13/32, rest 1 day 61/135, opp defence tough 38/81, with Alperen Sengun 12/23, with Kevin Durant 13/25, with Amen Thompson 13/25"
   },
   {
    "book": "DraftKings",
@@ -26989,7 +27559,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.7016,
    "prob_raw": 0.7425,
    "side": "over",
@@ -27084,7 +27654,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3083,
    "prob_raw": 0.2575,
    "side": "under",
@@ -27369,7 +27939,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5503,
    "prob_raw": 0.5566,
    "side": "over",
@@ -27464,7 +28034,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4613,
    "prob_raw": 0.4434,
    "side": "under",
@@ -27749,7 +28319,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6126,
    "prob_raw": 0.635,
    "side": "over",
@@ -27844,7 +28414,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3986,
    "prob_raw": 0.365,
    "side": "under",
@@ -27939,7 +28509,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6208,
    "prob_raw": 0.6452,
    "side": "over",
@@ -28034,7 +28604,7 @@
    "opp": "LAL",
    "player": "Fred VanVleet",
    "player_id": "2991230",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3903,
    "prob_raw": 0.3548,
    "side": "under",
@@ -28129,7 +28699,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5791,
    "prob_raw": 0.593,
    "side": "over",
@@ -28224,7 +28794,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4324,
    "prob_raw": 0.407,
    "side": "under",
@@ -28319,7 +28889,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6138,
    "prob_raw": 0.6365,
    "side": "over",
@@ -28414,7 +28984,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3974,
    "prob_raw": 0.3635,
    "side": "under",
@@ -28689,17 +29259,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.1819,
+   "ev": 0.1753,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 21.5,
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:48:55Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6566,
    "prob_raw": 0.689,
    "side": "over",
@@ -28779,22 +29349,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kevin Durant over 21.5 pts (@ LAL): p=0.657 (raw 0.689) vs DraftKings implied 0.556 EV +0.182 @ DraftKings | career 232/309, season 14/31, last5 1/5, last10 5/10, vs LAL 10/15, away 117/153, month 12 past seasons 41/47, rest 1 day 137/181, opp defence middle 77/100, with Alperen Sengun 62/98, with Amen Thompson 71/107, with Jabari Smith Jr. 69/105"
+   "text": "[research] Kevin Durant over 21.5 pts (@ LAL): p=0.657 (raw 0.689) vs DraftKings implied 0.559 EV +0.175 @ DraftKings | career 232/309, season 14/31, last5 1/5, last10 5/10, vs LAL 10/15, away 117/153, month 12 past seasons 41/47, rest 1 day 137/181, opp defence middle 77/100, with Alperen Sengun 62/98, with Amen Thompson 71/107, with Jabari Smith Jr. 69/105"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.3627,
+   "ev": -0.3662,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 21.5,
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:48:55Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3541,
    "prob_raw": 0.311,
    "side": "under",
@@ -28874,7 +29444,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Kevin Durant under 21.5 pts (@ LAL): p=0.354 (raw 0.311) vs DraftKings implied 0.556 EV -0.363 @ DraftKings | career 77/309, season 17/31, last5 4/5, last10 5/10, vs LAL 5/15, away 36/153, month 12 past seasons 6/47, rest 1 day 44/181, opp defence middle 23/100, with Alperen Sengun 36/98, with Amen Thompson 36/107, with Jabari Smith Jr. 36/105"
+   "text": "[research] Kevin Durant under 21.5 pts (@ LAL): p=0.354 (raw 0.311) vs DraftKings implied 0.559 EV -0.366 @ DraftKings | career 77/309, season 17/31, last5 4/5, last10 5/10, vs LAL 5/15, away 36/153, month 12 past seasons 6/47, rest 1 day 44/181, opp defence middle 23/100, with Alperen Sengun 36/98, with Amen Thompson 36/107, with Jabari Smith Jr. 36/105"
   },
   {
    "book": "DraftKings",
@@ -28889,7 +29459,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6097,
    "prob_raw": 0.6314,
    "side": "over",
@@ -28984,7 +29554,7 @@
    "opp": "LAL",
    "player": "Kevin Durant",
    "player_id": "3202",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4015,
    "prob_raw": 0.3686,
    "side": "under",
@@ -29079,7 +29649,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3698,
    "prob_raw": 0.3299,
    "side": "over",
@@ -29174,7 +29744,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6411,
    "prob_raw": 0.6701,
    "side": "under",
@@ -29269,7 +29839,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4474,
    "prob_raw": 0.4258,
    "side": "over",
@@ -29364,7 +29934,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5642,
    "prob_raw": 0.5742,
    "side": "under",
@@ -29459,7 +30029,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3869,
    "prob_raw": 0.3507,
    "side": "over",
@@ -29554,7 +30124,7 @@
    "opp": "HOU",
    "player": "Matisse Thybulle",
    "player_id": "3907498",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6242,
    "prob_raw": 0.6493,
    "side": "under",
@@ -29649,7 +30219,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6781,
    "prob_raw": 0.7149,
    "side": "over",
@@ -29744,7 +30314,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3322,
    "prob_raw": 0.2851,
    "side": "under",
@@ -29829,17 +30399,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1043,
+   "ev": -0.1207,
    "fair": null,
    "game_id": "401910219",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 3.5,
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:20:46Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5462,
    "prob_raw": 0.5513,
    "side": "over",
@@ -29919,22 +30489,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Luka Doncic over 3.5 fg3m (vs HOU): p=0.546 (raw 0.551) vs DraftKings implied 0.610 EV -0.104 @ DraftKings | career 155/302, season 17/25, last5 4/5, last10 6/10, vs HOU 7/13, home 75/157, month 12 past seasons 22/45, rest 2+ days 44/96, opp defence tough 52/97, with Austin Reaves 55/91, with Walker Kessler 16/24, with Quentin Grimes 16/23"
+   "text": "[research] Luka Doncic over 3.5 fg3m (vs HOU): p=0.546 (raw 0.551) vs DraftKings implied 0.621 EV -0.121 @ DraftKings | career 155/302, season 17/25, last5 4/5, last10 6/10, vs HOU 7/13, home 75/157, month 12 past seasons 22/45, rest 2+ days 44/96, opp defence tough 52/97, with Austin Reaves 55/91, with Walker Kessler 16/24, with Quentin Grimes 16/23"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.2366,
+   "ev": -0.2505,
    "fair": null,
    "game_id": "401910219",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6211,
    "k": 40.0,
    "line": 3.5,
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:20:46Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4655,
    "prob_raw": 0.4487,
    "side": "under",
@@ -30014,7 +30584,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Luka Doncic under 3.5 fg3m (vs HOU): p=0.466 (raw 0.449) vs DraftKings implied 0.610 EV -0.237 @ DraftKings | career 147/302, season 8/25, last5 1/5, last10 4/10, vs HOU 6/13, home 82/157, month 12 past seasons 23/45, rest 2+ days 52/96, opp defence tough 45/97, with Austin Reaves 36/91, with Walker Kessler 8/24, with Quentin Grimes 7/23"
+   "text": "[research] Luka Doncic under 3.5 fg3m (vs HOU): p=0.466 (raw 0.449) vs DraftKings implied 0.621 EV -0.251 @ DraftKings | career 147/302, season 8/25, last5 1/5, last10 4/10, vs HOU 6/13, home 82/157, month 12 past seasons 23/45, rest 2+ days 52/96, opp defence tough 45/97, with Austin Reaves 36/91, with Walker Kessler 8/24, with Quentin Grimes 7/23"
   },
   {
    "book": "DraftKings",
@@ -30409,7 +30979,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5235,
    "prob_raw": 0.5224,
    "side": "over",
@@ -30504,7 +31074,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4883,
    "prob_raw": 0.4776,
    "side": "under",
@@ -30789,7 +31359,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.7178,
    "prob_raw": 0.7612,
    "side": "over",
@@ -30884,7 +31454,7 @@
    "opp": "HOU",
    "player": "Luka Doncic",
    "player_id": "3945274",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.2918,
    "prob_raw": 0.2388,
    "side": "under",
@@ -31169,7 +31739,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4487,
    "prob_raw": 0.4274,
    "side": "over",
@@ -31264,7 +31834,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5629,
    "prob_raw": 0.5726,
    "side": "under",
@@ -31359,7 +31929,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4013,
    "prob_raw": 0.3683,
    "side": "over",
@@ -31454,7 +32024,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.61,
    "prob_raw": 0.6317,
    "side": "under",
@@ -31549,7 +32119,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3132,
    "prob_raw": 0.2631,
    "side": "over",
@@ -31644,7 +32214,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6968,
    "prob_raw": 0.7369,
    "side": "under",
@@ -31929,7 +32499,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5351,
    "prob_raw": 0.5372,
    "side": "over",
@@ -32024,7 +32594,7 @@
    "opp": "HOU",
    "player": "Austin Reaves",
    "player_id": "4066457",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4766,
    "prob_raw": 0.4628,
    "side": "under",
@@ -32119,7 +32689,7 @@
    "opp": "HOU",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5145,
    "prob_raw": 0.511,
    "side": "over",
@@ -32214,7 +32784,7 @@
    "opp": "HOU",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4972,
    "prob_raw": 0.489,
    "side": "under",
@@ -32489,17 +33059,397 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1794,
+   "ev": -0.0728,
+   "fair": null,
+   "game_id": "401910219",
+   "home": true,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "HOU",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-30T02:54:06Z",
+   "prob": 0.5209,
+   "prob_raw": 0.5191,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 168,
+     "n": 323,
+     "rate": 0.52,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 30,
+     "rate": 0.533,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 6,
+     "n": 9,
+     "rate": 0.667,
+     "split": "vs HOU"
+    },
+    {
+     "hits": 81,
+     "n": 159,
+     "rate": 0.509,
+     "split": "home"
+    },
+    {
+     "hits": 24,
+     "n": 50,
+     "rate": 0.48,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 99,
+     "n": 186,
+     "rate": 0.532,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 60,
+     "n": 124,
+     "rate": 0.484,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 7,
+     "n": 7,
+     "rate": 1.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 12,
+     "n": 25,
+     "rate": 0.48,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 29,
+     "rate": 0.517,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 9.5 pts (vs HOU): p=0.521 (raw 0.519) vs DraftKings implied 0.562 EV -0.073 @ DraftKings | career 168/323, season 16/30, last5 3/5, last10 7/10, vs HOU 6/9, home 81/159, month 12 past seasons 24/50, rest 1 day 99/186, opp defence tough 60/124, without Luka Doncic 7/7, with Austin Reaves 12/25, with Walker Kessler 15/29"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1263,
+   "fair": null,
+   "game_id": "401910219",
+   "home": true,
+   "implied": 0.5618,
+   "k": 40.0,
+   "line": 9.5,
+   "opp": "HOU",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-30T02:54:06Z",
+   "prob": 0.4908,
+   "prob_raw": 0.4809,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 155,
+     "n": 323,
+     "rate": 0.48,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 30,
+     "rate": 0.467,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 9,
+     "rate": 0.333,
+     "split": "vs HOU"
+    },
+    {
+     "hits": 78,
+     "n": 159,
+     "rate": 0.491,
+     "split": "home"
+    },
+    {
+     "hits": 26,
+     "n": 50,
+     "rate": 0.52,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 87,
+     "n": 186,
+     "rate": 0.468,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 64,
+     "n": 124,
+     "rate": 0.516,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 0,
+     "n": 7,
+     "rate": 0.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 13,
+     "n": 25,
+     "rate": 0.52,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 14,
+     "n": 29,
+     "rate": 0.483,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 9.5 pts (vs HOU): p=0.491 (raw 0.481) vs DraftKings implied 0.562 EV -0.126 @ DraftKings | career 155/323, season 14/30, last5 2/5, last10 3/10, vs HOU 3/9, home 78/159, month 12 past seasons 26/50, rest 1 day 87/186, opp defence tough 64/124, without Luka Doncic 0/7, with Austin Reaves 13/25, with Walker Kessler 14/29"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": 0.0305,
+   "fair": null,
+   "game_id": "401910219",
+   "home": true,
+   "implied": 0.5376,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "HOU",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.554,
+   "prob_raw": 0.5613,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 187,
+     "n": 323,
+     "rate": 0.579,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 30,
+     "rate": 0.533,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 9,
+     "rate": 0.444,
+     "split": "vs HOU"
+    },
+    {
+     "hits": 99,
+     "n": 159,
+     "rate": 0.623,
+     "split": "home"
+    },
+    {
+     "hits": 27,
+     "n": 50,
+     "rate": 0.54,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 106,
+     "n": 186,
+     "rate": 0.57,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 59,
+     "n": 109,
+     "rate": 0.541,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 25,
+     "rate": 0.44,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 15,
+     "n": 29,
+     "rate": 0.517,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Quentin Grimes over 2.5 reb (vs HOU): p=0.554 (raw 0.561) vs DraftKings implied 0.538 EV +0.030 @ DraftKings | career 187/323, season 16/30, last5 4/5, last10 6/10, vs HOU 4/9, home 99/159, month 12 past seasons 27/50, rest 1 day 106/186, opp defence tough 59/109, without Luka Doncic 4/7, with Austin Reaves 11/25, with Walker Kessler 15/29"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1488,
+   "fair": null,
+   "game_id": "401910219",
+   "home": true,
+   "implied": 0.5376,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "HOU",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.4576,
+   "prob_raw": 0.4387,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 136,
+     "n": 323,
+     "rate": 0.421,
+     "split": "career"
+    },
+    {
+     "hits": 14,
+     "n": 30,
+     "rate": 0.467,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 9,
+     "rate": 0.556,
+     "split": "vs HOU"
+    },
+    {
+     "hits": 60,
+     "n": 159,
+     "rate": 0.377,
+     "split": "home"
+    },
+    {
+     "hits": 23,
+     "n": 50,
+     "rate": 0.46,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 80,
+     "n": 186,
+     "rate": 0.43,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 50,
+     "n": 109,
+     "rate": 0.459,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 14,
+     "n": 25,
+     "rate": 0.56,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 14,
+     "n": 29,
+     "rate": 0.483,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 2.5 reb (vs HOU): p=0.458 (raw 0.439) vs DraftKings implied 0.538 EV -0.149 @ DraftKings | career 136/323, season 14/30, last5 1/5, last10 4/10, vs HOU 5/9, home 60/159, month 12 past seasons 23/50, rest 1 day 80/186, opp defence tough 50/109, without Luka Doncic 3/7, with Austin Reaves 14/25, with Walker Kessler 14/29"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1984,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4743,
    "prob_raw": 0.4599,
    "side": "over",
@@ -32579,22 +33529,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jabari Smith Jr. over 1.5 ast (@ LAL): p=0.474 (raw 0.460) vs DraftKings implied 0.578 EV -0.179 @ DraftKings | career 144/332, season 16/30, last5 2/5, last10 4/10, vs LAL 8/18, away 70/162, month 12 past seasons 23/53, rest 1 day 81/196, opp defence soft 50/100, with Alperen Sengun 118/294, with Kevin Durant 61/105, with Amen Thompson 101/221"
+   "text": "[research] Jabari Smith Jr. over 1.5 ast (@ LAL): p=0.474 (raw 0.460) vs DraftKings implied 0.592 EV -0.198 @ DraftKings | career 144/332, season 16/30, last5 2/5, last10 4/10, vs LAL 8/18, away 70/162, month 12 past seasons 23/53, rest 1 day 81/196, opp defence soft 50/100, with Alperen Sengun 118/294, with Kevin Durant 61/105, with Amen Thompson 101/221"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0704,
+   "ev": -0.0919,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.578,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 1.5,
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5374,
    "prob_raw": 0.5401,
    "side": "under",
@@ -32674,7 +33624,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jabari Smith Jr. under 1.5 ast (@ LAL): p=0.537 (raw 0.540) vs DraftKings implied 0.578 EV -0.070 @ DraftKings | career 188/332, season 14/30, last5 3/5, last10 6/10, vs LAL 10/18, away 92/162, month 12 past seasons 30/53, rest 1 day 115/196, opp defence soft 50/100, with Alperen Sengun 176/294, with Kevin Durant 44/105, with Amen Thompson 120/221"
+   "text": "[research] Jabari Smith Jr. under 1.5 ast (@ LAL): p=0.537 (raw 0.540) vs DraftKings implied 0.592 EV -0.092 @ DraftKings | career 188/332, season 14/30, last5 3/5, last10 6/10, vs LAL 10/18, away 92/162, month 12 past seasons 30/53, rest 1 day 115/196, opp defence soft 50/100, with Alperen Sengun 176/294, with Kevin Durant 44/105, with Amen Thompson 120/221"
   },
   {
    "book": "DraftKings",
@@ -32689,7 +33639,7 @@
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5697,
    "prob_raw": 0.5811,
    "side": "over",
@@ -32784,7 +33734,7 @@
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4419,
    "prob_raw": 0.4189,
    "side": "under",
@@ -33059,17 +34009,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": 0.0079,
+   "ev": 0.0298,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5319,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5478,
    "prob_raw": 0.5533,
    "side": "over",
@@ -33149,22 +34099,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jabari Smith Jr. over 13.5 pts (@ LAL): p=0.548 (raw 0.553) vs DraftKings implied 0.543 EV +0.008 @ DraftKings | career 171/332, season 19/30, last5 2/5, last10 6/10, vs LAL 15/18, away 78/162, month 12 past seasons 29/53, rest 1 day 107/196, opp defence middle 58/110, with Alperen Sengun 145/294, with Kevin Durant 69/105, with Amen Thompson 125/221"
+   "text": "[research] Jabari Smith Jr. over 13.5 pts (@ LAL): p=0.548 (raw 0.553) vs DraftKings implied 0.532 EV +0.030 @ DraftKings | career 171/332, season 19/30, last5 2/5, last10 6/10, vs LAL 15/18, away 78/162, month 12 past seasons 29/53, rest 1 day 107/196, opp defence middle 58/110, with Alperen Sengun 145/294, with Kevin Durant 69/105, with Amen Thompson 125/221"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1464,
+   "ev": -0.1278,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5319,
    "k": 40.0,
    "line": 13.5,
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4639,
    "prob_raw": 0.4467,
    "side": "under",
@@ -33244,7 +34194,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jabari Smith Jr. under 13.5 pts (@ LAL): p=0.464 (raw 0.447) vs DraftKings implied 0.543 EV -0.146 @ DraftKings | career 161/332, season 11/30, last5 3/5, last10 4/10, vs LAL 3/18, away 84/162, month 12 past seasons 24/53, rest 1 day 89/196, opp defence middle 52/110, with Alperen Sengun 149/294, with Kevin Durant 36/105, with Amen Thompson 96/221"
+   "text": "[research] Jabari Smith Jr. under 13.5 pts (@ LAL): p=0.464 (raw 0.447) vs DraftKings implied 0.532 EV -0.128 @ DraftKings | career 161/332, season 11/30, last5 3/5, last10 4/10, vs LAL 3/18, away 84/162, month 12 past seasons 24/53, rest 1 day 89/196, opp defence middle 52/110, with Alperen Sengun 149/294, with Kevin Durant 36/105, with Amen Thompson 96/221"
   },
   {
    "book": "DraftKings",
@@ -33259,7 +34209,7 @@
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6213,
    "prob_raw": 0.6458,
    "side": "over",
@@ -33354,7 +34304,7 @@
    "opp": "LAL",
    "player": "Jabari Smith Jr.",
    "player_id": "4432639",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3898,
    "prob_raw": 0.3542,
    "side": "under",
@@ -33449,7 +34399,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4383,
    "prob_raw": 0.4144,
    "side": "over",
@@ -33544,7 +34494,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5732,
    "prob_raw": 0.5856,
    "side": "under",
@@ -33639,7 +34589,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.464,
    "prob_raw": 0.4468,
    "side": "over",
@@ -33734,7 +34684,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5476,
    "prob_raw": 0.5532,
    "side": "under",
@@ -33829,7 +34779,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4656,
    "prob_raw": 0.4488,
    "side": "over",
@@ -33924,7 +34874,7 @@
    "opp": "HOU",
    "player": "Walker Kessler",
    "player_id": "4433136",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5461,
    "prob_raw": 0.5512,
    "side": "under",
@@ -34779,7 +35729,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.513,
    "prob_raw": 0.5091,
    "side": "over",
@@ -34874,7 +35824,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4988,
    "prob_raw": 0.4909,
    "side": "under",
@@ -34969,7 +35919,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.556,
    "prob_raw": 0.5637,
    "side": "over",
@@ -35064,7 +36014,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4557,
    "prob_raw": 0.4363,
    "side": "under",
@@ -35159,7 +36109,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4592,
    "prob_raw": 0.4407,
    "side": "over",
@@ -35254,7 +36204,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5524,
    "prob_raw": 0.5593,
    "side": "under",
@@ -35349,7 +36299,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5031,
    "prob_raw": 0.4965,
    "side": "over",
@@ -35444,7 +36394,7 @@
    "opp": "HOU",
    "player": "Jake LaRavia",
    "player_id": "4592691",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5087,
    "prob_raw": 0.5035,
    "side": "under",
@@ -35729,7 +36679,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.536,
    "prob_raw": 0.5384,
    "side": "over",
@@ -35824,7 +36774,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4757,
    "prob_raw": 0.4616,
    "side": "under",
@@ -35919,7 +36869,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3196,
    "prob_raw": 0.2705,
    "side": "over",
@@ -36014,7 +36964,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6905,
    "prob_raw": 0.7295,
    "side": "under",
@@ -36489,7 +37439,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4667,
    "prob_raw": 0.4502,
    "side": "over",
@@ -36584,7 +37534,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.545,
    "prob_raw": 0.5498,
    "side": "under",
@@ -36679,7 +37629,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5852,
    "prob_raw": 0.6007,
    "side": "over",
@@ -36774,7 +37724,7 @@
    "opp": "LAL",
    "player": "Amen Thompson",
    "player_id": "4684740",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4263,
    "prob_raw": 0.3993,
    "side": "under",
@@ -37049,17 +37999,17 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.2179,
+   "ev": -0.2085,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4711,
    "prob_raw": 0.4558,
    "side": "over",
@@ -37139,22 +38089,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Reed Sheppard over 2.5 ast (@ LAL): p=0.471 (raw 0.456) vs DraftKings implied 0.602 EV -0.218 @ DraftKings | career 77/171, season 12/28, last5 3/5, last10 4/10, vs LAL 8/11, away 40/86, month 12 past seasons 8/22, rest 1 day 43/90, opp defence soft 22/52, with Alperen Sengun 65/154, with Kevin Durant 59/107, with Amen Thompson 72/162"
+   "text": "[research] Reed Sheppard over 2.5 ast (@ LAL): p=0.471 (raw 0.456) vs DraftKings implied 0.595 EV -0.208 @ DraftKings | career 77/171, season 12/28, last5 3/5, last10 4/10, vs LAL 8/11, away 40/86, month 12 past seasons 8/22, rest 1 day 43/90, opp defence soft 22/52, with Alperen Sengun 65/154, with Kevin Durant 59/107, with Amen Thompson 72/162"
   },
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.1027,
+   "ev": -0.0919,
    "fair": null,
    "game_id": "401910219",
    "home": false,
-   "implied": 0.6024,
+   "implied": 0.5952,
    "k": 40.0,
    "line": 2.5,
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5406,
    "prob_raw": 0.5442,
    "side": "under",
@@ -37234,7 +38184,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Reed Sheppard under 2.5 ast (@ LAL): p=0.541 (raw 0.544) vs DraftKings implied 0.602 EV -0.103 @ DraftKings | career 94/171, season 16/28, last5 2/5, last10 6/10, vs LAL 3/11, away 46/86, month 12 past seasons 14/22, rest 1 day 47/90, opp defence soft 30/52, with Alperen Sengun 89/154, with Kevin Durant 48/107, with Amen Thompson 90/162"
+   "text": "[research] Reed Sheppard under 2.5 ast (@ LAL): p=0.541 (raw 0.544) vs DraftKings implied 0.595 EV -0.092 @ DraftKings | career 94/171, season 16/28, last5 2/5, last10 6/10, vs LAL 3/11, away 46/86, month 12 past seasons 14/22, rest 1 day 47/90, opp defence soft 30/52, with Alperen Sengun 89/154, with Kevin Durant 48/107, with Amen Thompson 90/162"
   },
   {
    "book": "DraftKings",
@@ -37249,7 +38199,7 @@
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5365,
    "prob_raw": 0.539,
    "side": "over",
@@ -37344,7 +38294,7 @@
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4752,
    "prob_raw": 0.461,
    "side": "under",
@@ -37439,7 +38389,7 @@
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5412,
    "prob_raw": 0.5449,
    "side": "over",
@@ -37534,7 +38484,7 @@
    "opp": "LAL",
    "player": "Reed Sheppard",
    "player_id": "4711272",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4705,
    "prob_raw": 0.4551,
    "side": "under",
@@ -37819,7 +38769,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4038,
    "prob_raw": 0.3714,
    "side": "over",
@@ -37914,7 +38864,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6075,
    "prob_raw": 0.6286,
    "side": "under",
@@ -38009,7 +38959,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4273,
    "prob_raw": 0.4007,
    "side": "over",
@@ -38104,7 +39054,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5841,
    "prob_raw": 0.5993,
    "side": "under",
@@ -38199,7 +39149,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.3986,
    "prob_raw": 0.365,
    "side": "over",
@@ -38294,7 +39244,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.6126,
    "prob_raw": 0.635,
    "side": "under",
@@ -38769,7 +39719,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.4937,
    "prob_raw": 0.4845,
    "side": "over",
@@ -38864,7 +39814,7 @@
    "opp": "LAL",
    "player": "Alperen Sengun",
    "player_id": "4871144",
-   "price_observed_at": "2026-12-30T02:54:06Z",
+   "price_observed_at": "2026-12-30T02:58:28Z",
    "prob": 0.5181,
    "prob_raw": 0.5155,
    "side": "under",
@@ -38949,31 +39899,31 @@
   {
    "book": "DraftKings",
    "date": "2026-12-29",
-   "ev": -0.0728,
+   "ev": 0.0429,
    "fair": null,
    "game_id": "401910219",
    "home": true,
-   "implied": 0.5618,
+   "implied": 0.5464,
    "k": 40.0,
-   "line": 9.5,
+   "line": 8.5,
    "opp": "HOU",
    "player": "Quentin Grimes",
    "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
-   "prob": 0.5209,
-   "prob_raw": 0.5191,
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.5699,
+   "prob_raw": 0.5814,
    "side": "over",
    "splits": [
     {
-     "hits": 168,
+     "hits": 186,
      "n": 323,
-     "rate": 0.52,
+     "rate": 0.576,
      "split": "career"
     },
     {
-     "hits": 16,
+     "hits": 19,
      "n": 30,
-     "rate": 0.533,
+     "rate": 0.633,
      "split": "season"
     },
     {
@@ -38983,9 +39933,9 @@
      "split": "last5"
     },
     {
-     "hits": 7,
+     "hits": 8,
      "n": 10,
-     "rate": 0.7,
+     "rate": 0.8,
      "split": "last10"
     },
     {
@@ -38995,199 +39945,9 @@
      "split": "vs HOU"
     },
     {
-     "hits": 81,
+     "hits": 88,
      "n": 159,
-     "rate": 0.509,
-     "split": "home"
-    },
-    {
-     "hits": 24,
-     "n": 50,
-     "rate": 0.48,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 99,
-     "n": 186,
-     "rate": 0.532,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 60,
-     "n": 124,
-     "rate": 0.484,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 7,
-     "n": 7,
-     "rate": 1.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 12,
-     "n": 25,
-     "rate": 0.48,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 15,
-     "n": 29,
-     "rate": 0.517,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 9.5 pts (vs HOU): p=0.521 (raw 0.519) vs DraftKings implied 0.562 EV -0.073 @ DraftKings | career 168/323, season 16/30, last5 3/5, last10 7/10, vs HOU 6/9, home 81/159, month 12 past seasons 24/50, rest 1 day 99/186, opp defence tough 60/124, without Luka Doncic 7/7, with Austin Reaves 12/25, with Walker Kessler 15/29"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-29",
-   "ev": -0.1263,
-   "fair": null,
-   "game_id": "401910219",
-   "home": true,
-   "implied": 0.5618,
-   "k": 40.0,
-   "line": 9.5,
-   "opp": "HOU",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
-   "prob": 0.4908,
-   "prob_raw": 0.4809,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 155,
-     "n": 323,
-     "rate": 0.48,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 30,
-     "rate": 0.467,
-     "split": "season"
-    },
-    {
-     "hits": 2,
-     "n": 5,
-     "rate": 0.4,
-     "split": "last5"
-    },
-    {
-     "hits": 3,
-     "n": 10,
-     "rate": 0.3,
-     "split": "last10"
-    },
-    {
-     "hits": 3,
-     "n": 9,
-     "rate": 0.333,
-     "split": "vs HOU"
-    },
-    {
-     "hits": 78,
-     "n": 159,
-     "rate": 0.491,
-     "split": "home"
-    },
-    {
-     "hits": 26,
-     "n": 50,
-     "rate": 0.52,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 87,
-     "n": 186,
-     "rate": 0.468,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 64,
-     "n": 124,
-     "rate": 0.516,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 0,
-     "n": 7,
-     "rate": 0.0,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 13,
-     "n": 25,
-     "rate": 0.52,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 14,
-     "n": 29,
-     "rate": 0.483,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "pts",
-   "status": "research",
-   "text": "[research] Quentin Grimes under 9.5 pts (vs HOU): p=0.491 (raw 0.481) vs DraftKings implied 0.562 EV -0.126 @ DraftKings | career 155/323, season 14/30, last5 2/5, last10 3/10, vs HOU 3/9, home 78/159, month 12 past seasons 26/50, rest 1 day 87/186, opp defence tough 64/124, without Luka Doncic 0/7, with Austin Reaves 13/25, with Walker Kessler 14/29"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-29",
-   "ev": 0.0305,
-   "fair": null,
-   "game_id": "401910219",
-   "home": true,
-   "implied": 0.5376,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "HOU",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
-   "prob": 0.554,
-   "prob_raw": 0.5613,
-   "side": "over",
-   "splits": [
-    {
-     "hits": 187,
-     "n": 323,
-     "rate": 0.579,
-     "split": "career"
-    },
-    {
-     "hits": 16,
-     "n": 30,
-     "rate": 0.533,
-     "split": "season"
-    },
-    {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "last5"
-    },
-    {
-     "hits": 6,
-     "n": 10,
-     "rate": 0.6,
-     "split": "last10"
-    },
-    {
-     "hits": 4,
-     "n": 9,
-     "rate": 0.444,
-     "split": "vs HOU"
-    },
-    {
-     "hits": 99,
-     "n": 159,
-     "rate": 0.623,
+     "rate": 0.553,
      "split": "home"
     },
     {
@@ -39197,116 +39957,21 @@
      "split": "month 12 past seasons"
     },
     {
-     "hits": 106,
+     "hits": 108,
      "n": 186,
-     "rate": 0.57,
+     "rate": 0.581,
      "split": "rest 1 day"
     },
     {
-     "hits": 59,
-     "n": 109,
-     "rate": 0.541,
+     "hits": 66,
+     "n": 124,
+     "rate": 0.532,
      "split": "opp defence tough"
     },
     {
-     "hits": 4,
+     "hits": 7,
      "n": 7,
-     "rate": 0.571,
-     "split": "without Luka Doncic"
-    },
-    {
-     "hits": 11,
-     "n": 25,
-     "rate": 0.44,
-     "split": "with Austin Reaves"
-    },
-    {
-     "hits": 15,
-     "n": 29,
-     "rate": 0.517,
-     "split": "with Walker Kessler"
-    }
-   ],
-   "stat": "reb",
-   "status": "research",
-   "text": "[research] Quentin Grimes over 2.5 reb (vs HOU): p=0.554 (raw 0.561) vs DraftKings implied 0.538 EV +0.030 @ DraftKings | career 187/323, season 16/30, last5 4/5, last10 6/10, vs HOU 4/9, home 99/159, month 12 past seasons 27/50, rest 1 day 106/186, opp defence tough 59/109, without Luka Doncic 4/7, with Austin Reaves 11/25, with Walker Kessler 15/29"
-  },
-  {
-   "book": "DraftKings",
-   "date": "2026-12-29",
-   "ev": -0.1488,
-   "fair": null,
-   "game_id": "401910219",
-   "home": true,
-   "implied": 0.5376,
-   "k": 40.0,
-   "line": 2.5,
-   "opp": "HOU",
-   "player": "Quentin Grimes",
-   "player_id": "4397014",
-   "price_observed_at": "2026-12-30T02:54:06Z",
-   "prob": 0.4576,
-   "prob_raw": 0.4387,
-   "side": "under",
-   "splits": [
-    {
-     "hits": 136,
-     "n": 323,
-     "rate": 0.421,
-     "split": "career"
-    },
-    {
-     "hits": 14,
-     "n": 30,
-     "rate": 0.467,
-     "split": "season"
-    },
-    {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "last5"
-    },
-    {
-     "hits": 4,
-     "n": 10,
-     "rate": 0.4,
-     "split": "last10"
-    },
-    {
-     "hits": 5,
-     "n": 9,
-     "rate": 0.556,
-     "split": "vs HOU"
-    },
-    {
-     "hits": 60,
-     "n": 159,
-     "rate": 0.377,
-     "split": "home"
-    },
-    {
-     "hits": 23,
-     "n": 50,
-     "rate": 0.46,
-     "split": "month 12 past seasons"
-    },
-    {
-     "hits": 80,
-     "n": 186,
-     "rate": 0.43,
-     "split": "rest 1 day"
-    },
-    {
-     "hits": 50,
-     "n": 109,
-     "rate": 0.459,
-     "split": "opp defence tough"
-    },
-    {
-     "hits": 3,
-     "n": 7,
-     "rate": 0.429,
+     "rate": 1.0,
      "split": "without Luka Doncic"
     },
     {
@@ -39316,18 +39981,113 @@
      "split": "with Austin Reaves"
     },
     {
-     "hits": 14,
+     "hits": 18,
      "n": 29,
-     "rate": 0.483,
+     "rate": 0.621,
      "split": "with Walker Kessler"
     }
    ],
-   "stat": "reb",
+   "stat": "pts",
    "status": "research",
-   "text": "[research] Quentin Grimes under 2.5 reb (vs HOU): p=0.458 (raw 0.439) vs DraftKings implied 0.538 EV -0.149 @ DraftKings | career 136/323, season 14/30, last5 1/5, last10 4/10, vs HOU 5/9, home 60/159, month 12 past seasons 23/50, rest 1 day 80/186, opp defence tough 50/109, without Luka Doncic 3/7, with Austin Reaves 14/25, with Walker Kessler 14/29"
+   "text": "[research] Quentin Grimes over 8.5 pts (vs HOU): p=0.570 (raw 0.581) vs DraftKings implied 0.546 EV +0.043 @ DraftKings | career 186/323, season 19/30, last5 3/5, last10 8/10, vs HOU 6/9, home 88/159, month 12 past seasons 27/50, rest 1 day 108/186, opp defence tough 66/124, without Luka Doncic 7/7, with Austin Reaves 14/25, with Walker Kessler 18/29"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2026-12-29",
+   "ev": -0.1918,
+   "fair": null,
+   "game_id": "401910219",
+   "home": true,
+   "implied": 0.5464,
+   "k": 40.0,
+   "line": 8.5,
+   "opp": "HOU",
+   "player": "Quentin Grimes",
+   "player_id": "4397014",
+   "price_observed_at": "2026-12-30T02:58:28Z",
+   "prob": 0.4417,
+   "prob_raw": 0.4186,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 137,
+     "n": 323,
+     "rate": 0.424,
+     "split": "career"
+    },
+    {
+     "hits": 11,
+     "n": 30,
+     "rate": 0.367,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 2,
+     "n": 10,
+     "rate": 0.2,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 9,
+     "rate": 0.333,
+     "split": "vs HOU"
+    },
+    {
+     "hits": 71,
+     "n": 159,
+     "rate": 0.447,
+     "split": "home"
+    },
+    {
+     "hits": 23,
+     "n": 50,
+     "rate": 0.46,
+     "split": "month 12 past seasons"
+    },
+    {
+     "hits": 78,
+     "n": 186,
+     "rate": 0.419,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 58,
+     "n": 124,
+     "rate": 0.468,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 0,
+     "n": 7,
+     "rate": 0.0,
+     "split": "without Luka Doncic"
+    },
+    {
+     "hits": 11,
+     "n": 25,
+     "rate": 0.44,
+     "split": "with Austin Reaves"
+    },
+    {
+     "hits": 11,
+     "n": 29,
+     "rate": 0.379,
+     "split": "with Walker Kessler"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Quentin Grimes under 8.5 pts (vs HOU): p=0.442 (raw 0.419) vs DraftKings implied 0.546 EV -0.192 @ DraftKings | career 137/323, season 11/30, last5 2/5, last10 2/10, vs HOU 3/9, home 71/159, month 12 past seasons 23/50, rest 1 day 78/186, opp defence tough 58/124, without Luka Doncic 0/7, with Austin Reaves 11/25, with Walker Kessler 11/29"
   }
  ],
- "run_id": "run-2026-12-30T02:54:06Z",
+ "run_id": "run-2026-12-30T02:58:28Z",
  "slate": "2026-12-29",
  "status": "research/watchlist only"
 }
