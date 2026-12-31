@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 149-98 on 247 graded posted picks, +0.29u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 143-95 (-1.84u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 94-66 (-8.73u); gap>=15pts 3-1 (+1.44u).
+- 150-98 on 248 graded posted picks, +0.97u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 144-95 (-1.16u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 52-31 (+7.58u); gap<5pts 95-66 (-8.05u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 70-55 (-7.83u); small-sample splits 57-26 (+8.74u).
-- Wider settled predictions (n=92986): model Brier 0.1944 vs book 0.1914 (lower is better).
+- By prop split sample: fuller splits 71-55 (-7.15u); small-sample splits 57-26 (+8.74u).
+- Wider settled predictions (n=93292): model Brier 0.1947 vs book 0.1916 (lower is better).
+
+## 2026-12-30
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| RJ Barrett u6.5 reb | win | +0.68 | 0.618 | 0.595 | +0.04 |  | career 193/286, season 14/23, last10 7/10 |
 
 ## 2026-12-29
 
