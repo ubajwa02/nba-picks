@@ -253,7 +253,7 @@
  },
  "401910226": {
   "event_url": "https://sportsbook.draftkings.com/event/35262248",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -280,22 +280,22 @@
     "selection": "away"
    },
    {
-    "line": 206.5,
+    "line": 205.5,
     "market": "total",
-    "outcome_id": "0OU87839597O20650_1",
+    "outcome_id": "0OU87839597O20550_1",
     "selection": "over"
    },
    {
-    "line": 206.5,
+    "line": 205.5,
     "market": "total",
-    "outcome_id": "0OU87839597U20650_3",
+    "outcome_id": "0OU87839597U20550_3",
     "selection": "under"
    }
   ]
  },
  "401910227": {
   "event_url": "https://sportsbook.draftkings.com/event/35262249",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -322,22 +322,22 @@
     "selection": "away"
    },
    {
-    "line": 228.5,
+    "line": 229.5,
     "market": "total",
-    "outcome_id": "0OU87839598O22850_1",
+    "outcome_id": "0OU87839598O22950_1",
     "selection": "over"
    },
    {
-    "line": 228.5,
+    "line": 229.5,
     "market": "total",
-    "outcome_id": "0OU87839598U22850_3",
+    "outcome_id": "0OU87839598U22950_3",
     "selection": "under"
    }
   ]
  },
  "401910228": {
   "event_url": "https://sportsbook.draftkings.com/event/35262250",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -379,7 +379,7 @@
  },
  "401910229": {
   "event_url": "https://sportsbook.draftkings.com/event/35262251",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -406,22 +406,22 @@
     "selection": "away"
    },
    {
-    "line": 218.5,
+    "line": 217.5,
     "market": "total",
-    "outcome_id": "0OU87839600O21850_1",
+    "outcome_id": "0OU87839600O21750_1",
     "selection": "over"
    },
    {
-    "line": 218.5,
+    "line": 217.5,
     "market": "total",
-    "outcome_id": "0OU87839600U21850_3",
+    "outcome_id": "0OU87839600U21750_3",
     "selection": "under"
    }
   ]
  },
  "401910230": {
   "event_url": "https://sportsbook.draftkings.com/event/35262252",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -448,22 +448,22 @@
     "selection": "away"
    },
    {
-    "line": 230.5,
+    "line": 231.5,
     "market": "total",
-    "outcome_id": "0OU87839601O23050_1",
+    "outcome_id": "0OU87839601O23150_1",
     "selection": "over"
    },
    {
-    "line": 230.5,
+    "line": 231.5,
     "market": "total",
-    "outcome_id": "0OU87839601U23050_3",
+    "outcome_id": "0OU87839601U23150_3",
     "selection": "under"
    }
   ]
  },
  "401910231": {
   "event_url": "https://sportsbook.draftkings.com/event/35262253",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -505,7 +505,7 @@
  },
  "401910232": {
   "event_url": "https://sportsbook.draftkings.com/event/35262254",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -547,7 +547,7 @@
  },
  "401910233": {
   "event_url": "https://sportsbook.draftkings.com/event/35262255",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -589,7 +589,7 @@
  },
  "401910234": {
   "event_url": "https://sportsbook.draftkings.com/event/35262256",
-  "observed_at": "2026-12-31T12:39:52Z",
+  "observed_at": "2026-12-31T15:04:24Z",
   "outcomes": [
    {
     "line": null,
@@ -616,15 +616,15 @@
     "selection": "away"
    },
    {
-    "line": 213.5,
+    "line": 214.5,
     "market": "total",
-    "outcome_id": "0OU87839605O21350_1",
+    "outcome_id": "0OU87839605O21450_1",
     "selection": "over"
    },
    {
-    "line": 213.5,
+    "line": 214.5,
     "market": "total",
-    "outcome_id": "0OU87839605U21350_3",
+    "outcome_id": "0OU87839605U21450_3",
     "selection": "under"
    }
   ]
