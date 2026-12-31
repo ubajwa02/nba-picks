@@ -12,7 +12,7 @@
  },
  "eligible": 0,
  "games": 3,
- "injuries_observed_at": "2026-12-31T01:51:59Z",
+ "injuries_observed_at": "2026-12-31T01:56:31Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -358,6 +358,8 @@
   "e1e1f11d267fbf7d",
   "7e61b235f13635d3",
   "419da91f98047ea9",
+  "87100f01d978ccda",
+  "dab6b95975c7d93f",
   "f71d5c0cd27208ec",
   "58201f59f051f7eb",
   "f3592dadb7cf15de",
@@ -382,6 +384,8 @@
   "7f2ce77c8259ebd5",
   "ebb25628a0056a86",
   "3814f87981dce7da",
+  "e819fd17e99f0fbd",
+  "0cb26cbd393233a3",
   "508c617c94a911c4",
   "74db716c59569c5e",
   "8d9a206ccc9097d9",
@@ -453,11 +457,7 @@
   "36fe663e97ac0b94",
   "b727e1c5307e489f",
   "f67957dc739ca555",
-  "04396fb98e1bdee4",
-  "e819fd17e99f0fbd",
-  "0cb26cbd393233a3",
-  "87100f01d978ccda",
-  "dab6b95975c7d93f"
+  "04396fb98e1bdee4"
  ],
  "prop_model": "props-v0",
  "prop_side_check": {
@@ -489,8 +489,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2026-12-31T01:51:59Z",
+ "run_id": "run-2026-12-31T01:56:31Z",
  "slate": "2026-12-30",
  "split_cards": 422,
- "written": 70
+ "written": 0
 }
