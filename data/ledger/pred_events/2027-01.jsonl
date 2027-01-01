@@ -800,3 +800,28 @@
 {"at": "2027-01-01T11:37:47Z", "data": {"stake": 1.0}, "event_id": "7428edf82aaa64f3", "net_units": -1.0, "pred_id": "9b84df53cd5c6c93", "result": "loss", "type": "settled"}
 {"at": "2027-01-01T11:37:47Z", "data": {"stake": 1.0}, "event_id": "212a09cbe88d8149", "net_units": 0.49, "pred_id": "44d578a19afab9d4", "result": "win", "type": "settled"}
 {"at": "2027-01-01T11:37:47Z", "data": {"stake": 1.0}, "event_id": "8e63f4391c441f77", "net_units": -1.0, "pred_id": "bf401a422b2b91b1", "result": "loss", "type": "settled"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "e91d0aaec0ea5fb7", "pred_id": "559c5a623105d858", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "b950b3ac863f001c", "pred_id": "1fcfd7524b620e42", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "8bd9e4fe121ff44f", "pred_id": "020845572044a8ad", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "61b3ea2e9e0d1e5e", "pred_id": "8b223470948b0258", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "1d3cbe9be20fa947", "pred_id": "7ef9c116cbd0c3ee", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "3835b36c9ca52308", "pred_id": "025c5dba45fea830", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "bcf31d431ded9589", "pred_id": "0842fa04739723ad", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "354edb7efb458caf", "pred_id": "68a2c9adf12871c3", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "3c3e024c1316981d", "pred_id": "a68b075101c96906", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "e83353b55b2dceb8", "pred_id": "53786778bab71a4f", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "9af0c5278bca9726", "pred_id": "dfbc88a7ff33f1da", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "61fa12fa7e0a621d", "pred_id": "a7f66e4fadd37e08", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "8ae463f387a36cd7", "pred_id": "9e60abb5855a4821", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "51aae3da377b3b0a", "pred_id": "118a72a212dc340d", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "7ac1ff592f9d7d7a", "pred_id": "3f98cb01fe4f7c4b", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "3f36f3a3389f5b9c", "pred_id": "a7e6388203a1fc3c", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "97383439a2fe000b", "pred_id": "7afb28e980fffbae", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "a88543592923ea19", "pred_id": "084ae97002a1a7c4", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "2494e4d7a0ccea67", "pred_id": "b4ffe0c6c710fe1c", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "f48ef567681545f6", "pred_id": "f947ad271ee35980", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "88089debc21b51ac", "pred_id": "2571f29e8bc9c4f0", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "6f7fc91ea51f2f37", "pred_id": "afc8e3d4b213011b", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "e05da8f65db662a8", "pred_id": "50eb8296937a5d29", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "079c271532c439bb", "pred_id": "34af82101c0ab05e", "type": "note"}
+{"at": "2027-01-01T21:32:18Z", "data": {"paper_record": true}, "event_id": "0c3958597dd479e6", "pred_id": "089570592d1c0ea0", "type": "note"}

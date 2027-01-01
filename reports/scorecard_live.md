@@ -42,7 +42,7 @@ Brier: model 0.1952 vs market-implied 0.1922 (n=94160; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 152-98-0, +2.40u, pending 0.
+Record 152-98-0, +2.40u, pending 4.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -301,6 +301,10 @@ Record 152-98-0, +2.40u, pending 0.
 | 2026-12-30 | RJ Barrett u6.5 reb | -147 | 5 | win | +0.68 |
 | 2026-12-30 | Jaylen Brown u3.5 ast | -141 | 3 | win | +0.71 |
 | 2026-12-31 | Karl-Anthony Towns u1.5 fg3m | -139 | 1 | win | +0.72 |
+| 2027-01-01 | Anthony Black o4.5 reb | -167 | None | pending | +0.00 |
+| 2027-01-01 | Neemias Queta u8.5 reb | -125 | None | pending | +0.00 |
+| 2027-01-01 | Kobe Sanders u1.5 fg3m | -139 | None | pending | +0.00 |
+| 2027-01-01 | Victor Wembanyama o1.5 fg3m | -169 | None | pending | +0.00 |
 
 ## Rows
 
