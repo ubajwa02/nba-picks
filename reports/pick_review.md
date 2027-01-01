@@ -2,12 +2,18 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 151-98 on 249 graded posted picks, +1.68u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 145-95 (-0.45u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 53-31 (+8.29u); gap<5pts 95-66 (-8.05u); gap>=15pts 3-1 (+1.44u).
+- 152-98 on 250 graded posted picks, +2.40u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 146-95 (+0.27u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 54-31 (+9.01u); gap<5pts 95-66 (-8.05u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 72-55 (-6.44u); small-sample splits 57-26 (+8.74u).
-- Wider settled predictions (n=94010): model Brier 0.1952 vs book 0.1921 (lower is better).
+- By prop split sample: fuller splits 73-55 (-5.72u); small-sample splits 57-26 (+8.74u).
+- Wider settled predictions (n=94160): model Brier 0.1952 vs book 0.1922 (lower is better).
+
+## 2026-12-31
+
+| Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
+|---|---|---|---|---|---|---|---|
+| Karl-Anthony Towns u1.5 fg3m | win | +0.72 | 0.641 | 0.582 | +0.10 |  | career 156/328, season 13/31, last10 6/10 |
 
 ## 2026-12-30
 
