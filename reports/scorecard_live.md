@@ -42,7 +42,7 @@ Brier: model 0.195 vs market-implied 0.1919 (n=93712; lower is better).
 
 ## Posted leans (1u flat)
 
-Record 151-98-0, +1.68u, pending 0.
+Record 151-98-0, +1.68u, pending 1.
 
 | slate | lean | price | stat/score | result | units |
 |---|---|---|---|---|---|
@@ -300,6 +300,7 @@ Record 151-98-0, +1.68u, pending 0.
 | 2026-12-29 | Pascal Siakam u3.5 ast | -159 | 3 | win | +0.63 |
 | 2026-12-30 | RJ Barrett u6.5 reb | -147 | 5 | win | +0.68 |
 | 2026-12-30 | Jaylen Brown u3.5 ast | -141 | 3 | win | +0.71 |
+| 2026-12-31 | Karl-Anthony Towns u1.5 fg3m | -139 | None | pending | +0.00 |
 
 ## Rows
 
