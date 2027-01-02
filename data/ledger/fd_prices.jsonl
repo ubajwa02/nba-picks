@@ -96,3 +96,4 @@
 {"at": "2027-01-01T21:32:18Z", "dk_price_american": -139, "fd_price_american": -136, "game_id": "401910237", "label": "Kobe Sanders u1.5 fg3m", "line": 1.5, "player_id": "4702352", "side": "under", "slate": "2027-01-01", "stage": "posted", "stat": "fg3m"}
 {"at": "2027-01-01T21:32:18Z", "dk_price_american": -169, "fd_price_american": -166, "game_id": "401910235", "label": "Victor Wembanyama o1.5 fg3m", "line": 1.5, "player_id": "5104157", "side": "over", "slate": "2027-01-01", "stage": "posted", "stat": "fg3m"}
 {"at": "2027-01-01T21:32:18Z", "fd_price_american": -166, "game_id": "401910235", "label": "Victor Wembanyama o1.5 fg3m", "line": 1.5, "player_id": "5104157", "side": "over", "slate": "2027-01-01", "stage": "close", "stat": "fg3m"}
+{"at": "2027-01-02T02:02:33Z", "fd_price_american": 114, "game_id": "401910240", "label": "Neemias Queta u8.5 reb", "line": 8.5, "player_id": "4397424", "side": "under", "slate": "2027-01-01", "stage": "close", "stat": "reb"}

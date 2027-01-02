@@ -383,11 +383,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2673,
+   "ev": -0.2634,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 16.5,
    "opp": "UTAH",
@@ -473,16 +473,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Derrick White over 16.5 pts (@ UTAH): p=0.398 (raw 0.364) vs DraftKings implied 0.543 EV -0.267 @ DraftKings | career 159/397, season 9/32, last5 1/5, last10 4/10, vs UTAH 4/9, away 69/192, month 1 past seasons 20/59, rest 1 day 89/238, opp defence soft 49/124, with Jayson Tatum 110/307, with Paul George 7/27, with Payton Pritchard 141/345"
+   "text": "[research] Derrick White over 16.5 pts (@ UTAH): p=0.398 (raw 0.364) vs DraftKings implied 0.540 EV -0.263 @ DraftKings | career 159/397, season 9/32, last5 1/5, last10 4/10, vs UTAH 4/9, away 69/192, month 1 past seasons 20/59, rest 1 day 89/238, opp defence soft 49/124, with Jayson Tatum 110/307, with Paul George 7/27, with Payton Pritchard 141/345"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.128,
+   "ev": 0.1341,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 16.5,
    "opp": "UTAH",
@@ -568,7 +568,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Derrick White under 16.5 pts (@ UTAH): p=0.613 (raw 0.635) vs DraftKings implied 0.543 EV +0.128 @ DraftKings | career 238/397, season 23/32, last5 4/5, last10 6/10, vs UTAH 5/9, away 123/192, month 1 past seasons 39/59, rest 1 day 149/238, opp defence soft 75/124, with Jayson Tatum 197/307, with Paul George 20/27, with Payton Pritchard 204/345"
+   "text": "[research] Derrick White under 16.5 pts (@ UTAH): p=0.613 (raw 0.635) vs DraftKings implied 0.540 EV +0.134 @ DraftKings | career 238/397, season 23/32, last5 4/5, last10 6/10, vs UTAH 5/9, away 123/192, month 1 past seasons 39/59, rest 1 day 149/238, opp defence soft 75/124, with Jayson Tatum 197/307, with Paul George 20/27, with Payton Pritchard 204/345"
   },
   {
    "book": "DraftKings",
@@ -1143,11 +1143,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4614,
+   "ev": -0.4479,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -1233,16 +1233,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Svi Mykhailiuk over 2.5 ast (vs BOS): p=0.339 (raw 0.293) vs DraftKings implied 0.629 EV -0.461 @ DraftKings | career 51/196, season 9/29, last5 3/5, last10 3/10, vs BOS 0/4, home 27/93, month 1 past seasons 7/29, rest 1 day 24/76, opp defence tough 16/62, with Keyonte George 30/97, with Lauri Markkanen 19/64, with Ace Bailey 26/75"
+   "text": "[research] Svi Mykhailiuk over 2.5 ast (vs BOS): p=0.339 (raw 0.293) vs DraftKings implied 0.614 EV -0.448 @ DraftKings | career 51/196, season 9/29, last5 3/5, last10 3/10, vs BOS 0/4, home 27/93, month 1 past seasons 7/29, rest 1 day 24/76, opp defence tough 16/62, with Keyonte George 30/97, with Lauri Markkanen 19/64, with Ace Bailey 26/75"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.068,
+   "ev": 0.0949,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -1328,7 +1328,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Svi Mykhailiuk under 2.5 ast (vs BOS): p=0.672 (raw 0.707) vs DraftKings implied 0.629 EV +0.068 @ DraftKings | career 145/196, season 20/29, last5 2/5, last10 7/10, vs BOS 4/4, home 66/93, month 1 past seasons 22/29, rest 1 day 52/76, opp defence tough 46/62, with Keyonte George 67/97, with Lauri Markkanen 45/64, with Ace Bailey 49/75"
+   "text": "[research] Svi Mykhailiuk under 2.5 ast (vs BOS): p=0.672 (raw 0.707) vs DraftKings implied 0.614 EV +0.095 @ DraftKings | career 145/196, season 20/29, last5 2/5, last10 7/10, vs BOS 4/4, home 66/93, month 1 past seasons 22/29, rest 1 day 52/76, opp defence tough 46/62, with Keyonte George 67/97, with Lauri Markkanen 45/64, with Ace Bailey 49/75"
   },
   {
    "book": "DraftKings",
@@ -1343,7 +1343,7 @@
    "opp": "BOS",
    "player": "Svi Mykhailiuk",
    "player_id": "3133602",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.2661,
    "prob_raw": 0.2105,
    "side": "over",
@@ -1438,7 +1438,7 @@
    "opp": "BOS",
    "player": "Svi Mykhailiuk",
    "player_id": "3133602",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.7429,
    "prob_raw": 0.7895,
    "side": "under",
@@ -1713,11 +1713,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3106,
+   "ev": -0.2774,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -1803,16 +1803,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Svi Mykhailiuk over 2.5 reb (vs BOS): p=0.415 (raw 0.386) vs DraftKings implied 0.602 EV -0.311 @ DraftKings | career 68/196, season 11/29, last5 3/5, last10 3/10, vs BOS 2/4, home 29/93, month 1 past seasons 11/29, rest 1 day 29/76, opp defence tough 21/59, with Keyonte George 45/97, with Lauri Markkanen 30/64, with Ace Bailey 34/75"
+   "text": "[research] Svi Mykhailiuk over 2.5 reb (vs BOS): p=0.415 (raw 0.386) vs DraftKings implied 0.575 EV -0.277 @ DraftKings | career 68/196, season 11/29, last5 3/5, last10 3/10, vs BOS 2/4, home 29/93, month 1 past seasons 11/29, rest 1 day 29/76, opp defence tough 21/59, with Keyonte George 45/97, with Lauri Markkanen 30/64, with Ace Bailey 34/75"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0105,
+   "ev": 0.0372,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6024,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -1898,7 +1898,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Svi Mykhailiuk under 2.5 reb (vs BOS): p=0.596 (raw 0.614) vs DraftKings implied 0.602 EV -0.011 @ DraftKings | career 128/196, season 18/29, last5 2/5, last10 7/10, vs BOS 2/4, home 64/93, month 1 past seasons 18/29, rest 1 day 47/76, opp defence tough 38/59, with Keyonte George 52/97, with Lauri Markkanen 34/64, with Ace Bailey 41/75"
+   "text": "[research] Svi Mykhailiuk under 2.5 reb (vs BOS): p=0.596 (raw 0.614) vs DraftKings implied 0.575 EV +0.037 @ DraftKings | career 128/196, season 18/29, last5 2/5, last10 7/10, vs BOS 2/4, home 64/93, month 1 past seasons 18/29, rest 1 day 47/76, opp defence tough 38/59, with Keyonte George 52/97, with Lauri Markkanen 34/64, with Ace Bailey 41/75"
   },
   {
    "book": "DraftKings",
@@ -2853,11 +2853,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4599,
+   "ev": -0.4703,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -2943,16 +2943,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Josh Okogie over 1.5 ast (vs BOS): p=0.348 (raw 0.304) vs DraftKings implied 0.645 EV -0.460 @ DraftKings | career 96/303, season 9/33, last5 0/5, last10 2/10, vs BOS 4/6, home 50/153, month 1 past seasons 22/58, rest 1 day 51/168, opp defence tough 21/69, with Keyonte George 8/32, with Lauri Markkanen 4/17, with Ace Bailey 9/33"
+   "text": "[research] Josh Okogie over 1.5 ast (vs BOS): p=0.348 (raw 0.304) vs DraftKings implied 0.658 EV -0.470 @ DraftKings | career 96/303, season 9/33, last5 0/5, last10 2/10, vs BOS 4/6, home 50/153, month 1 past seasons 22/58, rest 1 day 51/168, opp defence tough 21/69, with Keyonte George 8/32, with Lauri Markkanen 4/17, with Ace Bailey 9/33"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0263,
+   "ev": 0.0064,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6452,
+   "implied": 0.6579,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -3038,7 +3038,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Josh Okogie under 1.5 ast (vs BOS): p=0.662 (raw 0.696) vs DraftKings implied 0.645 EV +0.026 @ DraftKings | career 207/303, season 24/33, last5 5/5, last10 8/10, vs BOS 2/6, home 103/153, month 1 past seasons 36/58, rest 1 day 117/168, opp defence tough 48/69, with Keyonte George 24/32, with Lauri Markkanen 13/17, with Ace Bailey 24/33"
+   "text": "[research] Josh Okogie under 1.5 ast (vs BOS): p=0.662 (raw 0.696) vs DraftKings implied 0.658 EV +0.006 @ DraftKings | career 207/303, season 24/33, last5 5/5, last10 8/10, vs BOS 2/6, home 103/153, month 1 past seasons 36/58, rest 1 day 117/168, opp defence tough 48/69, with Keyonte George 24/32, with Lauri Markkanen 13/17, with Ace Bailey 24/33"
   },
   {
    "book": "DraftKings",
@@ -3233,11 +3233,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2784,
+   "ev": -0.2982,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.565,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -3323,16 +3323,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Josh Okogie over 5.5 pts (vs BOS): p=0.397 (raw 0.362) vs DraftKings implied 0.549 EV -0.278 @ DraftKings | career 129/303, season 9/33, last5 0/5, last10 1/10, vs BOS 5/6, home 63/153, month 1 past seasons 22/58, rest 1 day 68/168, opp defence tough 33/84, with Keyonte George 8/32, with Lauri Markkanen 3/17, with Ace Bailey 9/33"
+   "text": "[research] Josh Okogie over 5.5 pts (vs BOS): p=0.397 (raw 0.362) vs DraftKings implied 0.565 EV -0.298 @ DraftKings | career 129/303, season 9/33, last5 0/5, last10 1/10, vs BOS 5/6, home 63/153, month 1 past seasons 22/58, rest 1 day 68/168, opp defence tough 33/84, with Keyonte George 8/32, with Lauri Markkanen 3/17, with Ace Bailey 9/33"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.1188,
+   "ev": 0.088,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5495,
+   "implied": 0.565,
    "k": 40.0,
    "line": 5.5,
    "opp": "BOS",
@@ -3418,7 +3418,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Josh Okogie under 5.5 pts (vs BOS): p=0.615 (raw 0.638) vs DraftKings implied 0.549 EV +0.119 @ DraftKings | career 174/303, season 24/33, last5 5/5, last10 9/10, vs BOS 1/6, home 90/153, month 1 past seasons 36/58, rest 1 day 100/168, opp defence tough 51/84, with Keyonte George 24/32, with Lauri Markkanen 14/17, with Ace Bailey 24/33"
+   "text": "[research] Josh Okogie under 5.5 pts (vs BOS): p=0.615 (raw 0.638) vs DraftKings implied 0.565 EV +0.088 @ DraftKings | career 174/303, season 24/33, last5 5/5, last10 9/10, vs BOS 1/6, home 90/153, month 1 past seasons 36/58, rest 1 day 100/168, opp defence tough 51/84, with Keyonte George 24/32, with Lauri Markkanen 14/17, with Ace Bailey 24/33"
   },
   {
    "book": "DraftKings",
@@ -3613,11 +3613,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4102,
+   "ev": -0.4034,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -3703,16 +3703,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Josh Okogie over 3.5 reb (vs BOS): p=0.339 (raw 0.293) vs DraftKings implied 0.575 EV -0.410 @ DraftKings | career 90/303, season 10/33, last5 3/5, last10 4/10, vs BOS 3/6, home 45/153, month 1 past seasons 17/58, rest 1 day 50/168, opp defence tough 22/96, with Keyonte George 9/32, with Lauri Markkanen 6/17, with Ace Bailey 10/33"
+   "text": "[research] Josh Okogie over 3.5 reb (vs BOS): p=0.339 (raw 0.293) vs DraftKings implied 0.568 EV -0.403 @ DraftKings | career 90/303, season 10/33, last5 3/5, last10 4/10, vs BOS 3/6, home 45/153, month 1 past seasons 17/58, rest 1 day 50/168, opp defence tough 22/96, with Keyonte George 9/32, with Lauri Markkanen 6/17, with Ace Bailey 10/33"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.1684,
+   "ev": 0.1818,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5747,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -3798,7 +3798,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Josh Okogie under 3.5 reb (vs BOS): p=0.671 (raw 0.707) vs DraftKings implied 0.575 EV +0.168 @ DraftKings | career 213/303, season 23/33, last5 2/5, last10 6/10, vs BOS 3/6, home 108/153, month 1 past seasons 41/58, rest 1 day 118/168, opp defence tough 74/96, with Keyonte George 23/32, with Lauri Markkanen 11/17, with Ace Bailey 23/33"
+   "text": "[research] Josh Okogie under 3.5 reb (vs BOS): p=0.671 (raw 0.707) vs DraftKings implied 0.568 EV +0.182 @ DraftKings | career 213/303, season 23/33, last5 2/5, last10 6/10, vs BOS 3/6, home 108/153, month 1 past seasons 41/58, rest 1 day 118/168, opp defence tough 74/96, with Keyonte George 23/32, with Lauri Markkanen 11/17, with Ace Bailey 23/33"
   },
   {
    "book": "DraftKings",
@@ -4373,11 +4373,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3561,
+   "ev": -0.3418,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 9.5,
    "opp": "UTAH",
@@ -4463,16 +4463,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Sam Hauser over 9.5 pts (@ UTAH): p=0.358 (raw 0.315) vs DraftKings implied 0.556 EV -0.356 @ DraftKings | career 124/391, season 11/34, last5 0/5, last10 4/10, vs UTAH 5/9, away 59/194, month 1 past seasons 17/57, rest 1 day 76/230, opp defence soft 46/125, with Jayson Tatum 82/300, with Paul George 9/28, with Derrick White 113/371"
+   "text": "[research] Sam Hauser over 9.5 pts (@ UTAH): p=0.358 (raw 0.315) vs DraftKings implied 0.543 EV -0.342 @ DraftKings | career 124/391, season 11/34, last5 0/5, last10 4/10, vs UTAH 5/9, away 59/194, month 1 past seasons 17/57, rest 1 day 76/230, opp defence soft 46/125, with Jayson Tatum 82/300, with Paul George 9/28, with Derrick White 113/371"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.1754,
+   "ev": 0.2015,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 9.5,
    "opp": "UTAH",
@@ -4558,16 +4558,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Sam Hauser under 9.5 pts (@ UTAH): p=0.653 (raw 0.685) vs DraftKings implied 0.556 EV +0.175 @ DraftKings | career 267/391, season 23/34, last5 5/5, last10 6/10, vs UTAH 4/9, away 135/194, month 1 past seasons 40/57, rest 1 day 154/230, opp defence soft 79/125, with Jayson Tatum 218/300, with Paul George 19/28, with Derrick White 258/371"
+   "text": "[research] Sam Hauser under 9.5 pts (@ UTAH): p=0.653 (raw 0.685) vs DraftKings implied 0.543 EV +0.202 @ DraftKings | career 267/391, season 23/34, last5 5/5, last10 6/10, vs UTAH 4/9, away 135/194, month 1 past seasons 40/57, rest 1 day 154/230, opp defence soft 79/125, with Jayson Tatum 218/300, with Paul George 19/28, with Derrick White 258/371"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3101,
+   "ev": -0.3288,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -4653,16 +4653,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Sam Hauser over 3.5 reb (@ UTAH): p=0.375 (raw 0.336) vs DraftKings implied 0.543 EV -0.310 @ DraftKings | career 144/391, season 8/34, last5 0/5, last10 1/10, vs UTAH 4/9, away 72/194, month 1 past seasons 22/57, rest 1 day 88/230, opp defence middle 40/119, with Jayson Tatum 97/300, with Paul George 6/28, with Derrick White 131/371"
+   "text": "[research] Sam Hauser over 3.5 reb (@ UTAH): p=0.375 (raw 0.336) vs DraftKings implied 0.559 EV -0.329 @ DraftKings | career 144/391, season 8/34, last5 0/5, last10 1/10, vs UTAH 4/9, away 72/194, month 1 past seasons 22/57, rest 1 day 88/230, opp defence middle 40/119, with Jayson Tatum 97/300, with Paul George 6/28, with Derrick White 131/371"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.1702,
+   "ev": 0.1384,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5435,
+   "implied": 0.5587,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -4748,16 +4748,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Sam Hauser under 3.5 reb (@ UTAH): p=0.636 (raw 0.664) vs DraftKings implied 0.543 EV +0.170 @ DraftKings | career 247/391, season 26/34, last5 5/5, last10 9/10, vs UTAH 5/9, away 122/194, month 1 past seasons 35/57, rest 1 day 142/230, opp defence middle 79/119, with Jayson Tatum 203/300, with Paul George 22/28, with Derrick White 240/371"
+   "text": "[research] Sam Hauser under 3.5 reb (@ UTAH): p=0.636 (raw 0.664) vs DraftKings implied 0.559 EV +0.138 @ DraftKings | career 247/391, season 26/34, last5 5/5, last10 9/10, vs UTAH 5/9, away 122/194, month 1 past seasons 35/57, rest 1 day 142/230, opp defence middle 79/119, with Jayson Tatum 203/300, with Paul George 22/28, with Derrick White 240/371"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0403,
+   "ev": -0.0676,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -4843,16 +4843,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Lauri Markkanen over 1.5 ast (vs BOS): p=0.545 (raw 0.550) vs DraftKings implied 0.568 EV -0.040 @ DraftKings | career 124/228, season 10/18, last5 3/5, last10 6/10, vs BOS 5/5, home 64/112, month 1 past seasons 22/43, rest 1 day 63/115, opp defence tough 33/69, with Keyonte George 75/140, with Ace Bailey 36/55, without Darryn Peterson 119/217"
+   "text": "[research] Lauri Markkanen over 1.5 ast (vs BOS): p=0.545 (raw 0.550) vs DraftKings implied 0.585 EV -0.068 @ DraftKings | career 124/228, season 10/18, last5 3/5, last10 6/10, vs BOS 5/5, home 64/112, month 1 past seasons 22/43, rest 1 day 63/115, opp defence tough 33/69, with Keyonte George 75/140, with Ace Bailey 36/55, without Darryn Peterson 119/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.1791,
+   "ev": -0.2024,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5682,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -4938,16 +4938,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Lauri Markkanen under 1.5 ast (vs BOS): p=0.466 (raw 0.450) vs DraftKings implied 0.568 EV -0.179 @ DraftKings | career 104/228, season 8/18, last5 2/5, last10 4/10, vs BOS 0/5, home 48/112, month 1 past seasons 21/43, rest 1 day 52/115, opp defence tough 36/69, with Keyonte George 65/140, with Ace Bailey 19/55, without Darryn Peterson 98/217"
+   "text": "[research] Lauri Markkanen under 1.5 ast (vs BOS): p=0.466 (raw 0.450) vs DraftKings implied 0.585 EV -0.202 @ DraftKings | career 104/228, season 8/18, last5 2/5, last10 4/10, vs BOS 0/5, home 48/112, month 1 past seasons 21/43, rest 1 day 52/115, opp defence tough 36/69, with Keyonte George 65/140, with Ace Bailey 19/55, without Darryn Peterson 98/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2814,
+   "ev": -0.2773,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -5033,16 +5033,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Lauri Markkanen over 3.5 fg3m (vs BOS): p=0.411 (raw 0.380) vs DraftKings implied 0.571 EV -0.281 @ DraftKings | career 82/228, season 9/18, last5 3/5, last10 4/10, vs BOS 1/5, home 49/112, month 1 past seasons 14/43, rest 1 day 46/115, opp defence soft 18/59, with Keyonte George 52/140, with Ace Bailey 18/55, without Darryn Peterson 76/217"
+   "text": "[research] Lauri Markkanen over 3.5 fg3m (vs BOS): p=0.411 (raw 0.380) vs DraftKings implied 0.568 EV -0.277 @ DraftKings | career 82/228, season 9/18, last5 3/5, last10 4/10, vs BOS 1/5, home 49/112, month 1 past seasons 14/43, rest 1 day 46/115, opp defence soft 18/59, with Keyonte George 52/140, with Ace Bailey 18/55, without Darryn Peterson 76/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0512,
+   "ev": 0.0572,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -5128,16 +5128,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Lauri Markkanen under 3.5 fg3m (vs BOS): p=0.601 (raw 0.620) vs DraftKings implied 0.571 EV +0.051 @ DraftKings | career 146/228, season 9/18, last5 2/5, last10 6/10, vs BOS 4/5, home 63/112, month 1 past seasons 29/43, rest 1 day 69/115, opp defence soft 41/59, with Keyonte George 88/140, with Ace Bailey 37/55, without Darryn Peterson 141/217"
+   "text": "[research] Lauri Markkanen under 3.5 fg3m (vs BOS): p=0.601 (raw 0.620) vs DraftKings implied 0.568 EV +0.057 @ DraftKings | career 146/228, season 9/18, last5 2/5, last10 6/10, vs BOS 4/5, home 63/112, month 1 past seasons 29/43, rest 1 day 69/115, opp defence soft 41/59, with Keyonte George 88/140, with Ace Bailey 37/55, without Darryn Peterson 141/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.1468,
+   "ev": 0.1406,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 19.5,
    "opp": "BOS",
@@ -5223,16 +5223,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Lauri Markkanen over 19.5 pts (vs BOS): p=0.617 (raw 0.640) vs DraftKings implied 0.538 EV +0.147 @ DraftKings | career 152/228, season 9/18, last5 4/5, last10 5/10, vs BOS 3/5, home 75/112, month 1 past seasons 30/43, rest 1 day 79/115, opp defence tough 44/76, with Keyonte George 86/140, with Ace Bailey 36/55, without Darryn Peterson 147/217"
+   "text": "[research] Lauri Markkanen over 19.5 pts (vs BOS): p=0.617 (raw 0.640) vs DraftKings implied 0.540 EV +0.141 @ DraftKings | career 152/228, season 9/18, last5 4/5, last10 5/10, vs BOS 3/5, home 75/112, month 1 past seasons 30/43, rest 1 day 79/115, opp defence tough 44/76, with Keyonte George 86/140, with Ace Bailey 36/55, without Darryn Peterson 147/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.266,
+   "ev": -0.27,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 19.5,
    "opp": "BOS",
@@ -5318,22 +5318,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Lauri Markkanen under 19.5 pts (vs BOS): p=0.395 (raw 0.360) vs DraftKings implied 0.538 EV -0.266 @ DraftKings | career 76/228, season 9/18, last5 1/5, last10 5/10, vs BOS 2/5, home 37/112, month 1 past seasons 13/43, rest 1 day 36/115, opp defence tough 32/76, with Keyonte George 54/140, with Ace Bailey 19/55, without Darryn Peterson 70/217"
+   "text": "[research] Lauri Markkanen under 19.5 pts (vs BOS): p=0.395 (raw 0.360) vs DraftKings implied 0.540 EV -0.270 @ DraftKings | career 76/228, season 9/18, last5 1/5, last10 5/10, vs BOS 2/5, home 37/112, month 1 past seasons 13/43, rest 1 day 36/115, opp defence tough 32/76, with Keyonte George 54/140, with Ace Bailey 19/55, without Darryn Peterson 70/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0072,
+   "ev": 0.0149,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 6.5,
    "opp": "BOS",
    "player": "Lauri Markkanen",
    "player_id": "4066336",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.5516,
    "prob_raw": 0.5581,
    "side": "over",
@@ -5413,22 +5413,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Lauri Markkanen over 6.5 reb (vs BOS): p=0.552 (raw 0.558) vs DraftKings implied 0.556 EV -0.007 @ DraftKings | career 131/228, season 8/18, last5 3/5, last10 3/10, vs BOS 3/5, home 69/112, month 1 past seasons 25/43, rest 1 day 68/115, opp defence tough 34/65, with Keyonte George 79/140, with Ace Bailey 29/55, without Darryn Peterson 126/217"
+   "text": "[research] Lauri Markkanen over 6.5 reb (vs BOS): p=0.552 (raw 0.558) vs DraftKings implied 0.543 EV +0.015 @ DraftKings | career 131/228, season 8/18, last5 3/5, last10 3/10, vs BOS 3/5, home 69/112, month 1 past seasons 25/43, rest 1 day 68/115, opp defence tough 34/65, with Keyonte George 79/140, with Ace Bailey 29/55, without Darryn Peterson 126/217"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.1718,
+   "ev": -0.1534,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 6.5,
    "opp": "BOS",
    "player": "Lauri Markkanen",
    "player_id": "4066336",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.4601,
    "prob_raw": 0.4419,
    "side": "under",
@@ -5508,7 +5508,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Lauri Markkanen under 6.5 reb (vs BOS): p=0.460 (raw 0.442) vs DraftKings implied 0.556 EV -0.172 @ DraftKings | career 97/228, season 10/18, last5 2/5, last10 7/10, vs BOS 2/5, home 43/112, month 1 past seasons 18/43, rest 1 day 47/115, opp defence tough 31/65, with Keyonte George 61/140, with Ace Bailey 26/55, without Darryn Peterson 91/217"
+   "text": "[research] Lauri Markkanen under 6.5 reb (vs BOS): p=0.460 (raw 0.442) vs DraftKings implied 0.543 EV -0.153 @ DraftKings | career 97/228, season 10/18, last5 2/5, last10 7/10, vs BOS 2/5, home 43/112, month 1 past seasons 18/43, rest 1 day 47/115, opp defence tough 31/65, with Keyonte George 61/140, with Ace Bailey 26/55, without Darryn Peterson 91/217"
   },
   {
    "book": "DraftKings",
@@ -5903,7 +5903,7 @@
    "opp": "UTAH",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.2926,
    "prob_raw": 0.2397,
    "side": "over",
@@ -5998,7 +5998,7 @@
    "opp": "UTAH",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.717,
    "prob_raw": 0.7603,
    "side": "under",
@@ -6093,7 +6093,7 @@
    "opp": "UTAH",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.2822,
    "prob_raw": 0.2281,
    "side": "over",
@@ -6188,7 +6188,7 @@
    "opp": "UTAH",
    "player": "Payton Pritchard",
    "player_id": "4066354",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.7272,
    "prob_raw": 0.7719,
    "side": "under",
@@ -6463,11 +6463,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2993,
+   "ev": -0.3033,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5714,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -6553,16 +6553,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Payton Pritchard over 3.5 reb (@ UTAH): p=0.400 (raw 0.367) vs DraftKings implied 0.571 EV -0.299 @ DraftKings | career 141/365, season 10/31, last5 2/5, last10 2/10, vs UTAH 2/7, away 69/176, month 1 past seasons 23/60, rest 1 day 83/210, opp defence middle 43/109, with Jayson Tatum 87/271, with Paul George 10/27, with Derrick White 127/345"
+   "text": "[research] Payton Pritchard over 3.5 reb (@ UTAH): p=0.400 (raw 0.367) vs DraftKings implied 0.575 EV -0.303 @ DraftKings | career 141/365, season 10/31, last5 2/5, last10 2/10, vs UTAH 2/7, away 69/176, month 1 past seasons 23/60, rest 1 day 83/210, opp defence middle 43/109, with Jayson Tatum 87/271, with Paul George 10/27, with Derrick White 127/345"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.069,
+   "ev": 0.0628,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5714,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -6648,16 +6648,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Payton Pritchard under 3.5 reb (@ UTAH): p=0.611 (raw 0.633) vs DraftKings implied 0.571 EV +0.069 @ DraftKings | career 224/365, season 21/31, last5 3/5, last10 8/10, vs UTAH 5/7, away 107/176, month 1 past seasons 37/60, rest 1 day 127/210, opp defence middle 66/109, with Jayson Tatum 184/271, with Paul George 17/27, with Derrick White 218/345"
+   "text": "[research] Payton Pritchard under 3.5 reb (@ UTAH): p=0.611 (raw 0.633) vs DraftKings implied 0.575 EV +0.063 @ DraftKings | career 224/365, season 21/31, last5 3/5, last10 8/10, vs UTAH 5/7, away 107/176, month 1 past seasons 37/60, rest 1 day 127/210, opp defence middle 66/109, with Jayson Tatum 184/271, with Paul George 17/27, with Derrick White 218/345"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2685,
+   "ev": -0.2727,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "UTAH",
@@ -6743,16 +6743,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Paul George over 4.5 ast (@ UTAH): p=0.416 (raw 0.386) vs DraftKings implied 0.568 EV -0.269 @ DraftKings | career 99/254, season 11/28, last5 1/5, last10 3/10, vs UTAH 0/7, away 54/133, month 1 past seasons 20/45, rest 1 day 45/132, opp defence middle 29/67, with Jayson Tatum 8/25, with Derrick White 10/27, with Payton Pritchard 10/27"
+   "text": "[research] Paul George over 4.5 ast (@ UTAH): p=0.416 (raw 0.386) vs DraftKings implied 0.571 EV -0.273 @ DraftKings | career 99/254, season 11/28, last5 1/5, last10 3/10, vs UTAH 0/7, away 54/133, month 1 past seasons 20/45, rest 1 day 45/132, opp defence middle 29/67, with Jayson Tatum 8/25, with Derrick White 10/27, with Payton Pritchard 10/27"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0485,
+   "ev": 0.0426,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5714,
    "k": 40.0,
    "line": 4.5,
    "opp": "UTAH",
@@ -6838,16 +6838,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Paul George under 4.5 ast (@ UTAH): p=0.596 (raw 0.614) vs DraftKings implied 0.568 EV +0.049 @ DraftKings | career 155/254, season 17/28, last5 4/5, last10 7/10, vs UTAH 7/7, away 79/133, month 1 past seasons 25/45, rest 1 day 87/132, opp defence middle 38/67, with Jayson Tatum 17/25, with Derrick White 17/27, with Payton Pritchard 17/27"
+   "text": "[research] Paul George under 4.5 ast (@ UTAH): p=0.596 (raw 0.614) vs DraftKings implied 0.571 EV +0.043 @ DraftKings | career 155/254, season 17/28, last5 4/5, last10 7/10, vs UTAH 7/7, away 79/133, month 1 past seasons 25/45, rest 1 day 87/132, opp defence middle 38/67, with Jayson Tatum 17/25, with Derrick White 17/27, with Payton Pritchard 17/27"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3294,
+   "ev": -0.3174,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -6933,16 +6933,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Paul George over 3.5 fg3m (@ UTAH): p=0.399 (raw 0.366) vs DraftKings implied 0.595 EV -0.329 @ DraftKings | career 88/254, season 11/28, last5 3/5, last10 5/10, vs UTAH 2/7, away 49/133, month 1 past seasons 16/45, rest 1 day 50/132, opp defence middle 25/84, with Jayson Tatum 10/25, with Derrick White 11/27, with Payton Pritchard 11/27"
+   "text": "[research] Paul George over 3.5 fg3m (@ UTAH): p=0.399 (raw 0.366) vs DraftKings implied 0.585 EV -0.317 @ DraftKings | career 88/254, season 11/28, last5 3/5, last10 5/10, vs UTAH 2/7, away 49/133, month 1 past seasons 16/45, rest 1 day 50/132, opp defence middle 25/84, with Jayson Tatum 10/25, with Derrick White 11/27, with Payton Pritchard 11/27"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0282,
+   "ev": 0.0466,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5952,
+   "implied": 0.5848,
    "k": 40.0,
    "line": 3.5,
    "opp": "UTAH",
@@ -7028,7 +7028,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Paul George under 3.5 fg3m (@ UTAH): p=0.612 (raw 0.634) vs DraftKings implied 0.595 EV +0.028 @ DraftKings | career 166/254, season 17/28, last5 2/5, last10 5/10, vs UTAH 5/7, away 84/133, month 1 past seasons 29/45, rest 1 day 82/132, opp defence middle 59/84, with Jayson Tatum 15/25, with Derrick White 16/27, with Payton Pritchard 16/27"
+   "text": "[research] Paul George under 3.5 fg3m (@ UTAH): p=0.612 (raw 0.634) vs DraftKings implied 0.585 EV +0.047 @ DraftKings | career 166/254, season 17/28, last5 2/5, last10 5/10, vs UTAH 5/7, away 84/133, month 1 past seasons 29/45, rest 1 day 82/132, opp defence middle 59/84, with Jayson Tatum 15/25, with Derrick White 16/27, with Payton Pritchard 16/27"
   },
   {
    "book": "DraftKings",
@@ -7223,17 +7223,17 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2561,
+   "ev": -0.264,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 22.5,
    "opp": "UTAH",
    "player": "Paul George",
    "player_id": "4251",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.3978,
    "prob_raw": 0.364,
    "side": "over",
@@ -7313,22 +7313,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Paul George over 22.5 pts (@ UTAH): p=0.398 (raw 0.364) vs DraftKings implied 0.535 EV -0.256 @ DraftKings | career 96/254, season 8/28, last5 2/5, last10 3/10, vs UTAH 3/7, away 50/133, month 1 past seasons 18/45, rest 1 day 55/132, opp defence soft 32/71, with Jayson Tatum 7/25, with Derrick White 8/27, with Payton Pritchard 8/27"
+   "text": "[research] Paul George over 22.5 pts (@ UTAH): p=0.398 (raw 0.364) vs DraftKings implied 0.540 EV -0.264 @ DraftKings | career 96/254, season 8/28, last5 2/5, last10 3/10, vs UTAH 3/7, away 50/133, month 1 past seasons 18/45, rest 1 day 55/132, opp defence soft 32/71, with Jayson Tatum 7/25, with Derrick White 8/27, with Payton Pritchard 8/27"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.147,
+   "ev": 0.1348,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5348,
+   "implied": 0.5405,
    "k": 40.0,
    "line": 22.5,
    "opp": "UTAH",
    "player": "Paul George",
    "player_id": "4251",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.6134,
    "prob_raw": 0.636,
    "side": "under",
@@ -7408,7 +7408,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Paul George under 22.5 pts (@ UTAH): p=0.613 (raw 0.636) vs DraftKings implied 0.535 EV +0.147 @ DraftKings | career 158/254, season 20/28, last5 3/5, last10 7/10, vs UTAH 4/7, away 83/133, month 1 past seasons 27/45, rest 1 day 77/132, opp defence soft 39/71, with Jayson Tatum 18/25, with Derrick White 19/27, with Payton Pritchard 19/27"
+   "text": "[research] Paul George under 22.5 pts (@ UTAH): p=0.613 (raw 0.636) vs DraftKings implied 0.540 EV +0.135 @ DraftKings | career 158/254, season 20/28, last5 3/5, last10 7/10, vs UTAH 4/7, away 83/133, month 1 past seasons 27/45, rest 1 day 77/132, opp defence soft 39/71, with Jayson Tatum 18/25, with Derrick White 19/27, with Payton Pritchard 19/27"
   },
   {
    "book": "DraftKings",
@@ -7793,11 +7793,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0201,
+   "ev": -0.0465,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -7883,16 +7883,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. over 1.5 ast (vs BOS): p=0.527 (raw 0.527) vs DraftKings implied 0.538 EV -0.020 @ DraftKings | career 142/275, season 7/12, last5 3/5, last10 5/10, vs BOS 1/6, home 69/137, month 1 past seasons 29/55, rest 1 day 82/156, opp defence tough 40/81, with Keyonte George 8/13, with Lauri Markkanen 10/15, with Ace Bailey 10/15"
+   "text": "[research] Jaren Jackson Jr. over 1.5 ast (vs BOS): p=0.527 (raw 0.527) vs DraftKings implied 0.552 EV -0.046 @ DraftKings | career 142/275, season 7/12, last5 3/5, last10 5/10, vs BOS 1/6, home 69/137, month 1 past seasons 29/55, rest 1 day 82/156, opp defence tough 40/81, with Keyonte George 8/13, with Lauri Markkanen 10/15, with Ace Bailey 10/15"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0981,
+   "ev": -0.1223,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5525,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -7978,16 +7978,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. under 1.5 ast (vs BOS): p=0.485 (raw 0.473) vs DraftKings implied 0.538 EV -0.098 @ DraftKings | career 133/275, season 5/12, last5 2/5, last10 5/10, vs BOS 5/6, home 68/137, month 1 past seasons 26/55, rest 1 day 74/156, opp defence tough 41/81, with Keyonte George 5/13, with Lauri Markkanen 5/15, with Ace Bailey 5/15"
+   "text": "[research] Jaren Jackson Jr. under 1.5 ast (vs BOS): p=0.485 (raw 0.473) vs DraftKings implied 0.552 EV -0.122 @ DraftKings | career 133/275, season 5/12, last5 2/5, last10 5/10, vs BOS 5/6, home 68/137, month 1 past seasons 26/55, rest 1 day 74/156, opp defence tough 41/81, with Keyonte George 5/13, with Lauri Markkanen 5/15, with Ace Bailey 5/15"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.5205,
+   "ev": 0.472,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 11.5,
    "opp": "BOS",
@@ -8073,16 +8073,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. over 11.5 pts (vs BOS): p=0.809 (raw 0.859) vs DraftKings implied 0.532 EV +0.520 @ DraftKings | career 247/275, season 7/12, last5 1/5, last10 5/10, vs BOS 6/6, home 126/137, month 1 past seasons 52/55, rest 1 day 141/156, opp defence tough 74/85, with Keyonte George 8/13, with Lauri Markkanen 10/15, with Ace Bailey 10/15"
+   "text": "[research] Jaren Jackson Jr. over 11.5 pts (vs BOS): p=0.809 (raw 0.859) vs DraftKings implied 0.549 EV +0.472 @ DraftKings | career 247/275, season 7/12, last5 1/5, last10 5/10, vs BOS 6/6, home 126/137, month 1 past seasons 52/55, rest 1 day 141/156, opp defence tough 74/85, with Keyonte George 8/13, with Lauri Markkanen 10/15, with Ace Bailey 10/15"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.6267,
+   "ev": -0.6386,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5319,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 11.5,
    "opp": "BOS",
@@ -8168,7 +8168,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. under 11.5 pts (vs BOS): p=0.199 (raw 0.141) vs DraftKings implied 0.532 EV -0.627 @ DraftKings | career 28/275, season 5/12, last5 4/5, last10 5/10, vs BOS 0/6, home 11/137, month 1 past seasons 3/55, rest 1 day 15/156, opp defence tough 11/85, with Keyonte George 5/13, with Lauri Markkanen 5/15, with Ace Bailey 5/15"
+   "text": "[research] Jaren Jackson Jr. under 11.5 pts (vs BOS): p=0.199 (raw 0.141) vs DraftKings implied 0.549 EV -0.639 @ DraftKings | career 28/275, season 5/12, last5 4/5, last10 5/10, vs BOS 0/6, home 11/137, month 1 past seasons 3/55, rest 1 day 15/156, opp defence tough 11/85, with Keyonte George 5/13, with Lauri Markkanen 5/15, with Ace Bailey 5/15"
   },
   {
    "book": "DraftKings",
@@ -8363,17 +8363,17 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0259,
+   "ev": -0.0101,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 4.5,
    "opp": "BOS",
    "player": "Jaren Jackson Jr.",
    "player_id": "4277961",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.6,
    "prob_raw": 0.6192,
    "side": "over",
@@ -8453,22 +8453,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. over 4.5 reb (vs BOS): p=0.600 (raw 0.619) vs DraftKings implied 0.585 EV +0.026 @ DraftKings | career 181/275, season 5/12, last5 3/5, last10 3/10, vs BOS 4/6, home 90/137, month 1 past seasons 40/55, rest 1 day 104/156, opp defence tough 57/93, with Keyonte George 5/13, with Lauri Markkanen 6/15, with Ace Bailey 6/15"
+   "text": "[research] Jaren Jackson Jr. over 4.5 reb (vs BOS): p=0.600 (raw 0.619) vs DraftKings implied 0.606 EV -0.010 @ DraftKings | career 181/275, season 5/12, last5 3/5, last10 3/10, vs BOS 4/6, home 90/137, month 1 past seasons 40/55, rest 1 day 104/156, opp defence tough 57/93, with Keyonte George 5/13, with Lauri Markkanen 6/15, with Ace Bailey 6/15"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2966,
+   "ev": -0.3212,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5848,
+   "implied": 0.6061,
    "k": 40.0,
    "line": 4.5,
    "opp": "BOS",
    "player": "Jaren Jackson Jr.",
    "player_id": "4277961",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.4114,
    "prob_raw": 0.3808,
    "side": "under",
@@ -8548,16 +8548,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Jaren Jackson Jr. under 4.5 reb (vs BOS): p=0.411 (raw 0.381) vs DraftKings implied 0.585 EV -0.297 @ DraftKings | career 94/275, season 7/12, last5 2/5, last10 7/10, vs BOS 2/6, home 47/137, month 1 past seasons 15/55, rest 1 day 52/156, opp defence tough 36/93, with Keyonte George 8/13, with Lauri Markkanen 9/15, with Ace Bailey 9/15"
+   "text": "[research] Jaren Jackson Jr. under 4.5 reb (vs BOS): p=0.411 (raw 0.381) vs DraftKings implied 0.606 EV -0.321 @ DraftKings | career 94/275, season 7/12, last5 2/5, last10 7/10, vs BOS 2/6, home 47/137, month 1 past seasons 15/55, rest 1 day 52/156, opp defence tough 36/93, with Keyonte George 8/13, with Lauri Markkanen 9/15, with Ace Bailey 9/15"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.5102,
+   "ev": -0.513,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "UTAH",
@@ -8643,16 +8643,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Neemias Queta over 2.5 ast (@ UTAH): p=0.277 (raw 0.222) vs DraftKings implied 0.565 EV -0.510 @ DraftKings | career 39/214, season 13/31, last5 2/5, last10 6/10, vs UTAH 1/6, away 15/102, month 1 past seasons 3/35, rest 1 day 22/101, opp defence middle 12/66, with Jayson Tatum 22/130, with Paul George 10/26, with Derrick White 35/195"
+   "text": "[research] Neemias Queta over 2.5 ast (@ UTAH): p=0.277 (raw 0.222) vs DraftKings implied 0.568 EV -0.513 @ DraftKings | career 39/214, season 13/31, last5 2/5, last10 6/10, vs UTAH 1/6, away 15/102, month 1 past seasons 3/35, rest 1 day 22/101, opp defence middle 12/66, with Jayson Tatum 22/130, with Paul George 10/26, with Derrick White 35/195"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.2967,
+   "ev": 0.2894,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.565,
+   "implied": 0.5682,
    "k": 40.0,
    "line": 2.5,
    "opp": "UTAH",
@@ -8738,7 +8738,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Neemias Queta under 2.5 ast (@ UTAH): p=0.733 (raw 0.778) vs DraftKings implied 0.565 EV +0.297 @ DraftKings | career 175/214, season 18/31, last5 3/5, last10 4/10, vs UTAH 5/6, away 87/102, month 1 past seasons 32/35, rest 1 day 79/101, opp defence middle 54/66, with Jayson Tatum 108/130, with Paul George 16/26, with Derrick White 160/195"
+   "text": "[research] Neemias Queta under 2.5 ast (@ UTAH): p=0.733 (raw 0.778) vs DraftKings implied 0.568 EV +0.289 @ DraftKings | career 175/214, season 18/31, last5 3/5, last10 4/10, vs UTAH 5/6, away 87/102, month 1 past seasons 32/35, rest 1 day 79/101, opp defence middle 54/66, with Jayson Tatum 108/130, with Paul George 16/26, with Derrick White 160/195"
   },
   {
    "book": "DraftKings",
@@ -9123,11 +9123,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4702,
+   "ev": -0.4762,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 8.5,
    "opp": "UTAH",
@@ -9213,16 +9213,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Neemias Queta over 8.5 reb (@ UTAH): p=0.301 (raw 0.249) vs DraftKings implied 0.568 EV -0.470 @ DraftKings | career 53/214, season 9/31, last5 2/5, last10 3/10, vs UTAH 0/6, away 24/102, month 1 past seasons 7/35, rest 1 day 31/101, opp defence middle 13/65, with Jayson Tatum 27/130, with Paul George 6/26, with Derrick White 50/195"
+   "text": "[research] Neemias Queta over 8.5 reb (@ UTAH): p=0.301 (raw 0.249) vs DraftKings implied 0.575 EV -0.476 @ DraftKings | career 53/214, season 9/31, last5 2/5, last10 3/10, vs UTAH 0/6, away 24/102, month 1 past seasons 7/35, rest 1 day 31/101, opp defence middle 13/65, with Jayson Tatum 27/130, with Paul George 6/26, with Derrick White 50/195"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.2474,
+   "ev": 0.2332,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5682,
+   "implied": 0.5747,
    "k": 40.0,
    "line": 8.5,
    "opp": "UTAH",
@@ -9308,16 +9308,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Neemias Queta under 8.5 reb (@ UTAH): p=0.709 (raw 0.751) vs DraftKings implied 0.568 EV +0.247 @ DraftKings | career 161/214, season 22/31, last5 3/5, last10 7/10, vs UTAH 6/6, away 78/102, month 1 past seasons 28/35, rest 1 day 70/101, opp defence middle 52/65, with Jayson Tatum 103/130, with Paul George 20/26, with Derrick White 145/195"
+   "text": "[research] Neemias Queta under 8.5 reb (@ UTAH): p=0.709 (raw 0.751) vs DraftKings implied 0.575 EV +0.233 @ DraftKings | career 161/214, season 22/31, last5 3/5, last10 7/10, vs UTAH 6/6, away 78/102, month 1 past seasons 28/35, rest 1 day 70/101, opp defence middle 52/65, with Jayson Tatum 103/130, with Paul George 20/26, with Derrick White 145/195"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2098,
+   "ev": -0.2369,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -9403,16 +9403,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cam Thomas over 2.5 ast (vs BOS): p=0.452 (raw 0.431) vs DraftKings implied 0.571 EV -0.210 @ DraftKings | career 86/205, season 6/13, last5 2/5, last10 5/10, vs BOS 5/11, home 38/96, month 1 past seasons 16/34, rest 1 day 49/106, opp defence tough 30/76, with Keyonte George 6/13, with Lauri Markkanen 5/10, with Ace Bailey 6/13"
+   "text": "[research] Cam Thomas over 2.5 ast (vs BOS): p=0.452 (raw 0.431) vs DraftKings implied 0.592 EV -0.237 @ DraftKings | career 86/205, season 6/13, last5 2/5, last10 5/10, vs BOS 5/11, home 38/96, month 1 past seasons 16/34, rest 1 day 49/106, opp defence tough 30/76, with Keyonte George 6/13, with Lauri Markkanen 5/10, with Ace Bailey 6/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0199,
+   "ev": -0.0535,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5714,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -9498,16 +9498,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Cam Thomas under 2.5 ast (vs BOS): p=0.560 (raw 0.569) vs DraftKings implied 0.571 EV -0.020 @ DraftKings | career 119/205, season 7/13, last5 3/5, last10 5/10, vs BOS 6/11, home 58/96, month 1 past seasons 18/34, rest 1 day 57/106, opp defence tough 46/76, with Keyonte George 7/13, with Lauri Markkanen 5/10, with Ace Bailey 7/13"
+   "text": "[research] Cam Thomas under 2.5 ast (vs BOS): p=0.560 (raw 0.569) vs DraftKings implied 0.592 EV -0.053 @ DraftKings | career 119/205, season 7/13, last5 3/5, last10 5/10, vs BOS 6/11, home 58/96, month 1 past seasons 18/34, rest 1 day 57/106, opp defence tough 46/76, with Keyonte George 7/13, with Lauri Markkanen 5/10, with Ace Bailey 7/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2894,
+   "ev": -0.2807,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -9593,16 +9593,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cam Thomas over 1.5 fg3m (vs BOS): p=0.433 (raw 0.408) vs DraftKings implied 0.610 EV -0.289 @ DraftKings | career 85/205, season 5/13, last5 2/5, last10 4/10, vs BOS 5/11, home 40/96, month 1 past seasons 12/34, rest 1 day 47/106, opp defence soft 23/60, with Keyonte George 5/13, with Lauri Markkanen 4/10, with Ace Bailey 5/13"
+   "text": "[research] Cam Thomas over 1.5 fg3m (vs BOS): p=0.433 (raw 0.408) vs DraftKings implied 0.602 EV -0.281 @ DraftKings | career 85/205, season 5/13, last5 2/5, last10 4/10, vs BOS 5/11, home 40/96, month 1 past seasons 12/34, rest 1 day 47/106, opp defence soft 23/60, with Keyonte George 5/13, with Lauri Markkanen 4/10, with Ace Bailey 5/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0518,
+   "ev": -0.0402,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.6024,
    "k": 40.0,
    "line": 1.5,
    "opp": "BOS",
@@ -9688,7 +9688,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Cam Thomas under 1.5 fg3m (vs BOS): p=0.578 (raw 0.592) vs DraftKings implied 0.610 EV -0.052 @ DraftKings | career 120/205, season 8/13, last5 3/5, last10 6/10, vs BOS 6/11, home 56/96, month 1 past seasons 22/34, rest 1 day 59/106, opp defence soft 37/60, with Keyonte George 8/13, with Lauri Markkanen 6/10, with Ace Bailey 8/13"
+   "text": "[research] Cam Thomas under 1.5 fg3m (vs BOS): p=0.578 (raw 0.592) vs DraftKings implied 0.602 EV -0.040 @ DraftKings | career 120/205, season 8/13, last5 3/5, last10 6/10, vs BOS 6/11, home 56/96, month 1 past seasons 22/34, rest 1 day 59/106, opp defence soft 37/60, with Keyonte George 8/13, with Lauri Markkanen 6/10, with Ace Bailey 8/13"
   },
   {
    "book": "DraftKings",
@@ -9883,17 +9883,17 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0175,
+   "ev": 0.0288,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
    "player": "Cam Thomas",
    "player_id": "4432174",
-   "price_observed_at": "2027-01-01T21:32:18Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.5653,
    "prob_raw": 0.5755,
    "side": "over",
@@ -9973,22 +9973,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cam Thomas over 12.5 pts (vs BOS): p=0.565 (raw 0.576) vs DraftKings implied 0.556 EV +0.018 @ DraftKings | career 129/205, season 5/13, last5 3/5, last10 4/10, vs BOS 6/11, home 56/96, month 1 past seasons 19/34, rest 1 day 67/106, opp defence tough 42/67, with Keyonte George 5/13, with Lauri Markkanen 4/10, with Ace Bailey 5/13"
+   "text": "[research] Cam Thomas over 12.5 pts (vs BOS): p=0.565 (raw 0.576) vs DraftKings implied 0.549 EV +0.029 @ DraftKings | career 129/205, season 5/13, last5 3/5, last10 4/10, vs BOS 6/11, home 56/96, month 1 past seasons 19/34, rest 1 day 67/106, opp defence tough 42/67, with Keyonte George 5/13, with Lauri Markkanen 4/10, with Ace Bailey 5/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.1966,
+   "ev": -0.1877,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5556,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
    "player": "Cam Thomas",
    "player_id": "4432174",
-   "price_observed_at": "2027-01-01T21:32:18Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.4463,
    "prob_raw": 0.4245,
    "side": "under",
@@ -10068,7 +10068,7 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Cam Thomas under 12.5 pts (vs BOS): p=0.446 (raw 0.424) vs DraftKings implied 0.556 EV -0.197 @ DraftKings | career 76/205, season 8/13, last5 2/5, last10 6/10, vs BOS 5/11, home 40/96, month 1 past seasons 15/34, rest 1 day 39/106, opp defence tough 25/67, with Keyonte George 8/13, with Lauri Markkanen 6/10, with Ace Bailey 8/13"
+   "text": "[research] Cam Thomas under 12.5 pts (vs BOS): p=0.446 (raw 0.424) vs DraftKings implied 0.549 EV -0.188 @ DraftKings | career 76/205, season 8/13, last5 2/5, last10 6/10, vs BOS 5/11, home 40/96, month 1 past seasons 15/34, rest 1 day 39/106, opp defence tough 25/67, with Keyonte George 8/13, with Lauri Markkanen 6/10, with Ace Bailey 8/13"
   },
   {
    "book": "DraftKings",
@@ -10263,17 +10263,17 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4109,
+   "ev": -0.4257,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
    "player": "Cam Thomas",
    "player_id": "4432174",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.3705,
    "prob_raw": 0.3307,
    "side": "over",
@@ -10353,22 +10353,22 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cam Thomas over 2.5 reb (vs BOS): p=0.370 (raw 0.331) vs DraftKings implied 0.629 EV -0.411 @ DraftKings | career 73/205, season 3/13, last5 1/5, last10 3/10, vs BOS 4/11, home 31/96, month 1 past seasons 12/34, rest 1 day 39/106, opp defence tough 20/59, with Keyonte George 3/13, with Lauri Markkanen 3/10, with Ace Bailey 3/13"
+   "text": "[research] Cam Thomas over 2.5 reb (vs BOS): p=0.370 (raw 0.331) vs DraftKings implied 0.645 EV -0.426 @ DraftKings | career 73/205, season 3/13, last5 1/5, last10 3/10, vs BOS 4/11, home 31/96, month 1 past seasons 12/34, rest 1 day 39/106, opp defence tough 20/59, with Keyonte George 3/13, with Lauri Markkanen 3/10, with Ace Bailey 3/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0182,
+   "ev": -0.0074,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6289,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
    "player": "Cam Thomas",
    "player_id": "4432174",
-   "price_observed_at": "2027-01-01T22:08:00Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.6404,
    "prob_raw": 0.6693,
    "side": "under",
@@ -10448,16 +10448,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Cam Thomas under 2.5 reb (vs BOS): p=0.640 (raw 0.669) vs DraftKings implied 0.629 EV +0.018 @ DraftKings | career 132/205, season 10/13, last5 4/5, last10 7/10, vs BOS 7/11, home 65/96, month 1 past seasons 22/34, rest 1 day 67/106, opp defence tough 39/59, with Keyonte George 10/13, with Lauri Markkanen 7/10, with Ace Bailey 10/13"
+   "text": "[research] Cam Thomas under 2.5 reb (vs BOS): p=0.640 (raw 0.669) vs DraftKings implied 0.645 EV -0.007 @ DraftKings | career 132/205, season 10/13, last5 4/5, last10 7/10, vs BOS 7/11, home 65/96, month 1 past seasons 22/34, rest 1 day 67/106, opp defence tough 39/59, with Keyonte George 10/13, with Lauri Markkanen 7/10, with Ace Bailey 10/13"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3709,
+   "ev": -0.3912,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 7.5,
    "opp": "BOS",
@@ -10543,16 +10543,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keyonte George over 7.5 ast (vs BOS): p=0.338 (raw 0.292) vs DraftKings implied 0.538 EV -0.371 @ DraftKings | career 55/229, season 16/33, last5 5/5, last10 8/10, vs BOS 0/6, home 29/121, month 1 past seasons 4/41, rest 1 day 34/131, opp defence tough 17/67, with Lauri Markkanen 42/140, with Ace Bailey 32/80, without Darryn Peterson 44/203"
+   "text": "[research] Keyonte George over 7.5 ast (vs BOS): p=0.338 (raw 0.292) vs DraftKings implied 0.556 EV -0.391 @ DraftKings | career 55/229, season 16/33, last5 5/5, last10 8/10, vs BOS 0/6, home 29/121, month 1 past seasons 4/41, rest 1 day 34/131, opp defence tough 17/67, with Lauri Markkanen 42/140, with Ace Bailey 32/80, without Darryn Peterson 44/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.2504,
+   "ev": 0.21,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5556,
    "k": 40.0,
    "line": 7.5,
    "opp": "BOS",
@@ -10638,7 +10638,7 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Keyonte George under 7.5 ast (vs BOS): p=0.672 (raw 0.708) vs DraftKings implied 0.538 EV +0.250 @ DraftKings | career 174/229, season 17/33, last5 0/5, last10 2/10, vs BOS 6/6, home 92/121, month 1 past seasons 37/41, rest 1 day 97/131, opp defence tough 50/67, with Lauri Markkanen 98/140, with Ace Bailey 48/80, without Darryn Peterson 159/203"
+   "text": "[research] Keyonte George under 7.5 ast (vs BOS): p=0.672 (raw 0.708) vs DraftKings implied 0.556 EV +0.210 @ DraftKings | career 174/229, season 17/33, last5 0/5, last10 2/10, vs BOS 6/6, home 92/121, month 1 past seasons 37/41, rest 1 day 97/131, opp defence tough 50/67, with Lauri Markkanen 98/140, with Ace Bailey 48/80, without Darryn Peterson 159/203"
   },
   {
    "book": "DraftKings",
@@ -10833,11 +10833,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3705,
+   "ev": -0.3623,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6536,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -10923,16 +10923,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keyonte George over 2.5 fg3m (vs BOS): p=0.411 (raw 0.381) vs DraftKings implied 0.654 EV -0.370 @ DraftKings | career 90/229, season 11/33, last5 0/5, last10 3/10, vs BOS 3/6, home 49/121, month 1 past seasons 16/41, rest 1 day 50/131, opp defence soft 26/63, with Lauri Markkanen 50/140, with Ace Bailey 32/80, without Darryn Peterson 80/203"
+   "text": "[research] Keyonte George over 2.5 fg3m (vs BOS): p=0.411 (raw 0.381) vs DraftKings implied 0.645 EV -0.362 @ DraftKings | career 90/229, season 11/33, last5 0/5, last10 3/10, vs BOS 3/6, home 49/121, month 1 past seasons 16/41, rest 1 day 50/131, opp defence soft 26/63, with Lauri Markkanen 50/140, with Ace Bailey 32/80, without Darryn Peterson 80/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0822,
+   "ev": -0.0702,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6536,
+   "implied": 0.6452,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -11018,7 +11018,7 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Keyonte George under 2.5 fg3m (vs BOS): p=0.600 (raw 0.619) vs DraftKings implied 0.654 EV -0.082 @ DraftKings | career 139/229, season 22/33, last5 5/5, last10 7/10, vs BOS 3/6, home 72/121, month 1 past seasons 25/41, rest 1 day 81/131, opp defence soft 37/63, with Lauri Markkanen 90/140, with Ace Bailey 48/80, without Darryn Peterson 123/203"
+   "text": "[research] Keyonte George under 2.5 fg3m (vs BOS): p=0.600 (raw 0.619) vs DraftKings implied 0.645 EV -0.070 @ DraftKings | career 139/229, season 22/33, last5 5/5, last10 7/10, vs BOS 3/6, home 72/121, month 1 past seasons 25/41, rest 1 day 81/131, opp defence soft 37/63, with Lauri Markkanen 90/140, with Ace Bailey 48/80, without Darryn Peterson 123/203"
   },
   {
    "book": "DraftKings",
@@ -11213,11 +11213,11 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.1039,
+   "ev": -0.1232,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 18.5,
    "opp": "BOS",
@@ -11303,16 +11303,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keyonte George over 18.5 pts (vs BOS): p=0.482 (raw 0.469) vs DraftKings implied 0.538 EV -0.104 @ DraftKings | career 99/229, season 19/33, last5 3/5, last10 5/10, vs BOS 4/6, home 53/121, month 1 past seasons 20/41, rest 1 day 54/131, opp defence tough 32/71, with Lauri Markkanen 54/140, with Ace Bailey 54/80, without Darryn Peterson 83/203"
+   "text": "[research] Keyonte George over 18.5 pts (vs BOS): p=0.482 (raw 0.469) vs DraftKings implied 0.549 EV -0.123 @ DraftKings | career 99/229, season 19/33, last5 3/5, last10 5/10, vs BOS 4/6, home 53/121, month 1 past seasons 20/41, rest 1 day 54/131, opp defence tough 32/71, with Lauri Markkanen 54/140, with Ace Bailey 54/80, without Darryn Peterson 83/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0143,
+   "ev": -0.0355,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5495,
    "k": 40.0,
    "line": 18.5,
    "opp": "BOS",
@@ -11398,16 +11398,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Keyonte George under 18.5 pts (vs BOS): p=0.530 (raw 0.531) vs DraftKings implied 0.538 EV -0.014 @ DraftKings | career 130/229, season 14/33, last5 2/5, last10 5/10, vs BOS 2/6, home 68/121, month 1 past seasons 21/41, rest 1 day 77/131, opp defence tough 39/71, with Lauri Markkanen 86/140, with Ace Bailey 26/80, without Darryn Peterson 120/203"
+   "text": "[research] Keyonte George under 18.5 pts (vs BOS): p=0.530 (raw 0.531) vs DraftKings implied 0.549 EV -0.035 @ DraftKings | career 130/229, season 14/33, last5 2/5, last10 5/10, vs BOS 2/6, home 68/121, month 1 past seasons 21/41, rest 1 day 77/131, opp defence tough 39/71, with Lauri Markkanen 86/140, with Ace Bailey 26/80, without Darryn Peterson 120/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.1081,
+   "ev": -0.1177,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -11493,16 +11493,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keyonte George over 3.5 reb (vs BOS): p=0.479 (raw 0.467) vs DraftKings implied 0.538 EV -0.108 @ DraftKings | career 107/229, season 17/33, last5 3/5, last10 4/10, vs BOS 4/6, home 55/121, month 1 past seasons 16/41, rest 1 day 57/131, opp defence tough 31/66, with Lauri Markkanen 61/140, with Ace Bailey 42/80, without Darryn Peterson 93/203"
+   "text": "[research] Keyonte George over 3.5 reb (vs BOS): p=0.479 (raw 0.467) vs DraftKings implied 0.543 EV -0.118 @ DraftKings | career 107/229, season 17/33, last5 3/5, last10 4/10, vs BOS 4/6, home 55/121, month 1 past seasons 16/41, rest 1 day 57/131, opp defence tough 31/66, with Lauri Markkanen 61/140, with Ace Bailey 42/80, without Darryn Peterson 93/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0101,
+   "ev": -0.0207,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5376,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -11588,16 +11588,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Keyonte George under 3.5 reb (vs BOS): p=0.532 (raw 0.533) vs DraftKings implied 0.538 EV -0.010 @ DraftKings | career 122/229, season 16/33, last5 2/5, last10 6/10, vs BOS 2/6, home 66/121, month 1 past seasons 25/41, rest 1 day 74/131, opp defence tough 35/66, with Lauri Markkanen 79/140, with Ace Bailey 38/80, without Darryn Peterson 110/203"
+   "text": "[research] Keyonte George under 3.5 reb (vs BOS): p=0.532 (raw 0.533) vs DraftKings implied 0.543 EV -0.021 @ DraftKings | career 122/229, season 16/33, last5 2/5, last10 6/10, vs BOS 2/6, home 66/121, month 1 past seasons 25/41, rest 1 day 74/131, opp defence tough 35/66, with Lauri Markkanen 79/140, with Ace Bailey 38/80, without Darryn Peterson 110/203"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.3783,
+   "ev": -0.3821,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "UTAH",
@@ -11683,16 +11683,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Baylor Scheierman over 1.5 fg3m (@ UTAH): p=0.379 (raw 0.341) vs DraftKings implied 0.610 EV -0.378 @ DraftKings | career 48/152, season 15/33, last5 2/5, last10 6/10, vs UTAH 0/4, away 24/78, month 1 past seasons 4/19, rest 1 day 25/80, opp defence middle 16/52, with Jayson Tatum 26/79, with Paul George 10/27, with Derrick White 42/142"
+   "text": "[research] Baylor Scheierman over 1.5 fg3m (@ UTAH): p=0.379 (raw 0.341) vs DraftKings implied 0.614 EV -0.382 @ DraftKings | career 48/152, season 15/33, last5 2/5, last10 6/10, vs UTAH 0/4, away 24/78, month 1 past seasons 4/19, rest 1 day 25/80, opp defence middle 16/52, with Jayson Tatum 26/79, with Paul George 10/27, with Derrick White 42/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0364,
+   "ev": 0.03,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.6098,
+   "implied": 0.6135,
    "k": 40.0,
    "line": 1.5,
    "opp": "UTAH",
@@ -11778,22 +11778,22 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Baylor Scheierman under 1.5 fg3m (@ UTAH): p=0.632 (raw 0.659) vs DraftKings implied 0.610 EV +0.036 @ DraftKings | career 104/152, season 18/33, last5 3/5, last10 4/10, vs UTAH 4/4, away 54/78, month 1 past seasons 15/19, rest 1 day 55/80, opp defence middle 36/52, with Jayson Tatum 53/79, with Paul George 17/27, with Derrick White 100/142"
+   "text": "[research] Baylor Scheierman under 1.5 fg3m (@ UTAH): p=0.632 (raw 0.659) vs DraftKings implied 0.614 EV +0.030 @ DraftKings | career 104/152, season 18/33, last5 3/5, last10 4/10, vs UTAH 4/4, away 54/78, month 1 past seasons 15/19, rest 1 day 55/80, opp defence middle 36/52, with Jayson Tatum 53/79, with Paul George 17/27, with Derrick White 100/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.5172,
+   "ev": -0.5198,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 9.5,
    "opp": "UTAH",
    "player": "Baylor Scheierman",
    "player_id": "4593841",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.261,
    "prob_raw": 0.2049,
    "side": "over",
@@ -11873,22 +11873,22 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baylor Scheierman over 9.5 pts (@ UTAH): p=0.261 (raw 0.205) vs DraftKings implied 0.540 EV -0.517 @ DraftKings | career 30/152, season 10/33, last5 1/5, last10 5/10, vs UTAH 0/4, away 13/78, month 1 past seasons 2/19, rest 1 day 15/80, opp defence soft 6/48, with Jayson Tatum 14/79, with Paul George 6/27, with Derrick White 25/142"
+   "text": "[research] Baylor Scheierman over 9.5 pts (@ UTAH): p=0.261 (raw 0.205) vs DraftKings implied 0.543 EV -0.520 @ DraftKings | career 30/152, season 10/33, last5 1/5, last10 5/10, vs UTAH 0/4, away 13/78, month 1 past seasons 2/19, rest 1 day 15/80, opp defence soft 6/48, with Jayson Tatum 14/79, with Paul George 6/27, with Derrick White 25/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.3838,
+   "ev": 0.3763,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5405,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 9.5,
    "opp": "UTAH",
    "player": "Baylor Scheierman",
    "player_id": "4593841",
-   "price_observed_at": "2027-01-02T01:43:32Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.748,
    "prob_raw": 0.7951,
    "side": "under",
@@ -11968,16 +11968,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Baylor Scheierman under 9.5 pts (@ UTAH): p=0.748 (raw 0.795) vs DraftKings implied 0.540 EV +0.384 @ DraftKings | career 122/152, season 23/33, last5 4/5, last10 5/10, vs UTAH 4/4, away 65/78, month 1 past seasons 17/19, rest 1 day 65/80, opp defence soft 42/48, with Jayson Tatum 65/79, with Paul George 21/27, with Derrick White 117/142"
+   "text": "[research] Baylor Scheierman under 9.5 pts (@ UTAH): p=0.748 (raw 0.795) vs DraftKings implied 0.543 EV +0.376 @ DraftKings | career 122/152, season 23/33, last5 4/5, last10 5/10, vs UTAH 4/4, away 65/78, month 1 past seasons 17/19, rest 1 day 65/80, opp defence soft 42/48, with Jayson Tatum 65/79, with Paul George 21/27, with Derrick White 117/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.5181,
+   "ev": -0.5101,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 5.5,
    "opp": "UTAH",
@@ -12063,16 +12063,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baylor Scheierman over 5.5 reb (@ UTAH): p=0.266 (raw 0.211) vs DraftKings implied 0.552 EV -0.518 @ DraftKings | career 29/152, season 9/33, last5 2/5, last10 5/10, vs UTAH 0/4, away 15/78, month 1 past seasons 2/19, rest 1 day 19/80, opp defence middle 10/42, with Jayson Tatum 13/79, with Paul George 6/27, with Derrick White 24/142"
+   "text": "[research] Baylor Scheierman over 5.5 reb (@ UTAH): p=0.266 (raw 0.211) vs DraftKings implied 0.543 EV -0.510 @ DraftKings | career 29/152, season 9/33, last5 2/5, last10 5/10, vs UTAH 0/4, away 15/78, month 1 past seasons 2/19, rest 1 day 19/80, opp defence middle 10/42, with Jayson Tatum 13/79, with Paul George 6/27, with Derrick White 24/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.3445,
+   "ev": 0.3668,
    "fair": null,
    "game_id": "401910240",
    "home": false,
-   "implied": 0.5525,
+   "implied": 0.5435,
    "k": 40.0,
    "line": 5.5,
    "opp": "UTAH",
@@ -12158,22 +12158,212 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Baylor Scheierman under 5.5 reb (@ UTAH): p=0.743 (raw 0.789) vs DraftKings implied 0.552 EV +0.344 @ DraftKings | career 123/152, season 24/33, last5 3/5, last10 5/10, vs UTAH 4/4, away 63/78, month 1 past seasons 17/19, rest 1 day 61/80, opp defence middle 32/42, with Jayson Tatum 66/79, with Paul George 21/27, with Derrick White 118/142"
+   "text": "[research] Baylor Scheierman under 5.5 reb (@ UTAH): p=0.743 (raw 0.789) vs DraftKings implied 0.543 EV +0.367 @ DraftKings | career 123/152, season 24/33, last5 3/5, last10 5/10, vs UTAH 4/4, away 63/78, month 1 past seasons 17/19, rest 1 day 61/80, opp defence middle 32/42, with Jayson Tatum 66/79, with Paul George 21/27, with Derrick White 118/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.523,
+   "ev": -0.2864,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6579,
+   "implied": 0.6623,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "BOS",
+   "player": "Brice Sensabaugh",
+   "player_id": "5105839",
+   "price_observed_at": "2027-01-02T01:43:32Z",
+   "prob": 0.4726,
+   "prob_raw": 0.4577,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 100,
+     "n": 211,
+     "rate": 0.474,
+     "split": "career"
+    },
+    {
+     "hits": 15,
+     "n": 34,
+     "rate": 0.441,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 3,
+     "n": 10,
+     "rate": 0.3,
+     "split": "last10"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 47,
+     "n": 108,
+     "rate": 0.435,
+     "split": "home"
+    },
+    {
+     "hits": 12,
+     "n": 28,
+     "rate": 0.429,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 59,
+     "n": 120,
+     "rate": 0.492,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 36,
+     "n": 65,
+     "rate": 0.554,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 75,
+     "n": 174,
+     "rate": 0.431,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 43,
+     "n": 109,
+     "rate": 0.394,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 48,
+     "n": 98,
+     "rate": 0.49,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Brice Sensabaugh over 1.5 ast (vs BOS): p=0.473 (raw 0.458) vs DraftKings implied 0.662 EV -0.286 @ DraftKings | career 100/211, season 15/34, last5 1/5, last10 3/10, vs BOS 4/5, home 47/108, month 1 past seasons 12/28, rest 1 day 59/120, opp defence tough 36/65, with Keyonte George 75/174, with Lauri Markkanen 43/109, with Ace Bailey 48/98"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.186,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.6623,
+   "k": 40.0,
+   "line": 1.5,
+   "opp": "BOS",
+   "player": "Brice Sensabaugh",
+   "player_id": "5105839",
+   "price_observed_at": "2027-01-02T01:43:32Z",
+   "prob": 0.5391,
+   "prob_raw": 0.5423,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 111,
+     "n": 211,
+     "rate": 0.526,
+     "split": "career"
+    },
+    {
+     "hits": 19,
+     "n": 34,
+     "rate": 0.559,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 7,
+     "n": 10,
+     "rate": 0.7,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 61,
+     "n": 108,
+     "rate": 0.565,
+     "split": "home"
+    },
+    {
+     "hits": 16,
+     "n": 28,
+     "rate": 0.571,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 61,
+     "n": 120,
+     "rate": 0.508,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 29,
+     "n": 65,
+     "rate": 0.446,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 99,
+     "n": 174,
+     "rate": 0.569,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 66,
+     "n": 109,
+     "rate": 0.606,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 50,
+     "n": 98,
+     "rate": 0.51,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "ast",
+   "status": "research",
+   "text": "[research] Brice Sensabaugh under 1.5 ast (vs BOS): p=0.539 (raw 0.542) vs DraftKings implied 0.662 EV -0.186 @ DraftKings | career 111/211, season 19/34, last5 4/5, last10 7/10, vs BOS 1/5, home 61/108, month 1 past seasons 16/28, rest 1 day 61/120, opp defence tough 29/65, with Keyonte George 99/174, with Lauri Markkanen 66/109, with Ace Bailey 50/98"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.5199,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.6536,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
    "player": "Brice Sensabaugh",
    "player_id": "5105839",
-   "price_observed_at": "2027-01-02T01:29:58Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.3138,
    "prob_raw": 0.2638,
    "side": "over",
@@ -12253,22 +12443,22 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brice Sensabaugh over 2.5 ast (vs BOS): p=0.314 (raw 0.264) vs DraftKings implied 0.658 EV -0.523 @ DraftKings | career 60/211, season 9/34, last5 1/5, last10 3/10, vs BOS 4/5, home 28/108, month 1 past seasons 7/28, rest 1 day 32/120, opp defence tough 22/65, with Keyonte George 44/174, with Lauri Markkanen 20/109, with Ace Bailey 26/98"
+   "text": "[research] Brice Sensabaugh over 2.5 ast (vs BOS): p=0.314 (raw 0.264) vs DraftKings implied 0.654 EV -0.520 @ DraftKings | career 60/211, season 9/34, last5 1/5, last10 3/10, vs BOS 4/5, home 28/108, month 1 past seasons 7/28, rest 1 day 32/120, opp defence tough 22/65, with Keyonte George 44/174, with Lauri Markkanen 20/109, with Ace Bailey 26/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0582,
+   "ev": 0.0652,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6579,
+   "implied": 0.6536,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
    "player": "Brice Sensabaugh",
    "player_id": "5105839",
-   "price_observed_at": "2027-01-02T01:29:58Z",
+   "price_observed_at": "2027-01-02T02:02:33Z",
    "prob": 0.6962,
    "prob_raw": 0.7362,
    "side": "under",
@@ -12348,16 +12538,16 @@
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brice Sensabaugh under 2.5 ast (vs BOS): p=0.696 (raw 0.736) vs DraftKings implied 0.658 EV +0.058 @ DraftKings | career 151/211, season 25/34, last5 4/5, last10 7/10, vs BOS 1/5, home 80/108, month 1 past seasons 21/28, rest 1 day 88/120, opp defence tough 43/65, with Keyonte George 130/174, with Lauri Markkanen 89/109, with Ace Bailey 72/98"
+   "text": "[research] Brice Sensabaugh under 2.5 ast (vs BOS): p=0.696 (raw 0.736) vs DraftKings implied 0.654 EV +0.065 @ DraftKings | career 151/211, season 25/34, last5 4/5, last10 7/10, vs BOS 1/5, home 80/108, month 1 past seasons 21/28, rest 1 day 88/120, opp defence tough 43/65, with Keyonte George 130/174, with Lauri Markkanen 89/109, with Ace Bailey 72/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.4053,
+   "ev": -0.3976,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6494,
+   "implied": 0.641,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -12443,16 +12633,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brice Sensabaugh over 2.5 fg3m (vs BOS): p=0.386 (raw 0.350) vs DraftKings implied 0.649 EV -0.405 @ DraftKings | career 77/211, season 11/34, last5 1/5, last10 4/10, vs BOS 2/5, home 44/108, month 1 past seasons 11/28, rest 1 day 43/120, opp defence soft 19/59, with Keyonte George 57/174, with Lauri Markkanen 31/109, with Ace Bailey 39/98"
+   "text": "[research] Brice Sensabaugh over 2.5 fg3m (vs BOS): p=0.386 (raw 0.350) vs DraftKings implied 0.641 EV -0.398 @ DraftKings | career 77/211, season 11/34, last5 1/5, last10 4/10, vs BOS 2/5, home 44/108, month 1 past seasons 11/28, rest 1 day 43/120, opp defence soft 19/59, with Keyonte George 57/174, with Lauri Markkanen 31/109, with Ace Bailey 39/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0376,
+   "ev": -0.0251,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6494,
+   "implied": 0.641,
    "k": 40.0,
    "line": 2.5,
    "opp": "BOS",
@@ -12538,16 +12728,16 @@
    ],
    "stat": "fg3m",
    "status": "research",
-   "text": "[research] Brice Sensabaugh under 2.5 fg3m (vs BOS): p=0.625 (raw 0.650) vs DraftKings implied 0.649 EV -0.038 @ DraftKings | career 134/211, season 23/34, last5 4/5, last10 6/10, vs BOS 3/5, home 64/108, month 1 past seasons 17/28, rest 1 day 77/120, opp defence soft 40/59, with Keyonte George 117/174, with Lauri Markkanen 78/109, with Ace Bailey 59/98"
+   "text": "[research] Brice Sensabaugh under 2.5 fg3m (vs BOS): p=0.625 (raw 0.650) vs DraftKings implied 0.641 EV -0.025 @ DraftKings | career 134/211, season 23/34, last5 4/5, last10 6/10, vs BOS 3/5, home 64/108, month 1 past seasons 17/28, rest 1 day 77/120, opp defence soft 40/59, with Keyonte George 117/174, with Lauri Markkanen 78/109, with Ace Bailey 59/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2196,
+   "ev": -0.2068,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
@@ -12633,16 +12823,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brice Sensabaugh over 12.5 pts (vs BOS): p=0.426 (raw 0.400) vs DraftKings implied 0.546 EV -0.220 @ DraftKings | career 89/211, season 12/34, last5 1/5, last10 5/10, vs BOS 2/5, home 47/108, month 1 past seasons 17/28, rest 1 day 51/120, opp defence tough 28/68, with Keyonte George 60/174, with Lauri Markkanen 30/109, with Ace Bailey 49/98"
+   "text": "[research] Brice Sensabaugh over 12.5 pts (vs BOS): p=0.426 (raw 0.400) vs DraftKings implied 0.538 EV -0.207 @ DraftKings | career 89/211, season 12/34, last5 1/5, last10 5/10, vs BOS 2/5, home 47/108, month 1 past seasons 17/28, rest 1 day 51/120, opp defence tough 28/68, with Keyonte George 60/174, with Lauri Markkanen 30/109, with Ace Bailey 49/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": 0.0705,
+   "ev": 0.0881,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.5464,
+   "implied": 0.5376,
    "k": 40.0,
    "line": 12.5,
    "opp": "BOS",
@@ -12728,16 +12918,16 @@
    ],
    "stat": "pts",
    "status": "research",
-   "text": "[research] Brice Sensabaugh under 12.5 pts (vs BOS): p=0.585 (raw 0.600) vs DraftKings implied 0.546 EV +0.070 @ DraftKings | career 122/211, season 22/34, last5 4/5, last10 5/10, vs BOS 3/5, home 61/108, month 1 past seasons 11/28, rest 1 day 69/120, opp defence tough 40/68, with Keyonte George 114/174, with Lauri Markkanen 79/109, with Ace Bailey 49/98"
+   "text": "[research] Brice Sensabaugh under 12.5 pts (vs BOS): p=0.585 (raw 0.600) vs DraftKings implied 0.538 EV +0.088 @ DraftKings | career 122/211, season 22/34, last5 4/5, last10 5/10, vs BOS 3/5, home 61/108, month 1 past seasons 11/28, rest 1 day 69/120, opp defence tough 40/68, with Keyonte George 114/174, with Lauri Markkanen 79/109, with Ace Bailey 49/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.334,
+   "ev": -0.3137,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -12823,16 +13013,16 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brice Sensabaugh over 3.5 reb (vs BOS): p=0.406 (raw 0.374) vs DraftKings implied 0.610 EV -0.334 @ DraftKings | career 83/211, season 12/34, last5 1/5, last10 4/10, vs BOS 4/5, home 43/108, month 1 past seasons 12/28, rest 1 day 50/120, opp defence tough 22/66, with Keyonte George 66/174, with Lauri Markkanen 31/109, with Ace Bailey 39/98"
+   "text": "[research] Brice Sensabaugh over 3.5 reb (vs BOS): p=0.406 (raw 0.374) vs DraftKings implied 0.592 EV -0.314 @ DraftKings | career 83/211, season 12/34, last5 1/5, last10 4/10, vs BOS 4/5, home 43/108, month 1 past seasons 12/28, rest 1 day 50/120, opp defence tough 22/66, with Keyonte George 66/174, with Lauri Markkanen 31/109, with Ace Bailey 39/98"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.0075,
+   "ev": 0.0228,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6098,
+   "implied": 0.5917,
    "k": 40.0,
    "line": 3.5,
    "opp": "BOS",
@@ -12918,7 +13108,7 @@
    ],
    "stat": "reb",
    "status": "research",
-   "text": "[research] Brice Sensabaugh under 3.5 reb (vs BOS): p=0.605 (raw 0.626) vs DraftKings implied 0.610 EV -0.007 @ DraftKings | career 128/211, season 22/34, last5 4/5, last10 6/10, vs BOS 1/5, home 65/108, month 1 past seasons 16/28, rest 1 day 70/120, opp defence tough 44/66, with Keyonte George 108/174, with Lauri Markkanen 78/109, with Ace Bailey 59/98"
+   "text": "[research] Brice Sensabaugh under 3.5 reb (vs BOS): p=0.605 (raw 0.626) vs DraftKings implied 0.592 EV +0.023 @ DraftKings | career 128/211, season 22/34, last5 4/5, last10 6/10, vs BOS 1/5, home 65/108, month 1 past seasons 16/28, rest 1 day 70/120, opp defence tough 44/66, with Keyonte George 108/174, with Lauri Markkanen 78/109, with Ace Bailey 59/98"
   },
   {
    "book": "DraftKings",
@@ -13113,31 +13303,221 @@
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.2864,
+   "ev": -0.3115,
    "fair": null,
    "game_id": "401910240",
    "home": true,
-   "implied": 0.6623,
+   "implied": 0.5495,
    "k": 40.0,
-   "line": 1.5,
+   "line": 6.5,
    "opp": "BOS",
-   "player": "Brice Sensabaugh",
-   "player_id": "5105839",
-   "price_observed_at": "2027-01-02T01:43:32Z",
-   "prob": 0.4726,
-   "prob_raw": 0.4577,
+   "player": "Mo Bamba",
+   "player_id": "4277919",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.3783,
+   "prob_raw": 0.3402,
    "side": "over",
    "splits": [
     {
-     "hits": 100,
-     "n": 211,
-     "rate": 0.474,
+     "hits": 53,
+     "n": 165,
+     "rate": 0.321,
      "split": "career"
     },
     {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "season"
+    },
+    {
+     "hits": 0,
+     "n": 5,
+     "rate": 0.0,
+     "split": "last5"
+    },
+    {
+     "hits": 1,
+     "n": 10,
+     "rate": 0.1,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 26,
+     "n": 89,
+     "rate": 0.292,
+     "split": "home"
+    },
+    {
+     "hits": 7,
+     "n": 26,
+     "rate": 0.269,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 32,
+     "n": 79,
+     "rate": 0.405,
+     "split": "rest 1 day"
+    },
+    {
      "hits": 15,
-     "n": 34,
-     "rate": 0.441,
+     "n": 46,
+     "rate": 0.326,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 7,
+     "n": 20,
+     "rate": 0.35,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 8,
+     "n": 22,
+     "rate": 0.364,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Mo Bamba over 6.5 pts (vs BOS): p=0.378 (raw 0.340) vs DraftKings implied 0.549 EV -0.311 @ DraftKings | career 53/165, season 8/20, last5 0/5, last10 1/10, vs BOS 3/6, home 26/89, month 1 past seasons 7/26, rest 1 day 32/79, opp defence tough 15/46, with Keyonte George 7/20, with Lauri Markkanen 3/7, with Ace Bailey 8/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": 0.1515,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.5495,
+   "k": 40.0,
+   "line": 6.5,
+   "opp": "BOS",
+   "player": "Mo Bamba",
+   "player_id": "4277919",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.6327,
+   "prob_raw": 0.6598,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 112,
+     "n": 165,
+     "rate": 0.679,
+     "split": "career"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "season"
+    },
+    {
+     "hits": 5,
+     "n": 5,
+     "rate": 1.0,
+     "split": "last5"
+    },
+    {
+     "hits": 9,
+     "n": 10,
+     "rate": 0.9,
+     "split": "last10"
+    },
+    {
+     "hits": 3,
+     "n": 6,
+     "rate": 0.5,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 63,
+     "n": 89,
+     "rate": 0.708,
+     "split": "home"
+    },
+    {
+     "hits": 19,
+     "n": 26,
+     "rate": 0.731,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 47,
+     "n": 79,
+     "rate": 0.595,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 31,
+     "n": 46,
+     "rate": 0.674,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 13,
+     "n": 20,
+     "rate": 0.65,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 14,
+     "n": 22,
+     "rate": 0.636,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "pts",
+   "status": "research",
+   "text": "[research] Mo Bamba under 6.5 pts (vs BOS): p=0.633 (raw 0.660) vs DraftKings implied 0.549 EV +0.151 @ DraftKings | career 112/165, season 12/20, last5 5/5, last10 9/10, vs BOS 3/6, home 63/89, month 1 past seasons 19/26, rest 1 day 47/79, opp defence tough 31/46, with Keyonte George 13/20, with Lauri Markkanen 4/7, with Ace Bailey 14/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.5638,
+   "fair": null,
+   "game_id": "401910240",
+   "home": false,
+   "implied": 0.6061,
+   "k": 40.0,
+   "line": 2.5,
+   "opp": "UTAH",
+   "player": "Baylor Scheierman",
+   "player_id": "4593841",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.2643,
+   "prob_raw": 0.2086,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 29,
+     "n": 152,
+     "rate": 0.191,
+     "split": "career"
+    },
+    {
+     "hits": 8,
+     "n": 33,
+     "rate": 0.242,
      "split": "season"
     },
     {
@@ -13153,86 +13533,86 @@
      "split": "last10"
     },
     {
-     "hits": 4,
-     "n": 5,
-     "rate": 0.8,
-     "split": "vs BOS"
+     "hits": 0,
+     "n": 4,
+     "rate": 0.0,
+     "split": "vs UTAH"
     },
     {
-     "hits": 47,
-     "n": 108,
-     "rate": 0.435,
-     "split": "home"
+     "hits": 18,
+     "n": 78,
+     "rate": 0.231,
+     "split": "away"
     },
     {
-     "hits": 12,
-     "n": 28,
-     "rate": 0.429,
+     "hits": 3,
+     "n": 19,
+     "rate": 0.158,
      "split": "month 1 past seasons"
     },
     {
-     "hits": 59,
-     "n": 120,
-     "rate": 0.492,
+     "hits": 19,
+     "n": 80,
+     "rate": 0.237,
      "split": "rest 1 day"
     },
     {
-     "hits": 36,
-     "n": 65,
-     "rate": 0.554,
-     "split": "opp defence tough"
+     "hits": 10,
+     "n": 44,
+     "rate": 0.227,
+     "split": "opp defence middle"
     },
     {
-     "hits": 75,
-     "n": 174,
-     "rate": 0.431,
-     "split": "with Keyonte George"
+     "hits": 15,
+     "n": 79,
+     "rate": 0.19,
+     "split": "with Jayson Tatum"
     },
     {
-     "hits": 43,
-     "n": 109,
-     "rate": 0.394,
-     "split": "with Lauri Markkanen"
+     "hits": 5,
+     "n": 27,
+     "rate": 0.185,
+     "split": "with Paul George"
     },
     {
-     "hits": 48,
-     "n": 98,
-     "rate": 0.49,
-     "split": "with Ace Bailey"
+     "hits": 24,
+     "n": 142,
+     "rate": 0.169,
+     "split": "with Derrick White"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brice Sensabaugh over 1.5 ast (vs BOS): p=0.473 (raw 0.458) vs DraftKings implied 0.662 EV -0.286 @ DraftKings | career 100/211, season 15/34, last5 1/5, last10 3/10, vs BOS 4/5, home 47/108, month 1 past seasons 12/28, rest 1 day 59/120, opp defence tough 36/65, with Keyonte George 75/174, with Lauri Markkanen 43/109, with Ace Bailey 48/98"
+   "text": "[research] Baylor Scheierman over 2.5 ast (@ UTAH): p=0.264 (raw 0.209) vs DraftKings implied 0.606 EV -0.564 @ DraftKings | career 29/152, season 8/33, last5 1/5, last10 3/10, vs UTAH 0/4, away 18/78, month 1 past seasons 3/19, rest 1 day 19/80, opp defence middle 10/44, with Jayson Tatum 15/79, with Paul George 5/27, with Derrick White 24/142"
   },
   {
    "book": "DraftKings",
    "date": "2027-01-01",
-   "ev": -0.186,
+   "ev": 0.2288,
    "fair": null,
    "game_id": "401910240",
-   "home": true,
-   "implied": 0.6623,
+   "home": false,
+   "implied": 0.6061,
    "k": 40.0,
-   "line": 1.5,
-   "opp": "BOS",
-   "player": "Brice Sensabaugh",
-   "player_id": "5105839",
-   "price_observed_at": "2027-01-02T01:43:32Z",
-   "prob": 0.5391,
-   "prob_raw": 0.5423,
+   "line": 2.5,
+   "opp": "UTAH",
+   "player": "Baylor Scheierman",
+   "player_id": "4593841",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.7447,
+   "prob_raw": 0.7914,
    "side": "under",
    "splits": [
     {
-     "hits": 111,
-     "n": 211,
-     "rate": 0.526,
+     "hits": 123,
+     "n": 152,
+     "rate": 0.809,
      "split": "career"
     },
     {
-     "hits": 19,
-     "n": 34,
-     "rate": 0.559,
+     "hits": 25,
+     "n": 33,
+     "rate": 0.758,
      "split": "season"
     },
     {
@@ -13248,60 +13628,440 @@
      "split": "last10"
     },
     {
-     "hits": 1,
-     "n": 5,
-     "rate": 0.2,
-     "split": "vs BOS"
+     "hits": 4,
+     "n": 4,
+     "rate": 1.0,
+     "split": "vs UTAH"
     },
     {
-     "hits": 61,
-     "n": 108,
-     "rate": 0.565,
-     "split": "home"
+     "hits": 60,
+     "n": 78,
+     "rate": 0.769,
+     "split": "away"
     },
     {
      "hits": 16,
-     "n": 28,
-     "rate": 0.571,
+     "n": 19,
+     "rate": 0.842,
      "split": "month 1 past seasons"
     },
     {
      "hits": 61,
-     "n": 120,
-     "rate": 0.508,
+     "n": 80,
+     "rate": 0.762,
      "split": "rest 1 day"
     },
     {
-     "hits": 29,
-     "n": 65,
-     "rate": 0.446,
-     "split": "opp defence tough"
+     "hits": 34,
+     "n": 44,
+     "rate": 0.773,
+     "split": "opp defence middle"
     },
     {
-     "hits": 99,
-     "n": 174,
-     "rate": 0.569,
-     "split": "with Keyonte George"
+     "hits": 64,
+     "n": 79,
+     "rate": 0.81,
+     "split": "with Jayson Tatum"
     },
     {
-     "hits": 66,
-     "n": 109,
-     "rate": 0.606,
-     "split": "with Lauri Markkanen"
+     "hits": 22,
+     "n": 27,
+     "rate": 0.815,
+     "split": "with Paul George"
     },
     {
-     "hits": 50,
-     "n": 98,
-     "rate": 0.51,
-     "split": "with Ace Bailey"
+     "hits": 118,
+     "n": 142,
+     "rate": 0.831,
+     "split": "with Derrick White"
     }
    ],
    "stat": "ast",
    "status": "research",
-   "text": "[research] Brice Sensabaugh under 1.5 ast (vs BOS): p=0.539 (raw 0.542) vs DraftKings implied 0.662 EV -0.186 @ DraftKings | career 111/211, season 19/34, last5 4/5, last10 7/10, vs BOS 1/5, home 61/108, month 1 past seasons 16/28, rest 1 day 61/120, opp defence tough 29/65, with Keyonte George 99/174, with Lauri Markkanen 66/109, with Ace Bailey 50/98"
+   "text": "[research] Baylor Scheierman under 2.5 ast (@ UTAH): p=0.745 (raw 0.791) vs DraftKings implied 0.606 EV +0.229 @ DraftKings | career 123/152, season 25/33, last5 4/5, last10 7/10, vs UTAH 4/4, away 60/78, month 1 past seasons 16/19, rest 1 day 61/80, opp defence middle 34/44, with Jayson Tatum 64/79, with Paul George 22/27, with Derrick White 118/142"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.5246,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.5814,
+   "k": 40.0,
+   "line": 7.5,
+   "opp": "BOS",
+   "player": "Mo Bamba",
+   "player_id": "4277919",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.2764,
+   "prob_raw": 0.2217,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 28,
+     "n": 165,
+     "rate": 0.17,
+     "split": "career"
+    },
+    {
+     "hits": 7,
+     "n": 20,
+     "rate": 0.35,
+     "split": "season"
+    },
+    {
+     "hits": 1,
+     "n": 5,
+     "rate": 0.2,
+     "split": "last5"
+    },
+    {
+     "hits": 4,
+     "n": 10,
+     "rate": 0.4,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 6,
+     "rate": 0.167,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 14,
+     "n": 89,
+     "rate": 0.157,
+     "split": "home"
+    },
+    {
+     "hits": 3,
+     "n": 26,
+     "rate": 0.115,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 15,
+     "n": 79,
+     "rate": 0.19,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 10,
+     "n": 48,
+     "rate": 0.208,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 8,
+     "n": 20,
+     "rate": 0.4,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 3,
+     "n": 7,
+     "rate": 0.429,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 9,
+     "n": 22,
+     "rate": 0.409,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Mo Bamba over 7.5 reb (vs BOS): p=0.276 (raw 0.222) vs DraftKings implied 0.581 EV -0.525 @ DraftKings | career 28/165, season 7/20, last5 1/5, last10 4/10, vs BOS 1/6, home 14/89, month 1 past seasons 3/26, rest 1 day 15/79, opp defence tough 10/48, with Keyonte George 8/20, with Lauri Markkanen 3/7, with Ace Bailey 9/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": 0.2606,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.5814,
+   "k": 40.0,
+   "line": 7.5,
+   "opp": "BOS",
+   "player": "Mo Bamba",
+   "player_id": "4277919",
+   "price_observed_at": "2027-01-02T02:02:33Z",
+   "prob": 0.7329,
+   "prob_raw": 0.7783,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 137,
+     "n": 165,
+     "rate": 0.83,
+     "split": "career"
+    },
+    {
+     "hits": 13,
+     "n": 20,
+     "rate": 0.65,
+     "split": "season"
+    },
+    {
+     "hits": 4,
+     "n": 5,
+     "rate": 0.8,
+     "split": "last5"
+    },
+    {
+     "hits": 6,
+     "n": 10,
+     "rate": 0.6,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 6,
+     "rate": 0.833,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 75,
+     "n": 89,
+     "rate": 0.843,
+     "split": "home"
+    },
+    {
+     "hits": 23,
+     "n": 26,
+     "rate": 0.885,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 64,
+     "n": 79,
+     "rate": 0.81,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 38,
+     "n": 48,
+     "rate": 0.792,
+     "split": "opp defence tough"
+    },
+    {
+     "hits": 12,
+     "n": 20,
+     "rate": 0.6,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 4,
+     "n": 7,
+     "rate": 0.571,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 13,
+     "n": 22,
+     "rate": 0.591,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "reb",
+   "status": "research",
+   "text": "[research] Mo Bamba under 7.5 reb (vs BOS): p=0.733 (raw 0.778) vs DraftKings implied 0.581 EV +0.261 @ DraftKings | career 137/165, season 13/20, last5 4/5, last10 6/10, vs BOS 5/6, home 75/89, month 1 past seasons 23/26, rest 1 day 64/79, opp defence tough 38/48, with Keyonte George 12/20, with Lauri Markkanen 4/7, with Ace Bailey 13/22"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.3268,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.7042,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "BOS",
+   "player": "Josh Okogie",
+   "player_id": "4065663",
+   "price_observed_at": "2027-01-01T09:30:00Z",
+   "prob": 0.4741,
+   "prob_raw": 0.4596,
+   "side": "over",
+   "splits": [
+    {
+     "hits": 139,
+     "n": 303,
+     "rate": 0.459,
+     "split": "career"
+    },
+    {
+     "hits": 16,
+     "n": 33,
+     "rate": 0.485,
+     "split": "season"
+    },
+    {
+     "hits": 3,
+     "n": 5,
+     "rate": 0.6,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 5,
+     "n": 6,
+     "rate": 0.833,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 68,
+     "n": 153,
+     "rate": 0.444,
+     "split": "home"
+    },
+    {
+     "hits": 27,
+     "n": 58,
+     "rate": 0.466,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 73,
+     "n": 168,
+     "rate": 0.435,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 42,
+     "n": 100,
+     "rate": 0.42,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 16,
+     "n": 32,
+     "rate": 0.5,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 8,
+     "n": 17,
+     "rate": 0.471,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 16,
+     "n": 33,
+     "rate": 0.485,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Josh Okogie over 0.5 fg3m (vs BOS): p=0.474 (raw 0.460) vs DraftKings implied 0.704 EV -0.327 @ DraftKings | career 139/303, season 16/33, last5 3/5, last10 5/10, vs BOS 5/6, home 68/153, month 1 past seasons 27/58, rest 1 day 73/168, opp defence soft 42/100, with Keyonte George 16/32, with Lauri Markkanen 8/17, with Ace Bailey 16/33"
+  },
+  {
+   "book": "DraftKings",
+   "date": "2027-01-01",
+   "ev": -0.2366,
+   "fair": null,
+   "game_id": "401910240",
+   "home": true,
+   "implied": 0.7042,
+   "k": 40.0,
+   "line": 0.5,
+   "opp": "BOS",
+   "player": "Josh Okogie",
+   "player_id": "4065663",
+   "price_observed_at": "2027-01-01T09:30:00Z",
+   "prob": 0.5376,
+   "prob_raw": 0.5404,
+   "side": "under",
+   "splits": [
+    {
+     "hits": 164,
+     "n": 303,
+     "rate": 0.541,
+     "split": "career"
+    },
+    {
+     "hits": 17,
+     "n": 33,
+     "rate": 0.515,
+     "split": "season"
+    },
+    {
+     "hits": 2,
+     "n": 5,
+     "rate": 0.4,
+     "split": "last5"
+    },
+    {
+     "hits": 5,
+     "n": 10,
+     "rate": 0.5,
+     "split": "last10"
+    },
+    {
+     "hits": 1,
+     "n": 6,
+     "rate": 0.167,
+     "split": "vs BOS"
+    },
+    {
+     "hits": 85,
+     "n": 153,
+     "rate": 0.556,
+     "split": "home"
+    },
+    {
+     "hits": 31,
+     "n": 58,
+     "rate": 0.534,
+     "split": "month 1 past seasons"
+    },
+    {
+     "hits": 95,
+     "n": 168,
+     "rate": 0.565,
+     "split": "rest 1 day"
+    },
+    {
+     "hits": 58,
+     "n": 100,
+     "rate": 0.58,
+     "split": "opp defence soft"
+    },
+    {
+     "hits": 16,
+     "n": 32,
+     "rate": 0.5,
+     "split": "with Keyonte George"
+    },
+    {
+     "hits": 9,
+     "n": 17,
+     "rate": 0.529,
+     "split": "with Lauri Markkanen"
+    },
+    {
+     "hits": 17,
+     "n": 33,
+     "rate": 0.515,
+     "split": "with Ace Bailey"
+    }
+   ],
+   "stat": "fg3m",
+   "status": "research",
+   "text": "[research] Josh Okogie under 0.5 fg3m (vs BOS): p=0.538 (raw 0.540) vs DraftKings implied 0.704 EV -0.237 @ DraftKings | career 164/303, season 17/33, last5 2/5, last10 5/10, vs BOS 1/6, home 85/153, month 1 past seasons 31/58, rest 1 day 95/168, opp defence soft 58/100, with Keyonte George 16/32, with Lauri Markkanen 9/17, with Ace Bailey 17/33"
   }
  ],
- "run_id": "run-2027-01-02T01:43:32Z",
+ "run_id": "run-2027-01-02T02:02:33Z",
  "slate": "2027-01-01",
  "status": "research/watchlist only"
 }
