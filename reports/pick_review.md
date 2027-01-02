@@ -2,18 +2,19 @@
 
 Descriptive only: tiny sample (one or two slates), no inference. Implied = 1/price incl. vig. CLV = closing implied minus our implied (positive = line moved our way).
 
-- 154-99 on 253 graded posted picks, +2.72u. Far too few to judge.
-- By market: ml 2-2 (-0.44u); prop 148-96 (+0.58u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
-- By model-vs-book gap: gap 5-15pts 54-31 (+9.01u); gap<5pts 97-67 (-7.73u); gap>=15pts 3-1 (+1.44u).
+- 155-99 on 254 graded posted picks, +3.52u. Far too few to judge.
+- By market: ml 2-2 (-0.44u); prop 149-96 (+1.39u); spread 2-1 (+0.76u); total 2-0 (+1.81u).
+- By model-vs-book gap: gap 5-15pts 54-31 (+9.01u); gap<5pts 98-67 (-6.93u); gap>=15pts 3-1 (+1.44u).
 - By closing-line move: flat 9-3 (+4.17u); moved away 12-1 (+5.70u); moved toward us 9-6 (+0.67u).
-- By prop split sample: fuller splits 75-56 (-5.40u); small-sample splits 57-26 (+8.74u).
-- Wider settled predictions (n=94630): model Brier 0.1956 vs book 0.1925 (lower is better).
+- By prop split sample: fuller splits 76-56 (-4.60u); small-sample splits 57-26 (+8.74u).
+- Wider settled predictions (n=94926): model Brier 0.1959 vs book 0.1927 (lower is better).
 
 ## 2027-01-01
 
 | Pick | Result | Units | Prob | Implied | EV | CLV | Splits |
 |---|---|---|---|---|---|---|---|
 | Victor Wembanyama o1.5 fg3m | loss | -1.00 | 0.638 | 0.628 | +0.02 |  | career 148/236, season 24/33, last10 8/10 |
+| Neemias Queta u8.5 reb | win | +0.80 | 0.605 | 0.556 | +0.09 |  | career 161/214, season 22/31, last10 7/10 |
 | Kobe Sanders u1.5 fg3m | win | +0.72 | 0.604 | 0.582 | +0.04 |  | career 62/101, season 20/32, last10 5/10 |
 | Anthony Black o4.5 reb | win | +0.60 | 0.611 | 0.625 | -0.02 |  | career 67/255, season 18/29, last10 7/10 |
 
