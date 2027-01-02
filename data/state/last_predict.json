@@ -11,7 +11,7 @@
  },
  "eligible": 0,
  "games": 1,
- "injuries_observed_at": "2027-01-02T02:17:03Z",
+ "injuries_observed_at": "2027-01-02T02:20:04Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -196,8 +196,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2027-01-02T02:17:03Z",
+ "run_id": "run-2027-01-02T02:20:04Z",
  "slate": "2027-01-01",
  "split_cards": 160,
- "written": 18
+ "written": 0
 }
