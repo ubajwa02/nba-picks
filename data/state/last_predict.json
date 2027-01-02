@@ -12,7 +12,7 @@
  },
  "eligible": 0,
  "games": 1,
- "injuries_observed_at": "2027-01-02T02:02:33Z",
+ "injuries_observed_at": "2027-01-02T02:08:47Z",
  "lottos": 0,
  "model": "ratings-v1-trend",
  "model_ready": true,
@@ -52,6 +52,8 @@
   "988e9eb2ced88338",
   "ef895c973d027d86",
   "573f4363e0ced368",
+  "1db5e28435c4ac79",
+  "90ebc6f218303bd2",
   "ae03803b1dd5cc14",
   "984ccb30009561ce",
   "9deef57520d1f759",
@@ -102,6 +104,10 @@
   "d9cc4e7dd95fc4d3",
   "7cc524c35a886a36",
   "61eb8fab8d3bf85d",
+  "d7908ded90cb7808",
+  "f7a15930cf45aa75",
+  "4742cad26d88b650",
+  "cf5220ae1f5f9e72",
   "44d9df0195885830",
   "d9059f8069a39f68",
   "fa3790afc04195c9",
@@ -142,6 +148,8 @@
   "eb5f4df41cc1d84c",
   "56a85e012ebe46a4",
   "0339c9f539323df2",
+  "47ddf71c273e2a92",
+  "3938f93c15db9b10",
   "12a57141271be0b7",
   "f3bc2e0b2df50cd9",
   "994477746c5546cb",
@@ -162,16 +170,8 @@
   "8d518abaee430ef7",
   "0d60134e18dfbfa7",
   "eb02489e80b3e739",
-  "290e5cfec4115f26",
-  "396c3443266fabcf",
-  "d7908ded90cb7808",
-  "f7a15930cf45aa75",
-  "47ddf71c273e2a92",
-  "3938f93c15db9b10",
-  "4742cad26d88b650",
-  "cf5220ae1f5f9e72",
-  "1db5e28435c4ac79",
-  "90ebc6f218303bd2"
+  "ab6dd7413332a6b4",
+  "b96978058c2cbbd6"
  ],
  "prop_model": "props-v0",
  "prop_side_check": {
@@ -185,8 +185,8 @@
    "pairs_verified": 0
   }
  },
- "run_id": "run-2027-01-02T02:02:33Z",
+ "run_id": "run-2027-01-02T02:08:47Z",
  "slate": "2027-01-01",
  "split_cards": 148,
- "written": 74
+ "written": 0
 }
